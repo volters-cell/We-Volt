@@ -16,7 +16,9 @@
   },
   "document": "A10-0301/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Considers, also, that reflows from financial instruments should stay available within the CEF programme"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 451 in favour, 173 against, 38 abstained. Result derived from the totals."
@@ -2699,5 +2701,9 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0301/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0301_EN.html"
+  }
 }

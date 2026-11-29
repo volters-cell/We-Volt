@@ -16,7 +16,10 @@
   },
   "document": "A10-0313/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Considers that reflows from financial instruments should remain available within the AgoraEU Programme",
+    "Stresses that all funding must be in line with the Commission Guidance on funding for activities related to the development, implementation, monitoring and enforcement of Union legislation and policy"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 448 in favour, 206 against, 10 abstained. Result derived from the totals."
@@ -2707,5 +2710,9 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0313/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0313_EN.html"
+  }
 }

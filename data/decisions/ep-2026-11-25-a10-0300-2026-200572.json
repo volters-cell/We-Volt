@@ -16,7 +16,11 @@
   },
   "document": "A10-0300/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to share best practices to address persistent fraud in the small-merchant sector, which contributes substantially to overall VAT fraud",
+    "Calls on the Commission to assess and propose how the QRM could be simplified and made more operationally accessible as a credible emergency tool, while maintaining safeguards",
+    "Underlines that the QRM should remain an exceptional, temporary measure limited to addressing serious and sudden risks of fraud"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 409 in favour, 185 against, 30 abstained. Result derived from the totals."
@@ -2550,5 +2554,9 @@
   "countries": {},
   "topics": [
     "Tax"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0300/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0300_EN.html"
+  }
 }

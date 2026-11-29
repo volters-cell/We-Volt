@@ -16,7 +16,11 @@
   },
   "document": "A10-0281/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Hungarian Government to reverse its withdrawal from the Rome Statute as a matter of priority",
+    "Calls on the Commission and the Member States to address the lack of full domestic implementation of the Rome Statute",
+    "Calls on the Commission and the Member States to continue supporting the effective domestic and international implementation of the Rome Statute"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 438 in favour, 168 against, 38 abstained. Result derived from the totals."
@@ -2630,5 +2634,9 @@
   "countries": {},
   "topics": [
     "Justice and policing"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0281/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0281_EN.html"
+  }
 }

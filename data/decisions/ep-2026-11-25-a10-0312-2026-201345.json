@@ -16,7 +16,11 @@
   },
   "document": "A10-0312/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Insists that the programme envelope be increased from EUR 11 975 428 500 in current prices to EUR 13 313 341 000 in current prices and EUR 11 900 000 000 in 2025 prices in order to fulfil its objectives",
+    "Insists that the prerogatives of the budgetary authority be fully respected; calls for a periodic evaluation of the results achieved through the EU’s financial support, in order to ensure greater efficiency and accountability",
+    "Believes that all substantive policy choices must be determined in the relevant basic act legislation, with full respect for Parliament’s prerogatives as a co-legislator and one arm of the EU’s budgetary authority"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 445 in favour, 208 against, 10 abstained. Result derived from the totals."
@@ -2706,5 +2710,9 @@
   "countries": {},
   "topics": [
     "Migration"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0312/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0312_EN.html"
+  }
 }

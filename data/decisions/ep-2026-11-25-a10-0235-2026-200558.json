@@ -16,7 +16,11 @@
   },
   "document": "A10-0235/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on both parties to seize this opportunity to build a stable, ambitious and forward-looking partnership for the decades to come",
+    "Welcomes the fact that the agreements live up to the expectations clearly expressed by the European Parliament of reinvigorating relations between the EU and Switzerland",
+    "Notes that the EU and Switzerland are already exchanging electricity on a daily basis, and their networks have been physically interconnected for several decades"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 554 in favour, 22 against, 79 abstained. Result derived from the totals."
@@ -2671,5 +2675,9 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0235/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0235_EN.html"
+  }
 }

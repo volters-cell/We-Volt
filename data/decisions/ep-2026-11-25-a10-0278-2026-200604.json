@@ -16,7 +16,9 @@
   },
   "document": "A10-0278/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Stresses that the continued presence of EU nationals among Daesh detainees places a direct responsibility on the Member States and that failure to address this issue undermines both regional and European security"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 416 in favour, 126 against, 101 abstained. Result derived from the totals."
@@ -2626,5 +2628,9 @@
   "countries": {},
   "topics": [
     "Syria"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0278/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0278_EN.html"
+  }
 }
