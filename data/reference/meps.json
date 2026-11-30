@@ -617,7 +617,8 @@
       "name": "Pilar DEL CASTILLO VERA",
       "country": "ES",
       "group": "EPP",
-      "party": "Partido Popular"
+      "party": "Partido Popular",
+      "former": true
     },
     "28399": {
       "name": "Antonio LÓPEZ-ISTÚRIZ WHITE",
