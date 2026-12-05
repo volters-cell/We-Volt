@@ -1,16 +1,16 @@
 {
-  "checked": "2026-11-05",
+  "checked": "2026-12-05",
   "window": {
     "from": "2024-07-16",
-    "until": "2026-11-05"
+    "until": "2026-12-05"
   },
-  "sittings": 124,
-  "rollCallVotes": 6809,
-  "finalVotes": 769,
-  "onFile": 725,
-  "withoutBallotsAtSource": 44,
+  "sittings": 130,
+  "rollCallVotes": 7111,
+  "finalVotes": 809,
+  "onFile": 762,
+  "withoutBallotsAtSource": 47,
   "absencesHeldHere": 47684,
-  "recordsHere": 3854,
+  "recordsHere": 3904,
   "missing": [],
   "unpublished": [
     {
@@ -219,13 +219,13 @@
     },
     {
       "date": "2026-09-17",
-      "votingId": "197205",
+      "votingId": "197201",
       "title": null,
       "ballots": 0
     },
     {
       "date": "2026-09-17",
-      "votingId": "197201",
+      "votingId": "197205",
       "title": null,
       "ballots": 0
     },
@@ -274,6 +274,24 @@
     {
       "date": "2026-10-22",
       "votingId": "198456",
+      "title": null,
+      "ballots": 0
+    },
+    {
+      "date": "2026-11-12",
+      "votingId": "199997",
+      "title": null,
+      "ballots": 0
+    },
+    {
+      "date": "2026-11-24",
+      "votingId": "200585",
+      "title": null,
+      "ballots": 0
+    },
+    {
+      "date": "2026-11-26",
+      "votingId": "201339",
       "title": null,
       "ballots": 0
     }
@@ -1025,6 +1043,42 @@
       "rollCalls": 94,
       "finalVotes": 6,
       "onFile": 5
+    },
+    {
+      "date": "2026-11-11",
+      "rollCalls": 0,
+      "finalVotes": 0,
+      "onFile": 0
+    },
+    {
+      "date": "2026-11-12",
+      "rollCalls": 95,
+      "finalVotes": 9,
+      "onFile": 8
+    },
+    {
+      "date": "2026-11-23",
+      "rollCalls": 0,
+      "finalVotes": 0,
+      "onFile": 0
+    },
+    {
+      "date": "2026-11-24",
+      "rollCalls": 36,
+      "finalVotes": 4,
+      "onFile": 3
+    },
+    {
+      "date": "2026-11-25",
+      "rollCalls": 131,
+      "finalVotes": 22,
+      "onFile": 22
+    },
+    {
+      "date": "2026-11-26",
+      "rollCalls": 40,
+      "finalVotes": 5,
+      "onFile": 4
     }
   ]
 }
