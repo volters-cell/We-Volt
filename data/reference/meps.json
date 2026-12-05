@@ -1,6 +1,6 @@
 {
   "source": "https://data.europarl.europa.eu/api/v2/meps/show-current",
-  "fetched": "2026-12-04",
+  "fetched": "2026-12-05",
   "term": 10,
   "terms": [
     10,
@@ -1795,7 +1795,8 @@
       "name": "Jana TOOM",
       "country": "EE",
       "group": "Renew",
-      "party": "Eesti Keskerakond"
+      "party": "Eesti Keskerakond",
+      "former": true
     },
     "124701": {
       "name": "Luděk NIEDERMAYER",
@@ -3364,7 +3365,8 @@
       "name": "Engin EROGLU",
       "country": "DE",
       "group": "Renew",
-      "party": "Freie Wähler"
+      "party": "Freie Wähler",
+      "former": true
     },
     "197431": {
       "name": "Patrick BREYER",
@@ -3462,7 +3464,8 @@
       "name": "Moritz KÖRNER",
       "country": "DE",
       "group": "Renew",
-      "party": "Freie Demokratische Partei"
+      "party": "Freie Demokratische Partei",
+      "former": true
     },
     "197446": {
       "name": "Milan BRGLEZ",
@@ -4210,7 +4213,8 @@
       "name": "Christophe GRUDLER",
       "country": "FR",
       "group": "Renew",
-      "party": "Mouvement Démocrate"
+      "party": "Mouvement Démocrate",
+      "former": true
     },
     "197558": {
       "name": "Asger CHRISTENSEN",
@@ -6083,7 +6087,7 @@
     "197842": {
       "name": "Elena YONCHEVA",
       "country": "BG",
-      "group": "ECR",
+      "group": null,
       "party": "Movement for Rights and Freedoms"
     },
     "197843": {
@@ -6553,7 +6557,8 @@
       "name": "Emma YTTERELL",
       "country": "SE",
       "group": "Renew",
-      "party": "Centerpartiet"
+      "party": "Centerpartiet",
+      "former": true
     },
     "218347": {
       "name": "Thijs REUTEN",
