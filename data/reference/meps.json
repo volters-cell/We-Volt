@@ -1,6 +1,6 @@
 {
   "source": "https://data.europarl.europa.eu/api/v2/meps/show-current",
-  "fetched": "2026-12-09",
+  "fetched": "2026-12-10",
   "term": 10,
   "terms": [
     10,
@@ -1795,8 +1795,7 @@
       "name": "Jana TOOM",
       "country": "EE",
       "group": "Renew",
-      "party": "Eesti Keskerakond",
-      "former": true
+      "party": "Eesti Keskerakond"
     },
     "124701": {
       "name": "Luděk NIEDERMAYER",
@@ -3365,8 +3364,7 @@
       "name": "Engin EROGLU",
       "country": "DE",
       "group": "Renew",
-      "party": "Freie Wähler",
-      "former": true
+      "party": "Freie Wähler"
     },
     "197431": {
       "name": "Patrick BREYER",
@@ -3464,8 +3462,7 @@
       "name": "Moritz KÖRNER",
       "country": "DE",
       "group": "Renew",
-      "party": "Freie Demokratische Partei",
-      "former": true
+      "party": "Freie Demokratische Partei"
     },
     "197446": {
       "name": "Milan BRGLEZ",
@@ -4213,8 +4210,7 @@
       "name": "Christophe GRUDLER",
       "country": "FR",
       "group": "Renew",
-      "party": "Mouvement Démocrate",
-      "former": true
+      "party": "Mouvement Démocrate"
     },
     "197558": {
       "name": "Asger CHRISTENSEN",
@@ -6087,7 +6083,7 @@
     "197842": {
       "name": "Elena YONCHEVA",
       "country": "BG",
-      "group": null,
+      "group": "ECR",
       "party": "Movement for Rights and Freedoms"
     },
     "197843": {
