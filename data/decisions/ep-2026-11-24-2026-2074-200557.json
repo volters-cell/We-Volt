@@ -16,7 +16,9 @@
   },
   "document": "A10-0279/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to provide a written explanation if its proposal differs significantly from the views expressed by stakeholders during the consultation process"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 515 in favour, 99 against, 14 abstained. Result derived from the totals."
@@ -2561,5 +2563,9 @@
   "countries": {},
   "topics": [
     "Fisheries"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0279/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0279_EN.html"
+  }
 }

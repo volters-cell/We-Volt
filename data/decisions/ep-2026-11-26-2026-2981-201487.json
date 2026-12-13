@@ -16,7 +16,10 @@
   },
   "document": "B10-0540/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Insists that respect for international law, including UNCLOS, the sovereign rights of Member States and good neighbourly relations be set as an explicit condition in all future agreements between the EU and Libya",
+    "Recalls that UNCLOS forms part of the EU acquis and constitutes the legal framework within which all activities in the oceans and seas must be carried out; reiterates its call on Türkiye to sign and ratify UNCLOS"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 175 in favour, 391 against, 15 abstained. Result derived from the totals."
@@ -2369,5 +2372,9 @@
   "countries": {},
   "topics": [
     "Türkiye"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0540/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0540_EN.html"
+  }
 }
