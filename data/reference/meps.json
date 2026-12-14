@@ -363,7 +363,8 @@
       "name": "András GYÜRK",
       "country": "HU",
       "group": "PfE",
-      "party": "Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt"
+      "party": "Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt",
+      "former": true
     },
     "23821": {
       "name": "József SZÁJER",

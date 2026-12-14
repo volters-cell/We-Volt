@@ -63,9 +63,9 @@
       "label": "This Parliament",
       "span": "2024–2029",
       "start": "2024-07-16",
-      "votes": 922,
+      "votes": 926,
       "from": "2024-07-17",
-      "until": "2026-11-26",
+      "until": "2026-12-14",
       "file": null
     },
     {
@@ -80,6 +80,107 @@
     }
   ],
   "decisions": [
+    {
+      "id": "ep-2026-12-14-ordre-du-jour-de-lundi-demande-du-groupe-the-left-grece-mo-202883",
+      "sourceId": 202883,
+      "title": "Ordre du jour de lundi - Demande du groupe The Left - Grèce - Monday’s Agenda - Request from The Left Group - Greece - Tagesordnung für Montag - Antrag der Fraktion The Left - Griechenland",
+      "subtitle": "Ordre du jour de lundi - Demande du groupe The Left - Grèce — vote in plenary",
+      "date": "2026-12-14",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "How Parliament works"
+      ],
+      "voteType": "Agenda request",
+      "aside": true,
+      "committee": null,
+      "rollCalls": 1,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        266,
+        149,
+        7
+      ],
+      "mepCount": 422,
+      "keywords": ""
+    },
+    {
+      "id": "ep-2026-12-14-ordre-du-jour-de-mardi-demande-du-groupe-esn-allemagne-tue-202885",
+      "sourceId": 202885,
+      "title": "Ordre du jour de mardi - Demande du groupe ESN - Allemagne - Tuesday’s Agenda - Request from the ESN group - Germany - Tagesordnung für Dienstag - Antrag der ESN-Fraktion - Deutschland",
+      "subtitle": "Ordre du jour de mardi - Demande du groupe ESN - Allemagne — vote in plenary",
+      "date": "2026-12-14",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "How Parliament works"
+      ],
+      "voteType": "Agenda request",
+      "aside": true,
+      "committee": null,
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        110,
+        318,
+        4
+      ],
+      "mepCount": 432,
+      "keywords": ""
+    },
+    {
+      "id": "ep-2026-12-14-ordre-du-jour-de-mardi-demande-du-groupe-renew-semi-conduc-202884",
+      "sourceId": 202884,
+      "title": "Ordre du jour de mardi - Demande du groupe Renew - Semi-conducteurs - Tuesday’s Agenda - Request from the Renew group - Semiconductors - Tagesordnung für Dienstag - Antrag der Renew-Fraktion - Halbleiter",
+      "subtitle": "Ordre du jour de mardi - Demande du groupe Renew - Semi-conducteurs — vote in plenary",
+      "date": "2026-12-14",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Digital and tech"
+      ],
+      "voteType": "Agenda request",
+      "aside": true,
+      "committee": null,
+      "rollCalls": 1,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        394,
+        11,
+        23
+      ],
+      "mepCount": 428,
+      "keywords": ""
+    },
+    {
+      "id": "ep-2026-12-14-ordre-du-jour-de-mercredi-demande-du-groupe-s-d-gibraltar--202886",
+      "sourceId": 202886,
+      "title": "Ordre du jour de mercredi - Demande du groupe S&D - Gibraltar - Wednesday’s Agenda - Request from the S&D Group - Gibraltar - Tagesordnung für Mittwoch - Antrag der S&D-Fraktion - Gibraltar",
+      "subtitle": "Ordre du jour de mercredi - Demande du groupe S&D - Gibraltar — vote in plenary",
+      "date": "2026-12-14",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "United Kingdom",
+        "How Parliament works"
+      ],
+      "voteType": "Agenda request",
+      "aside": true,
+      "committee": null,
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        204,
+        217,
+        11
+      ],
+      "mepCount": 432,
+      "keywords": ""
+    },
     {
       "id": "ep-2026-11-26-2026-2981-201487",
       "sourceId": 201487,
