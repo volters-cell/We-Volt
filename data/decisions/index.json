@@ -63,9 +63,9 @@
       "label": "This Parliament",
       "span": "2024–2029",
       "start": "2024-07-16",
-      "votes": 926,
+      "votes": 938,
       "from": "2024-07-17",
-      "until": "2026-12-14",
+      "until": "2026-12-15",
       "file": null
     },
     {
@@ -80,6 +80,318 @@
     }
   ],
   "decisions": [
+    {
+      "id": "ep-2026-12-15-a10-0097-2025-201691",
+      "sourceId": 201691,
+      "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 2004/68/JHA",
+      "subtitle": "A10-0097/2025 - Jeroen Lenaers - Accord provisoire - Am 190 — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Provisional agreement",
+      "committee": {
+        "code": "LIBE",
+        "label": "Civil Liberties, Justice and Home Affairs",
+        "short": "Civil Liberties"
+      },
+      "rollCalls": 1,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        637,
+        2,
+        9
+      ],
+      "mepCount": 648,
+      "keywords": "a10-0097/2025"
+    },
+    {
+      "id": "ep-2026-12-15-a10-0266-2026-201788",
+      "sourceId": 201788,
+      "title": "Regulation of the European Parliament and of the Council suspending the application of the rules on the appointment of an authorised representative for extended producer responsibility for batteries and waste batteries and packaging and packaging waste",
+      "subtitle": "A10-0266/2026 - Ingeborg Ter Laak - Accord provisoire - Am 23 — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Environment"
+      ],
+      "voteType": "Provisional agreement",
+      "committee": {
+        "code": "ENVI",
+        "label": "Environment, Public Health and Food Safety",
+        "short": "Environment"
+      },
+      "rollCalls": 1,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        570,
+        8,
+        68
+      ],
+      "mepCount": 646,
+      "keywords": "a10-0266/2026"
+    },
+    {
+      "id": "ep-2026-12-15-a10-0276-2026-202335",
+      "sourceId": 202335,
+      "title": "Amending Directive 2003/87/EC as regards revised benchmark values for the heat and fuel benchmarks for the period from 2026 to 2030",
+      "subtitle": "A10-0276/2026 - Adam Jarubas - Proposition de rejet - Am 19 — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "committee": {
+        "code": "ENVI",
+        "label": "Environment, Public Health and Food Safety",
+        "short": "Environment"
+      },
+      "rollCalls": 2,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        82,
+        559,
+        9
+      ],
+      "mepCount": 650,
+      "keywords": "a10-0276/2026"
+    },
+    {
+      "id": "ep-2026-12-15-a10-0285-2026-201778",
+      "sourceId": 201778,
+      "title": "Amending Directive 92/6/EEC to exempt certain N2 electric vehicles from the requirement to install and use a speed limitation device",
+      "subtitle": "A10-0285/2026 - Merja Kyllönen - Proposition de la Commission — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Commission proposal",
+      "committee": {
+        "code": "TRAN",
+        "label": "Transport and Tourism",
+        "short": "Transport"
+      },
+      "rollCalls": 3,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        591,
+        38,
+        15
+      ],
+      "mepCount": 644,
+      "keywords": "a10-0285/2026"
+    },
+    {
+      "id": "ep-2026-12-15-a10-0292-2026-201716",
+      "sourceId": 201716,
+      "title": "Report with recommendations to the Commission on a European Union rare disease action plan",
+      "subtitle": "A10-0292/2026 - Nicolás González Casares - Proposition de résolution (ensemble du texte) — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Motion for a resolution",
+      "committee": {
+        "code": "SANT",
+        "label": "Public Health",
+        "short": "Public Health"
+      },
+      "rollCalls": 13,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        541,
+        44,
+        61
+      ],
+      "mepCount": 646,
+      "keywords": "a10-0292/2026"
+    },
+    {
+      "id": "ep-2026-12-15-a10-0303-2026-202878",
+      "sourceId": 202878,
+      "title": "Amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council",
+      "subtitle": "A10-0303/2026 - Michael Bloss, Andreas Schwab, Merja Kyllönen - Proposition de la Commission — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Commission proposal",
+      "committee": {
+        "code": "IMCO",
+        "label": "Internal Market and Consumer Protection",
+        "short": "Single Market"
+      },
+      "rollCalls": 42,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        363,
+        196,
+        92
+      ],
+      "mepCount": 651,
+      "keywords": "a10-0303/2026"
+    },
+    {
+      "id": "ep-2026-12-15-a10-0315-2026-201984",
+      "sourceId": 201984,
+      "title": "Amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC",
+      "subtitle": "A10-0315/2026 - Massimiliano Salini - Proposition de la Commission — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Climate"
+      ],
+      "voteType": "Commission proposal",
+      "committee": {
+        "code": "ENVI",
+        "label": "Environment, Public Health and Food Safety",
+        "short": "Environment"
+      },
+      "rollCalls": 75,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        363,
+        189,
+        102
+      ],
+      "mepCount": 654,
+      "keywords": "a10-0315/2026"
+    },
+    {
+      "id": "ep-2026-12-15-a10-0316-2026-202056",
+      "sourceId": 202056,
+      "title": "Clean corporate vehicles",
+      "subtitle": "A10-0316/2026 - Tiemo Wölken, François Kalfon - Proposition de la Commission — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Commission proposal",
+      "committee": {
+        "code": "TRAN",
+        "label": "Transport and Tourism",
+        "short": "Transport"
+      },
+      "rollCalls": 25,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        420,
+        209,
+        27
+      ],
+      "mepCount": 656,
+      "keywords": "a10-0316/2026"
+    },
+    {
+      "id": "ep-2026-12-15-a10-0327-2026-201647",
+      "sourceId": 201647,
+      "title": "Amending Regulation (EU) 2023/1542 and Regulation (EU) 2024/1244 as regards simplification of some requirements and reduction of administrative burden",
+      "subtitle": "A10-0327/2026 - Susana Solís Pérez - Proposition de la Commission — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Commission proposal",
+      "committee": {
+        "code": "ENVI",
+        "label": "Environment, Public Health and Food Safety",
+        "short": "Environment"
+      },
+      "rollCalls": 10,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        445,
+        98,
+        105
+      ],
+      "mepCount": 648,
+      "keywords": "a10-0327/2026"
+    },
+    {
+      "id": "ep-2026-12-15-a10-0329-2026-201688",
+      "sourceId": 201688,
+      "title": "Amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden",
+      "subtitle": "A10-0329/2026 - Susana Solís Pérez - Proposition de la Commission — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Commission proposal",
+      "committee": {
+        "code": "ENVI",
+        "label": "Environment, Public Health and Food Safety",
+        "short": "Environment"
+      },
+      "rollCalls": 20,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        406,
+        223,
+        14
+      ],
+      "mepCount": 643,
+      "keywords": "a10-0329/2026"
+    },
+    {
+      "id": "ep-2026-12-15-b10-0550-2026-202903",
+      "sourceId": 202903,
+      "title": "Draft Commission regulation amending Annexes II and III to Regulation (EC) No 396/2005 of the European Parliament and of the Council as regards maximum residue levels for cycloxydim, ethofumesate, folpet, mepiquat and quinmerac in or on certain products",
+      "subtitle": "B10-0550/2026 - Proposition de résolution (ensemble du texte) — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Motion for a resolution",
+      "committee": null,
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        231,
+        397,
+        18
+      ],
+      "mepCount": 646,
+      "keywords": "b10-0550/2026"
+    },
+    {
+      "id": "ep-2026-12-15-rc-b10-0551-2026-202996",
+      "sourceId": 202996,
+      "title": "Restoration of the rule of law and fundamental values of the Union in Hungary (following the 2026 parliamentary elections)",
+      "subtitle": "RC-B10-0551/2026 - Proposition de résolution (ensemble du texte) — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Hungary",
+        "Rule of law"
+      ],
+      "voteType": "Motion for a resolution",
+      "committee": null,
+      "rollCalls": 58,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        293,
+        178,
+        166
+      ],
+      "mepCount": 637,
+      "keywords": "rc-b10-0551/2026"
+    },
     {
       "id": "ep-2026-12-14-ordre-du-jour-de-lundi-demande-du-groupe-the-left-grece-mo-202883",
       "sourceId": 202883,
