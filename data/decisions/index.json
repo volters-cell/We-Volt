@@ -63,9 +63,9 @@
       "label": "This Parliament",
       "span": "2024–2029",
       "start": "2024-07-16",
-      "votes": 938,
+      "votes": 948,
       "from": "2024-07-17",
-      "until": "2026-12-15",
+      "until": "2026-12-16",
       "file": null
     },
     {
@@ -80,6 +80,279 @@
     }
   ],
   "decisions": [
+    {
+      "id": "ep-2026-12-16-2023-0170-201783",
+      "sourceId": 201783,
+      "title": "Authorising certain Member States to become parties, in the interest of the European Union, to the Hague Convention of 13 January 2000 on the International Protection of Adults",
+      "subtitle": "A10-0333/2026 - Jana Toom - Projet de décision du Conseil — vote in plenary",
+      "date": "2026-12-16",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Draft Council act",
+      "committee": {
+        "code": "JURI",
+        "label": "Legal Affairs",
+        "short": "Legal Affairs"
+      },
+      "rollCalls": 1,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        468,
+        135,
+        40
+      ],
+      "mepCount": 643,
+      "keywords": "2023/0170"
+    },
+    {
+      "id": "ep-2026-12-16-2025-0404-201773",
+      "sourceId": 201773,
+      "title": "Amending Regulations (EU) 2017/745 and (EU) 2017/746 as regards simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and amending Regulation (EU) 2022/123 as regards the support of the European Medicines Agency for the expert panels on medical devices and Regulation (EU) 2024/1689 as regards the list of Union harmonisation legislation referred to in its Annex I",
+      "subtitle": "A10-0326/2026 - Oliver Schenk - Proposition de la Commission — vote in plenary",
+      "date": "2026-12-16",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Public health"
+      ],
+      "voteType": "Commission proposal",
+      "committee": {
+        "code": "SANT",
+        "label": "Public Health",
+        "short": "Public Health"
+      },
+      "rollCalls": 11,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        492,
+        42,
+        104
+      ],
+      "mepCount": 638,
+      "keywords": "2025/0404"
+    },
+    {
+      "id": "ep-2026-12-16-2025-2071-201633",
+      "sourceId": 201633,
+      "title": "Evaluating the successes achieved and lessons learned from EU enlargements since 2004 in the implementation of the EU budget",
+      "subtitle": "A10-0306/2026 - Tomáš Zdechovský - Proposition de résolution — vote in plenary",
+      "date": "2026-12-16",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "The EU budget"
+      ],
+      "voteType": "Motion for a resolution",
+      "committee": {
+        "code": "CONT",
+        "label": "Budgetary Control",
+        "short": "Budget Control"
+      },
+      "rollCalls": 1,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        436,
+        123,
+        85
+      ],
+      "mepCount": 644,
+      "keywords": "2025/2071"
+    },
+    {
+      "id": "ep-2026-12-16-2026-0182-201760",
+      "sourceId": 201760,
+      "title": "Interim report on the proposal for a Council decision on the conclusion of the Comprehensive Economic Partnership Agreement between the European Union and Indonesia",
+      "subtitle": "A10-0321/2026 - Iuliu Winkler - Proposition de résolution (ensemble du texte) — vote in plenary",
+      "date": "2026-12-16",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Trade"
+      ],
+      "voteType": "Motion for a resolution",
+      "committee": {
+        "code": "INTA",
+        "label": "International Trade",
+        "short": "Trade"
+      },
+      "rollCalls": 6,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        448,
+        87,
+        103
+      ],
+      "mepCount": 638,
+      "keywords": "2026/0182"
+    },
+    {
+      "id": "ep-2026-12-16-2026-0182-203095",
+      "sourceId": 203095,
+      "title": "Comprehensive Economic Partnership Agreement between European Union and the Republic of Indonesia",
+      "subtitle": "A10-0350/2026 - Iuliu Winkler - Projet de décision du Conseil — vote in plenary",
+      "date": "2026-12-16",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Trade"
+      ],
+      "voteType": "Draft Council act",
+      "committee": {
+        "code": "INTA",
+        "label": "International Trade",
+        "short": "Trade"
+      },
+      "rollCalls": 1,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        471,
+        91,
+        80
+      ],
+      "mepCount": 642,
+      "keywords": "2026/0182"
+    },
+    {
+      "id": "ep-2026-12-16-2026-0185-203096",
+      "sourceId": 203096,
+      "title": "Investment Protection Agreement between European Union and the Republic of Indonesia",
+      "subtitle": "A10-0351/2026 - Iuliu Winkler - Projet de décision du Conseil — vote in plenary",
+      "date": "2026-12-16",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Trade"
+      ],
+      "voteType": "Draft Council act",
+      "committee": {
+        "code": "INTA",
+        "label": "International Trade",
+        "short": "Trade"
+      },
+      "rollCalls": 1,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        528,
+        75,
+        40
+      ],
+      "mepCount": 643,
+      "keywords": "2026/0185"
+    },
+    {
+      "id": "ep-2026-12-16-2026-0260-201618",
+      "sourceId": 201618,
+      "title": "Amending Decision (EU) 2021/991 concerning the dock dues scheme in the French outermost regions",
+      "subtitle": "A10-0325/2026 - Gabriella Gerzsenyi - Proposition de la Commission au Conseil — vote in plenary",
+      "date": "2026-12-16",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Commission proposal",
+      "committee": {
+        "code": "REGI",
+        "label": "Regional Development",
+        "short": "Regional Development"
+      },
+      "rollCalls": 3,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        524,
+        112,
+        6
+      ],
+      "mepCount": 642,
+      "keywords": "2026/0260"
+    },
+    {
+      "id": "ep-2026-12-16-2026-2040-201619",
+      "sourceId": 201619,
+      "title": "Introducing a book-and-claim mechanism for aviation",
+      "subtitle": "A10-0318/2026 - Jan-Christoph Oetjen - Proposition de résolution — vote in plenary",
+      "date": "2026-12-16",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Transport"
+      ],
+      "voteType": "Motion for a resolution",
+      "committee": {
+        "code": "TRAN",
+        "label": "Transport and Tourism",
+        "short": "Transport"
+      },
+      "rollCalls": 1,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        542,
+        49,
+        53
+      ],
+      "mepCount": 644,
+      "keywords": "2026/2040"
+    },
+    {
+      "id": "ep-2026-12-16-2026-2124-201815",
+      "sourceId": 201815,
+      "title": "A European Parliament recommendation to the Council concerning the EU priorities for the 71st session of the UN Commission on the Status of Women",
+      "subtitle": "A10-0330/2026 - Giusi Princi - Proposition de résolution (ensemble du texte) — vote in plenary",
+      "date": "2026-12-16",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Gender equality"
+      ],
+      "voteType": "Motion for a resolution",
+      "committee": {
+        "code": "FEMM",
+        "label": "Women's Rights and Gender Equality",
+        "short": "Gender Equality"
+      },
+      "rollCalls": 38,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        417,
+        171,
+        51
+      ],
+      "mepCount": 639,
+      "keywords": "2026/2124"
+    },
+    {
+      "id": "ep-2026-12-16-2026-3002-203153",
+      "sourceId": 203153,
+      "title": "International Court of Justice’s judgment on Myanmar",
+      "subtitle": "RC-B10-0553/2026 - Proposition de résolution (ensemble du texte) — vote in plenary",
+      "date": "2026-12-16",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Myanmar",
+        "Justice and policing"
+      ],
+      "voteType": "Motion for a resolution",
+      "committee": null,
+      "rollCalls": 21,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        464,
+        42,
+        84
+      ],
+      "mepCount": 590,
+      "keywords": "2026/3002"
+    },
     {
       "id": "ep-2026-12-15-a10-0097-2025-201691",
       "sourceId": 201691,

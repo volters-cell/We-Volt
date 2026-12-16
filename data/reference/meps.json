@@ -8801,7 +8801,7 @@
     "257118": {
       "name": "Luis-Vicențiu LAZARUS",
       "country": "RO",
-      "group": "NI",
+      "group": "ESN",
       "party": "Dreptate și Frăție"
     },
     "257119": {
@@ -9236,6 +9236,12 @@
       "country": "HU",
       "group": "PfE",
       "party": "Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt"
+    },
+    "283380": {
+      "name": "Svante LINUSSON",
+      "country": "SE",
+      "group": "Renew",
+      "party": null
     }
   }
 }
