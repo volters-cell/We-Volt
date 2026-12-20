@@ -240,6 +240,73 @@ for (const where of ['/about.html', '/404.html', '/embed.html']) {
   await page.close();
 }
 
+/* A country clicked on the map, wherever the reader is, opens that country
+   with its members offered; under a member's record it takes the record's
+   place, and Back puts the record back. Keyboard rather than a click: the map
+   answers Enter the same way, and a country's shape is no fixed place on the
+   screen. */
+async function pickCountry(page, code) {
+  await page.locator('svg.eu-map [data-code="' + code + '"]').first().focus().catch(() => {});
+  await page.keyboard.press('Enter');
+  await page.waitForTimeout(900);
+}
+
+async function membersOffered(page, label) {
+  const panel = page.locator('#country-panel');
+  if (!(await panel.isVisible())) { problems.push(`${label}: clicking France showed no country`); return; }
+  const offer = page.locator('#panel-body .seat-toggle');
+  if (!(await offer.isVisible())) { problems.push(`${label}: France's MEPs were not offered`); return; }
+  await offer.click().catch(() => {});
+  await page.waitForTimeout(600);
+  const rows = await page.locator('#country-meps .mep-hit').count();
+  const headings = await page.locator('#country-meps .meps-term h3').allTextContents();
+  if (rows < 81) problems.push(`${label}: France's list has ${rows} members`);
+  if (!(headings.length === 2 && /^This Parliament/.test(headings[0]) && /^Previous Parliament/.test(headings[1]))) {
+    problems.push(`${label}: France's list is headed ${JSON.stringify(headings)}`);
+  }
+}
+
+{
+  const page = await open(1280, false);
+  await page.goto(base + '/index.html', { waitUntil: 'networkidle' });
+  await page.waitForTimeout(3200);   // the Union drawn as one, then its members
+  await pickCountry(page, 'FR');
+  await membersOffered(page, 'the start page');
+
+  await page.goto(base + '/index.html#/' + encodeURIComponent(newest.id), { waitUntil: 'networkidle' });
+  await page.waitForTimeout(1500);
+  await pickCountry(page, 'FR');
+  await membersOffered(page, 'a vote');
+
+  await page.goto('about:blank');
+  await page.goto(base + '/index.html', { waitUntil: 'networkidle' });
+  await page.fill('#search-input', 'strolenberg');
+  await page.waitForTimeout(900);
+  await page.locator('.member-hit').first().click().catch(() => {});
+  await page.waitForTimeout(1200);
+  await pickCountry(page, 'FR');
+  await membersOffered(page, 'a member');
+  if (await page.locator('#member-section').isVisible()) problems.push('a member: France opened beside the record, not in its place');
+  await page.goBack();
+  await page.waitForTimeout(1000);
+  if (!(await page.locator('#member-section').isVisible())) problems.push('a member: Back from France did not return to the record');
+
+  await page.goto('about:blank');
+  await page.goto(base + '/index.html#/compare/256990/197439', { waitUntil: 'networkidle' });
+  await page.waitForTimeout(1500);
+  await pickCountry(page, 'FR');
+  await membersOffered(page, 'a comparison');
+  await page.goBack();
+  await page.waitForTimeout(1000);
+  if (!(await page.locator('#compare-section').isVisible())) problems.push('a comparison: Back from France did not return to it');
+
+  // The United Kingdom's members voted until it left, and are offered too.
+  await pickCountry(page, 'GB');
+  const uk = page.locator('#panel-body .seat-toggle');
+  if (!(await uk.isVisible())) problems.push('the United Kingdom: its MEPs were not offered');
+  await page.close();
+}
+
 /* The same for a link to a vote: Back closes it. */
 {
   const page = await open(1280, false);

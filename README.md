@@ -34,6 +34,13 @@ Opening a country also shows which organisations it belongs to — EU, euro area
 Schengen and NATO — each with the year it joined, and a note where it is outside one.
 Those chips are buttons: clicking one highlights that bloc across the whole map.
 
+Under them, **See the 81 MEPs** unfolds the country's members, each opening their own
+record: this Parliament's first, then those who sat only in the one before, under their
+own heading. It is there wherever the country was clicked from — the start page, a
+vote, a member's record or a comparison; from the last two the country takes the
+record's place, and Back returns to it. The United Kingdom offers the members it sent
+until it left in 2020.
+
 The map holds the left of the screen while the reading column on the right carries the
 feed, the decision and the country record. Clicking a country opens it; clicking the
 sea, pressing Escape, or the panel's own Close button shuts it again.

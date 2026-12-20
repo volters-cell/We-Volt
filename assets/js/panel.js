@@ -183,27 +183,37 @@
       (notes.length ? '<p class="bloc-notes">' + notes.join('') + '</p>' : '');
   }
 
-  /* With no vote open, a country is still worth opening: this is who they are
-     and which rooms they sit in. */
-  /* The line under a country's name. The seat count is a door rather than a
-     fact: pressing it unfolds the members who hold those seats, filled in by
-     the page, which is the part that holds the member directory. */
+  /* The line under a country's name: plain facts. */
   function facts(state) {
-    return '<p class="panel-facts">' +
-        '<button type="button" class="seat-toggle" data-seats="' + escapeHTML(state.code) + '"' +
-          ' aria-expanded="false" aria-controls="country-meps">' +
-          state.seats + ' MEPs' +
-          '<span class="seat-caret" aria-hidden="true">\u25be</span>' +
-        '</button>' +
-        ' · ' + state.population.toFixed(1) + ' million people · capital ' +
+    return '<p class="panel-facts">' + state.seats + ' seats · ' +
+        state.population.toFixed(1) + ' million people · capital ' +
         escapeHTML(state.capital) +
       '</p>';
   }
 
-  /* The list the seat count opens sits under the membership chips, so the line
-     of facts and the chips that belong with it stay together. */
-  function membersHost() {
-    return '<div class="country-meps" id="country-meps" hidden></div>';
+  /* The way to the people. Whatever brought the reader to a country — the map
+     on the start page, a vote, a member's record, a comparison — its members
+     are offered in the same place and the same words: a button under the
+     chips, and the list it unfolds right beneath it, filled in by the page,
+     which is the part that holds the member directory. */
+  const PEOPLE = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"' +
+    ' stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+    '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/>' +
+    '<path d="M16 4.6a3.5 3.5 0 0 1 0 6.8"/><path d="M18.5 14a6.5 6.5 0 0 1 3 6"/></svg>';
+
+  function membersOffer(code, label) {
+    return '<p class="meps-cta">' +
+        '<button type="button" class="seat-toggle" data-seats="' + escapeHTML(code) + '"' +
+          ' aria-expanded="false" aria-controls="country-meps">' + PEOPLE +
+          '<span>' + escapeHTML(label) + '</span>' +
+          '<span class="seat-caret" aria-hidden="true">\u25be</span>' +
+        '</button>' +
+      '</p>' +
+      '<div class="country-meps" id="country-meps" hidden></div>';
+  }
+
+  function seatsLabel(state) {
+    return 'See the ' + state.seats + ' MEPs';
   }
 
   function renderProfile(node, state, permalink) {
@@ -215,7 +225,7 @@
         '<h2 id="panel-title">' + escapeHTML(state.name) + '</h2>' +
         facts(state) +
         blocs(state) +
-        membersHost() +
+        membersOffer(state.code, seatsLabel(state)) +
       '</header>' +
       '<section class="card">' +
         '<p class="neutral-note">Pick a vote from the list to see how ' +
@@ -280,6 +290,9 @@
               ? '<span class="bloc-note">Population: ' + escapeHTML(country.populationNote) + '</span>'
               : '') + '</p>'
           : '') +
+        (sentMembers(country)
+          ? membersOffer(code, 'See the MEPs it sent until ' + (country.eu || {}).since)
+          : '') +
       '</header>' +
       '<section class="card"><p class="neutral-note">' + representation(country) + '</p>' +
         '<p class="welcome-note">The Union\u2019s border is not a wall. The people of ' +
@@ -304,12 +317,18 @@
      begin — Greenland, in 1985 — genuinely has none. */
   const RECORDS_BEGIN = 2019;
 
+  /* A country that left after the records begin had members voting in them. */
+  function sentMembers(country) {
+    const eu = country.eu || {};
+    return eu.status === 'former' && eu.since >= RECORDS_BEGIN;
+  }
+
   function representation(country) {
     const eu = country.eu || {};
     // At the start of a sentence: "The United Kingdom no longer sends…".
     const bare = withArticle(country.name);
     const name = escapeHTML(bare.charAt(0).toUpperCase() + bare.slice(1));
-    if (eu.status === 'former' && eu.since >= RECORDS_BEGIN) {
+    if (sentMembers(country)) {
       return name + ' no longer sends members to the European Parliament. Its members\u2019 ' +
         'votes from July 2019 until it left are in these records.';
     }
@@ -328,7 +347,7 @@
         '<h2 id="panel-title">' + escapeHTML(state.name) + '</h2>' +
         facts(state) +
         blocs(state) +
-        membersHost() +
+        membersOffer(state.code, seatsLabel(state)) +
         '<p class="panel-actions"><a class="permalink" href="' + escapeHTML(permalink) +
           '" data-copy="' + escapeHTML(permalink) +
           '">Copy link to this country’s record</a></p>' +

@@ -1104,32 +1104,26 @@ tbody tr.is-dimmed { opacity: .35; }
 .panel-facts { margin: 0; font-size: .85rem; color: var(--ink-soft); }
 .panel-actions { margin: .6rem 0 0; font-size: .82rem; }
 
-/* The seat count opens the list of members who hold those seats. It reads as
-   part of the line it sits in until you go near it, when it says it is a
-   control — an underline, a caret that turns over, and nothing more. */
+/* A country's members, offered on every screen a country opens on: the same
+   pill as "Compare with another MEP", so the two ways to the people look
+   alike. The caret turns over when the list is open. */
+.meps-cta { margin: .8rem 0 0; }
 .seat-toggle {
-  font: inherit;
-  color: var(--ink);
-  font-weight: 600;
-  background: none;
-  border: 0;
-  border-radius: 5px;
-  padding: .1rem .25rem;
-  margin-left: -.25rem;
+  display: inline-flex; align-items: center; gap: .5rem;
+  font: inherit; font-size: .9rem; font-weight: 650;
+  color: var(--focus);
+  background: color-mix(in srgb, var(--focus) 8%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--focus) 40%, transparent);
+  border-radius: 999px;
+  padding: .5rem 1rem;
   cursor: pointer;
-  text-decoration: underline;
-  text-decoration-color: color-mix(in srgb, var(--ink-faint) 55%, transparent);
-  text-underline-offset: 3px;
 }
-.seat-toggle:hover {
-  background: var(--surface-sunken);
-  text-decoration-color: currentColor;
-}
+.seat-toggle:hover { background: color-mix(in srgb, var(--focus) 15%, var(--surface)); }
+.seat-toggle[aria-expanded="true"] { border-color: var(--focus); }
+.seat-toggle svg { flex: none; }
 .seat-caret {
   display: inline-block;
-  margin-left: .3rem;
-  font-size: .7em;
-  color: var(--ink-faint);
+  font-size: .75em;
 }
 .seat-toggle[aria-expanded="true"] .seat-caret { transform: rotate(180deg); }
 @media (prefers-reduced-motion: no-preference) {
@@ -1174,6 +1168,19 @@ tbody tr.is-dimmed { opacity: .35; }
   font-size: .76rem;
   color: var(--ink-faint);
 }
+/* This Parliament's members first, then those who sat only in the one before,
+   each under a heading that names it. */
+.country-meps .meps-term {
+  display: flex; align-items: baseline; justify-content: space-between; gap: .6rem;
+  padding: .45rem .45rem .2rem;
+}
+.country-meps .meps-term + li { margin-top: .05rem; }
+.country-meps li + .meps-term { margin-top: .5rem; }
+.country-meps .meps-term h3 {
+  margin: 0; font-family: inherit; font-size: .74rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .06em; color: var(--ink-soft);
+}
+.country-meps .meps-term span { font-size: .74rem; color: var(--ink-faint); white-space: nowrap; }
 
 /* Membership chips. A filled chip is a club the country is in; an outlined one
    is a club it stayed out of, which is as much of the story. */

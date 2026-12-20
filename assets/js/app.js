@@ -309,19 +309,58 @@
     }).slice(0, 25);
   }
 
-  /* The seat count in a country's panel is a door. Behind it are the members
-     who hold those seats, by name, each one opening their own record.
+  /* "See the 81 MEPs" in a country's panel is a door. Behind it are the
+     members who hold those seats, by name, each one opening their own record.
 
-     A country can show more members than it has seats: a seat changes hands
-     when someone resigns or is elected to something else, and everyone who has
-     held one this term is in the directory. Where the two numbers differ the
-     list says so rather than looking like a miscount. */
+     The directory runs back to July 2019, two Parliaments, so the list leads
+     with the members of this one and puts those who sat only in the previous
+     one after them, under their own heading. This Parliament can still show
+     more people than seats: a seat changes hands when someone resigns or is
+     elected to something else, and everyone who has held one is listed. Where
+     the two numbers differ the list says so rather than looking like a
+     miscount. */
   function surnameKey(name) {
     const parts = String(name || '').split(/\s+/);
     const capitals = parts.filter(function (part) {
       return part.length > 1 && part === part.toUpperCase();
     });
     return (capitals.length ? capitals.join(' ') : String(name || '')).toLowerCase();
+  }
+
+  /* The first vote of this Parliament, by number. Votes are numbered in the
+     order they were taken, so a member whose last vote comes before it sat
+     only in an earlier one. */
+  function termFloor() {
+    const now = ((index && index.terms) || []).find(function (row) { return !row.file; });
+    if (!now || !now.start) return 0;
+    let floor = Infinity;
+    index.decisions.forEach(function (item) {
+      if (item.date >= now.start && item.sourceId) floor = Math.min(floor, Number(item.sourceId));
+    });
+    return isFinite(floor) ? floor : 0;
+  }
+
+  /* A heading inside a country's list: which Parliament, and how many. */
+  function termHeading(earlier, count, rest) {
+    const terms = (index && index.terms) || [];
+    const rows = terms.filter(function (row) { return earlier ? row.file : !row.file; });
+    const last = terms[terms.length - 1];
+    const title = rows.length === 1 ? rows[0].label + ', ' + rows[0].span
+      : 'Earlier Parliaments' + (last && last.span ? ', since ' + last.span.slice(0, 4) : '');
+    return '<li class="meps-term"><h3>' + esc(title) + '</h3>' +
+      '<span>' + count + (rest ? ' not in this one' : '') + '</span></li>';
+  }
+
+  function memberRow(member) {
+    const group = window.Groups ? Groups.name(member.group) : member.group;
+    return '<li><button type="button" class="mep-hit" data-member="' + esc(member.id) + '">' +
+      (window.Faces ? Faces.avatar(member, { size: 'md' })
+        : (window.Groups ? Groups.swatch(member.group) : '')) +
+      '<span class="mep-name">' + esc(member.name) + '</span>' +
+      '<span class="mep-meta">' +
+      (member.party ? esc(member.party) + ' · ' : '') + esc(group) + ' · ' +
+      member.votes.toLocaleString('en-GB') + ' votes</span>' +
+      '</button></li>';
   }
 
   function countryMembersHTML(code) {
@@ -339,30 +378,32 @@
       return '<p class="neutral-note">No member of this country is in the directory yet.</p>';
     }
 
+    const floor = termFloor();
+    const before = people.filter(function (member) { return floor && member.last < floor; });
+    const now = people.filter(function (member) { return !(floor && member.last < floor); });
+
     // The two numbers can differ in both directions, and each says something
     // different: more people than seats means a seat changed hands, fewer
     // means someone holds a seat but has cast no vote in the records here.
     let note = '';
-    if (country && people.length > country.seats) {
-      note = '<p class="seat-note">' + people.length + ' people have held ' +
-        esc(country.name) + '’s ' + country.seats + ' seats this term — a seat that ' +
-        'changes hands has more than one holder.</p>';
-    } else if (country && people.length < country.seats) {
-      note = '<p class="seat-note">' + people.length + ' of ' + esc(country.name) + '’s ' +
+    if (country && now.length > country.seats) {
+      note = '<p class="seat-note">' + now.length + ' people have held ' +
+        esc(country.name) + '’s ' + country.seats + ' seats in this Parliament — a seat ' +
+        'that changes hands has more than one holder.</p>';
+    } else if (country && now.length && now.length < country.seats) {
+      note = '<p class="seat-note">' + now.length + ' of ' + esc(country.name) + '’s ' +
         country.seats + ' seats have a member on record here.</p>';
     }
 
-    return note + '<ul>' + people.map(function (member) {
-      const group = window.Groups ? Groups.name(member.group) : member.group;
-      return '<li><button type="button" class="mep-hit" data-member="' + esc(member.id) + '">' +
-        (window.Faces ? Faces.avatar(member, { size: 'md' })
-          : (window.Groups ? Groups.swatch(member.group) : '')) +
-        '<span class="mep-name">' + esc(member.name) + '</span>' +
-        '<span class="mep-meta">' +
-        (member.party ? esc(member.party) + ' · ' : '') + esc(group) + ' · ' +
-        member.votes.toLocaleString('en-GB') + ' votes</span>' +
-        '</button></li>';
-    }).join('') + '</ul>';
+    // Headings only where there are two lists to tell apart, or where the
+    // only list is not this Parliament's (the United Kingdom's).
+    const headed = before.length > 0;
+    return note + '<ul>' +
+      (headed && now.length ? termHeading(false, now.length) : '') +
+      now.map(memberRow).join('') +
+      (headed ? termHeading(true, before.length, now.length > 0) : '') +
+      before.map(memberRow).join('') +
+      '</ul>';
   }
 
   function toggleCountryMembers(button) {
@@ -528,7 +569,8 @@
       });
       map.setSelected(member.country);
     }
-    dom['map-hint'].textContent = member.name + ' sits for ' + country.name + '.';
+    dom['map-hint'].textContent = member.name + ' sits for ' + country.name + '. ' +
+      'Click any country for its MEPs.';
     dom.legend.innerHTML = '';
   }
 
@@ -777,6 +819,7 @@
     dom['map-hint'].textContent = a.country === b.country
       ? 'Both sit for ' + nameOf(a.country) + '.'
       : a.name + ' sits for ' + nameOf(a.country) + ', ' + b.name + ' for ' + nameOf(b.country) + '.';
+    dom['map-hint'].textContent += ' Click any country for its MEPs.';
     dom.legend.innerHTML = '';
 
     // Opened from further down the page, the comparison starts at its top.
@@ -3336,7 +3379,7 @@
     const country = outside && outside[code];
     if (!country) return;
     // Opening a neighbour is a step like any other, so Back closes it.
-    if (code !== state.outside && !(options && options.fromHistory)) {
+    if (code !== state.outside && !(options && (options.fromHistory || options.replaceStep))) {
       openStep(function () { closeOutside(); });
     }
     state.outside = code;
@@ -3346,8 +3389,25 @@
     dom['panel-body'].hidden = false;
     document.getElementById('country-panel').hidden = false;
     Panel.renderOutside(dom['panel-body'], code, country);
-    const narrow = window.matchMedia('(max-width: 62rem)').matches;
-    if (narrow) dom['panel-body'].scrollIntoView({ behavior: 'smooth', block: 'start' });
+    bringPanelIntoView();
+  }
+
+  /* A country clicked on the map while a member's record or a comparison is
+     open. The country panel stands aside for those, so the click used to
+     change nothing that could be seen. Now the country takes their place,
+     its members offered at the top, and Back puts the record back as it was:
+     one step, the one the reader took. */
+  function leaveRecord() {
+    if (!state.member && !state.compare) return false;
+    const fromMember = state.member && String(state.member.id);
+    const fromCompare = state.compare && compareKeep();
+    openStep(function () {
+      state.outside = null;
+      if (fromCompare) showCompare(fromCompare.a, fromCompare.b, { fromHistory: true, keep: fromCompare });
+      else showMember(fromMember, { fromHistory: true });
+    });
+    clearDecision();
+    return true;
   }
 
   /* Puts the reading column back to its invitation. selectCountry(null) does
@@ -3371,8 +3431,12 @@
     if (!panel) return;
     const box = panel.getBoundingClientRect();
     const height = window.innerHeight || document.documentElement.clientHeight;
-    // Enough of it to read: its top on screen, and a few lines of it showing.
-    const seen = box.top >= 0 && box.top <= height - Math.min(160, box.height);
+    // Enough of it to read: its top on screen, and a few lines of it showing —
+    // down to the offer of the country's members, which is what most people
+    // open a country for.
+    const offer = panel.querySelector('.meps-cta');
+    const seen = box.top >= 0 && box.top <= height - Math.min(160, box.height) &&
+      (!offer || offer.getBoundingClientRect().bottom <= height);
     if (seen) return;
     panel.scrollIntoView({
       behavior: REDUCED.matches ? 'auto' : 'smooth',
@@ -3592,8 +3656,8 @@
     state.layer = 'vote';
     dom['decision-section'].hidden = true;
     document.querySelector('.layer-tabs').hidden = true;
-    dom['map-hint'].textContent = 'Click a member state for its profile, or pick a vote ' +
-      'from the list.';
+    dom['map-hint'].textContent = 'Click a member state for its profile and its MEPs, or ' +
+      'pick a vote from the list.';
     // Nothing open: the line is the way in, and is said out loud again.
     dom['map-hint'].classList.remove('is-quiet');
     if (map) map.revealAll();
@@ -3815,6 +3879,10 @@
             closeStep(function () { selectCountry(null); });
             return;
           }
+          if (code && leaveRecord()) {
+            selectCountry(code, { replaceStep: true });
+            return;
+          }
           selectCountry(code);
         },
         onDeselect: function () {
@@ -3825,6 +3893,10 @@
         onOutside: function (code) {
           if (code && code === state.outside) {
             closeStep(function () { closeOutside(); });
+            return;
+          }
+          if (code && outside && outside[code] && leaveRecord()) {
+            selectOutside(code, { replaceStep: true });
             return;
           }
           selectOutside(code);
