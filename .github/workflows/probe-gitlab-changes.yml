@@ -1,0 +1,39 @@
+# One-off: what the GitLab project changed in the site's own files, so those
+# changes can be brought back here rather than lost. Prints the diffs of the
+# public site files only (they are served on the website anyway), and the
+# subjects of GitLab's own commits; nothing from the server's deploy setup.
+name: Probe the GitLab changes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    env:
+      TOKEN: ${{ secrets.GITLAB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: GitLab's own changes to the site files
+        run: |
+          set -euo pipefail
+          git fetch --quiet "https://oauth2:$TOKEN@gitlab.cybermindnet.eu/volt/we-volt.git" "+refs/heads/main:refs/remotes/gitlab/main"
+          here=$(git rev-parse HEAD)
+          echo "== GitLab's own commits (newest first)"
+          git log --format='%h %ad %an | %s' --date=short refs/remotes/gitlab/main --not "$here" |
+            awk -F'|' '$1 !~ /EU Tracker publish/' | head -n 60 || true
+          own=$(git log --format='%H%x09%an' refs/remotes/gitlab/main --not "$here" |
+                awk -F '\t' '!found && $2 != "EU Tracker publish" { print $1; found = 1 }')
+          base=$(git merge-base "$here" "$own")
+          echo "== own $own, base $base ($(git log -1 --format='%ad %s' --date=short "$base"))"
+          files=".gitignore about.html assets/js/app.js embed.html index.html package.json robots.txt scripts/build-vote-pages.mjs"
+          echo "== stat"
+          git diff --stat "$base" "$own" -- $files
+          echo "== diff"
+          git diff "$base" "$own" -- $files
