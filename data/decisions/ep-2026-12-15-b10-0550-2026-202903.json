@@ -16,7 +16,11 @@
   },
   "document": "B10-0550/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to maintain the MRL for folpet in bananas at 0,03 mg/kg",
+    "Calls on the Commission to ensure that the specific constraints of the Union’s outermost regions are duly taken into account when assessing import tolerances",
+    "Calls on the Commission to withdraw the draft regulation and submit a new one to the committee, excluding the proposed increase in the MRL for folpet in bananas while retaining the other provisions for further examination"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 231 in favour, 397 against, 18 abstained. Result derived from the totals."
@@ -2631,5 +2635,9 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B10-0550/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0550_EN.html"
+  }
 }

@@ -16,7 +16,11 @@
   },
   "document": "A10-0326/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Stresses that any form of fee reduction must not undermine EMA’s sound financial management",
+    "Takes note of EMA’s improved recruitment performance, achieving an occupancy rate of 99.79 % in 2025[3]",
+    "Underlines the importance of regular assessments of the fee level, taking into account the evolution of costs in line with the framework financial regulation for decentralised EU agencies[4]"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 492 in favour, 42 against, 104 abstained. Result derived from the totals."
@@ -2598,5 +2602,9 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0326/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0326_EN.html"
+  }
 }

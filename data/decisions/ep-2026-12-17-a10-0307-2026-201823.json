@@ -16,7 +16,11 @@
   },
   "document": "A10-0307/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the FTA provisions facilitating mobility in innovative sectors and facilitating the recognition of professional qualifications",
+    "Supports the expansion of higher education and vocational exchange programmes and mobility schemes for young professionals and researchers",
+    "Welcomes the deepening of cooperation between Australia and NATO; supports the further enhancement of interoperability, joint exercises and defence industrial and technological cooperation"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 438 in favour, 48 against, 65 abstained. Result derived from the totals."
@@ -2255,5 +2259,9 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0307/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0307_EN.html"
+  }
 }
