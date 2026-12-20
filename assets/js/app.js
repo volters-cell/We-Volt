@@ -501,9 +501,19 @@
     // fills in. Without it the list stopped at the sitting Parliament while
     // the totals above it counted both.
     needEveryTermFor(member);
+    // Comparing is offered straight away: the suggestions are open under the
+    // totals as soon as a member's page is.
     if (pickerAfterMember) {
       pickerAfterMember = false;
       openComparePicker();
+    } else {
+      openComparePicker({ quiet: true });
+    }
+    // The page opens below the search results, out of sight: a click on a
+    // name seemed to do nothing but colour the map. Bring it into view.
+    const top = dom['member-section'].getBoundingClientRect().top;
+    if (top < 0 || top > window.innerHeight * 0.6) {
+      dom['member-section'].scrollIntoView({ block: 'start', behavior: REDUCED.matches ? 'auto' : 'smooth' });
     }
 
     // Put their country on the map, so the person has a place.
@@ -612,7 +622,10 @@
     dom['compare-open'].setAttribute('aria-expanded', 'false');
   }
 
-  function openComparePicker() {
+  /* Open with suggestions under it. Quiet, when it opens by itself with a
+     member's page: no focus, so a phone does not raise its keyboard and the
+     page does not jump. */
+  function openComparePicker(options) {
     if (!state.member || !dom['compare-picker']) return;
     dom['compare-picker'].hidden = false;
     dom['compare-open'].setAttribute('aria-expanded', 'true');
@@ -620,7 +633,7 @@
     dom['compare-search'].value = '';
     renderCompareResults();
     if (!memberIndex) needMembers().then(renderCompareResults);
-    dom['compare-search'].focus();
+    if (!(options && options.quiet)) dom['compare-search'].focus();
   }
 
   function compareCandidates(member, query) {

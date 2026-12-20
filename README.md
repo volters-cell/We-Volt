@@ -58,8 +58,8 @@ of them at once. Searching unfolds whatever it finds. A search matches a word fr
 title, a procedure reference, or — inside an open vote — an MEP by name, party or group,
 which jumps to that member's country.
 
-Any two members can be compared. On a member's record, *Compare with another MEP*
-suggests the members of the same party, then of the same country, who sat at the same
+Any two members can be compared. A member's record opens with *Compare with another
+MEP* already unfolded under their totals: it suggests the members of the same party, then of the same country, who sat at the same
 time, or finds anyone by name. The comparison gives the share of votes they voted the
 same way, out of the votes both cast — a vote one of them missed counts for neither,
 and one abstaining while the other took a side is kept apart from opposite votes —

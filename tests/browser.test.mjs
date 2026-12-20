@@ -163,11 +163,18 @@ for (const where of ['/about.html', '/404.html', '/embed.html']) {
   await page.fill('#search-input', 'strolenberg');
   await page.waitForTimeout(900);
   await page.locator('.mep-hit').first().click().catch(() => {});
-  await page.waitForTimeout(900);
+  await page.waitForTimeout(1200);
+  // Offered straight away, without a click, and without taking the focus.
+  const offered = page.locator('#compare-results .mep-hit');
+  if (!(await offered.count())) problems.push('compare: no member suggested to compare with when the member opened');
+  if (await page.evaluate(() => document.activeElement && document.activeElement.id === 'compare-search')) {
+    problems.push('compare: the suggestions took the focus when the member opened');
+  }
+  // The button folds them away and opens them again.
+  await page.locator('#compare-open').click().catch(() => {});
+  if (!(await page.locator('#compare-picker').isHidden())) problems.push('compare: the button did not fold the suggestions away');
   await page.locator('#compare-open').click().catch(() => {});
   await page.waitForTimeout(400);
-  const offered = page.locator('#compare-results .mep-hit');
-  if (!(await offered.count())) problems.push('compare: no member suggested to compare with');
   const other = await offered.first().getAttribute('data-compare').catch(() => null);
   await offered.first().click().catch(() => {});
   await page.waitForTimeout(1500);
