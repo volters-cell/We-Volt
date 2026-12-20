@@ -295,7 +295,7 @@ jobs:
             # carried over from GitLab's newest commit of its own, the first
             # one past the merges this job makes.
             own=$(git log --format='%H%x09%an' "$there" --not "$here" |
-                  awk -F '\t' -v me="$me" '$2 != me { print $1; exit }')
+                  awk -F '\t' -v me="$me" '!found && $2 != me { print $1; found = 1 }')
             if [ -n "$own" ]; then
               list="$RUNNER_TEMP/gitlab-copy"
               mkdir -p "$list"
