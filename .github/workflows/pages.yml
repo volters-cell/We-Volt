@@ -280,22 +280,54 @@ jobs:
           # ordinary push. The files published are this commit's, every time.
           git fetch --quiet "$remote" "+refs/heads/$BRANCH:refs/remotes/gitlab/$BRANCH" || true
           there="refs/remotes/gitlab/$BRANCH"
-          # Already there, with the same files: nothing to send. (The sync and
-          # repair workflows call this one whether or not they committed, and
-          # every push starts a build on GitLab.)
-          if git rev-parse -q --verify "$there" >/dev/null &&
-             git merge-base --is-ancestor HEAD "$there" && git diff --quiet HEAD "$there"; then
-            echo "GitLab already has $(git rev-parse --short HEAD)."
-            exit 0
-          fi
-          if git rev-parse -q --verify "$there" >/dev/null &&
-             ! git merge-base --is-ancestor "$there" HEAD; then
-            here=$(git rev-parse --short HEAD)
-            git -c user.name='EU Tracker publish' \
-                -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
-                merge --quiet --no-edit -s ours --allow-unrelated-histories \
-                -m "Publish $here from GitHub" "$there"
-            test -z "$(git diff "$here" HEAD)"   # the files are exactly GitHub's
+          here=$(git rev-parse HEAD)
+          me='EU Tracker publish'
+          mail='41898282+github-actions[bot]@users.noreply.github.com'
+          if git rev-parse -q --verify "$there" >/dev/null; then
+            if ! git merge-base --is-ancestor "$there" HEAD; then
+              git -c user.name="$me" -c user.email="$mail" \
+                  merge --quiet --no-edit -s ours --allow-unrelated-histories \
+                  -m "Publish $(git rev-parse --short HEAD) from GitHub" "$there"
+            fi
+            # The server's own files stay. GitHub decides every file it has
+            # ever held; a file GitLab added that GitHub never had (the
+            # server's scheduled jobs, ci/sync.yml) is the server's, and is
+            # carried over from GitLab's newest commit of its own, the first
+            # one past the merges this job makes.
+            own=$(git log --format='%H%x09%an' "$there" --not "$here" |
+                  awk -F '\t' -v me="$me" '$2 != me { print $1; exit }')
+            if [ -n "$own" ]; then
+              list="$RUNNER_TEMP/gitlab-copy"
+              mkdir -p "$list"
+              git -c core.quotepath=off ls-tree -r --name-only "$own" | sort > "$list/gitlab"
+              { git -c core.quotepath=off ls-tree -r --name-only "$here"
+                git -c core.quotepath=off log --format= --name-only --no-renames "$here"
+              } | sort -u > "$list/github"
+              comm -23 "$list/gitlab" "$list/github" > "$list/keep"
+              if [ -s "$list/keep" ]; then
+                echo "Kept from GitLab, files GitHub has never had:"
+                sed 's/^/  /' "$list/keep"
+                git checkout "$own" --pathspec-from-file="$list/keep"
+                git -c user.name="$me" -c user.email="$mail" commit --quiet --amend --no-edit
+              fi
+              if base=$(git merge-base "$here" "$own"); then
+                changed=$(git -c core.quotepath=off diff --no-renames --name-only --diff-filter=M "$base" "$own")
+                if [ -n "$changed" ]; then
+                  echo "Changed on GitLab; GitHub's version is the one copied:"
+                  echo "$changed" | sed 's/^/  /'
+                fi
+              fi
+            fi
+            # Nothing of GitHub's is changed or left out.
+            test -z "$(git diff --no-renames --name-only --diff-filter=MDT "$here" HEAD)"
+            # Already on GitLab: nothing to send. (The sync and repair
+            # workflows call this one whether or not they committed, and every
+            # push starts a build on GitLab.)
+            if git merge-base --is-ancestor "$here" "$there" &&
+               [ "$(git rev-parse 'HEAD^{tree}')" = "$(git rev-parse "$there^{tree}")" ]; then
+              echo "GitLab already has $(git rev-parse --short "$here")."
+              exit 0
+            fi
           fi
           if git push "$remote" "HEAD:refs/heads/$BRANCH"; then
             echo "Copied $(git rev-parse --short HEAD) to $HOST/$PROJECT ($BRANCH)."

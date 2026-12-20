@@ -59,6 +59,9 @@ the site.
   them as a merge that keeps exactly GitHub's files, so GitLab takes it as an
   ordinary push. Maintainers only need to be allowed to push to `main`
   (Settings → Repository → Protected branches), which is GitLab's default.
+- Files the GitLab project added that GitHub has never had — the server's own
+  scheduled jobs in `ci/` — are kept in every copy, and left out of the
+  published site. Any file GitHub holds is GitHub's version on GitLab.
 - Make the project **public** (Settings → General → Visibility) so the site's
   source links can point to it. While it is private they keep pointing at GitHub.
 - The build runs on the server's own runners, so the minute limits of gitlab.com

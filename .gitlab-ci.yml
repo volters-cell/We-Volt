@@ -36,7 +36,7 @@ pages:
     - node scripts/stamp-assets.mjs
     # Everything a visitor can be sent to; not the tooling around it.
     - mkdir public
-    - tar --exclude=./public --exclude=./.git --exclude=./.github --exclude=./node_modules -cf - . | tar -xf - -C public
+    - tar --exclude=./public --exclude=./.git --exclude=./.github --exclude=./ci --exclude=./node_modules -cf - . | tar -xf - -C public
     - du -sh public
   artifacts:
     paths:
