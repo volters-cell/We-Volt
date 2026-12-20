@@ -99,6 +99,10 @@ jobs:
               # The page itself: it must load the same scripts as the one here.
               if [ "$(grep -o 'src="assets/js/[^"?]*' front.html | sort)" = "$(grep -o 'src="assets/js/[^"?]*' index.html | sort)" ]; then
                 echo "front page: loads the same scripts as here"
+                # Every part of the page here (each id="...") must be there too.
+                missing=$(comm -23 <(grep -o ' id="[^"]*"' index.html | sort -u) <(grep -o ' id="[^"]*"' front.html | sort -u) | tr -d ' ' | tr '\n' ' ')
+                if [ -z "$missing" ]; then echo "front page: has every part this one has"
+                else echo "front page lacks:$missing"; code=false; fi
                 # Versioned addresses (app.js?v=...) make browsers fetch a new copy at once.
                 echo "front page loads $(grep -o 'src="assets/js/app.js[^"]*' front.html | head -1)"
               else
