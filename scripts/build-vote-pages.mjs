@@ -59,6 +59,11 @@ const esc = s => String(s == null ? '' : s)
 
 const RESULT = { adopted: 'Adopted', rejected: 'Rejected' };
 
+/* Votemap's article on a vote, by sourceId: data/reference/votemap.json, which
+   scripts/fetch-votemap.mjs writes at publish time. No file, no links. */
+const VOTEMAP_FILE = path.join(ROOT, 'data/reference/votemap.json');
+const votemap = existsSync(VOTEMAP_FILE) ? JSON.parse(readFileSync(VOTEMAP_FILE, 'utf8')) : {};
+
 rmSync(OUT, { recursive: true, force: true });
 mkdirSync(OUT, { recursive: true });
 
@@ -223,7 +228,7 @@ for (const entry of everyDecision) {
      ${totals.abstain} abstained. ${houseOf(record.date) === null
        ? `${cast} members voted.`
        : `${cast} of ${houseOf(record.date)} members voted; ${houseOf(record.date) - cast} did not.`}</p>
-${asks.length ? `  <h2>What it asks for, in the Parliament's words</h2>
+${asks.length ? `  <h2>What it asks for, in the Parliament’s words</h2>
   <ul class="vote-asks">
 ${asks.map((line) => `    <li>${esc(line)}</li>`).join('\n')}
   </ul>
@@ -236,7 +241,11 @@ ${asks.map((line) => `    <li>${esc(line)}</li>`).join('\n')}
 ${(record.sources || []).filter(s => s.url).map(s =>
   `    <li><a href="${esc(s.url)}" rel="noopener noreferrer">${esc(s.label)}</a></li>`).join('\n')}
   </ul>
-</main>
+${votemap[record.sourceId] ? `  <h2>Read more</h2>
+  <ul>
+    <li><a href="${esc(votemap[record.sourceId])}" rel="noopener noreferrer">Votemap: an article on this vote</a></li>
+  </ul>
+` : ''}</main>
 </body>
 </html>
 `;

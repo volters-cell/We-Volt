@@ -37,7 +37,7 @@
 </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>EU Tracker — about the data</title>
-  <meta name="description" content="Where EU Tracker's votes come from, how complete they are, how they are processed, and how to check them.">
+  <meta name="description" content="Where EU Tracker’s votes come from, how complete they are, how they are processed, and how to check them.">
   <!-- The published address. Change these four lines and the sitemap if the
        site moves to its own domain; nothing else refers to it. -->
   <link rel="canonical" href="https://we-volt.eu/about.html">
@@ -45,7 +45,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="EU Tracker">
   <meta property="og:title" content="About the data — EU Tracker">
-  <meta property="og:description" content="Where EU Tracker's votes come from, how complete they are, how they are processed, and how to check them.">
+  <meta property="og:description" content="Where EU Tracker’s votes come from, how complete they are, how they are processed, and how to check them.">
   <meta property="og:image" content="https://we-volt.eu/assets/social-card.png?v=2019">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -53,7 +53,7 @@
   <meta property="og:locale" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="About the data — EU Tracker">
-  <meta name="twitter:description" content="Where EU Tracker's votes come from, how complete they are, how they are processed, and how to check them.">
+  <meta name="twitter:description" content="Where EU Tracker’s votes come from, how complete they are, how they are processed, and how to check them.">
   <meta name="twitter:image" content="https://we-volt.eu/assets/social-card.png?v=2019">
   <meta name="theme-color" content="#0b3a8f" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#171d26" media="(prefers-color-scheme: dark)">
@@ -132,16 +132,16 @@
         <tr><th scope="col">Document</th><th scope="col">What it gives</th></tr>
       </thead>
       <tbody>
-        <tr><td>A sitting's decisions</td><td>Every member's vote, one by one, for every recorded vote of that day</td></tr>
+        <tr><td>A sitting’s decisions</td><td>Every member’s vote, one by one, for every recorded vote of that day</td></tr>
         <tr><td>The vote items behind them</td><td>What was being voted on: the title, the report, the procedure</td></tr>
         <tr><td>The list of members</td><td>Names, countries and political groups</td></tr>
-        <tr><td>Each member's own record</td><td>The national party they were elected for, and the address of the portrait the Parliament publishes</td></tr>
+        <tr><td>Each member’s own record</td><td>The national party they were elected for, and the address of the portrait the Parliament publishes</td></tr>
         <tr><td>The list of sittings</td><td>When each plenary sits, and whether in Strasbourg or Brussels</td></tr>
       </tbody>
     </table>
     <p>An automated job reads them during each sitting and again each night. Whether a text
       carried is published later than the votes themselves, so a same-day import states the
-      result as derived from the totals, and the later run replaces it with the Parliament's
+      result as derived from the totals, and the later run replaces it with the Parliament’s
       own.</p>
 
     <h2>How complete this is</h2>
@@ -149,7 +149,7 @@
          by scripts/stamp-coverage.mjs each time the site is published, so it is
          always the latest audit's and never a number typed in once. -->
     <p>Checked on <span data-coverage="checked">7 October 2026</span>, vote by vote, against
-      the Parliament's own record of every sitting of this term:</p>
+      the Parliament’s own record of every sitting of this term:</p>
     <table class="prose-table">
       <tbody>
         <tr><td>Sittings since <span data-coverage="since">16 July 2024</span></td><td data-coverage="sittings">119</td></tr>
@@ -157,7 +157,7 @@
         <tr><td>Of them, votes on a text rather than an amendment</td><td data-coverage="finalVotes">723</td></tr>
         <tr><td>Held here</td><td data-coverage="onFile">685</td></tr>
         <tr><td>Recorded, but with no ballots published</td><td data-coverage="unpublished">38</td></tr>
-        <tr><td>Votes here whose figures disagree with the Parliament's</td><td data-coverage="disagreeing">0</td></tr>
+        <tr><td>Votes here whose figures disagree with the Parliament’s</td><td data-coverage="disagreeing">0</td></tr>
       </tbody>
     </table>
     <p><span data-coverage="verdict">So every vote on a text for which the Parliament publishes individual ballots is here, and every tally matches theirs.</span> The remaining
@@ -196,11 +196,11 @@
     <p>Each political group is shown by its own mark, as that group publishes it. The Parliament
       does not publish them: ten of its pages were searched — every member page, the members'
       directory and its search, the pages on the political groups, and the election results site
-      — and they carry members' portraits, the Parliament's emblem and interface icons, nothing
-      else. So each mark comes from that group's own site, out of its own header, and the exact
+      — and they carry members’ portraits, the Parliament’s emblem and interface icons, nothing
+      else. So each mark comes from that group’s own site, out of its own header, and the exact
       address every file was taken from is recorded in
       <code>assets/groups/sources.json</code>.</p>
-    <p>These are the groups' trademarks, used here to identify the groups themselves — the
+    <p>These are the groups’ trademarks, used here to identify the groups themselves — the
       ordinary use of a mark, and the reason each row can be read at a glance. Nothing is
       recoloured, cropped or redrawn. A group whose mark has not been found, and the non-attached
       members, who are not a group at all, carry instead a tile in the colour that group is
@@ -208,14 +208,14 @@
       in the code, not official brand values.</p>
 
     <h2>The portraits</h2>
-    <p>Every member's photograph is the official portrait the Parliament publishes, taken from
+    <p>Every member’s photograph is the official portrait the Parliament publishes, taken from
       the address its own record of that person gives. Copies are kept here rather than loaded
       from the Parliament on every visit: a page showing seven hundred members would otherwise
       send seven hundred requests to their servers, and a portrait that is part of a record
       should not vanish when a file is renamed at the source. They are refreshed monthly.</p>
     <p>© European Union, <span class="cite-url">europarl.europa.eu</span> — reused under the
-      Parliament's reuse notice, which allows reproduction with the source acknowledged. Where
-      the Parliament has published no portrait, the member's initials appear on the colour of
+      Parliament’s reuse notice, which allows reproduction with the source acknowledged. Where
+      the Parliament has published no portrait, the member’s initials appear on the colour of
       their political group instead.</p>
 
     <h2>How to cite it</h2>
@@ -226,18 +226,18 @@
     <blockquote class="cite">European Parliament, vote of 9 July 2026 on the
       establishment of the digital euro (procedure 2023/0212), via EU&nbsp;Tracker,
       <span class="cite-url">we-volt.eu</span>, consulted on 27 August 2026.</blockquote>
-    <p>If a figure here disagrees with the Parliament's own, theirs is right and this is a bug:
+    <p>If a figure here disagrees with the Parliament’s own, theirs is right and this is a bug:
       the links on every record go straight to their record of the same vote, and
       <a href="https://github.com/volters-cell/We-Volt/issues">an issue</a> gets it fixed.</p>
 
     <h2>Licence</h2>
     <ul>
       <li>Data authored here: CC BY 4.0.</li>
-      <li>The votes themselves: the Parliament's public record, reused under its own reuse
+      <li>The votes themselves: the Parliament’s public record, reused under its own reuse
         notice. Not ours to license, and nobody needs our permission to read them.</li>
       <li>Boundaries: public-domain Natural Earth geometry, simplified for display only. They
         imply no position on any border.</li>
-      <li>The political groups' marks and the Volt wordmark are their owners' trademarks, shown
+      <li>The political groups’ marks and the Volt wordmark are their owners’ trademarks, shown
         to identify them. See <a href="https://github.com/volters-cell/We-Volt/blob/HEAD/NOTICE">NOTICE</a>.</li>
     </ul>
   
@@ -245,7 +245,7 @@
     <h2>Embed a vote in your site</h2>
     <p>
       Any vote can be shown on another site, as the same map with the result above it. A
-      reader who clicks a country opens that vote on EU Tracker, on that country's members.
+      reader who clicks a country opens that vote on EU Tracker, on that country’s members.
     </p>
 
     <pre><code>&lt;iframe
@@ -256,15 +256,15 @@
   loading="lazy"
   style="border:0"&gt;&lt;/iframe&gt;</code></pre>
 
-    <p><code>VOTE_ID</code> is the number at the end of the vote's share link: for
+    <p><code>VOTE_ID</code> is the number at the end of the vote’s share link: for
       <code>we-volt.eu/v/196157/</code> it is <code>196157</code>.</p>
 
     <h3>Options</h3>
     <ul>
       <li><code>vote=VOTE_ID</code> — the vote to show (required)</li>
       <li><code>theme=light|dark|system</code> — the colours; light unless you say otherwise,
-        <code>system</code> follows the reader's own setting</li>
-      <li><code>height=200-800</code> — the map's height in pixels; without it the map fills
+        <code>system</code> follows the reader’s own setting</li>
+      <li><code>height=200-800</code> — the map’s height in pixels; without it the map fills
         whatever the frame leaves</li>
     </ul>
 

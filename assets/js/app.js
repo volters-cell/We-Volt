@@ -1520,7 +1520,7 @@
       ? '<a href="' + esc(from.url) + '" rel="noopener noreferrer">' +
           esc(from.reference || 'the text') + '</a>'
       : esc(from.reference || 'the text');
-    return '<p class="asks-head">What it asks for, in the Parliament\'s words</p>' +
+    return '<p class="asks-head">What it asks for, in the Parliament’s words</p>' +
       '<ul class="asks-list">' +
         asks.map(function (line) { return '<li>' + esc(line) + '</li>'; }).join('') +
       '</ul>' +
@@ -2590,6 +2590,26 @@
     data: 'The same sitting as data, to count the figures again'
   };
 
+  /* Votemap's article on a vote, by sourceId (data/reference/votemap.json,
+     written at publish time by scripts/fetch-votemap.mjs). Loaded once, on the
+     first vote opened; without the file the vote simply has no such link. */
+  let votemapLinks = null;
+  function votemapBlock(decision) {
+    if (!votemapLinks) {
+      votemapLinks = Data.getJSON('data/reference/votemap.json').catch(function () { return {}; });
+    }
+    return votemapLinks.then(function (links) {
+      const url = links[String(decision.sourceId)];
+      if (!url) return '';
+      return '<section class="sources" aria-labelledby="votemap-title">' +
+        '<h3 class="sources-title" id="votemap-title">Read more</h3>' +
+        '<ul class="source-list"><li><a class="source-link" href="' + esc(url) +
+        '" target="_blank" rel="noopener noreferrer">' +
+        '<span class="source-label">Votemap<span class="source-out" aria-hidden="true">\u2197</span></span>' +
+        '<span class="source-note">An article on this vote</span></a></li></ul></section>';
+    });
+  }
+
   function sourceBlock(decision) {
     const sources = (decision.sources || []).filter(function (source) { return source.url; });
     if (!sources.length) return '';
@@ -3411,6 +3431,10 @@
 
     dom['vote-links'].innerHTML = sourceBlock(decision);
     dom['vote-links'].hidden = false;
+    votemapBlock(decision).then(function (html) {
+      // Only if the reader is still on the same vote.
+      if (html && state.decision === decision) dom['vote-links'].insertAdjacentHTML('beforeend', html);
+    });
 
     // Sharing is its own card, below the outcome: the last thing on the brief,
     // where a reader who has read the result is ready to pass it on.
