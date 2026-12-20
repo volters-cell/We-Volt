@@ -88,6 +88,13 @@ for (const [memberId, votes] of byMember) {
     party: member.party || null,
     photo: member.photo || null,
     votes: votes.length,
+    // The first and the last vote they were on the roll for. Votes are
+    // numbered in the order they were taken, so two members sat in the
+    // Parliament together if these overlap: what lets the comparison suggest
+    // people who have votes in common and not people who left before the
+    // other arrived.
+    first: votes[votes.length - 1][0],
+    last: votes[0][0],
     // What search matches on, lowercased once here rather than on every keystroke.
     keywords: [member.name, member.group, member.party, member.country]
       .filter(Boolean).join(' ').toLowerCase()

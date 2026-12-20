@@ -155,6 +155,57 @@ for (const where of ['/about.html', '/404.html', '/embed.html']) {
   await page.close();
 }
 
+/* Two members compared: from a member's record, through the suggestions, to
+   the comparison and back again through a vote opened from it. */
+{
+  const page = await open(1280, false);
+  await page.goto(base + '/index.html', { waitUntil: 'networkidle' });
+  await page.fill('#search-input', 'strolenberg');
+  await page.waitForTimeout(900);
+  await page.locator('.mep-hit').first().click().catch(() => {});
+  await page.waitForTimeout(900);
+  await page.locator('#compare-open').click().catch(() => {});
+  await page.waitForTimeout(400);
+  const offered = page.locator('#compare-results .mep-hit');
+  if (!(await offered.count())) problems.push('compare: no member suggested to compare with');
+  const other = await offered.first().getAttribute('data-compare').catch(() => null);
+  await offered.first().click().catch(() => {});
+  await page.waitForTimeout(1500);
+  if (!(await page.locator('#compare-section').isVisible())) problems.push('compare: picking a member opened no comparison');
+  const figure = (await page.locator('.compare-figure strong').textContent().catch(() => '')) || '';
+  if (!/^\d+%$/.test(figure.trim())) problems.push(`compare: no agreement figure (${figure.trim() || 'empty'})`);
+  if (!(await page.locator('.compare-vote').count())) problems.push('compare: no vote listed side by side');
+  await page.locator('.compare-vote').first().click().catch(() => {});
+  await page.waitForTimeout(1000);
+  await page.locator('#back-to-votes').click().catch(() => {});
+  await page.waitForTimeout(1000);
+  if (!(await page.locator('#compare-section').isVisible())) problems.push('compare: Back from a vote did not return to the comparison');
+
+  // A link to the comparison opens it, and Back then closes it rather than
+  // opening it again from the address left in the history.
+  if (other) {
+    await page.goto(base + '/index.html#/compare/256990/' + other, { waitUntil: 'networkidle' });
+    await page.waitForTimeout(1500);
+    if (!(await page.locator('#compare-section').isVisible())) problems.push('compare: a link to a comparison did not open it');
+    await page.locator('#back-from-compare').click().catch(() => {});
+    await page.waitForTimeout(1000);
+    if (await page.locator('#compare-section').isVisible()) problems.push('compare: Back from a linked comparison reopened it');
+  }
+  await page.close();
+}
+
+/* The same for a link to a vote: Back closes it. */
+{
+  const page = await open(1280, false);
+  await page.goto(base + '/index.html#/' + encodeURIComponent(newest.id), { waitUntil: 'networkidle' });
+  await page.waitForTimeout(1500);
+  if (!(await page.locator('#decision-section').isVisible())) problems.push('a link to a vote did not open it');
+  await page.locator('#back-to-votes').click().catch(() => {});
+  await page.waitForTimeout(1000);
+  if (await page.locator('#decision-section').isVisible()) problems.push('Back from a linked vote reopened it');
+  await page.close();
+}
+
 await browser.close();
 if (server) server.close();
 

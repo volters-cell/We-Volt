@@ -536,4 +536,69 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   assert.equal(restamp(html, gl, true).count, 0, 'a second run changes nothing');
 }
 
+/* Two members compared. Agreement is out of the votes both cast: a vote one of
+   them missed, or one taken before one of them arrived, counts for neither. */
+{
+  const { default: vm } = await import('node:vm');
+  const context = { self: {} };
+  vm.createContext(context);
+  vm.runInContext(await readFile(new URL('../assets/js/compare.js', import.meta.url), 'utf8'), context);
+  const Compare = context.self.Compare;
+  // Arrays made inside the sandbox have its own prototypes; compare plain copies.
+  const plain = (value) => JSON.parse(JSON.stringify(value));
+
+  assert.equal(Compare.kindOf(0, 0), 'same');
+  assert.equal(Compare.kindOf(2, 2), 'same', 'both abstaining is the same vote');
+  assert.equal(Compare.kindOf(0, 1), 'opposite');
+  assert.equal(Compare.kindOf(1, 0), 'opposite');
+  assert.equal(Compare.kindOf(0, 2), 'partly', 'one abstained: not counted as opposite');
+  assert.equal(Compare.kindOf(2, 1), 'partly');
+  assert.equal(Compare.kindOf(3, 0), 'absent');
+  assert.equal(Compare.kindOf(3, 3), 'absent');
+
+  // Newest first, as in the member files. 99 is a vote B was not a member for,
+  // 100 one A was not.
+  const a = [[10, 0], [9, 0], [8, 1], [7, 2], [6, 3], [5, 3], [4, 0], [99, 0]];
+  const b = [[100, 1], [10, 0], [9, 1], [8, 1], [7, 0], [6, 0], [5, 3], [4, 3]];
+  const s = Compare.stats(a, b);
+  assert.deepEqual(plain(s.rows.map((row) => row.id)), [10, 9, 8, 7, 6, 5, 4], "in the first member's order, shared votes only");
+  assert.equal(s.common, 7, 'votes both were members for');
+  assert.equal(s.both, 4, 'votes both cast');
+  assert.equal(s.same, 2);
+  assert.equal(s.opposite, 1);
+  assert.equal(s.partly, 1);
+  assert.equal(s.differ, 2);
+  assert.equal(s.onlyOne, 2, 'one voted, the other did not; neither voting is not counted here');
+  assert.equal(s.agreement, 0.5);
+  assert.deepEqual(plain(s.rows.find((row) => row.id === 9)), { id: 9, a: 0, b: 1, kind: 'opposite' });
+
+  // Ids can come as numbers on one side and strings on the other.
+  assert.equal(Compare.stats([[1, 0]], [['1', 0]]).same, 1);
+
+  const apart = Compare.stats([[1, 0]], [[2, 0]]);
+  assert.equal(apart.common, 0);
+  assert.equal(apart.agreement, null, 'never members together: no figure at all, not 0%');
+  const silent = Compare.stats([[1, 3]], [[1, 0]]);
+  assert.equal(silent.common, 1);
+  assert.equal(silent.both, 0);
+  assert.equal(silent.agreement, null);
+  assert.deepEqual(plain(Compare.stats(null, undefined).rows), []);
+
+  const subjects = { 10: ['Budget', 'Climate'], 9: ['Climate'], 8: ['Climate'], 7: ['Budget'], 6: ['Climate'], 4: ['Budget'] };
+  const table = Compare.bySubject(s.rows, (id) => subjects[id], 2);
+  assert.deepEqual(plain(table.map((cell) => [cell.subject, cell.both, cell.same])),
+    [['Climate', 3, 2], ['Budget', 2, 1]], 'votes not both cast are left out; biggest subject first');
+  assert.equal(table[0].agreement, 2 / 3);
+  assert.deepEqual(plain(Compare.bySubject(s.rows, (id) => subjects[id]).map((cell) => cell.subject)), ['Climate'],
+    'three shared votes at least, by default');
+  assert.deepEqual(plain(Compare.bySubject(s.rows, () => undefined)), [], 'votes with no subject are skipped');
+
+  assert.equal(Compare.percent(null), '—');
+  assert.equal(Compare.percent(0), '0%');
+  assert.equal(Compare.percent(1), '100%');
+  assert.equal(Compare.percent(0.5), '50%');
+  assert.equal(Compare.percent(0.996), '99%', 'not 100% while they split on a vote');
+  assert.equal(Compare.percent(0.004), '1%', 'not 0% while they agreed on a vote');
+}
+
 console.log('import.test.mjs: ok');

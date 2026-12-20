@@ -10,6 +10,8 @@
   const state = {
     decision: null, layer: 'vote', layerChosen: false,
     country: null, filter: 'all', isolate: null, query: '', unfolded: false, member: null,
+    // Two members side by side: { a, b, show, subject } while a comparison is open.
+    compare: null,
     // The filter panel's questions: when, where, about what, and by whom.
     from: '', until: '', topics: [], countries: [], committees: [],
     shown: 50,
@@ -99,7 +101,11 @@
    'roll', 'roll-bar', 'roll-summary', 'roll-count', 'roll-body', 'roll-name',
    'roll-group', 'roll-country', 'roll-position', 'roll-reset', 'member-section', 'member-name', 'member-group',
    'member-country', 'member-summary', 'member-totals', 'member-votes', 'member-filter',
-   'member-count', 'back-from-member', 'map-back', 'brand-home'].forEach(function (id) {
+   'member-count', 'back-from-member', 'map-back', 'brand-home',
+   'compare-open', 'compare-picker', 'compare-search', 'compare-results', 'compare-with-name',
+   'compare-picker-note', 'compare-section', 'compare-title', 'compare-people', 'compare-score',
+   'compare-subjects', 'compare-show', 'compare-filter', 'compare-count', 'compare-columns',
+   'compare-votes', 'compare-list', 'compare-link', 'back-from-compare'].forEach(function (id) {
     dom[id] = document.getElementById(id);
   });
 
@@ -429,15 +435,26 @@
     // from a country's own list and landing on the vote list instead would
     // lose the place they were keeping.
     const from = state.country;
+    // Opened from a comparison, Back returns to the comparison.
+    const fromCompare = state.compare && compareKeep();
     if (!(options && options.fromHistory)) {
-      openStep(function () { backToVotes({ fromHistory: true, country: from }); });
+      openStep(function () {
+        if (fromCompare) {
+          showCompare(fromCompare.a, fromCompare.b, { fromHistory: true, keep: fromCompare });
+        } else {
+          backToVotes({ fromHistory: true, country: from });
+        }
+      });
     }
     state.member = member;
     state.decision = null;
+    state.compare = null;
 
     dom['decision-section'].hidden = true;
+    dom['compare-section'].hidden = true;
     document.querySelector('.layer-tabs').hidden = true;
     dom['member-section'].hidden = false;
+    closeComparePicker();
     // One subject at a time: the country panel belongs to a vote, not a person.
     document.getElementById('country-panel').hidden = true;
     state.country = null;
@@ -479,6 +496,15 @@
 
     renderMemberVotes();
     renderFeed();
+    // A member of the previous Parliament voted on records that sit in its
+    // own file, which the page has not fetched yet: fetch it, and the list
+    // fills in. Without it the list stopped at the sitting Parliament while
+    // the totals above it counted both.
+    needEveryTermFor(member);
+    if (pickerAfterMember) {
+      pickerAfterMember = false;
+      openComparePicker();
+    }
 
     // Put their country on the map, so the person has a place.
     if (map) {
@@ -523,6 +549,478 @@
     }).join('') + (rows.length > 400
       ? '<li class="feed-empty">Showing the most recent 400. Filter to narrow it down.</li>'
       : '');
+  }
+
+  /* ----------------------------------------------------------- two members
+
+     One member's votes beside another's. The way in is the member's own
+     record: "Compare with another MEP" opens a search there, with a few
+     suggestions — the same party, then the same country — and picking a name
+     puts the two side by side: how often they voted the same way, where they
+     split, subject by subject, and every vote they both sat for, each with
+     both their votes on it. The arithmetic is in compare.js. */
+
+  // Set on the way back to a member's record to choose another to compare.
+  let pickerAfterMember = false;
+
+  /* "Zeljana" finds Željana, and "ruzickova" Růžičková: names are matched
+     without their accents, the way people type them. */
+  function foldName(text) {
+    return String(text || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  }
+
+  // The family name, as the Parliament writes it: in capitals.
+  function surnameOf(name) {
+    const parts = String(name || '').split(/\s+/);
+    const capitals = parts.filter(function (part) {
+      return part.length > 1 && part === part.toUpperCase() && /[A-ZÀ-Þ]/.test(part);
+    });
+    return capitals.length ? capitals.join(' ') : String(name || '');
+  }
+
+  function memberRecord(id) {
+    if (memberCache[id]) return Promise.resolve(memberCache[id]);
+    return Data.getJSON('data/meps/' + id + '.json').then(function (member) {
+      memberCache[id] = member;
+      return member;
+    });
+  }
+
+  /* Whoever is open may have voted in the previous Parliament, whose votes
+     sit in a file the page fetches only when asked. */
+  function needEveryTermFor() {
+    const missing = Array.prototype.some.call(arguments, function (member) {
+      return member && (member.votes || []).some(function (entry) { return !bySourceId[entry[0]]; });
+    });
+    if (missing) loadEveryTerm();
+  }
+
+  /* Were the two in the Parliament at the same time? The index carries the
+     first and last vote each member is on the roll for; votes are numbered in
+     the order they were taken. Where the index does not say, assume yes. */
+  function overlaps(member, entry) {
+    const votes = member.votes || [];
+    if (!votes.length || !entry.first || !entry.last) return true;
+    const last = votes[0][0];
+    const first = votes[votes.length - 1][0];
+    return entry.first <= last && first <= entry.last;
+  }
+
+  function closeComparePicker() {
+    if (!dom['compare-picker']) return;
+    dom['compare-picker'].hidden = true;
+    dom['compare-open'].setAttribute('aria-expanded', 'false');
+  }
+
+  function openComparePicker() {
+    if (!state.member || !dom['compare-picker']) return;
+    dom['compare-picker'].hidden = false;
+    dom['compare-open'].setAttribute('aria-expanded', 'true');
+    dom['compare-with-name'].textContent = state.member.name;
+    dom['compare-search'].value = '';
+    renderCompareResults();
+    if (!memberIndex) needMembers().then(renderCompareResults);
+    dom['compare-search'].focus();
+  }
+
+  function compareCandidates(member, query) {
+    if (!memberIndex) return null;
+    const self = String(member.id);
+    const others = memberIndex.filter(function (entry) { return String(entry.id) !== self; });
+    // Members who sat at the same time first: anyone else has nothing to compare.
+    const together = function (x, y) {
+      return (overlaps(member, y) ? 1 : 0) - (overlaps(member, x) ? 1 : 0);
+    };
+    const words = foldName(query).split(/\s+/).filter(Boolean);
+    if (words.length) {
+      const tests = words.map(wordTest);
+      return others.filter(function (entry) {
+        const country = statesByCode[entry.country];
+        const haystack = foldName(entry.keywords + ' ' + entry.name + ' ' +
+          (entry.party || '') + ' ' + (country ? country.name : ''));
+        return tests.every(function (test) { return test.test(haystack); });
+      }).sort(together).slice(0, 8);
+    }
+    // Before anything is typed: the same party, then the same country, among
+    // those who sat at the same time, the busiest voters first.
+    const current = others.filter(function (entry) { return overlaps(member, entry); });
+    const busiest = function (x, y) { return y.votes - x.votes; };
+    const party = member.party
+      ? current.filter(function (entry) { return entry.party === member.party; }).sort(busiest)
+      : [];
+    const country = current.filter(function (entry) {
+      return entry.country === member.country && party.indexOf(entry) === -1;
+    }).sort(busiest);
+    return party.concat(country).slice(0, 6);
+  }
+
+  function renderCompareResults() {
+    const member = state.member;
+    const list = dom['compare-results'];
+    const note = dom['compare-picker-note'];
+    if (!member || !list) return;
+    const query = dom['compare-search'].value.trim();
+    const found = compareCandidates(member, query);
+    if (found === null) {
+      note.textContent = 'Loading the members…';
+      list.innerHTML = '';
+      return;
+    }
+    note.textContent = query
+      ? (found.length ? '' : 'No member matches “' + query + '”.')
+      : (found.length ? 'Suggestions — or type a name:' : 'Type the name of another member.');
+    list.innerHTML = found.map(function (entry) {
+      const country = statesByCode[entry.country] || { name: entry.country };
+      const apart = !overlaps(member, entry);
+      return '<li><button type="button" class="mep-hit compare-hit' + (apart ? ' is-apart' : '') +
+        '" data-compare="' + esc(entry.id) + '">' +
+        (window.Faces ? Faces.avatar(entry, { size: 'md' }) : '') +
+        '<span class="mep-name">' + esc(entry.name) + '</span>' +
+        '<span class="mep-meta">' + esc(country.name) + ' · ' + esc(entry.group) +
+          (entry.party ? ' · ' + esc(entry.party) : '') +
+          (apart ? ' · not in the Parliament at the same time' : '') + '</span>' +
+        '</button></li>';
+    }).join('');
+  }
+
+  // What a comparison needs to be put back as it was, by Back.
+  function compareKeep() {
+    const c = state.compare;
+    return { a: c.a.id, b: c.b.id, from: c.from, show: c.show, subject: c.subject };
+  }
+
+  function compareUrl(a, b) {
+    const path = location.pathname.replace(/index\.html$/, '');
+    return location.origin + path + location.search + '#/compare/' + a + '/' + b;
+  }
+
+  async function showCompare(idA, idB, options) {
+    const ids = [String(idA), String(idB)];
+    if (ids[0] === ids[1]) return;
+    let pair;
+    try {
+      pair = await Promise.all(ids.map(memberRecord));
+    } catch (error) {
+      return;
+    }
+    const keep = (options && options.keep) || {};
+    // Back from here goes where the reader came from: the first member's
+    // record, if that is where the comparison was opened.
+    const from = keep.from !== undefined ? keep.from : (state.member ? String(state.member.id) : null);
+    if (!(options && options.fromHistory)) {
+      const fromCountry = state.country;
+      openStep(function () {
+        if (from) showMember(from, { fromHistory: true });
+        else backToVotes({ fromHistory: true, country: fromCountry });
+      });
+    }
+    state.compare = {
+      a: pair[0], b: pair[1], from: from,
+      show: keep.show || 'all', subject: keep.subject || null, allSubjects: false
+    };
+    state.member = null;
+    state.decision = null;
+    state.country = null;
+
+    dom['decision-section'].hidden = true;
+    dom['member-section'].hidden = true;
+    document.querySelector('.layer-tabs').hidden = true;
+    document.getElementById('country-panel').hidden = true;
+    dom['compare-section'].hidden = false;
+    dom['compare-filter'].value = '';
+
+    renderCompare();
+    renderFeed();
+    needEveryTermFor(pair[0], pair[1]);
+
+    // Both their countries on the map.
+    const a = pair[0];
+    const b = pair[1];
+    const nameOf = function (code) { return (statesByCode[code] || { name: code }).name; };
+    if (map) {
+      map.paint(function (code) {
+        return code === a.country || code === b.country
+          ? { className: 'layer-neutral', label: nameOf(code) }
+          : { className: 'layer-vote vote-unknown', label: '' };
+      }, function (code) {
+        const here = [a, b].filter(function (member) { return member.country === code; });
+        return here.length ? '<span>' + here.map(function (member) { return esc(member.name); })
+          .join(' · ') + '</span>' : '';
+      });
+      map.setSelected(null);
+    }
+    dom['map-hint'].textContent = a.country === b.country
+      ? 'Both sit for ' + nameOf(a.country) + '.'
+      : a.name + ' sits for ' + nameOf(a.country) + ', ' + b.name + ' for ' + nameOf(b.country) + '.';
+    dom.legend.innerHTML = '';
+
+    // Opened from further down the page, the comparison starts at its top.
+    const top = dom['compare-section'].getBoundingClientRect().top;
+    if (top < 0) {
+      dom['compare-section'].scrollIntoView({ block: 'start', behavior: REDUCED.matches ? 'auto' : 'smooth' });
+    }
+  }
+
+  function comparePerson(member, side) {
+    const country = statesByCode[member.country] || { name: member.country };
+    return '<div class="compare-person compare-' + side + '">' +
+      '<button type="button" class="compare-who" data-member="' + esc(member.id) + '">' +
+        (window.Faces ? Faces.avatar(member, { size: 'lg', eager: true }) : '') +
+        '<span class="compare-name">' + esc(member.name) + '</span>' +
+      '</button>' +
+      (member.party ? '<span class="compare-party">' + esc(member.party) + '</span>' : '') +
+      '<span class="compare-group">' + (window.Groups ? Groups.swatch(member.group) : '') +
+        '<span>' + esc(member.group) + ' · ' + esc(country.name) + '</span></span>' +
+      (side === 'b' ? '<button type="button" class="compare-change">Change</button>' : '') +
+    '</div>';
+  }
+
+  function plural(n, word) {
+    return n.toLocaleString('en-GB') + ' ' + word + (n === 1 ? '' : 's');
+  }
+
+  function compareScoreHTML(result, a, b) {
+    const n = function (x) { return x.toLocaleString('en-GB'); };
+    if (!result.common) {
+      return '<p class="compare-none">' + esc(a.name) + ' and ' + esc(b.name) + ' were not members ' +
+        'of the Parliament at the same time: the records held here have no vote they could both ' +
+        'cast.</p>';
+    }
+    if (!result.both) {
+      return '<p class="compare-none">They sat together for ' + plural(result.common, 'vote') +
+        ', but never both cast a vote in the same one.</p>';
+    }
+    const segment = function (kind, value) {
+      return value ? '<span class="cb-' + kind + '" style="flex-grow:' + value + '"></span>' : '';
+    };
+    const key = function (kind, label, value) {
+      return '<li><span class="cb-key cb-' + kind + '"></span>' + label + ' <strong>' + n(value) +
+        '</strong></li>';
+    };
+    return '<p class="compare-figure"><strong>' + Compare.percent(result.agreement) + '</strong>' +
+        '<span>voted the same way</span></p>' +
+      '<p class="compare-sentence">In ' + n(result.same) + ' of the ' + plural(result.both, 'vote') +
+        ' they both took part in.</p>' +
+      '<div class="compare-bar" aria-hidden="true">' +
+        segment('same', result.same) + segment('partly', result.partly) +
+        segment('opposite', result.opposite) +
+      '</div>' +
+      '<ul class="compare-legend">' +
+        key('same', 'Same vote', result.same) +
+        key('partly', 'One abstained', result.partly) +
+        key('opposite', 'Opposite votes', result.opposite) +
+      '</ul>' +
+      (result.onlyOne
+        ? '<p class="compare-note">Not counted: ' + plural(result.onlyOne, 'vote') +
+          ' where only one of them voted.</p>'
+        : '');
+  }
+
+  function renderCompare() {
+    const c = state.compare;
+    if (!c) return;
+    const a = c.a;
+    const b = c.b;
+    c.result = Compare.stats(a.votes, b.votes);
+    dom['compare-title'].textContent = a.name + ' and ' + b.name + ': their votes compared';
+    dom['compare-link'].setAttribute('data-copy', compareUrl(a.id, b.id));
+    dom['compare-people'].innerHTML = comparePerson(a, 'a') +
+      '<span class="compare-vs" aria-hidden="true">vs</span>' + comparePerson(b, 'b');
+    if (window.Groups) Groups.loadLogos(dom['compare-people']);
+    dom['compare-score'].innerHTML = compareScoreHTML(c.result, a, b);
+    dom['compare-columns'].innerHTML = '<span></span><span>' + esc(surnameOf(a.name)) +
+      '</span><span>' + esc(surnameOf(b.name)) + '</span>';
+    dom['compare-list'].hidden = !c.result.common;
+    renderCompareSubjects();
+    renderCompareVotes();
+  }
+
+  function renderCompareSubjects() {
+    const c = state.compare;
+    const box = dom['compare-subjects'];
+    if (!c || !box) return;
+    const subjects = c.result && c.result.both
+      ? Compare.bySubject(c.result.rows, function (id) {
+          const record = bySourceId[id];
+          return record ? record.topics : null;
+        }, 3)
+      : [];
+    box.hidden = !subjects.length;
+    if (!subjects.length) {
+      box.innerHTML = '';
+      return;
+    }
+    const FIRST = 8;
+    const shown = c.allSubjects ? subjects : subjects.slice(0, FIRST);
+    box.innerHTML = '<h3 class="compare-heading">By subject</h3>' +
+      '<p class="compare-note">How often they voted the same way, on each subject both voted on. ' +
+        'Pick one to list its votes.</p>' +
+      '<ul class="compare-subject-list">' + shown.map(function (cell) {
+        const share = Math.round(cell.agreement * 100);
+        return '<li><button type="button" class="compare-subject" data-subject="' + esc(cell.subject) +
+          '" aria-pressed="' + (c.subject === cell.subject) + '">' +
+          '<span class="cs-name">' + esc(cell.subject) + '</span>' +
+          '<span class="cs-bar" aria-hidden="true"><span style="width:' + share + '%"></span></span>' +
+          '<span class="cs-value">' + Compare.percent(cell.agreement) + '</span>' +
+          '<span class="cs-count">' + plural(cell.both, 'vote') + '</span>' +
+        '</button></li>';
+      }).join('') + '</ul>' +
+      (subjects.length > FIRST
+        ? '<button type="button" class="compare-more">' +
+          (c.allSubjects ? 'Fewer subjects' : 'All ' + subjects.length + ' subjects') + '</button>'
+        : '');
+  }
+
+  const COMPARE_PAGE = 300;
+  const COMPARE_SHOW = [
+    ['all', 'All', ''],
+    ['same', 'Same', ' where they voted the same way'],
+    ['differ', 'Different', ' where they voted differently'],
+    ['opposite', 'Opposite', ' where one voted in favour and the other against']
+  ];
+
+  function compareShows(row, show) {
+    if (show === 'same') return row.kind === 'same';
+    if (show === 'differ') return row.kind === 'partly' || row.kind === 'opposite';
+    if (show === 'opposite') return row.kind === 'opposite';
+    return true;
+  }
+
+  function renderCompareVotes() {
+    const c = state.compare;
+    if (!c || !c.result) return;
+    const filter = foldName(dom['compare-filter'].value.trim());
+    let waiting = 0;
+    const base = c.result.rows.filter(function (row) {
+      const record = bySourceId[row.id];
+      if (!record) { waiting += 1; return false; }
+      if (c.subject && (record.topics || []).indexOf(c.subject) === -1) return false;
+      if (filter && foldName(searchText(record)).indexOf(filter) === -1) return false;
+      return true;
+    });
+
+    dom['compare-show'].innerHTML = COMPARE_SHOW.map(function (option) {
+      const count = base.filter(function (row) { return compareShows(row, option[0]); }).length;
+      return '<button type="button" data-show="' + option[0] + '" aria-pressed="' +
+        (c.show === option[0]) + '">' + option[1] + ' <span class="compare-show-count">' +
+        count.toLocaleString('en-GB') + '</span></button>';
+    }).join('');
+
+    const rows = base.filter(function (row) { return compareShows(row, c.show); });
+    const said = (COMPARE_SHOW.find(function (option) { return option[0] === c.show; }) || COMPARE_SHOW[0])[2];
+    dom['compare-count'].innerHTML = esc(plural(rows.length, 'vote') + said) +
+      (c.subject ? ', on ' + esc(c.subject) +
+        ' <button type="button" class="compare-clear-subject">Show every subject</button>' : '') +
+      (filter ? ', matching “' + esc(dom['compare-filter'].value.trim()) + '”' : '') +
+      (waiting && loadingTerms.size ? ' · loading the previous Parliament’s votes…' : '');
+
+    const a = c.a;
+    const b = c.b;
+    const pill = function (position, member) {
+      const key = Compare.POSITIONS[position] || 'absent';
+      return '<span class="cv-pill"><span class="vote-pill vote-' + key + '">' +
+        '<span class="visually-hidden">' + esc(surnameOf(member.name)) + ': </span>' +
+        esc(Panel.VOTE_LABEL[key]) + '</span></span>';
+    };
+    // Long lists come a few hundred at a time; the browser stays quick.
+    const LIMIT = c.limit || COMPARE_PAGE;
+    dom['compare-votes'].innerHTML = rows.slice(0, LIMIT).map(function (row) {
+      const record = bySourceId[row.id];
+      return '<li><button type="button" class="compare-vote cv-' + row.kind + '" data-id="' +
+        esc(record.id) + '">' +
+        '<span class="cv-title">' + esc(record.title) + '</span>' +
+        '<span class="cv-meta">' + esc(Data.formatDate(record.date)) + ' · ' +
+          '<span class="result result-' + esc(record.result) + '">' +
+          esc(RESULT_LABEL[record.result] || record.result) + '</span></span>' +
+        pill(row.a, a) + pill(row.b, b) +
+        '</button></li>';
+    }).join('') + (rows.length > LIMIT
+      ? '<li class="compare-page"><button type="button" class="compare-more-votes">Show ' +
+        Math.min(COMPARE_PAGE, rows.length - LIMIT).toLocaleString('en-GB') + ' more</button> ' +
+        '<span>' + (rows.length - LIMIT).toLocaleString('en-GB') + ' older not shown yet</span></li>'
+      : '') + (!rows.length && c.result.common
+      ? '<li class="feed-empty">No vote here. Try “All”, or another subject.</li>'
+      : '');
+  }
+
+  /* Choosing another member to compare with: back on the first one's record,
+     the search open. */
+  function changeCompare() {
+    const c = state.compare;
+    if (!c) return;
+    const first = String(c.a.id);
+    pickerAfterMember = true;
+    if (c.from === first && backStack.length) {
+      closeStep();
+    } else {
+      showMember(first);
+    }
+  }
+
+  function onCompareClick(event) {
+    const c = state.compare;
+    if (!c) return;
+    const target = event.target;
+    if (target.closest('#back-from-compare')) {
+      closeStep(function () { backToVotes({ fromHistory: true }); });
+      return;
+    }
+    const link = target.closest('#compare-link');
+    if (link) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+      event.preventDefault();
+      copyLink(link);
+      return;
+    }
+    if (target.closest('.compare-change')) {
+      changeCompare();
+      return;
+    }
+    const person = target.closest('.compare-who');
+    if (person) {
+      showMember(person.getAttribute('data-member'));
+      return;
+    }
+    const subject = target.closest('.compare-subject');
+    if (subject) {
+      const name = subject.getAttribute('data-subject');
+      c.subject = c.subject === name ? null : name;
+      c.limit = null;
+      renderCompareSubjects();
+      renderCompareVotes();
+      return;
+    }
+    if (target.closest('.compare-clear-subject')) {
+      c.subject = null;
+      c.limit = null;
+      renderCompareSubjects();
+      renderCompareVotes();
+      return;
+    }
+    if (target.closest('.compare-more-votes')) {
+      const before = c.limit || COMPARE_PAGE;
+      c.limit = before + COMPARE_PAGE;
+      renderCompareVotes();
+      // The button is rebuilt with the list; keyboard focus goes on to the
+      // first of the votes it brought in.
+      const next = dom['compare-votes'].querySelectorAll('.compare-vote')[before];
+      if (next) next.focus({ preventScroll: true });
+      return;
+    }
+    if (target.closest('.compare-more')) {
+      c.allSubjects = !c.allSubjects;
+      renderCompareSubjects();
+      return;
+    }
+    const show = target.closest('[data-show]');
+    if (show) {
+      c.show = show.getAttribute('data-show');
+      c.limit = null;
+      renderCompareVotes();
+      return;
+    }
+    const row = target.closest('.compare-vote');
+    if (row) loadDecision(row.getAttribute('data-id'));
   }
 
   /* Every Parliament's votes, before a search or a filter answers.
@@ -716,7 +1214,8 @@
     // Reading one vote should not mean scrolling past every other one. The list
     // steps aside while a vote or a member is open, and comes back the moment
     // you search or ask for all votes again.
-    const browsing = Boolean(state.query) || filtersOn() || !(state.decision || state.member);
+    const browsing = Boolean(state.query) || filtersOn() ||
+      !(state.decision || state.member || state.compare);
     dom['session-list'].hidden = !browsing;
     document.querySelector('.tracker-filters').hidden = !browsing || !manyBodies;
     document.getElementById('intro').hidden = !browsing;
@@ -1628,6 +2127,8 @@
       const seen = new Set(index.decisions.map(function (item) { return item.id; }));
       (older.decisions || []).forEach(function (item) {
         if (!seen.has(item.id)) index.decisions.push(item);
+        // The members' lists find a vote by the Parliament's own number.
+        if (item.sourceId && !bySourceId[item.sourceId]) bySourceId[item.sourceId] = item;
       });
       index.decisions.sort(function (a, b) {
         return a.date < b.date ? 1 : a.date > b.date ? -1 : a.id.localeCompare(b.id);
@@ -1635,6 +2136,9 @@
       loadedTerms.add(term);
       if (!quiet) unfoldedSessions.add('term-' + term);
       renderFeed();
+      // Whoever is open may have voted on them.
+      if (state.compare) renderCompare();
+      else if (state.member) renderMemberVotes();
     } catch (error) {
       const box = document.querySelector('.term[data-term="' + term + '"] .term-loading');
       if (box) box.textContent = 'Those votes could not be loaded. Reload the page to try again.';
@@ -2760,6 +3264,10 @@
 
   function readHash() {
     const parts = (location.hash || '').replace(/^#\/?/, '').split('/').filter(Boolean);
+    // "#/compare/256990/197400": two members side by side.
+    if (parts[0] === 'compare' && /^\d{1,9}$/.test(parts[1] || '') && /^\d{1,9}$/.test(parts[2] || '')) {
+      return { compare: [parts[1], parts[2]], decisionId: null, code: null };
+    }
     return {
       decisionId: resolveId(parts[0]),
       code: (parts[1] || '').toUpperCase() || null
@@ -2855,7 +3363,7 @@
       // On landing, the latest plenary leads; once a vote is open the panel
       // is about that vote and goes back to its plain heading.
       const latest = document.getElementById('latest-plenary');
-      const landing = !state.decision && !state.member;
+      const landing = !state.decision && !state.member && !state.compare;
       if (latest) {
         latest.innerHTML = landing ? latestPlenary() : '';
         latest.hidden = !landing || !latest.innerHTML;
@@ -2958,7 +3466,7 @@
   /* Nothing open: no vote, no member, no country, no neighbour. The start
      page, however the reader arrived at it. */
   function atStart() {
-    return !state.decision && !state.member && !state.country && !state.outside;
+    return !state.decision && !state.member && !state.compare && !state.country && !state.outside;
   }
 
   /* The Union drawn as one country, on arriving at the start page — by the
@@ -3026,7 +3534,9 @@
     if (map) map.stop();
     state.decision = null;
     state.member = null;
+    state.compare = null;
     dom['member-section'].hidden = true;
+    dom['compare-section'].hidden = true;
     document.getElementById('country-panel').hidden = false;
     state.isolate = null;
     state.layerChosen = false;
@@ -3055,9 +3565,12 @@
     // country they had open if they had one.
     if (!(options && options.fromHistory) && (!state.decision || state.decision.id !== id)) {
       const fromMember = state.member && state.member.id;
+      const fromCompare = state.compare && compareKeep();
       const fromCountry = state.country;
       openStep(function () {
-        if (fromMember) {
+        if (fromCompare) {
+          showCompare(fromCompare.a, fromCompare.b, { fromHistory: true, keep: fromCompare });
+        } else if (fromMember) {
           showMember(fromMember, { fromHistory: true });
         } else {
           backToVotes({ fromHistory: true, country: fromCountry });
@@ -3095,7 +3608,9 @@
     }
     const changed = !state.decision || state.decision.id !== entry.id;
     state.member = null;
+    state.compare = null;
     dom['member-section'].hidden = true;
+    dom['compare-section'].hidden = true;
     document.getElementById('country-panel').hidden = false;
     state.decision = cache[entry.id];
     // What was put to the vote is read once, at build time, from the label
@@ -3265,7 +3780,17 @@
       // reopening or reloading that tab lands on the search page rather than on
       // whatever was last looked at.
       const route = readHash();
-      await loadDecision(route.decisionId, route.code);
+      // Cleared before anything opens, not after: a step opened while the
+      // address still named the link left that address in the history, and
+      // Back, landing on it, had the address watcher open the same vote (or
+      // comparison) straight back up.
+      stripHash();
+      if (route.compare) {
+        await needMembers();
+        await showCompare(route.compare[0], route.compare[1]);
+      } else {
+        await loadDecision(route.decisionId, route.code);
+      }
       // Opening the site on nothing in particular: the Union, once, before the
       // reader starts. A shared link naming a vote has that to show instead.
       greetHome();
@@ -3393,6 +3918,47 @@
       });
 
       dom['member-filter'].addEventListener('input', renderMemberVotes);
+
+      // Comparing two members. Guarded like the search button: an older
+      // index.html beside this script has none of these.
+      if (dom['compare-open'] && dom['compare-section']) {
+        dom['compare-open'].addEventListener('click', function () {
+          if (dom['compare-picker'].hidden) openComparePicker();
+          else closeComparePicker();
+        });
+        dom['compare-search'].addEventListener('input', renderCompareResults);
+        dom['compare-search'].addEventListener('keydown', function (event) {
+          const first = dom['compare-results'].querySelector('[data-compare]');
+          if (event.key === 'Enter' && first) {
+            event.preventDefault();
+            first.click();
+          } else if (event.key === 'ArrowDown' && first) {
+            event.preventDefault();
+            first.focus();
+          } else if (event.key === 'Escape') {
+            closeComparePicker();
+            dom['compare-open'].focus();
+          }
+        });
+        dom['compare-results'].addEventListener('keydown', function (event) {
+          if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+          const hits = Array.prototype.slice.call(dom['compare-results'].querySelectorAll('[data-compare]'));
+          const at = hits.indexOf(document.activeElement);
+          if (at === -1) return;
+          event.preventDefault();
+          if (event.key === 'ArrowUp' && at === 0) dom['compare-search'].focus();
+          else if (hits[at + (event.key === 'ArrowDown' ? 1 : -1)]) hits[at + (event.key === 'ArrowDown' ? 1 : -1)].focus();
+        });
+        dom['compare-results'].addEventListener('click', function (event) {
+          const hit = event.target.closest('[data-compare]');
+          if (hit && state.member) showCompare(state.member.id, hit.getAttribute('data-compare'));
+        });
+        dom['compare-section'].addEventListener('click', onCompareClick);
+        dom['compare-filter'].addEventListener('input', function () {
+          if (state.compare) state.compare.limit = null;
+          renderCompareVotes();
+        });
+      }
 
       dom['back-from-member'].addEventListener('click', function () {
         backToVotes();
@@ -3543,7 +4109,12 @@
         if (goingHome) return;
         const next = readHash();
         const current = state.decision ? state.decision.id : null;
-        if (next.decisionId !== current) {
+        // Cleared first, for the reason given where the page opens a link.
+        stripHash();
+        if (next.compare) {
+          await needMembers();
+          await showCompare(next.compare[0], next.compare[1]);
+        } else if (next.decisionId !== current) {
           await loadDecision(next.decisionId, next.code);
         } else if (next.code !== state.country) {
           selectCountry(next.code, { scroll: false });
