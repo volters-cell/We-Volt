@@ -271,11 +271,26 @@ jobs:
           else
             remote="https://oauth2:$TOKEN@$HOST/$PROJECT.git"
           fi
-          # GitHub is where the records are collected, so its branch is the
-          # one that counts: --force keeps the copy identical to it.
-          if git push --force "$remote" "HEAD:refs/heads/$BRANCH"; then
+          # GitHub is where the records are collected, so its files are the
+          # ones that count. GitLab's main branch is protected against force
+          # pushes, and the copy there has commits of its own (merges an
+          # earlier sync made). So rather than overwrite them, the copy is
+          # stacked on top: a merge that keeps exactly this commit's files and
+          # records GitLab's last commit as a parent, which GitLab takes as an
+          # ordinary push. The files published are this commit's, every time.
+          git fetch --quiet "$remote" "+refs/heads/$BRANCH:refs/remotes/gitlab/$BRANCH" || true
+          if git rev-parse -q --verify "refs/remotes/gitlab/$BRANCH" >/dev/null &&
+             ! git merge-base --is-ancestor "refs/remotes/gitlab/$BRANCH" HEAD; then
+            here=$(git rev-parse --short HEAD)
+            git -c user.name='EU Tracker publish' \
+                -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                merge --quiet --no-edit -s ours --allow-unrelated-histories \
+                -m "Publish $here from GitHub" "refs/remotes/gitlab/$BRANCH"
+            test -z "$(git diff "$here" HEAD)"   # the files are exactly GitHub's
+          fi
+          if git push "$remote" "HEAD:refs/heads/$BRANCH"; then
             echo "Copied $(git rev-parse --short HEAD) to $HOST/$PROJECT ($BRANCH)."
           else
-            echo "::error title=GitLab refused the copy::Check that the deploy key has write access to $HOST/$PROJECT (or the token the write_repository scope and the Maintainer role), and — if the project has commits of its own, such as a README GitLab created — allow force push on $BRANCH once under Settings → Repository → Protected branches. See docs/HOSTING.md."
+            echo "::error title=GitLab refused the copy::Check that the deploy key has write access to $HOST/$PROJECT (or the token the write_repository scope and the Maintainer role), and that Maintainers may push to $BRANCH under Settings → Repository → Protected branches. See docs/HOSTING.md."
             exit 1
           fi

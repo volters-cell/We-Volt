@@ -54,9 +54,11 @@ the site.
 
 ### 2. Things on the GitLab side
 
-- If the project has commits of its own — a README GitLab created, an earlier
-  copy — the first push is refused. Allow force push on `main` once (Settings →
-  Repository → Protected branches) or empty the branch.
+- Force push is not needed. If the project has commits of its own — a README
+  GitLab created, merges an earlier sync made — each copy is stacked on top of
+  them as a merge that keeps exactly GitHub's files, so GitLab takes it as an
+  ordinary push. Maintainers only need to be allowed to push to `main`
+  (Settings → Repository → Protected branches), which is GitLab's default.
 - Make the project **public** (Settings → General → Visibility) so the site's
   source links can point to it. While it is private they keep pointing at GitHub.
 - The build runs on the server's own runners, so the minute limits of gitlab.com
