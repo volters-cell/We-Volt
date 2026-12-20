@@ -4038,3 +4038,16 @@ button,
   cursor: pointer;
 }
 .compare-more-votes:hover { border-color: var(--focus); }
+
+/* Every list that scrolls inside the page holds what it scrolls. A label
+   kept for screen readers (.visually-hidden) is positioned absolutely, and
+   inside a scroller that is not itself positioned it escapes the scroller's
+   clip: hundreds of them, one per vote pill, stretched the page into tens of
+   thousands of pixels of white below a comparison. */
+.country-meps ul,
+.mep-results ul,
+.member-votes,
+.roll-members,
+.breakdown,
+.compare-votes,
+.filter-body { position: relative; }

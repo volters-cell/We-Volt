@@ -83,6 +83,22 @@ async function open(width, dark) {
   return page;
 }
 
+/* The page ends where its content does. A label kept for screen readers is
+   positioned absolutely, and inside a list that scrolls on its own it once
+   escaped the list and stretched the page by tens of thousands of pixels of
+   white below a comparison. */
+async function blankTail(page, label) {
+  const tail = await page.evaluate(() => {
+    const shown = [...document.body.children].filter((e) => {
+      const r = e.getBoundingClientRect();
+      return r.height > 0 && getComputedStyle(e).position !== 'fixed';
+    });
+    const end = Math.max(0, ...shown.map((e) => e.getBoundingClientRect().bottom + window.scrollY));
+    return Math.round(document.documentElement.scrollHeight - end);
+  });
+  if (tail > 160) problems.push(`${label}: ${tail}px of empty page below the content`);
+}
+
 for (const [width, dark] of [[390, false], [1280, true]]) {
   const label = width + (dark ? ' dark' : ' light');
   const page = await open(width, dark);
@@ -111,6 +127,7 @@ for (const [width, dark] of [[390, false], [1280, true]]) {
   const painted = await page.evaluate(() => [...document.querySelectorAll('#map path')]
     .filter((el) => { const f = getComputedStyle(el).fill; return f && f !== 'none'; }).length);
   if (painted < 20) problems.push(`${label}: map not painted (${painted} filled paths)`);
+  await blankTail(page, label + ', a vote');
 
   await page.locator('#back-to-votes').click().catch(() => {});
   await page.waitForTimeout(600);
@@ -167,6 +184,7 @@ for (const where of ['/about.html', '/404.html', '/embed.html']) {
   // Offered straight away, without a click, and without taking the focus.
   const offered = page.locator('#compare-results .mep-hit');
   if (!(await offered.count())) problems.push('compare: no member suggested to compare with when the member opened');
+  await blankTail(page, 'a member');
   if (await page.evaluate(() => document.activeElement && document.activeElement.id === 'compare-search')) {
     problems.push('compare: the suggestions took the focus when the member opened');
   }
@@ -182,6 +200,7 @@ for (const where of ['/about.html', '/404.html', '/embed.html']) {
   const figure = (await page.locator('.compare-figure strong').textContent().catch(() => '')) || '';
   if (!/^\d+%$/.test(figure.trim())) problems.push(`compare: no agreement figure (${figure.trim() || 'empty'})`);
   if (!(await page.locator('.compare-vote').count())) problems.push('compare: no vote listed side by side');
+  await blankTail(page, 'a comparison');
   // The link to share is the first member's own page, so a preview shows who
   // is compared (scripts/lib/compare-pages.mjs), with the second after ?with=.
   const shared = (await page.locator('#compare-link').getAttribute('data-copy').catch(() => '')) || '';
