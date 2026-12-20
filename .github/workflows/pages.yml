@@ -105,6 +105,12 @@ jobs:
                 else echo "front page lacks:$missing"; code=false; fi
                 # Versioned addresses (app.js?v=...) make browsers fetch a new copy at once.
                 echo "front page loads $(grep -o 'src="assets/js/app.js[^"]*' front.html | head -1)"
+                # A shared vote previews as that vote: its own page, with its own picture.
+                newest=$(node -e 'const d=require("./data/decisions/index.json").decisions.slice().sort((a,b)=>a.date<b.date?1:-1)[0]; console.log(d.sourceId||"")')
+                curl -sSL --max-time 20 -o vote.html -w "a vote's own page (v/$newest/): HTTP %{http_code}\n" "${site%/}/v/$newest/" || true
+                pic=$(sed -n 's/.*<meta property="og:image" content="\([^"]*\)".*/\1/p' vote.html | head -n 1)
+                echo "its preview picture: ${pic:-none}"
+                [ -n "$pic" ] && curl -sSL --max-time 20 -o /dev/null -w 'that picture: HTTP %{http_code}, %{size_download} bytes\n' "$pic" || true
               else
                 echo "front page: an older or different page"; code=false
               fi
