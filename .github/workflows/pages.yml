@@ -96,6 +96,15 @@ jobs:
               # was added since. Every script the page here loads has to be
               # there, byte for byte (publishing rewrites only the pages).
               code=true
+              # The page itself: it must load the same scripts as the one here.
+              if [ "$(grep -o 'src="assets/js/[^"?]*' front.html | sort)" = "$(grep -o 'src="assets/js/[^"?]*' index.html | sort)" ]; then
+                echo "front page: loads the same scripts as here"
+              else
+                echo "front page: an older or different page"; code=false
+              fi
+              # How long browsers may keep it, for when a reader still sees an
+              # older version.
+              grep -i '^cache-control:\|^expires:' headers.txt | sed 's/^/front page /' || true
               for js in $(grep -o 'src="assets/js/[^"?]*' index.html | cut -c6-); do
                 got=$(curl -sSL --max-time 20 -o served.js -w '%{http_code}' "${site%/}/$js" || echo 000)
                 if [ "$got" = 200 ] && cmp -s served.js "$js"; then
@@ -106,6 +115,8 @@ jobs:
                   echo "$js: missing (HTTP $got)"; code=false
                 fi
               done
+              curl -sSI --max-time 20 "${site%/}/assets/js/app.js" | tr -d '\r' |
+                grep -i '^cache-control:\|^expires:' | sed 's/^/app.js /' || true
               if grep -q "<link rel=\"canonical\" href=\"$site\">" front.html &&
                  grep -q '<meta property="og:url" content="'"$site"'">' front.html &&
                  [ "$votes" -gt 0 ] &&
