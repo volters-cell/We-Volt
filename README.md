@@ -176,8 +176,9 @@ back into `#/…` rather than showing anybody an error.
 
 Pushing to the default branch publishes the site, because it is static files and
 publishing is a copy (`.github/workflows/pages.yml`). The site's address is
-https://we-volt.eu/, served by GitLab Pages from a copy of this repository that every
-publish updates; [docs/HOSTING.md](docs/HOSTING.md) has how that is set up.
+https://we-volt.eu/, built and served by the GitLab server that holds a copy of this
+repository, which every publish updates; [docs/HOSTING.md](docs/HOSTING.md) has how
+that is set up.
 
 One step in that copy is worth knowing about. The host sends its own cache
 lifetime with every file and gives us no way to set one, so a plain

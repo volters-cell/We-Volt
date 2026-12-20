@@ -1,11 +1,12 @@
 # The site is static files, so publishing is a copy. Enable Pages for the
 # repository with "GitHub Actions" as the source, and this does the rest.
 #
-# The site's own address is https://we-volt.eu/, served by GitLab Pages. Every
-# publish also copies the repository to GitLab (the "gitlab" job), where
-# .gitlab-ci.yml builds the same site. Once we-volt.eu answers with it, the
-# copy here stops being a second site and forwards every old address to the
-# same page there (the "forward" job). docs/HOSTING.md has the setup.
+# The site's own address is https://we-volt.eu/, built and served by the
+# GitLab server's own pipeline. Every publish also copies the repository to
+# GitLab (the "gitlab" job), and that pipeline deploys it. Once we-volt.eu
+# answers with it, the copy here stops being a second site and forwards every
+# old address to the same page there (the "forward" job). docs/HOSTING.md has
+# the setup.
 #
 # It publishes on every push to the repository's default branch, whatever that
 # branch is called — this repository's is not main, and naming a branch here
@@ -283,11 +284,15 @@ jobs:
           here=$(git rev-parse HEAD)
           me='EU Tracker publish'
           mail='41898282+github-actions[bot]@users.noreply.github.com'
+          list="$RUNNER_TEMP/gitlab-copy"
+          mkdir -p "$list"
           if git rev-parse -q --verify "$there" >/dev/null; then
+            merged=false
             if ! git merge-base --is-ancestor "$there" HEAD; then
               git -c user.name="$me" -c user.email="$mail" \
                   merge --quiet --no-edit -s ours --allow-unrelated-histories \
                   -m "Publish $(git rev-parse --short HEAD) from GitHub" "$there"
+              merged=true
             fi
             # The server's own files stay. GitHub decides every file it has
             # ever held; a file GitLab added that GitHub never had (the
@@ -297,8 +302,6 @@ jobs:
             own=$(git log --format='%H%x09%an' "$there" --not "$here" |
                   awk -F '\t' -v me="$me" '!found && $2 != me { print $1; found = 1 }')
             if [ -n "$own" ]; then
-              list="$RUNNER_TEMP/gitlab-copy"
-              mkdir -p "$list"
               git -c core.quotepath=off ls-tree -r --name-only "$own" | sort > "$list/gitlab"
               { git -c core.quotepath=off ls-tree -r --name-only "$here"
                 git -c core.quotepath=off log --format= --name-only --no-renames "$here"
@@ -313,8 +316,33 @@ jobs:
               if base=$(git merge-base "$here" "$own"); then
                 changed=$(git -c core.quotepath=off diff --no-renames --name-only --diff-filter=M "$base" "$own")
                 if [ -n "$changed" ]; then
-                  echo "Changed on GitLab; GitHub's version is the one copied:"
+                  echo "Changed on GitLab since the two last agreed; GitHub's version is the one copied:"
                   echo "$changed" | sed 's/^/  /'
+                fi
+              fi
+            fi
+            # .gitlab-ci.yml is the server's: its own pipeline builds the site
+            # and deploys we-volt.eu. GitHub keeps none. The one GitHub had from
+            # 14 November (a GitLab Pages job) was merged over the server's
+            # there that day, and the deploys stopped. So the copy carries the
+            # newest version GitLab has had that GitHub never had.
+            ci=.gitlab-ci.yml
+            for c in $(git log --format=%H "$here" -- "$ci"); do
+              git rev-parse -q --verify "$c:$ci" || true
+            done | sort -u > "$list/github-ci"
+            server_ci=""
+            for c in $(git log --format=%H "$there"); do
+              blob=$(git rev-parse -q --verify "$c:$ci") || continue
+              if ! grep -qx "$blob" "$list/github-ci"; then server_ci=$c; break; fi
+            done
+            if [ -n "$server_ci" ]; then
+              git checkout "$server_ci" -- "$ci"
+              if [ -n "$(git status --porcelain -- "$ci")" ]; then
+                echo "Kept GitLab's own $ci, from $(git rev-parse --short "$server_ci")."
+                if $merged; then
+                  git -c user.name="$me" -c user.email="$mail" commit --quiet --amend --no-edit
+                else
+                  git -c user.name="$me" -c user.email="$mail" commit --quiet -m "Keep the server's own $ci"
                 fi
               fi
             fi

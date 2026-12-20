@@ -1,7 +1,8 @@
 # Hosting: we-volt.eu on GitLab
 
-The site's address is **https://we-volt.eu/**. GitLab serves it, from the project
-**volt/we-volt** on **gitlab.cybermindnet.eu**:
+The site's address is **https://we-volt.eu/**. It is built and served from the
+project **volt/we-volt** on **gitlab.cybermindnet.eu**, by that server's own
+pipeline:
 
     git@gitlab.cybermindnet.eu:volt/we-volt.git
 
@@ -10,20 +11,31 @@ GitHub (this repository)                    gitlab.cybermindnet.eu (volt/we-volt
   scheduled imports from the Parliament
   commit the records
   .github/workflows/pages.yml
-     ├─ gitlab job ── copies the branch ──▶  .gitlab-ci.yml builds the site
-     │                                         └─ GitLab Pages ─▶ https://we-volt.eu/
+     ├─ gitlab job ── copies the branch ──▶  the server's .gitlab-ci.yml builds
+     │                                         an image (Dockerfile, ci/) and
+     │                                         deploys it ─▶ https://we-volt.eu/
      └─ old github.io address: the full site until we-volt.eu answers,
         then a page that forwards every old link to the same page there
 ```
 
 The records are collected on GitHub because that is where the scheduled imports
-run. Every publish copies the repository to the GitLab project, and GitLab builds
-the same site from it: the vote pages, their preview pictures, the sitemap. On
-that build the "source code", "issues" and "NOTICE" links are pointed at the
-GitLab project (`scripts/stamp-repo.mjs`), as long as the project is public.
+run. Every publish copies the repository to the GitLab project, and the server's
+pipeline builds the site from it and deploys it.
 
-Make changes on GitHub. The GitLab copy is overwritten with GitHub's branch on
-every publish, so a commit made only on GitLab would be lost.
+Make changes to the site on GitHub: every file GitHub holds is GitHub's version
+on GitLab after each copy, so a change made to one of them only on GitLab is
+replaced. What belongs to the server stays the server's, and every copy carries
+it over unchanged:
+
+- `.gitlab-ci.yml`, the pipeline that builds and deploys we-volt.eu. GitHub
+  keeps none. One it had from 14 November (a GitLab Pages job) was merged over
+  the server's that day and stopped the deploys until 20 December.
+- Files GitHub has never had: `Dockerfile`, `ci/`, `deploy/`, the search
+  engines' verification files, `scripts/fetch-votemap.mjs`.
+
+`data/reference/votemap.json` is kept here empty. The server's build fills it
+with Votemap's article for each vote (`scripts/fetch-votemap.mjs`); anywhere
+else a vote simply shows no such link.
 
 ## Setting it up, once
 
@@ -59,18 +71,11 @@ the site.
   them as a merge that keeps exactly GitHub's files, so GitLab takes it as an
   ordinary push. Maintainers only need to be allowed to push to `main`
   (Settings → Repository → Protected branches), which is GitLab's default.
-- Files the GitLab project added that GitHub has never had — the server's own
-  scheduled jobs in `ci/` — are kept in every copy, and left out of the
-  published site. Any file GitHub holds is GitHub's version on GitLab.
-- Make the project **public** (Settings → General → Visibility) so the site's
-  source links can point to it. While it is private they keep pointing at GitHub.
-- The build runs on the server's own runners, so the minute limits of gitlab.com
-  do not apply. The `pages` job uses a container image
-  (`mcr.microsoft.com/playwright`, with the browser that draws the preview
-  pictures), so it needs a runner with the Docker executor that can pull it.
-- GitLab Pages must be enabled on the server, with we-volt.eu added to the
-  project under **Deploy → Pages → Domains**. The domain already answers, so this
-  is done; if it is ever redone, the server shows the DNS records it wants.
+- The server has no GitLab Pages. The site is deployed by the server's own
+  pipeline, which its administrator looks after.
+- The token the copy uses expires (Settings → Access tokens shows when). GitLab
+  e-mails before it does: rotate it there and put the new one in the
+  `GITLAB_TOKEN` secret here.
 
 ## The old address
 
