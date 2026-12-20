@@ -175,6 +175,10 @@ for (const where of ['/about.html', '/404.html', '/embed.html']) {
   const figure = (await page.locator('.compare-figure strong').textContent().catch(() => '')) || '';
   if (!/^\d+%$/.test(figure.trim())) problems.push(`compare: no agreement figure (${figure.trim() || 'empty'})`);
   if (!(await page.locator('.compare-vote').count())) problems.push('compare: no vote listed side by side');
+  // The link to share is the first member's own page, so a preview shows who
+  // is compared (scripts/lib/compare-pages.mjs), with the second after ?with=.
+  const shared = (await page.locator('#compare-link').getAttribute('data-copy').catch(() => '')) || '';
+  if (!new RegExp('/c/256990/\\?with=' + other + '$').test(shared)) problems.push(`compare: the link to share is ${shared || 'missing'}`);
   await page.locator('.compare-vote').first().click().catch(() => {});
   await page.waitForTimeout(1000);
   await page.locator('#back-to-votes').click().catch(() => {});
@@ -190,6 +194,16 @@ for (const where of ['/about.html', '/404.html', '/embed.html']) {
     await page.locator('#back-from-compare').click().catch(() => {});
     await page.waitForTimeout(1000);
     if (await page.locator('#compare-section').isVisible()) problems.push('compare: Back from a linked comparison reopened it');
+
+    // Where the pages are built (build-vote-pages.mjs), the shared link opens
+    // the same comparison.
+    const built = await page.goto(base + '/c/256990/?with=' + other, { waitUntil: 'networkidle' }).catch(() => null);
+    if (built && built.ok()) {
+      await page.waitForTimeout(1500);
+      if (!(await page.locator('#compare-section').isVisible())) problems.push('compare: the shared link did not open the comparison');
+      const names = (await page.locator('#compare-people').textContent().catch(() => '')) || '';
+      if (!/STROLENBERG/.test(names)) problems.push('compare: the shared link opened a different comparison');
+    }
   }
   await page.close();
 }

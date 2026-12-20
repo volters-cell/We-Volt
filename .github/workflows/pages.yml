@@ -111,6 +111,12 @@ jobs:
                 pic=$(sed -n 's/.*<meta property="og:image" content="\([^"]*\)".*/\1/p' vote.html | head -n 1)
                 echo "its preview picture: ${pic:-none}"
                 [ -n "$pic" ] && curl -sSL --max-time 20 -o /dev/null -w 'that picture: HTTP %{http_code}, %{size_download} bytes\n' "$pic" || true
+                # And a shared comparison: the first member's own page and picture.
+                member=$(node -e 'console.log(require("./data/meps/index.json").members[0].id)')
+                curl -sSL --max-time 20 -o pair.html -w "a comparison's page (c/$member/): HTTP %{http_code}\n" "${site%/}/c/$member/?with=0" || true
+                pic=$(sed -n 's/.*<meta property="og:image" content="\([^"]*\)".*/\1/p' pair.html | head -n 1)
+                echo "its preview picture: ${pic:-none}"
+                [ -n "$pic" ] && curl -sSL --max-time 20 -o /dev/null -w 'that picture: HTTP %{http_code}, %{size_download} bytes\n' "$pic" || true
               else
                 echo "front page: an older or different page"; code=false
               fi

@@ -64,7 +64,11 @@ time, or finds anyone by name. The comparison gives the share of votes they vote
 same way, out of the votes both cast — a vote one of them missed counts for neither,
 and one abstaining while the other took a side is kept apart from opposite votes —
 then the same share subject by subject, and every vote side by side, filterable to the
-ones they split on. A comparison has its own link: `#/compare/<id>/<id>`.
+ones they split on. A comparison has its own link, `c/<id>/?with=<id>`: a page for the first member,
+built at publish time with a preview picture of them (`assets/og/c/<id>.jpg`), so a
+shared comparison previews as that member rather than as the site. A preview names
+the first member only, because a file server answers that page the same whatever
+follows the `?`. `#/compare/<id>/<id>` opens a comparison too.
 
 Political groups are shown with their conventional colours; drop an artwork file into
 `assets/groups/` and it replaces the colour with that group's own logo — see the README

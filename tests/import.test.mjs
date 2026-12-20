@@ -18,6 +18,8 @@ import {
 import { foldSessions, locationOf, termNumber } from '../scripts/fetch-sessions.mjs';
 import { sittingOn, dayAfter } from '../scripts/sitting-day.mjs';
 import { shorten } from '../scripts/lib/titles.mjs';
+import { compareWords } from '../scripts/lib/compare-pages.mjs';
+import { compareFacts } from '../scripts/lib/compare-cards.mjs';
 import { opensOnOeil } from '../scripts/lib/ep-sources.mjs';
 import { bulletsFrom, operativeParagraphs, isProcedural } from '../scripts/lib/operative.mjs';
 import { voteType, NOT_THE_TEXT, MEANING } from '../scripts/lib/vote-types.mjs';
@@ -599,6 +601,23 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   assert.equal(Compare.percent(0.5), '50%');
   assert.equal(Compare.percent(0.996), '99%', 'not 100% while they split on a vote');
   assert.equal(Compare.percent(0.004), '1%', 'not 0% while they agreed on a vote');
+}
+
+/* What a shared comparison says in a link preview: the first member, by the
+   records, and nothing about the second, which the address alone cannot tell. */
+{
+  const facts = compareFacts(path.resolve(path.dirname(new URL(import.meta.url).pathname), '..'));
+  assert.ok(facts.length > 1000, 'every member gets a comparison page');
+  const anna = facts.find((m) => m.id === 256990);
+  assert.equal(anna.country, 'Netherlands');
+  assert.ok(facts.filter((m) => m.country === 'United Kingdom').length > 0, 'members for the United Kingdom are named so');
+  const words = compareWords(anna);
+  assert.equal(words.title, 'Anna STROLENBERG vs another MEP — votes compared');
+  assert.match(words.description, /^Volt · Greens\/EFA · Netherlands\. How often do they vote the same way\? Every vote on record since \w+ \d{4},/);
+  for (const m of facts) {
+    const w = compareWords(m);
+    assert.ok(!/undefined|null|NaN/.test(w.title + w.description + w.alt), 'no gap in the words for ' + m.id);
+  }
 }
 
 console.log('import.test.mjs: ok');

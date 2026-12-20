@@ -26,6 +26,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node
 import path from 'node:path';
 import { voteType, NOT_THE_TEXT, MEANING } from './lib/vote-types.mjs';
 import { termOf } from './lib/terms.mjs';
+import { buildComparePages } from './lib/compare-pages.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const OUT = path.join(ROOT, 'v');
@@ -270,3 +271,6 @@ ${listed.map(v =>
 writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemap);
 
 console.log('v/ — ' + listed.length + ' vote pages, sitemap listing ' + (listed.length + 2) + ' urls');
+
+/* And c/<member>/, the page behind a shared comparison: scripts/lib/compare-pages.mjs. */
+buildComparePages(ROOT, BASE);

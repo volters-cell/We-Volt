@@ -689,9 +689,12 @@
     return { a: c.a.id, b: c.b.id, from: c.from, show: c.show, subject: c.subject };
   }
 
+  /* A real page, c/<a>/, so a link preview shows who is being compared
+     (scripts/lib/compare-pages.mjs), and the second member after "?with=",
+     which that page passes on. "#/compare/a/b" still opens too. */
   function compareUrl(a, b) {
     const path = location.pathname.replace(/index\.html$/, '');
-    return location.origin + path + location.search + '#/compare/' + a + '/' + b;
+    return location.origin + path + 'c/' + a + '/?with=' + b;
   }
 
   async function showCompare(idA, idB, options) {

@@ -5,6 +5,8 @@
  *   node scripts/build-og-cards.mjs            # all of them
  *   node scripts/build-og-cards.mjs --only 195719,189599
  *   node scripts/build-og-cards.mjs --limit 5
+ *   node scripts/build-og-cards.mjs --no-members   # votes only
+ *   node scripts/build-og-cards.mjs --members --only 256990   # these members
  *
  * Writes assets/og/<voteId>.png at 1200x630 — the shape every social network
  * and messaging app crops a link preview from.
@@ -28,6 +30,7 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { termOf } from './lib/terms.mjs';
+import { drawCompareCards } from './lib/compare-cards.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const OUT = path.join(ROOT, 'assets/og');
@@ -262,6 +265,10 @@ for (let i = 0; i < wanted.length; i++) {
       Math.round((Date.now() - started) / 1000) + 's  ' +
       (bytes / 1024 / 1024).toFixed(1) + ' MB so far');
   }
+}
+/* And one card per member, for a shared comparison: scripts/lib/compare-cards.mjs. */
+if (!argv.includes('--no-members')) {
+  await drawCompareCards(browser, ROOT, { limit, only: argv.includes('--members') ? only : [] });
 }
 await browser.close();
 rmSync(SCRATCH, { force: true });
