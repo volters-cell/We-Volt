@@ -28,8 +28,10 @@ replaced. What belongs to the server stays the server's, and every copy carries
 it over unchanged:
 
 - `.gitlab-ci.yml`, the pipeline that builds and deploys we-volt.eu. GitHub
-  keeps none. One it had from 14 November (a GitLab Pages job) was merged over
-  the server's that day and stopped the deploys until 20 December.
+  keeps none. From 14 November it had one too (a GitLab Pages job): the
+  server's sync, which merged GitHub's branch, last ran that day, most likely
+  stopped by the two files of the same name, and the first copies of
+  20 December put GitHub's over the server's until it was given back.
 - Files GitHub has never had: `Dockerfile`, `ci/`, `deploy/`, the search
   engines' verification files, `scripts/fetch-votemap.mjs`.
 

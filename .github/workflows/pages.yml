@@ -322,10 +322,10 @@ jobs:
               fi
             fi
             # .gitlab-ci.yml is the server's: its own pipeline builds the site
-            # and deploys we-volt.eu. GitHub keeps none. The one GitHub had from
-            # 14 November (a GitLab Pages job) was merged over the server's
-            # there that day, and the deploys stopped. So the copy carries the
-            # newest version GitLab has had that GitHub never had.
+            # and deploys we-volt.eu. GitHub keeps none (the one it had from
+            # 14 November, a GitLab Pages job, ended up over the server's). So
+            # the copy carries the newest version GitLab has had that GitHub
+            # never had.
             ci=.gitlab-ci.yml
             for c in $(git log --format=%H "$here" -- "$ci"); do
               git rev-parse -q --verify "$c:$ci" || true
