@@ -53,6 +53,7 @@ jobs:
           sparse-checkout: |
             index.html
             data/decisions/index.json
+            data/meps/index.json
             assets/js/*.js
           sparse-checkout-cone-mode: false
       - id: check
@@ -106,13 +107,13 @@ jobs:
                 # Versioned addresses (app.js?v=...) make browsers fetch a new copy at once.
                 echo "front page loads $(grep -o 'src="assets/js/app.js[^"]*' front.html | head -1)"
                 # A shared vote previews as that vote: its own page, with its own picture.
-                newest=$(node -e 'const d=require("./data/decisions/index.json").decisions.slice().sort((a,b)=>a.date<b.date?1:-1)[0]; console.log(d.sourceId||"")')
+                newest=$(node -e 'try { const d=require("./data/decisions/index.json").decisions.slice().sort((a,b)=>a.date<b.date?1:-1)[0]; console.log(d.sourceId||"") } catch (e) { console.log("") }')
                 curl -sSL --max-time 20 -o vote.html -w "a vote's own page (v/$newest/): HTTP %{http_code}\n" "${site%/}/v/$newest/" || true
                 pic=$(sed -n 's/.*<meta property="og:image" content="\([^"]*\)".*/\1/p' vote.html | head -n 1)
                 echo "its preview picture: ${pic:-none}"
                 [ -n "$pic" ] && curl -sSL --max-time 20 -o /dev/null -w 'that picture: HTTP %{http_code}, %{size_download} bytes\n' "$pic" || true
                 # And a shared comparison: the first member's own page and picture.
-                member=$(node -e 'console.log(require("./data/meps/index.json").members[0].id)')
+                member=$(node -e 'try { console.log(require("./data/meps/index.json").members[0].id) } catch (e) { console.log(256990) }')
                 curl -sSL --max-time 20 -o pair.html -w "a comparison's page (c/$member/): HTTP %{http_code}\n" "${site%/}/c/$member/?with=0" || true
                 pic=$(sed -n 's/.*<meta property="og:image" content="\([^"]*\)".*/\1/p' pair.html | head -n 1)
                 echo "its preview picture: ${pic:-none}"

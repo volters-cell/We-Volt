@@ -68,7 +68,9 @@ ones they split on. A comparison has its own link, `c/<id>/?with=<id>`: a page f
 built at publish time with a preview picture of them (`assets/og/c/<id>.jpg`), so a
 shared comparison previews as that member rather than as the site. A preview names
 the first member only, because a file server answers that page the same whatever
-follows the `?`. `#/compare/<id>/<id>` opens a comparison too.
+follows the `?`. `server/` holds a small program that answers each pair with a
+preview of both members, for a web server that runs it (see `server/README.md`).
+`#/compare/<id>/<id>` opens a comparison too.
 
 Political groups are shown with their conventional colours; drop an artwork file into
 `assets/groups/` and it replaces the colour with that group's own logo — see the README
