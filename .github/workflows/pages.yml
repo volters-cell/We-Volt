@@ -279,13 +279,22 @@ jobs:
           # records GitLab's last commit as a parent, which GitLab takes as an
           # ordinary push. The files published are this commit's, every time.
           git fetch --quiet "$remote" "+refs/heads/$BRANCH:refs/remotes/gitlab/$BRANCH" || true
-          if git rev-parse -q --verify "refs/remotes/gitlab/$BRANCH" >/dev/null &&
-             ! git merge-base --is-ancestor "refs/remotes/gitlab/$BRANCH" HEAD; then
+          there="refs/remotes/gitlab/$BRANCH"
+          # Already there, with the same files: nothing to send. (The sync and
+          # repair workflows call this one whether or not they committed, and
+          # every push starts a build on GitLab.)
+          if git rev-parse -q --verify "$there" >/dev/null &&
+             git merge-base --is-ancestor HEAD "$there" && git diff --quiet HEAD "$there"; then
+            echo "GitLab already has $(git rev-parse --short HEAD)."
+            exit 0
+          fi
+          if git rev-parse -q --verify "$there" >/dev/null &&
+             ! git merge-base --is-ancestor "$there" HEAD; then
             here=$(git rev-parse --short HEAD)
             git -c user.name='EU Tracker publish' \
                 -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
                 merge --quiet --no-edit -s ours --allow-unrelated-histories \
-                -m "Publish $here from GitHub" "refs/remotes/gitlab/$BRANCH"
+                -m "Publish $here from GitHub" "$there"
             test -z "$(git diff "$here" HEAD)"   # the files are exactly GitHub's
           fi
           if git push "$remote" "HEAD:refs/heads/$BRANCH"; then
