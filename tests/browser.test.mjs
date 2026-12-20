@@ -185,6 +185,12 @@ for (const where of ['/about.html', '/404.html', '/embed.html']) {
   const offered = page.locator('#compare-results .mep-hit');
   if (!(await offered.count())) problems.push('compare: no member suggested to compare with when the member opened');
   await blankTail(page, 'a member');
+  // A member's votes come a page at a time, and "Show more" brings the next.
+  const firstPage = await page.locator('#member-votes .member-vote').count();
+  await page.locator('#member-votes .compare-more-votes').click().catch(() => {});
+  await page.waitForTimeout(400);
+  const secondPage = await page.locator('#member-votes .member-vote').count();
+  if (!(firstPage === 300 && secondPage > firstPage)) problems.push(`member: votes paged ${firstPage} then ${secondPage}`);
   if (await page.evaluate(() => document.activeElement && document.activeElement.id === 'compare-search')) {
     problems.push('compare: the suggestions took the focus when the member opened');
   }

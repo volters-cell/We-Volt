@@ -416,7 +416,7 @@
           '<span class="mep-name">' + esc(member.name) + '</span>' +
           '<span class="mep-meta">' + esc(country.name) + ' · ' + esc(member.group) +
             (member.party ? ' · ' + esc(member.party) : '') + '</span>' +
-          '<span class="card-rule">' + member.votes + ' votes</span></button></li>';
+          '<span class="card-rule">' + member.votes.toLocaleString('en-GB') + ' votes</span></button></li>';
       }).join('') + '</ul>';
   }
 
@@ -446,6 +446,7 @@
         }
       });
     }
+    if (!state.member || state.member.id !== member.id) memberLimit = MEMBER_PAGE;
     state.member = member;
     state.decision = null;
     state.compare = null;
@@ -490,7 +491,7 @@
 
     dom['member-totals'].innerHTML = ['for', 'against', 'abstain', 'absent'].map(function (key) {
       return '<div class="tally-cell tally-' + key + '">' +
-        '<span class="tally-number">' + member.totals[key] + '</span>' +
+        '<span class="tally-number">' + Number(member.totals[key] || 0).toLocaleString('en-GB') + '</span>' +
         '<span class="tally-label">' + esc(Panel.VOTE_LABEL[key]) + '</span></div>';
     }).join('');
 
@@ -531,6 +532,11 @@
     dom.legend.innerHTML = '';
   }
 
+  /* A member's votes come a page at a time, like a comparison's: the most
+     recent first, then "Show 300 more" for as long as there are more. */
+  const MEMBER_PAGE = 300;
+  let memberLimit = MEMBER_PAGE;
+
   function renderMemberVotes() {
     const member = state.member;
     if (!member) return;
@@ -544,10 +550,11 @@
       return searchText(row.record).indexOf(filter) !== -1;
     });
 
-    dom['member-count'].textContent = rows.length + ' vote' + (rows.length === 1 ? '' : 's') +
+    dom['member-count'].textContent = rows.length.toLocaleString('en-GB') + ' vote' + (rows.length === 1 ? '' : 's') +
       (filter ? ' matching “' + filter + '”' : '');
 
-    dom['member-votes'].innerHTML = rows.slice(0, 400).map(function (row) {
+    const LIMIT = memberLimit;
+    dom['member-votes'].innerHTML = rows.slice(0, LIMIT).map(function (row) {
       const key = ['for', 'against', 'abstain', 'absent'][row.position];
       return '<li><button type="button" class="member-vote" data-id="' + esc(row.record.id) + '">' +
         '<span class="mv-title">' + esc(row.record.title) + '</span>' +
@@ -556,8 +563,10 @@
         '<span class="result result-' + esc(row.record.result) + '">' +
         esc(RESULT_LABEL[row.record.result] || row.record.result) + '</span>' +
         '</button></li>';
-    }).join('') + (rows.length > 400
-      ? '<li class="feed-empty">Showing the most recent 400. Filter to narrow it down.</li>'
+    }).join('') + (rows.length > LIMIT
+      ? '<li class="compare-page"><button type="button" class="compare-more-votes">Show ' +
+        Math.min(MEMBER_PAGE, rows.length - LIMIT).toLocaleString('en-GB') + ' more</button> ' +
+        '<span>' + (rows.length - LIMIT).toLocaleString('en-GB') + ' older not shown yet</span></li>'
       : '');
   }
 
@@ -3673,10 +3682,16 @@
     // On one column the vote opens above the map, which is above the list the
     // reader just tapped: without this they would be left looking at the list
     // with the answer off the top of the screen.
-    if (changed && !(options && options.fromHistory) &&
-        window.matchMedia('(max-width: 62rem)').matches) {
-      const brief = document.querySelector('.decision-brief');
-      if (brief) brief.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    const brief = document.querySelector('.decision-brief');
+    if (changed && !(options && options.fromHistory) && brief) {
+      if (window.matchMedia('(max-width: 62rem)').matches) {
+        brief.scrollIntoView({ behavior: REDUCED.matches ? 'auto' : 'smooth', block: 'start' });
+      } else if (brief.getBoundingClientRect().top < 0) {
+        // On two columns too, when it was opened from further down the page
+        // (a member's list of votes, a comparison): the vote starts at its
+        // title, as a member and a comparison start at theirs.
+        brief.scrollIntoView({ behavior: REDUCED.matches ? 'auto' : 'smooth', block: 'start' });
+      }
     }
   }
 
@@ -3953,11 +3968,23 @@
       });
 
       dom['member-votes'].addEventListener('click', function (event) {
+        if (event.target.closest('.compare-more-votes')) {
+          const before = memberLimit;
+          memberLimit += MEMBER_PAGE;
+          renderMemberVotes();
+          // Keyboard focus goes on to the first of the votes it brought in.
+          const next = dom['member-votes'].querySelectorAll('.member-vote')[before];
+          if (next) next.focus({ preventScroll: true });
+          return;
+        }
         const row = event.target.closest('.member-vote');
         if (row) loadDecision(row.getAttribute('data-id'), state.country);
       });
 
-      dom['member-filter'].addEventListener('input', renderMemberVotes);
+      dom['member-filter'].addEventListener('input', function () {
+        memberLimit = MEMBER_PAGE;
+        renderMemberVotes();
+      });
 
       // Comparing two members. Guarded like the search button: an older
       // index.html beside this script has none of these.

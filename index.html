@@ -285,8 +285,11 @@
           <button type="button" data-filter="commission" aria-pressed="false">Commission</button>
         </div>
 
-        <p id="search-status" class="search-status" hidden></p>
+        <!-- Members first, then the count of votes, which heads the votes
+             under it: the other way round, "6 votes match" sat above a list of
+             members and the votes followed with nothing to say they began. -->
         <div id="mep-results" class="mep-results" hidden></div>
+        <p id="search-status" class="search-status" hidden></p>
         <div id="session-list" class="session-list"></div>
       </section>
 
