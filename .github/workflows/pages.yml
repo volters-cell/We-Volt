@@ -53,6 +53,7 @@ jobs:
           sparse-checkout: |
             index.html
             data/decisions/index.json
+            assets/js/*.js
           sparse-checkout-cone-mode: false
       - id: check
         run: |
@@ -90,11 +91,28 @@ jobs:
                 console.log(n, Math.max(0, days));
               ')"
               echo "votes on file there: $votes; its newest is $behind days behind this one's"
+              # The code too: a copy with this week's votes and an older app is
+              # not this site, and sending people there would take away what
+              # was added since. Every script the page here loads has to be
+              # there, byte for byte (publishing rewrites only the pages).
+              code=true
+              for js in $(grep -o 'src="assets/js/[^"?]*' index.html | cut -c6-); do
+                got=$(curl -sSL --max-time 20 -o served.js -w '%{http_code}' "${site%/}/$js" || echo 000)
+                if [ "$got" = 200 ] && cmp -s served.js "$js"; then
+                  echo "$js: the same as here"
+                elif [ "$got" = 200 ]; then
+                  echo "$js: an older or different version"; code=false
+                else
+                  echo "$js: missing (HTTP $got)"; code=false
+                fi
+              done
               if grep -q "<link rel=\"canonical\" href=\"$site\">" front.html &&
                  grep -q '<meta property="og:url" content="'"$site"'">' front.html &&
                  [ "$votes" -gt 0 ] &&
                  ! grep -qi '^server: GitHub.com\|^x-github-request-id:' headers.txt; then
-                if [ "$behind" -le 7 ]; then
+                if [ "$code" != true ]; then
+                  echo "::warning title=we-volt.eu runs older code::Its scripts are not the ones in this repository, so this address keeps the full site. Check that the server's pipeline deployed the latest copy (docs/HOSTING.md)."
+                elif [ "$behind" -le 7 ]; then
                   moved=true
                 else
                   echo "::warning title=we-volt.eu is out of date::Its newest vote is $behind days older than the repository's, so this address keeps the full site. Check that the GitLab copy is still being updated (docs/HOSTING.md)."
