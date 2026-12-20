@@ -99,6 +99,8 @@ jobs:
               # The page itself: it must load the same scripts as the one here.
               if [ "$(grep -o 'src="assets/js/[^"?]*' front.html | sort)" = "$(grep -o 'src="assets/js/[^"?]*' index.html | sort)" ]; then
                 echo "front page: loads the same scripts as here"
+                # Versioned addresses (app.js?v=...) make browsers fetch a new copy at once.
+                echo "front page loads $(grep -o 'src="assets/js/app.js[^"]*' front.html | head -1)"
               else
                 echo "front page: an older or different page"; code=false
               fi
