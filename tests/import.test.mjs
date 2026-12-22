@@ -8,6 +8,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
+import zlib from 'node:zlib';
 import {
   normaliseGroup, countryCode, lastSegment, english, isRollCall, ballotsOf, tallyOf
 } from '../scripts/lib/portal.mjs';
@@ -23,6 +24,7 @@ import { nameVotes, subjectsByCode, tidyCode } from '../scripts/lib/naming.mjs';
 import { topicsFor } from '../scripts/lib/topics.mjs';
 import { compareWords } from '../scripts/lib/compare-pages.mjs';
 import { compareFacts } from '../scripts/lib/compare-cards.mjs';
+import { smallPng, readPng } from '../scripts/lib/small-png.mjs';
 import { opensOnOeil } from '../scripts/lib/ep-sources.mjs';
 import { bulletsFrom, operativeParagraphs, isProcedural } from '../scripts/lib/operative.mjs';
 import { voteType, NOT_THE_TEXT, MEANING } from '../scripts/lib/vote-types.mjs';
@@ -907,6 +909,51 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
 
   assert.deepEqual(topicsFor('Discharge 2019: EU general budget – European Economic and Social Committee'), ['The EU budget']);
   assert.deepEqual(topicsFor('Lead in gunshot', 'Restriction of Chemicals (REACH) as regards lead in gunshot').length > 0, true);
+}
+
+/* A preview picture kept as a list of its colours is the same picture. */
+{
+  const width = 90;
+  const height = 40;
+  const inks = [[255, 255, 255], [21, 120, 95], [179, 56, 44], [19, 26, 36]];
+  const pixel = (x, y) => inks[y < 4 ? 1 : x < 30 ? 3 : (x + y) % 7 ? 0 : 2];
+  const raw = Buffer.alloc((width * 3 + 1) * height);
+  for (let y = 0; y < height; y += 1) {
+    for (let x = 0; x < width; x += 1) Buffer.from(pixel(x, y)).copy(raw, y * (width * 3 + 1) + 1 + x * 3);
+  }
+  const chunk = (type, data) => {
+    const body = Buffer.concat([Buffer.from(type, 'latin1'), data]);
+    const out = Buffer.alloc(8 + body.length);
+    out.writeUInt32BE(data.length, 0);
+    body.copy(out, 4);   // the checksum is left at 0: this reader does not ask for it
+    return out;
+  };
+  const head = Buffer.alloc(13);
+  head.writeUInt32BE(width, 0);
+  head.writeUInt32BE(height, 4);
+  head[8] = 8;
+  head[9] = 2;
+  const png = Buffer.concat([Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]), chunk('IHDR', head),
+    chunk('IDAT', zlib.deflateSync(raw, { level: 0 })), chunk('IEND', Buffer.alloc(0))]);
+  assert.deepEqual([...readPng(png).pixels.subarray(0, 3)], inks[1]);
+
+  const small = smallPng(png);
+  assert.ok(small.length < png.length / 4);
+  assert.equal(small[25], 3);   // colours from a list
+  const parts = {};
+  for (let at = 8; at < small.length; at += 12 + small.readUInt32BE(at)) {
+    parts[small.toString('latin1', at + 4, at + 8)] = small.subarray(at + 8, at + 8 + small.readUInt32BE(at));
+  }
+  const rows = zlib.inflateSync(parts.IDAT);
+  for (let y = 0; y < height; y += 1) {
+    for (let x = 0; x < width; x += 1) {
+      const at = rows[y * (width + 1) + 1 + x] * 3;
+      assert.deepEqual([...parts.PLTE.subarray(at, at + 3)], pixel(x, y));
+    }
+  }
+  // Not a picture it knows: handed back untouched.
+  const other = Buffer.from('not a picture at all, and long enough to look at');
+  assert.equal(smallPng(other), other);
 }
 
 console.log('import.test.mjs: ok');

@@ -177,7 +177,7 @@ export async function drawCompareCards(browser, ROOT, options = {}) {
   let bytes = 0;
   for (let i = 0; i < members.length; i++) {
     await page.evaluate((m) => window.paint(m), members[i]);
-    const shot = await page.screenshot({ path: path.join(OUT, members[i].id + '.jpg'), type: 'jpeg', quality: 82 });
+    const shot = await page.screenshot({ path: path.join(OUT, members[i].id + '.jpg'), type: 'jpeg', quality: 74 });
     bytes += shot.length;
     if ((i + 1) % 200 === 0 || i === members.length - 1) {
       console.log('  members ' + (i + 1) + '/' + members.length + '  ' +

@@ -21,9 +21,13 @@
  *   node scripts/stamp-assets.mjs --check    # say what would be stamped
  *
  * Run it after the single-file bundle, which reads these same tags.
- 
-
-*/
+ *
+ * It is the last thing a build does to the files, so it also takes the spaces
+ * out of the records. In the repository each field has its own line, and a
+ * change to a record reads as that change. The published copy is read by
+ * programs, and there the spaces were 60 of its 95 megabytes: more to store,
+ * and more to send every time the site is deployed.
+ */
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { execSync } from 'node:child_process';
 import path from 'node:path';
@@ -77,3 +81,27 @@ for (const name of files) {
 }
 
 console.log((CHECK ? 'would stamp ' : 'stamped ') + total + ' references as v=' + stamp);
+
+/* Every .json under data/, on one line. Same words, same numbers. */
+async function jsonUnder(directory) {
+  const entries = await readdir(directory, { withFileTypes: true });
+  const found = await Promise.all(entries.map(function (entry) {
+    const full = path.join(directory, entry.name);
+    if (entry.isDirectory()) return jsonUnder(full);
+    return entry.name.endsWith('.json') ? [full] : [];
+  }));
+  return found.flat();
+}
+
+const records = await jsonUnder(path.join(ROOT, 'data'));
+let was = 0;
+let now = 0;
+for (const file of records) {
+  const text = await readFile(file, 'utf8');
+  const short = JSON.stringify(JSON.parse(text));
+  was += text.length;
+  now += Math.min(text.length, short.length);
+  if (!CHECK && short.length < text.length) await writeFile(file, short);
+}
+const megabytes = (n) => (n / 1024 / 1024).toFixed(1) + ' MB';
+console.log(`${records.length} data files: ${megabytes(was)}, ${megabytes(now)} without the spaces`);

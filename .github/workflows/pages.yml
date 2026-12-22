@@ -181,8 +181,8 @@ jobs:
       # a server nothing, because a browser never sends the part after the hash.
       # So every vote gets a real page carrying its own preview picture. Both
       # are built here and uploaded with the site; neither is committed, since
-      # seven hundred pictures would be sixty-odd megabytes of derived data in
-      # a repository whose records are seventeen.
+      # a thousand pictures that can be drawn again from the records do not
+      # belong beside them.
       - name: Cache the browser
         uses: actions/cache@v4
         with:
@@ -212,6 +212,10 @@ jobs:
       # which reads the same tags. Stamped on the checkout, never committed.
       - name: Version the assets against stale caches
         run: node scripts/stamp-assets.mjs
+
+      # The browser that drew the pictures is not part of the site.
+      - name: Leave the tools behind
+        run: rm -rf node_modules
 
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

@@ -19,18 +19,17 @@
  * those buttons are ordinary links and a link carries no file. The only thing
  * that reaches a feed is what the address serves.
  *
- * These are built at publish time and never committed. One of them is around
- * 90 kilobytes; seven hundred of them would be sixty-odd megabytes of pictures
- * in a repository whose records are seventeen.
+ * These are built at publish time and never committed: a thousand pictures
+ * that can be drawn again from the records do not belong in the repository.
  *
  * The map is projected once and only its fills change per vote, which is what
- * makes seven hundred cards a matter of seconds rather than minutes.
- 
+ * makes a thousand cards a matter of a minute.
  */
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { termOf } from './lib/terms.mjs';
 import { drawCompareCards } from './lib/compare-cards.mjs';
+import { smallPng } from './lib/small-png.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const OUT = path.join(ROOT, 'assets/og');
@@ -100,9 +99,9 @@ const html = `<!doctype html><html><head><meta charset="utf-8">
          font-family: 'IBM Plex Sans', system-ui, sans-serif;
          display: grid; grid-template-columns: 1fr 430px; }
   #edge { position: absolute; inset: 0 0 auto 0; height: 9px; background: #4d5666; }
-  /* Centred as a block, so a two-word title and a four-line one both sit
-     balanced rather than one of them leaving a hole in the middle. */
-  .words { padding: 50px 0 46px 64px; display: flex; flex-direction: column;
+  /* Centred as a block in the room below the masthead, so a two-word title
+     and a four-line one both sit balanced and neither touches the date. */
+  .words { padding: 128px 0 40px 64px; display: flex; flex-direction: column;
            justify-content: center; height: 630px; }
   /* The masthead is pinned to the top; the vote itself is centred below it. */
   .head { position: absolute; top: 50px; left: 64px; }
@@ -111,9 +110,12 @@ const html = `<!doctype html><html><head><meta charset="utf-8">
   .name { font-weight: 700; font-size: 22px; letter-spacing: .02em; }
   .meta { margin-top: 16px; font-size: 17px; font-weight: 600; letter-spacing: .07em;
           text-transform: uppercase; color: #656c7b; }
+  /* The room below the last line is for the foot of a "g", which reaches past
+     a line this tight and was cut off. */
   h1 { font-family: 'Source Serif 4', Georgia, serif; font-weight: 700; letter-spacing: -.015em;
-       line-height: 1.08; overflow: hidden; }
-  .verdict { font-size: 60px; font-weight: 700; line-height: 1; margin-top: 30px; }
+       line-height: 1.08; overflow: hidden; padding-bottom: .16em;
+       display: -webkit-box; -webkit-box-orient: vertical; flex: none; }
+  .verdict { font-size: 60px; font-weight: 700; line-height: 1; margin-top: 24px; }
   .bar { display: flex; height: 24px; border-radius: 4px; overflow: hidden; margin-top: 20px;
          width: 100%; background: #eceef3; }
   .bar span { display: block; }
@@ -178,11 +180,16 @@ const html = `<!doctype html><html><head><meta charset="utf-8">
 
     const title = document.getElementById('title');
     title.textContent = vote.title;
-    // The title takes what room is left, at the largest size that fits it.
-    for (const size of [50, 44, 39, 34, 30, 26]) {
+    // The title takes what room is left, at the largest size that fits it: a
+    // short one is set large, on three lines at most, because a feed shows
+    // this picture at a third of its size. What six small lines cannot hold
+    // ends in an ellipsis.
+    for (const [size, lines] of [[66, 3], [58, 3], [50, 4], [44, 4], [39, 4], [34, 5], [30, 6], [27, 6]]) {
       title.style.fontSize = size + 'px';
-      title.style.maxHeight = (size * 1.08 * 4) + 'px';
-      if (title.scrollHeight <= size * 1.08 * 4 + 2) break;
+      title.style.webkitLineClamp = 'none';
+      const fits = title.scrollHeight <= size * 1.08 * lines + size * .16 + 2;
+      title.style.webkitLineClamp = lines;
+      if (fits) break;
     }
 
     const r = RESULT[vote.result] || RESULT.recorded;
@@ -224,10 +231,9 @@ await page.waitForTimeout(600);
 /* index.json carries the sitting Parliament alone — the earlier ones sit in
    their own files beside it — so this draws cards for the current term and no
    other, which is the intention and not merely what happens to be in the file.
-   7,676 more cards would be 693 MB against a 1 GB ceiling and nine minutes
-   against a ten-minute deploy; both measured. An older vote shares the site's
-   card in a feed, and its story card is drawn in the reader's own browser, so
-   sharing one to a story still shows that vote. */
+   An older vote shares the site's card in a feed, and its story card is drawn
+   in the reader's own browser, so sharing one to a story still shows that
+   vote. */
 let wanted = index.decisions;
 if (only.length) wanted = wanted.filter(d => only.includes(String(d.sourceId)));
 if (limit) wanted = wanted.slice(0, limit);
@@ -257,8 +263,8 @@ for (let i = 0; i < wanted.length; i++) {
     totals, seats: termOf(record.date) === SEATS_TERM ? SEATS : null,
     positions: countryPositions(record)
   });
-  const file = path.join(OUT, entry.sourceId + '.png');
-  const shot = await page.screenshot({ path: file });
+  const shot = smallPng(await page.screenshot());
+  writeFileSync(path.join(OUT, entry.sourceId + '.png'), shot);
   bytes += shot.length;
   if ((i + 1) % 100 === 0 || i === wanted.length - 1) {
     console.log('  ' + (i + 1) + '/' + wanted.length + '  ' +
