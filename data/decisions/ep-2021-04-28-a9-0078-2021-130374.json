@@ -18,7 +18,11 @@
   },
   "document": "A9-0078/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the Agency's efforts to provide a cost-effective and environmentally friendly workplace",
+    "Welcomes the fact that the Agency received additional resources in the context of the “Clean Energy for All Europeans” package",
+    "Notes the Agency's reply to the Court's finding and the measures taken by the Agency to prevent a recurrence of irregular procurement procedures"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 229 in favour, 414 against, 51 abstained. Result derived from the totals."
@@ -2828,5 +2832,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0078/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0078_EN.html",
+    "paragraphs": [
+      29,
+      11,
+      18
+    ]
+  }
 }

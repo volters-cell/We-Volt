@@ -16,7 +16,11 @@
   },
   "document": "A9-0079/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an end to the use of external companies that, according to Yale University's ranking[12], continue to operate in Russia",
+    "Urges the Commission to provide adequate guidance in this regard and to exhaustively inform the budgetary authority about the options",
+    "Invites the EPPO to adopt a strategy for the sustainable mobility of its staff"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 523 in favour, 104 against, 11 abstained. Result derived from the totals."
@@ -2601,5 +2605,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0079/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0079_EN.html",
+    "paragraphs": [
+      41,
+      19,
+      50
+    ]
+  }
 }

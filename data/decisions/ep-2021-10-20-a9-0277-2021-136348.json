@@ -16,7 +16,11 @@
   },
   "document": "A9-0277/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to include methane in the zero-pollution monitoring framework",
+    "Calls on the Commission to estimate the contribution of imported agri-food products to EU anthropogenic methane emissions through the EDGAR-FOOD database",
+    "Urges the Commission to support Member States in the collection of data regarding the carbon sequestration potential of grassland in order to allow for a more targeted approach to climate policy"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 487 in favour, 152 against, 54 abstained. Result derived from the totals."
@@ -2826,5 +2830,14 @@
   "countries": {},
   "topics": [
     "Climate"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0277/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0277_EN.html",
+    "paragraphs": [
+      12,
+      34,
+      41
+    ]
+  }
 }

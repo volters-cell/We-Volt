@@ -16,7 +16,9 @@
   },
   "document": "A9-0270/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Regrets that the Commission has not decided to launch infringement procedures against the Member States that have breached Schengen rules"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 584 in favour, 80 against, 29 abstained. Result derived from the totals."
@@ -2823,5 +2825,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0270/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0270_EN.html",
+    "paragraphs": [
+      18
+    ]
+  }
 }

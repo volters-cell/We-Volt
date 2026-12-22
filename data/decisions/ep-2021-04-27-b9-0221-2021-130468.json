@@ -17,7 +17,11 @@
   },
   "document": "B9-0221/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for a revision of Directive 2004/35/EC on environmental liability to strengthen its provisions with regard to contaminated sites",
+    "Calls on the Commission to support the collection of data on compaction and promote sustainable agricultural measures aimed at reducing the use of heavy machinery",
+    "Calls on the Commission to update the Guidelines on best practices to limit, mitigate or compensate soil sealing in line with the objectives of the European Green Deal"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 561 in favour, 88 against, 49 abstained. Result derived from the totals."
@@ -2847,5 +2851,14 @@
   "countries": {},
   "topics": [
     "Environment"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0221/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2021-0221_EN.html",
+    "paragraphs": [
+      36,
+      31,
+      16
+    ]
+  }
 }

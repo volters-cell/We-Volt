@@ -16,7 +16,9 @@
   },
   "document": "A9-0220/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to withdraw its proposal"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 338 in favour, 300 against, 7 abstained. Result derived from the totals."
@@ -2643,5 +2645,12 @@
   "countries": {},
   "topics": [
     "Environment"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0220/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0220_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

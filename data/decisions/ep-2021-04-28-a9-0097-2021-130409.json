@@ -18,7 +18,11 @@
   },
   "document": "A9-0097/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls upon the Authority to aim to disseminating the results of its findings to the general public",
+    "Calls on the Authority to further develop its ethics@work programme by developing measures offering whistle blowers protection",
+    "Encourages the Authority to pursue the digitalisation of its services, as a way to reduce bureaucracy"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 288 in favour, 371 against, 35 abstained. Result derived from the totals."
@@ -2828,5 +2832,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0097/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0097_EN.html",
+    "paragraphs": [
+      28,
+      18,
+      6
+    ]
+  }
 }

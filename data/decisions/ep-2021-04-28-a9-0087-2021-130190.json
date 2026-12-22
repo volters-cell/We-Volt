@@ -17,7 +17,11 @@
   },
   "document": "A9-0087/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Encourages the Centre to continue promoting its work, research and activities to increase its public visibility",
+    "Welcomes the Centre’s efforts to provide a cost-effective and environmentally-friendly workplace",
+    "Welcomes the publication of vacancies both on the Centre's website, as well as on the website of the European Personnel Selection Office"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 231 in favour, 418 against, 44 abstained. Result derived from the totals."
@@ -2823,5 +2827,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0087/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0087_EN.html",
+    "paragraphs": [
+      31,
+      33,
+      17
+    ]
+  }
 }

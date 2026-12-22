@@ -16,7 +16,11 @@
   },
   "document": "A9-0131/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Montenegrin authorities to comply fully with the provisions on succession of the former Socialist Federal Republic of Yugoslavia, especially as regards military assets",
+    "Calls on the Montenegrin authorities to devote special attention to money laundering, tax evasion and any other criminal activity in the framework of the investor citizenship scheme, while considering phasing it out",
+    "Calls on the Montenegrin authorities to ensure the right to access to environmental information regarding infrastructure projects, in line with its constitution and the Aarhus Convention, which Montenegro ratified in 2009"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 560 in favour, 79 against, 51 abstained. Result derived from the totals."
@@ -2810,5 +2814,14 @@
   "countries": {},
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0131/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0131_EN.html",
+    "paragraphs": [
+      51,
+      31,
+      78
+    ]
+  }
 }

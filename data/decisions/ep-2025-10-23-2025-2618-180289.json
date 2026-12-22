@@ -16,7 +16,11 @@
   },
   "document": "B10-0450/2025",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on all Parties to CITES to step up their implementation and enforcement of the convention, making full use of the available legal framework",
+    "Calls for the EU and all Parties to support measures to improve the conservation status of, and regulation of international trade in, invertebrates",
+    "Calls for the integration of emerging technologies, such as AI-based tracking systems and drone surveillance, to enhance detection and enforcement efforts"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 374 in favour, 149 against, 34 abstained."
@@ -2280,5 +2284,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B10-0450/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0450_EN.html",
+    "paragraphs": [
+      6,
+      106,
+      25
+    ]
+  }
 }

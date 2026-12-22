@@ -16,7 +16,11 @@
   },
   "document": "A9-0039/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Secretariat of the UNFCCC to develop, together with the parties to the Convention, a common legal framework for climate justice",
+    "Calls on the Commission to draft eligibility criteria for EU grants that would enable environmental NGOs, which may otherwise not be eligible for funding due to their size, to gain more inclusive access to funds",
+    "Recommends that EU Member States which have not yet done so, ratify ILO Convention 169 on Indigenous and Tribal Peoples"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 472 in favour, 172 against, 43 abstained. Result derived from the totals."
@@ -2798,5 +2802,14 @@
   "countries": {},
   "topics": [
     "Climate"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0039/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0039_EN.html",
+    "paragraphs": [
+      51,
+      49,
+      29
+    ]
+  }
 }

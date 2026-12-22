@@ -16,7 +16,9 @@
   },
   "document": "A9-0145/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Stresses that further analysis needs to be carried out on the power dynamics inherent in EU policies and practice and in the current programming cycle in order to analyse and address their gender implications"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 473 in favour, 152 against, 60 abstained. Result derived from the totals."
@@ -2795,5 +2797,12 @@
   "countries": {},
   "topics": [
     "Gender equality"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0145/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0145_EN.html",
+    "paragraphs": [
+      9
+    ]
+  }
 }

@@ -16,7 +16,11 @@
   },
   "document": "A9-0198/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the mainstreaming of sustainable public procurement and tendering, and increased European coordination in this regard",
+    "Calls on the Commission to consider a revision of the NFRD, which could incorporate the disclosure of the impact of corporate activities on environmental, social and governance sustainability",
+    "Encourages the EIB to play an active role in supporting projects that contribute to a just transition, such as research, innovation and digitalisation, SME access to finance, and social investment and skills"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 356 in favour, 311 against, 21 abstained. Result derived from the totals."
@@ -2803,5 +2807,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0198/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0198_EN.html",
+    "paragraphs": [
+      67,
+      60,
+      44
+    ]
+  }
 }

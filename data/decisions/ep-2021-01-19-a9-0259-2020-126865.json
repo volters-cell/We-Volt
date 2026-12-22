@@ -16,7 +16,11 @@
   },
   "document": "A9-0259/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges governments to pursue development and environmental policies that respect economic, social and cultural rights, and are inclusive of indigenous people and local populations, in line with the UN SDGs",
+    "Encourages going beyond simply tackling the root causes of structural gender inequalities by guaranteeing equal opportunities and strengthening women’s participation",
+    "Welcomes the fact that efforts to advance the rights of women and girls have gained further prominence worldwide; notes, however, that no country in the world has achieved gender equality yet"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 518 in favour, 104 against, 59 abstained. Result derived from the totals."
@@ -2784,5 +2788,14 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0259/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0259_EN.html",
+    "paragraphs": [
+      95,
+      81,
+      23
+    ]
+  }
 }

@@ -19,7 +19,11 @@
     "EPP"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for stronger international cooperation with partner countries to address cross-border recruitment networks and prevent the externalisation of criminal exploitation",
+    "Calls on the Commission and the Member States to ensure the robust, consistent and child-rights-compliant enforcement of the Digital Services Act, in line with the Commission guidelines on the protection of minors",
+    "Strongly condemns the recruitment and exploitation of children by organised criminal and terrorist groups in all forms, both online and offline"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 372 in favour, 139 against, 58 abstained."
@@ -2324,5 +2328,14 @@
   "countries": {},
   "topics": [
     "Justice and policing"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0275/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0275_EN.html",
+    "paragraphs": [
+      18,
+      11,
+      1
+    ]
+  }
 }

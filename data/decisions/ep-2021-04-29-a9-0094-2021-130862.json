@@ -18,7 +18,11 @@
   },
   "document": "A9-0094/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Encourages the Foundation to meet its objective to achieve certification by the EU Eco-Management and Audit Scheme by 2022",
+    "Welcomes the efforts made by the Foundation to create an environmentally friendly working frame",
+    "Notes that the Foundation’s new founding regulation entered into force on 20 February 2019"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 598 in favour, 86 against, 7 abstained. Result derived from the totals."
@@ -2816,5 +2820,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0094/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0094_EN.html",
+    "paragraphs": [
+      16,
+      14,
+      6
+    ]
+  }
 }

@@ -16,7 +16,11 @@
   },
   "document": "B9-0101/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to build strategic alliances with reliable partners to facilitate the sourcing of fertilisers in the medium term",
+    "Calls on the Commission to assess the possibility of drawing up rules for establishing a joint purchase mechanism for fertilisers at EU level",
+    "Calls on the Commission to carry out a review of all disused fertiliser production capabilities in the EU and to determine where further production capacity may be possible"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 337 in favour, 104 against, 16 abstained. Result derived from the totals."
@@ -1874,5 +1878,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B9-0101/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2023-0101_EN.html",
+    "paragraphs": [
+      28,
+      25,
+      47
+    ]
+  }
 }

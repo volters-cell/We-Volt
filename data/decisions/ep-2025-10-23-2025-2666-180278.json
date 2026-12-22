@@ -19,7 +19,11 @@
     "ESN"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU to further investigate and address ways it contributes to climate change beyond its borders",
+    "Reiterates its call for loss and damage to be a standing agenda item at COP meetings",
+    "Stresses the importance of granular and transparent reporting to assess progress on the NDCs"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 198 in favour, 361 against, 11 abstained."
@@ -2333,5 +2337,14 @@
   "topics": [
     "Brazil",
     "Climate"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0445/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0445_EN.html",
+    "paragraphs": [
+      48,
+      33,
+      10
+    ]
+  }
 }

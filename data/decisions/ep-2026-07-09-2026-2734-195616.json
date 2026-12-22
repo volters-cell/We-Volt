@@ -19,7 +19,11 @@
     "ECR"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Invites the Commission to condemn disregard for IHL and to consistently hold actors accountable for violations of IHL in its external relations",
+    "Stresses the importance of conflict-sensitive programming and calls on the Commission and partners to systematically integrate conflict analysis into humanitarian and development interventions in fragile contexts",
+    "Stresses the need to strengthen the EU’s capacity to monitor and document violations of IHL, including through support for independent accountability mechanisms and cooperation with international investigative bodies"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 208 in favour, 347 against, 19 abstained."
@@ -2351,5 +2355,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B10-0339/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0339_EN.html",
+    "paragraphs": [
+      2,
+      25,
+      10
+    ]
+  }
 }

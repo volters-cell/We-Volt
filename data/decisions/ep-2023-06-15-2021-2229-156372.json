@@ -16,7 +16,9 @@
   },
   "document": "A9-0214/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Recognises that a number of Member States consider that the voting system in the Council needs to be taken into consideration when deciding on the allocation of seats in the European Parliament"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 312 in favour, 201 against, 44 abstained. Result derived from the totals."
@@ -2284,5 +2286,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0214/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0214_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

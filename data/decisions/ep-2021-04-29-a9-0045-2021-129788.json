@@ -17,7 +17,9 @@
   },
   "document": "A9-0045/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Notes that the act is adopted in accordance with the Council position"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 169 in favour, 512 against, 17 abstained. Result derived from the totals."
@@ -2849,5 +2851,12 @@
   "countries": {},
   "topics": [
     "Transport"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0045/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0045_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

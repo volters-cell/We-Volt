@@ -16,7 +16,11 @@
   },
   "document": "A9-0026/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission and the Council to do their utmost to fight tax evasion and tax avoidance and effectively counter harmful tax practices adopted by some Member States",
+    "Calls on the Commission to expand the country-specific recommendations in the future to include an outcome regarding the involvement of social partners in wage-setting mechanisms and the effectiveness of their involvement",
+    "Stresses that the assessment of the rule of law and the effectiveness of the justice system should thus continue to be included in the European Semester"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 679 in favour, 8 against, 8 abstained. Result derived from the totals."
@@ -2830,5 +2834,14 @@
   "countries": {},
   "topics": [
     "Economy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0026/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0026_EN.html",
+    "paragraphs": [
+      27,
+      36,
+      49
+    ]
+  }
 }

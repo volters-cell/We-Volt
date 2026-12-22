@@ -17,7 +17,9 @@
   },
   "document": "A9-0138/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expresses concern over the use and threat of defamation litigation against academics; calls on the Polish authorities to respect freedom of speech and academic freedom, in line with international standards;[88]"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 526 in favour, 148 against, 15 abstained. Result derived from the totals."
@@ -2818,5 +2820,12 @@
   "topics": [
     "Poland",
     "Rule of law"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0138/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0138_EN.html",
+    "paragraphs": [
+      46
+    ]
+  }
 }

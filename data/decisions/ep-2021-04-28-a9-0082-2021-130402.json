@@ -18,7 +18,9 @@
   },
   "document": "A9-0082/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the BEREC Office to focus on disseminating the results of its research to the public"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 228 in favour, 415 against, 51 abstained. Result derived from the totals."
@@ -2828,5 +2830,12 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0082/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0082_EN.html",
+    "paragraphs": [
+      23
+    ]
+  }
 }

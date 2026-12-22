@@ -17,7 +17,11 @@
   },
   "document": "A9-0063/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Court to explore ways of providing more information on the administrative expenditure of other Union institutions in the context of the discharge",
+    "Asks the EEAS to continue providing for a follow-up report for the financial year 2019 in compliance with Article 262 of the Financial Regulation",
+    "Welcomes that the EEAS uses free and open-source software whenever possible"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 283 in favour, 349 against, 62 abstained. Result derived from the totals."
@@ -2827,5 +2831,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0063/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0063_EN.html",
+    "paragraphs": [
+      3,
+      37,
+      30
+    ]
+  }
 }

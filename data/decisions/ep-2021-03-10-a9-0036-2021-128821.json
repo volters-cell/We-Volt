@@ -16,7 +16,11 @@
   },
   "document": "A9-0036/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for committed coordination with social partners and other relevant stakeholders at both national and European level, with a view to strengthening democratic accountability and transparency",
+    "Supports the Commission’s guidance to Member States to include in their RRPs investments and reforms in flagship areas that are in line with the EU’s objective of just climate and digital transitions",
+    "Believes that the symmetrical effects of COVID-19 have actually widened the socio-economic rift between EU Member States and their regions"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 522 in favour, 130 against, 42 abstained. Result derived from the totals."
@@ -2826,5 +2830,14 @@
   "countries": {},
   "topics": [
     "Economy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0036/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0036_EN.html",
+    "paragraphs": [
+      41,
+      7,
+      5
+    ]
+  }
 }

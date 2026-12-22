@@ -16,7 +16,10 @@
   },
   "document": "RC-B10-0123/2024",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Strongly calls on the Commission to consider fast-track and prioritisation pathways for the approval of innovative technologies in areas of unmet medical need and for devices linked to health emergencies",
+    "Emphasises that any new rules or changes to existing rules must come with an appropriate transition period to allow all stakeholders sufficient time to adjust to the changes"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 420 in favour, 208 against, 12 abstained."
@@ -2623,5 +2626,13 @@
   "countries": {},
   "topics": [
     "Public health"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0123/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2024-0123_EN.html",
+    "paragraphs": [
+      8,
+      13
+    ]
+  }
 }

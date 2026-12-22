@@ -16,7 +16,11 @@
   },
   "document": "B9-0114/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on all Member States and the Commission to complete annual tracking and national reporting as part of the Action Coalition Progress Report",
+    "Calls on the Member States to ratify and implement without delay the recently adopted ILO Convention 190 on eliminating violence and harassment in the world of work",
+    "Calls for universal respect for, and access to, SRHR, as agreed in the Programme of Action of the International Conference on Population and Development and the BPfA"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 500 in favour, 145 against, 44 abstained. Result derived from the totals."
@@ -2812,5 +2816,14 @@
   "countries": {},
   "topics": [
     "Gender equality"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0114/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2021-0114_EN.html",
+    "paragraphs": [
+      52,
+      40,
+      44
+    ]
+  }
 }

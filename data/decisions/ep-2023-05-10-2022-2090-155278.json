@@ -16,7 +16,11 @@
   },
   "document": "A9-0088/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EEAS to ban all officials who have left the service from lobbying and advocacy",
+    "Calls for an end to the use of external companies that, according to Yale University's ranking[6], continue to operate in Russia",
+    "Welcomes that the EEAS concluded and signed an Establishment Agreement for the Union Delegation in the United Kingdom"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 553 in favour, 82 against, 5 abstained. Result derived from the totals."
@@ -2615,5 +2619,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0088/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0088_EN.html",
+    "paragraphs": [
+      47,
+      51,
+      69
+    ]
+  }
 }

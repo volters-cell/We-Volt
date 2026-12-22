@@ -19,7 +19,11 @@
     "The Left"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Member States to designate ports capable of handling sanctioned vessels carrying crude oil and LNG and to seize illegal cargo without compensation",
+    "Calls on the Commission to develop clearer guidelines and more robust due diligence standards for EU companies and financial institutions to avoid unintended interactions with entities linked to ‘shadow fleets’",
+    "Encourages global transparency standards in vessel registration to reduce reliance on shell companies and flags of convenience, in order to improve vessel ownership transparency"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 252 in favour, 318 against, 64 abstained."
@@ -2584,5 +2588,14 @@
   "countries": {},
   "topics": [
     "Russia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0161/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2024-0161_EN.html",
+    "paragraphs": [
+      14,
+      21,
+      23
+    ]
+  }
 }

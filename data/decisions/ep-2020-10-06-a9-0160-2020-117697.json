@@ -16,7 +16,11 @@
   },
   "document": "A9-0160/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the external dimension of circular economy initiatives[17] to be scaled up in the EU’s relations with third countries through regulatory cooperation and dialogue",
+    "Encourages the Commission to continuously search for ways to enhance trade relations and further deepen economic integration with the Eastern Partnership countries, particularly in the case of the three associated countries",
+    "Regrets that the current administration is considering withdrawing from the General Procurement Agreement; urges the administration to remain a party to that agreement"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 382 in favour, 176 against, 137 abstained. Result derived from the totals."
@@ -2844,5 +2848,14 @@
   "countries": {},
   "topics": [
     "Trade"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0160/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0160_EN.html",
+    "paragraphs": [
+      71,
+      42,
+      22
+    ]
+  }
 }

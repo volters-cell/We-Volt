@@ -19,7 +19,11 @@
     "ECR"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Stresses that long-term, stable trade and investment relations must be mutually beneficial and constitute a win-win for all parties involved",
+    "Recalls that the EU has been a reliable partner that adheres to the international rules-based order, providing stability and predictability, which create a competitive advantage for its trade partners",
+    "Notes that several EPAs remain non-operational or only partially applied; calls on the Commission to intensify political dialogue aimed at concluding mutually beneficial agreements and ensuring their swift implementation"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 206 in favour, 370 against, 12 abstained."
@@ -2414,5 +2418,14 @@
   "countries": {},
   "topics": [
     "Trade"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0435/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0435_EN.html",
+    "paragraphs": [
+      9,
+      10,
+      28
+    ]
+  }
 }

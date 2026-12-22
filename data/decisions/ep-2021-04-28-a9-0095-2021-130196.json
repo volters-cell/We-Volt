@@ -18,7 +18,11 @@
   },
   "document": "A9-0095/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to proceed with a pre-established format for communication between partner countries, EDF beneficiaries and the Union with a view to reducing the errors found by the Court",
+    "Calls on the Commission to encourage international institutions, in particular in the case of co-funded and multi-donor initiatives, to approximate their results management frameworks with the Union",
+    "Strongly regrets that additional measures are not being taken to increase ex-ante controls"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 270 in favour, 417 against, 5 abstained. Result derived from the totals."
@@ -2820,5 +2824,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0095/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0095_EN.html",
+    "paragraphs": [
+      19,
+      53,
+      15
+    ]
+  }
 }

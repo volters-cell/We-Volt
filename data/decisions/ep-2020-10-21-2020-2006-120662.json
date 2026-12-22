@@ -17,7 +17,11 @@
   },
   "document": "A9-0179/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Commission to ensure full implementation of the EU FLEGT Work Plan 2018-2022",
+    "Calls for robust financial support and incentive programmes for measures to afforest deteriorated land and land unsuitable for farming",
+    "Calls for strengthening worldwide co-operation to better share knowledge and experiences in improving sustainability in managing multifunctional forests"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 372 in favour, 283 against, 31 abstained. Result derived from the totals."
@@ -2808,5 +2812,14 @@
   "countries": {},
   "topics": [
     "Environment"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0179/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0179_EN.html",
+    "paragraphs": [
+      40,
+      102,
+      98
+    ]
+  }
 }

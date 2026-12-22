@@ -16,7 +16,11 @@
   },
   "document": "A9-0194/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Member States to use REACT-EU funds to tackle demographic change[53]",
+    "Calls on the Commission and the Member States to promote best practices for an efficient ageing policy",
+    "Calls on the Member States to support the functioning and development of older people’s organisations and other forms of social participation"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 496 in favour, 120 against, 74 abstained. Result derived from the totals."
@@ -2807,5 +2811,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0194/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0194_EN.html",
+    "paragraphs": [
+      77,
+      60,
+      51
+    ]
+  }
 }

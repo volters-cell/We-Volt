@@ -17,7 +17,10 @@
   },
   "document": "A9-0064/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the change in the structure of this year’s management report of the CJEU, which presents the information in a clearer and more comprehensible manner",
+    "Highlights the development of collaboration with national magistrates, 2 824 of whom were received at the Court for seminars, training, visits or internships in 2019, compared with 2 292 in 2018"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 458 in favour, 223 against, 13 abstained. Result derived from the totals."
@@ -2833,5 +2836,13 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0064/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0064_EN.html",
+    "paragraphs": [
+      56,
+      35
+    ]
+  }
 }

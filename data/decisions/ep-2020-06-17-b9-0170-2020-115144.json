@@ -17,7 +17,9 @@
   },
   "document": "B9-0170/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the adoption by the Commission of its position on the Conference and its readiness to go forward in a speedy fashion"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 542 in favour, 137 against, 7 abstained. Result derived from the totals."
@@ -2792,5 +2794,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B9-0170/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0170_EN.html",
+    "paragraphs": [
+      5
+    ]
+  }
 }

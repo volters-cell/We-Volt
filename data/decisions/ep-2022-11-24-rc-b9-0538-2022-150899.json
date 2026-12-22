@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0538/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Qatari authorities to fully enforce existing legislation forbidding torture and mistreatment",
+    "Calls on Qatar to abolish any legislation allowing companies to impose recruitment fees on foreign workers",
+    "Welcomes Qatar’s new legislation against heat on construction sites; calls on all countries of the GCC to adopt similar legislation and to fully implement it"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 414 in favour, 112 against, 11 abstained. Result derived from the totals."
@@ -2193,5 +2197,14 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0538/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0538_EN.html",
+    "paragraphs": [
+      16,
+      8,
+      9
+    ]
+  }
 }

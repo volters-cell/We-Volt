@@ -19,7 +19,10 @@
     "ID"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for improved coordination and cooperation among Member States, social partners and ELA on providing information regarding labour mobility and workers’ rights to workers and employers",
+    "Stresses the need for efficient cooperation between EU agencies in order to create synergies"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 113 in favour, 337 against, 15 abstained."
@@ -1922,5 +1925,13 @@
   "countries": {},
   "topics": [
     "Jobs and workers"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0059/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2024-0059_EN.html",
+    "paragraphs": [
+      16,
+      17
+    ]
+  }
 }

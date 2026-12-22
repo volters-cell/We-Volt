@@ -16,7 +16,11 @@
   },
   "document": "B9-0260/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU to sign up to Convention 108+",
+    "Calls on the Member States to develop cooperation among oversight bodies",
+    "Calls on the Commission to promptly come forward with legislative proposals on the basis of this recommendation"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 411 in favour, 97 against, 37 abstained. Result derived from the totals."
@@ -2237,5 +2241,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B9-0260/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2023-0260_EN.html",
+    "paragraphs": [
+      133,
+      108,
+      135
+    ]
+  }
 }

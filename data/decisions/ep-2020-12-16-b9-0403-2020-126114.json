@@ -17,7 +17,11 @@
   },
   "document": "B9-0403/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Member States to take all the necessary measures and to uphold the rights of persons belonging to minorities and ensure that these rights are fully respected",
+    "Recognises the contribution of national and linguistic minorities to the cultural heritage of the EU and highlights the role of media",
+    "Considers that the EU should continue to raise awareness for multilingualism throughout Europe through EU programmes, and actively promote the advantages of multilingualism"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 577 in favour, 29 against, 85 abstained. Result derived from the totals."
@@ -2822,5 +2826,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B9-0403/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0403_EN.html",
+    "paragraphs": [
+      6,
+      14,
+      8
+    ]
+  }
 }

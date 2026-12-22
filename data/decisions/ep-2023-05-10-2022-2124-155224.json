@@ -16,7 +16,11 @@
   },
   "document": "A9-0142/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the adoption of the Agency’s business continuity plan (BCP); calls on the Agency to report to the discharge authority on the implementation of its BCP",
+    "Welcomes the Court’s conclusion that the revenue and payments underlying the Agency’s accounts for the year ended 31 December 2021 are legal and regular in all material respects",
+    "Welcomes the fact that the Agency has created guidelines on health and safety in return operations during pandemics or outbreaks, aimed at ensuring the safe continuation of return operations in such situations"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 388 in favour, 238 against, 4 abstained. Result derived from the totals."
@@ -2591,5 +2595,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0142/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0142_EN.html",
+    "paragraphs": [
+      55,
+      1,
+      57
+    ]
+  }
 }

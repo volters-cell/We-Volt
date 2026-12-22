@@ -17,7 +17,9 @@
   },
   "document": "B9-0190/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Stresses that the recommendation of the special committee shall be taken into consideration by the competent standing committees in their work"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 82 in favour, 593 against, 9 abstained. Result derived from the totals."
@@ -2788,5 +2790,12 @@
   "countries": {},
   "topics": [
     "Disinformation"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0190/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0190_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

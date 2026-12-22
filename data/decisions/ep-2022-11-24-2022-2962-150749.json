@@ -17,7 +17,9 @@
   },
   "document": "B9-0497/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU to recognise the dangers linked to the Muslim Brotherhood in Egypt, but also on European soil, and demands that any funding of this organisation be stopped"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 74 in favour, 470 against, 11 abstained. Result derived from the totals."
@@ -2273,5 +2275,12 @@
   "topics": [
     "Egypt",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0497/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0497_EN.html",
+    "paragraphs": [
+      5
+    ]
+  }
 }

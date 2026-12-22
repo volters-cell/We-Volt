@@ -16,7 +16,11 @@
   },
   "document": "A9-0084/2024",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Ombudsman to periodically inform the budgetary authority about the difficulties encountered in its work on the transparency and accountability of the Recovery and Resilience Facility",
+    "Encourages the Ombudsman to work closely in cooperation with ENISA (European Union Agency for Cybersecurity); suggests to offer regularly updated cybersecurity -related training programmes for all staff within the Ombudsman",
+    "Regrets that the post of the Secretary-General has been vacant since 1 September 2022"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 580 in favour, 8 against, 17 abstained."
@@ -2479,5 +2483,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0084/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2024-0084_EN.html",
+    "paragraphs": [
+      32,
+      36,
+      21
+    ]
+  }
 }

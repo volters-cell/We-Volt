@@ -17,7 +17,9 @@
   },
   "document": "RC-B9-0260/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the appropriate forums within NATO, and especially the High-Level Task Force on Conventional Arms Control, to discuss arms control in the Eastern Mediterranean as a matter of urgency"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 631 in favour, 51 against, 12 abstained. Result derived from the totals."
@@ -2822,5 +2824,12 @@
   "countries": {},
   "topics": [
     "Türkiye"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0260/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0260_EN.html",
+    "paragraphs": [
+      12
+    ]
+  }
 }

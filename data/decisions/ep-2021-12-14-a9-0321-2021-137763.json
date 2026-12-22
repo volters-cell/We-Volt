@@ -16,7 +16,11 @@
   },
   "document": "A9-0321/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Encourages the Member States to consider how best to reap the benefits of a district-based approach for large-scale renovations in conjunction with stakeholders and local communities",
+    "Regrets the fact that although the deadline to transpose the EPBD expired on 10 March 2020, some Member States have still not fully implemented this legislation",
+    "Stresses that the EPBD is crucial to successfully delivering on the Renovation Wave and emissions reduction"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 386 in favour, 308 against, 3 abstained. Result derived from the totals."
@@ -2842,5 +2846,14 @@
   "countries": {},
   "topics": [
     "Energy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0321/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0321_EN.html",
+    "paragraphs": [
+      49,
+      18,
+      30
+    ]
+  }
 }

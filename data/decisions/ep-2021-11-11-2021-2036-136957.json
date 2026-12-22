@@ -16,7 +16,11 @@
   },
   "document": "A9-0292/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to come forward with proposals on the basis of the annex to this resolution",
+    "Deplores the fact that journalists have paid with their own lives for simply doing their jobs and being the guardians of our democracies",
+    "Commends civil society’s important and useful work in raising awareness of the harmful effects of SLAPPs, as well as the support it gives to victims and potential targets of SLAPPs"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 444 in favour, 48 against, 75 abstained. Result derived from the totals."
@@ -2317,5 +2321,14 @@
   "countries": {},
   "topics": [
     "Education and culture"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0292/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0292_EN.html",
+    "paragraphs": [
+      40,
+      15,
+      19
+    ]
+  }
 }

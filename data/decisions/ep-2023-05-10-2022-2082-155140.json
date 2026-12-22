@@ -16,7 +16,11 @@
   },
   "document": "A9-0086/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an end to the use of external companies that are, according to Yale University’s ranking[10], continuing to operate in Russia",
+    "Calls on the Bureau to revise the Code of Conduct by including restrictions on Members hiring not only direct, but also indirect family members",
+    "Welcomes the fact that independent external auditors for the political groups issued only unqualified opinions for the financial year 2021"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 527 in favour, 87 against, 7 abstained. Result derived from the totals."
@@ -2543,5 +2547,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0086/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0086_EN.html",
+    "paragraphs": [
+      139,
+      86,
+      162
+    ]
+  }
 }

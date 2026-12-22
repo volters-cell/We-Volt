@@ -16,7 +16,11 @@
   },
   "document": "A9-0213/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for fact checking and moderation with regard to disinformation in the functioning of online platforms that are used to engage with citizens",
+    "Encourages the setting up of an independent civil society, academic and social partners forum in order to monitor the process and its follow-up by the EU institutions",
+    "Welcomes the establishment of an ethics body as an independent authority to foster transparency in the EU institutions"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 427 in favour, 244 against, 20 abstained. Result derived from the totals."
@@ -2815,5 +2819,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0213/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0213_EN.html",
+    "paragraphs": [
+      45,
+      51,
+      13
+    ]
+  }
 }

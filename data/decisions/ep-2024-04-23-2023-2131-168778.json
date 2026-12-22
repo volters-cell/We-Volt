@@ -16,7 +16,11 @@
   },
   "document": "A9-0071/2024",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes that the electronic processing of invoices reached 97 % in 2022 which represents a significant increase from 89 % in 2021",
+    "Regrets the gender imbalance in senior management positions within the General Secretariat of the Council; calls on the Council to take immediate and concrete measures to achieve gender balance at all levels of hierarchy",
+    "Reiterates its call on the Council to explore ways to use open-source technologies as widely as possible and to report on progress in using such systems"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 539 in favour, 26 against, 29 abstained."
@@ -2431,5 +2435,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0071/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2024-0071_EN.html",
+    "paragraphs": [
+      57,
+      47,
+      58
+    ]
+  }
 }

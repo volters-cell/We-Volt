@@ -17,7 +17,11 @@
   },
   "document": "B9-0154/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Member States to maintain their ports open to NGO vessels",
+    "Calls on Member States to evacuate swiftly detention centres in Libya and move migrants, including to the EU",
+    "Calls on the Commission to include a sustainable and fair relocation mechanism for persons arriving by sea in its planned relaunch of the reform of asylum rules"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 288 in favour, 290 against, 36 abstained. Result derived from the totals."
@@ -2513,5 +2517,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B9-0154/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2019-0154_EN.html",
+    "paragraphs": [
+      9,
+      12,
+      16
+    ]
+  }
 }

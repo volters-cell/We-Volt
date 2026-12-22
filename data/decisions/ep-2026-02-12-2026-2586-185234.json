@@ -16,7 +16,9 @@
   },
   "document": "RC-B10-0112/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for stronger mechanisms to facilitate cross-border access to specialised cancer care and clinical trials, particularly for rare and complex cancers, in full alignment with the Cross-Border Healthcare Directive[5]"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 363 in favour, 150 against, 33 abstained."
@@ -2247,5 +2249,12 @@
   "countries": {},
   "topics": [
     "Public health"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0112/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0112_EN.html",
+    "paragraphs": [
+      9
+    ]
+  }
 }

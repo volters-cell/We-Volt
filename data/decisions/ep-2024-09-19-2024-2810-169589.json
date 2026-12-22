@@ -19,7 +19,11 @@
     "The Left"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges all EU Member States to recognise Edmundo González Urrutia as the legitimate and democratically elected President of Venezuela",
+    "Calls for the EU and its Member States to request an international arrest warrant for Nicolás Maduro for crimes against humanity, on the basis of all the grave violations of human rights he has committed",
+    "Calls for the EU and its Member States to do their utmost to ensure that the legitimate and democratically elected president can take office on 10 January 2025, in accordance with the Venezuelan Constitution"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 251 in favour, 322 against, 28 abstained."
@@ -2458,5 +2462,14 @@
   "countries": {},
   "topics": [
     "Venezuela"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0023/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2024-0023_EN.html",
+    "paragraphs": [
+      2,
+      5,
+      9
+    ]
+  }
 }

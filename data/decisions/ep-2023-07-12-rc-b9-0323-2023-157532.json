@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0323/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "calls for an international humanitarian task force under the auspices of the UN to support the implementation of humanitarian assistance and oversee the use of funds",
+    "Welcomes the signing of the agreement on the delineation of the maritime border between Lebanon and Israel and encourages the two countries to continue their constructive engagement",
+    "Expresses support for UNIFIL’s work along the Lebanese-Israeli border and strongly condemns all attacks on UN peacekeepers; calls, as a matter of urgency, for those responsible to be held to account"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 98 in favour, 539 against, 7 abstained. Result derived from the totals."
@@ -2632,5 +2636,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0323/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0323_EN.html",
+    "paragraphs": [
+      4,
+      15,
+      14
+    ]
+  }
 }

@@ -17,7 +17,11 @@
   },
   "document": "A9-0018/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to always include, in the external policy activities, including in trade and investment agreements, provisions and discussions on the protection of human rights",
+    "Considers that the requested proposal does not have financial implications for the general budget of the Union",
+    "Notes that coordination at sectoral level could enhance the consistency and effectiveness of due diligence efforts, allow for the sharing of best practices and contribute to levelling the playing field"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 72 in favour, 290 against, 333 abstained. Result derived from the totals."
@@ -2828,5 +2832,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0018/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0018_EN.html",
+    "paragraphs": [
+      3,
+      34,
+      22
+    ]
+  }
 }

@@ -16,7 +16,11 @@
   },
   "document": "B9-0496/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an immediate moratorium on the use of the death penalty with a view to its abolition",
+    "Deeply regrets the Egyptian authorities’ failure to genuinely cooperate with the Italian authorities to establish the truth and secure justice for the kidnapping, torture and murder of Italian student Giulio Regeni",
+    "Reiterates its strong support for the call by UN experts for the UNFCCC Secretariat to develop human rights criteria that countries hosting future COPs must commit to meeting as part of the host agreement"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 106 in favour, 434 against, 16 abstained. Result derived from the totals."
@@ -2312,5 +2316,14 @@
   "topics": [
     "Egypt",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0496/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0496_EN.html",
+    "paragraphs": [
+      10,
+      17,
+      22
+    ]
+  }
 }

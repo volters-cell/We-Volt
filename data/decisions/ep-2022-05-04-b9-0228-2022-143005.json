@@ -16,7 +16,11 @@
   },
   "document": "B9-0228/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the conclusions of the Conference as endorsed by the Conference Plenary on 30 April 2022",
+    "Highlights the need to deliver on the Conference’s conclusions and on citizens’ expectations by working on ambitious changes in some of our most crucial policies",
+    "Stresses that the conclusions of the Conference show the urgent need for the EU to play a leading role in addressing climate change, protecting biodiversity and promoting sustainability"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 468 in favour, 93 against, 77 abstained. Result derived from the totals."
@@ -2605,5 +2609,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B9-0228/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0228_EN.html",
+    "paragraphs": [
+      1,
+      10,
+      9
+    ]
+  }
 }

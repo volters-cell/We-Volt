@@ -18,7 +18,11 @@
   },
   "document": "A9-0037/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Member States to improve the implementation of existing legislation in line with the rulings of the Court of Justice of the European Union",
+    "Calls for the Commission to consider regulating indoor air quality independently or as a part of sustainable buildings legislation, covering indoor air quality in confined spaces at least in public and commercial real estate",
+    "Encourages the Commission and the Member States to ensure that air quality policies guarantee innovation and competitiveness in the related sectors while striving towards achieving zero pollution ambitions"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 582 in favour, 55 against, 52 abstained. Result derived from the totals."
@@ -2805,5 +2809,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0037/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0037_EN.html",
+    "paragraphs": [
+      54,
+      60,
+      65
+    ]
+  }
 }

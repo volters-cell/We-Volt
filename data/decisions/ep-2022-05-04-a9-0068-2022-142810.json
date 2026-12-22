@@ -16,7 +16,11 @@
   },
   "document": "A9-0068/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Ombudsman to integrate in its management decisions adequate considerations for a sustainable development strategy and to include this strategy in the carrying out of its inquiries",
+    "Welcomes the use of online news articles to explain topical inquiries and the section on the Ombudsman’s website dedicated to public access to documents",
+    "Welcomes that the Ombudsman automatically publishes inquiries on its website unless a complainant specifically requests confidentiality or a case contains personal data"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 612 in favour, 4 against, 14 abstained. Result derived from the totals."
@@ -2574,5 +2578,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0068/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0068_EN.html",
+    "paragraphs": [
+      56,
+      57,
+      44
+    ]
+  }
 }

@@ -16,7 +16,11 @@
   },
   "document": "A9-0080/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an end to the use of external companies that, according to Yale University's ranking[13], continue to operate in Russia",
+    "Welcomes that the majority of technical systems are hosted internally and managed by internal staff",
+    "Welcomes the study launched by the Committee in 2021 to define CO2 reduction targets and scenarios and to propose measures in various areas with the goal of better implementation of the European Green Deal in the Committee"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 558 in favour, 57 against, 21 abstained. Result derived from the totals."
@@ -2593,5 +2597,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0080/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0080_EN.html",
+    "paragraphs": [
+      54,
+      61,
+      65
+    ]
+  }
 }

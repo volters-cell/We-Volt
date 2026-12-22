@@ -19,7 +19,11 @@
     "ECR"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Russian Federation to fully return to Romania the remainder of Romania’s national treasure that was sent to Russia for safekeeping in 1916 and 1917",
+    "Calls on the Commission to expand the scope of the EU policies governing the protection of cultural goods to include the recovery of national treasures relocated during wartime under bilateral agreements between states",
+    "Calls on the Commission to explore the possibility of acting as a partner to the Romanian representatives involved in the Romanian-Russian Joint Commission mandated to discuss the return of the Romanian national treasure"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 85 in favour, 404 against, 35 abstained."
@@ -2144,5 +2148,14 @@
   "countries": {},
   "topics": [
     "Russia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0169/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0169_EN.html",
+    "paragraphs": [
+      2,
+      13,
+      16
+    ]
+  }
 }

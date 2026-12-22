@@ -16,7 +16,11 @@
   },
   "document": "RC-B10-0057/2024",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for immediate EU financial and technical assistance to be provided to the affected countries",
+    "Recommends the use of advanced Copernicus products and remote sensing data to support preventive measures",
+    "Emphasises the importance of designing and maintaining tailor-made EU programmes and measures for regions prone to natural disasters; acknowledges the need for built-in crisis flexibility in the context of regional funding"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 458 in favour, 77 against, 72 abstained."
@@ -2473,5 +2477,14 @@
   "countries": {},
   "topics": [
     "Climate"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0057/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2024-0057_EN.html",
+    "paragraphs": [
+      8,
+      27,
+      13
+    ]
+  }
 }

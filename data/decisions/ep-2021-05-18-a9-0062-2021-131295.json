@@ -16,7 +16,9 @@
   },
   "document": "A9-0062/2021",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Underlines the numerous benefits of increasing energy efficiency efforts such as reduced dependency on energy imports, lower consumption bills, increased industrial competitiveness, and overall climate and environment benefits"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 576 in favour, 79 against, 41 abstained. Result derived from the totals."
@@ -2834,5 +2836,12 @@
   "countries": {},
   "topics": [
     "Energy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0062/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0062_EN.html",
+    "paragraphs": [
+      5
+    ]
+  }
 }

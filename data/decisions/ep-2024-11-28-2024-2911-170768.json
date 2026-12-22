@@ -16,7 +16,11 @@
   },
   "document": "B10-0174/2024",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Invites the Commission to report to Parliament and the Council 4 years after the adoption of this resolution on the progress in its implementation and in implementing the Council recommendation in Member States",
+    "Considers that these bans should be designed in such a way as to ensure maximum protection, especially for children, young people, pregnant women and other vulnerable groups",
+    "Reiterates its conclusion that electronic cigarettes could allow some smokers to gradually give up smoking; believes that the updated Council recommendation should take this perspective into account"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 184 in favour, 245 against, 50 abstained."
@@ -1987,5 +1991,14 @@
   "countries": {},
   "topics": [
     "Environment"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0174/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2024-0174_EN.html",
+    "paragraphs": [
+      13,
+      8,
+      14
+    ]
+  }
 }

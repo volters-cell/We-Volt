@@ -16,7 +16,11 @@
   },
   "document": "A9-0117/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Insists that the UK cannot “cherry-pick” which elements of the EU asylum and migration acquis it would like to keep",
+    "Urges the Commission to include provisions on preventing and combating illegal, unreported and unregulated (IUU) fishing activities within EU and UK waters",
+    "Calls on the EU and the UK to include in the new partnership agreement specific provisions regarding the supervision of financial and non-financial obliged entities in the context of the anti-money laundering framework"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 528 in favour, 136 against, 32 abstained. Result derived from the totals."
@@ -2833,5 +2837,14 @@
   "countries": {},
   "topics": [
     "United Kingdom"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0117/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0117_EN.html",
+    "paragraphs": [
+      91,
+      69,
+      96
+    ]
+  }
 }

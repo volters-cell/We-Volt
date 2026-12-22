@@ -17,7 +17,11 @@
   },
   "document": "A9-0161/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to assess and monitor the risk of trading opportunities on the ‘black market’ emerging, and of money laundering, the financing of terrorism, tax fraud and evasion and other criminal activities",
+    "Highlights that the financial sector has traditionally been a key target for cybercriminals looking for financial gain",
+    "Acknowledges that interoperability between digital entities on national and Union level is key in order to reach the desired market acceptance"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 408 in favour, 250 against, 38 abstained. Result derived from the totals."
@@ -2845,5 +2849,14 @@
   "countries": {},
   "topics": [
     "Digital and tech"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0161/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0161_EN.html",
+    "paragraphs": [
+      53,
+      44,
+      61
+    ]
+  }
 }

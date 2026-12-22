@@ -16,7 +16,11 @@
   },
   "document": "A9-0137/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for steps to be taken for the setting-up of an EU mechanism of sanctions for Member States infringing the Common Position",
+    "Calls on the Member States, with regard to export controls, to pay greater attention to goods which may be used for both civilian and military purposes",
+    "Calls on the Member States to follow the example of Germany, Finland and Denmark, which, after the killing of the journalist Jamal Khashoggi, adopted restrictions on their arms exports to Saudi Arabia"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 337 in favour, 344 against, 15 abstained. Result derived from the totals."
@@ -2848,5 +2852,14 @@
   "countries": {},
   "topics": [
     "Defence and security"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0137/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0137_EN.html",
+    "paragraphs": [
+      53,
+      17,
+      13
+    ]
+  }
 }

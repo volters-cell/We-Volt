@@ -16,7 +16,11 @@
   },
   "document": "A9-0070/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an end to the use of external companies that , according to Yale University's ranking[7], continue to operate in Russia",
+    "Requests the Supervisor to provide information on the code of conduct for senior management posts that it decided to start drafting",
+    "Welcomes the cooperation between the Supervisor, in its supervisory role, and the other Union institutions, bodies and agencies, especially the EPPO as a newly established body"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 577 in favour, 21 against, 37 abstained. Result derived from the totals."
@@ -2589,5 +2593,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0070/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0070_EN.html",
+    "paragraphs": [
+      33,
+      28,
+      44
+    ]
+  }
 }

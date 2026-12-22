@@ -16,7 +16,11 @@
   },
   "document": "A9-0074/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an end to the use of external companies that, according to Yale University's ranking[8], continue to operate in Russia",
+    "Strongly encourages the Committee to further explore its participation to the Interinstitutional Transparency Register through the assessment process launched, to that aim, in 2022",
+    "Notes that negotiations with a view to reviewing the cooperation protocol with the Commission started in 2021"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 562 in favour, 70 against, 4 abstained. Result derived from the totals."
@@ -2593,5 +2597,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0074/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0074_EN.html",
+    "paragraphs": [
+      59,
+      57,
+      76
+    ]
+  }
 }

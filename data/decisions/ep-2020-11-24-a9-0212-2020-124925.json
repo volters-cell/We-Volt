@@ -16,7 +16,11 @@
   },
   "document": "A9-0212/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls upon Member States to streamline their assistance to a greater extent with common European aid objectives in order to improve the effectiveness of EU development policy as a whole",
+    "Calls for greater policy coherence for development, which seeks to ensure that no EU or Member States’ policies have negative effects on developing countries or contradictory objectives",
+    "Calls for a stronger focus on local SMEs, small-scale farmers and empowering women, as this approach has proven particularly effective in reducing poverty and inequality, and in strengthening civil society and communities"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 337 in favour, 309 against, 54 abstained. Result derived from the totals."
@@ -2921,5 +2925,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0212/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0212_EN.html",
+    "paragraphs": [
+      31,
+      61,
+      41
+    ]
+  }
 }

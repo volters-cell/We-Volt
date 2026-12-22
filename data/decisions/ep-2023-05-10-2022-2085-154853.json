@@ -16,7 +16,11 @@
   },
   "document": "A9-0081/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an end to the use of external companies that, according to Yale University’s ranking[7], continue to operate in Russia",
+    "Welcomes the decision to publish the Members’ missions beyond the current year, but recalls the importance of also publishing the Member’s agenda in its totality, including public and professional engagements",
+    "Welcomes the ongoing reform process by which the Court is following the recommendations included in previous discharge resolutions, focused on some aspects of financial management, transparency and ethical conduct"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 626 in favour, 8 against, 4 abstained. Result derived from the totals."
@@ -2601,5 +2605,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0081/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0081_EN.html",
+    "paragraphs": [
+      56,
+      43,
+      47
+    ]
+  }
 }

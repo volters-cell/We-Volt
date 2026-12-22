@@ -16,7 +16,11 @@
   },
   "document": "A9-0086/2024",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EDPS to review its rules of procedure of ensuring and timely review of complaints by citizens, taking into account all relevant information and to inform the discharge authority on the progress made in this area",
+    "Welcomes the EDPS’ continued efforts to actively improve physical and mental well-being of its staff",
+    "Notes with satisfaction that two inquiries opened by the Ombudsman in 2022 concerning the EDPS were closed with no findings of maladministration"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 562 in favour, 15 against, 27 abstained."
@@ -2465,5 +2469,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0086/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2024-0086_EN.html",
+    "paragraphs": [
+      21,
+      29,
+      34
+    ]
+  }
 }

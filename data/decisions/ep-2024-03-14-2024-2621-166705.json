@@ -16,7 +16,9 @@
   },
   "document": "B9-0174/2024",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Underlines that the European Capitals of Children should be tasked with bringing children in the Member States closer together, helping them to better understand each other"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 393 in favour, 117 against, 13 abstained."
@@ -2140,5 +2142,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B9-0174/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2024-0174_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }
