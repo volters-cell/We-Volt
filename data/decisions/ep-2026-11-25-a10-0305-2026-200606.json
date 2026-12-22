@@ -2,7 +2,7 @@
   "id": "ep-2026-11-25-a10-0305-2026-200606",
   "sourceId": 200606,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "2027 budgetary procedure: joint text",
@@ -21,7 +21,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 406 in favour, 184 against, 69 abstained. Result derived from the totals."
+    "headline": "Adopted — 406 in favour, 184 against, 69 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2661,6 +2661,16 @@
     [
       280663,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      5565,
+      2
+    ],
+    [
+      72779,
+      2
     ]
   ],
   "sources": [

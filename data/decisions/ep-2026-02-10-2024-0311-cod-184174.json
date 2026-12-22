@@ -2898,6 +2898,16 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      197627,
+      0
+    ],
+    [
+      267485,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 10 February 2026",
@@ -2925,5 +2935,8 @@
     "code": "IMCO",
     "label": "Internal Market and Consumer Protection",
     "short": "Single Market"
-  }
+  },
+  "tabledBy": [
+    "committee"
+  ]
 }

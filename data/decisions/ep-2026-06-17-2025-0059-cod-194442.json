@@ -2898,6 +2898,16 @@
       3
     ]
   ],
+  "corrections": [
+    [
+      197462,
+      0
+    ],
+    [
+      257112,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 17 June 2026",
@@ -2925,5 +2935,9 @@
     "code": "LIBE",
     "label": "Civil Liberties, Justice and Home Affairs",
     "short": "Civil Liberties"
-  }
+  },
+  "tabledBy": [
+    "Greens/EFA",
+    "The Left"
+  ]
 }

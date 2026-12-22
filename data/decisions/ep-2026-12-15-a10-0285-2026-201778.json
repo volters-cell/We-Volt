@@ -2,7 +2,7 @@
   "id": "ep-2026-12-15-a10-0285-2026-201778",
   "sourceId": 201778,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Exemption of certain N2 electric vehicles from the requirement to install and use a speed limitation device (Omnibus IX on automotive)",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 591 in favour, 38 against, 15 abstained. Result derived from the totals."
+    "headline": "Adopted — 591 in favour, 38 against, 15 abstained."
   },
   "committee": {
     "code": "TRAN",
@@ -2602,6 +2602,20 @@
     ],
     [
       280663,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      197449,
+      0
+    ],
+    [
+      256987,
+      0
+    ],
+    [
+      267485,
       0
     ]
   ],

@@ -2,7 +2,7 @@
   "id": "ep-2024-02-28-2023-2117-164958",
   "sourceId": 164958,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Implementation of the common foreign and security policy – annual report 2023",
@@ -18,7 +18,7 @@
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 338 in favour, 86 against, 122 abstained. Result derived from the totals."
+    "headline": "Adopted — 338 in favour, 86 against, 122 abstained."
   },
   "committee": {
     "code": "AFET",
@@ -2210,6 +2210,12 @@
     [
       253043,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      124844,
+      1
     ]
   ],
   "sources": [

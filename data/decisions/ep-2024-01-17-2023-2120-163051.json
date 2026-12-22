@@ -2,7 +2,7 @@
   "id": "ep-2024-01-17-2023-2120-163051",
   "sourceId": 163051,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Activities of the European Ombudsman – annual report 2022",
@@ -18,7 +18,7 @@
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 543 in favour, 12 against, 64 abstained. Result derived from the totals."
+    "headline": "Adopted — 543 in favour, 12 against, 64 abstained."
   },
   "committee": {
     "code": "PETI",
@@ -2502,6 +2502,28 @@
     [
       251324,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      127096,
+      0
+    ],
+    [
+      185341,
+      1
+    ],
+    [
+      197588,
+      0
+    ],
+    [
+      197662,
+      0
+    ],
+    [
+      202352,
+      2
     ]
   ],
   "sources": [

@@ -2,7 +2,7 @@
   "id": "ep-2024-04-24-2022-0344-168479",
   "sourceId": 168479,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Surface water and groundwater pollutants",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 452 in favour, 43 against, 83 abstained. Result derived from the totals."
+    "headline": "Adopted — 452 in favour, 43 against, 83 abstained."
   },
   "committee": {
     "code": "ENVI",
@@ -2339,6 +2339,20 @@
     [
       254720,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      28353,
+      2
+    ],
+    [
+      96830,
+      2
+    ],
+    [
+      197445,
+      2
     ]
   ],
   "sources": [

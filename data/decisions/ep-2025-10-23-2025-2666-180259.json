@@ -2,7 +2,7 @@
   "id": "ep-2025-10-23-2025-2666-180259",
   "sourceId": 180259,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "UN Climate Change Conference 2025 in Belém, Brazil (COP30)",
@@ -15,6 +15,9 @@
     "url": null
   },
   "document": "B10-0445/2025",
+  "tabledBy": [
+    "ESN"
+  ],
   "summary": "",
   "whatItMeans": [
     "Reiterates its call for loss and damage to be a standing agenda item at COP meetings",
@@ -23,11 +26,11 @@
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 156 in favour, 404 against, 10 abstained. Result derived from the totals."
+    "headline": "Rejected — 156 in favour, 404 against, 10 abstained."
   },
   "committee": {
     "code": "ENVI",
-    "label": "Environment, Public Health and Food Safety",
+    "label": "Environment, Climate and Food Safety",
     "short": "Environment"
   },
   "rollCalls": 21,

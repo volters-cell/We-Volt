@@ -2898,6 +2898,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      257061,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 17 December 2025",
@@ -2923,5 +2929,8 @@
   "countries": {},
   "topics": [
     "Environment"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

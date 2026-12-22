@@ -2890,6 +2890,12 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      256934,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 20 May 2026",
@@ -2916,5 +2922,12 @@
   "topics": [
     "Slovakia",
     "Rule of law"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
   ]
 }

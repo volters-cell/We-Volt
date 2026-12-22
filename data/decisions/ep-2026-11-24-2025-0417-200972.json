@@ -2,7 +2,7 @@
   "id": "ep-2026-11-24-2025-0417-200972",
   "sourceId": 200972,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Organic production: amending certain production, labelling and certification rules and certain rules on trade with third countries",
@@ -15,11 +15,14 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0417"
   },
   "document": "A10-0209/2026",
+  "tabledBy": [
+    "PfE"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 117 in favour, 484 against, 61 abstained. Result derived from the totals."
+    "headline": "Rejected — 117 in favour, 484 against, 61 abstained."
   },
   "committee": {
     "code": "AGRI",
@@ -2674,6 +2677,24 @@
     ],
     [
       280663,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      23788,
+      0
+    ],
+    [
+      107212,
+      1
+    ],
+    [
+      190713,
+      1
+    ],
+    [
+      257076,
       0
     ]
   ],

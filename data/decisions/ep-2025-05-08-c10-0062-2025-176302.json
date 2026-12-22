@@ -2,7 +2,7 @@
   "id": "ep-2025-05-08-c10-0062-2025-176302",
   "sourceId": 176302,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "CO2 emission performance standards for new passenger cars and new light commercial vehicles for 2025 to 2027",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 458 in favour, 101 against, 14 abstained. Result derived from the totals."
+    "headline": "Adopted — 458 in favour, 101 against, 14 abstained."
   },
   "committee": null,
   "rollCalls": 22,
@@ -2315,6 +2315,16 @@
     [
       267485,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      197440,
+      0
+    ],
+    [
+      197580,
+      1
     ]
   ],
   "sources": [

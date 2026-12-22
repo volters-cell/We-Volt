@@ -2898,6 +2898,12 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      5736,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 30 April 2026",
@@ -2924,5 +2930,13 @@
   "topics": [
     "Ukraine",
     "Justice and policing"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "Members"
   ]
 }

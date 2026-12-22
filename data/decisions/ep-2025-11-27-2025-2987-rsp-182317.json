@@ -2898,6 +2898,16 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      256855,
+      2
+    ],
+    [
+      257255,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 27 November 2025",
@@ -2923,5 +2933,13 @@
   "countries": {},
   "topics": [
     "Iran"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "Members"
   ]
 }

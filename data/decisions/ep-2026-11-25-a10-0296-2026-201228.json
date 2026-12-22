@@ -2,7 +2,7 @@
   "id": "ep-2026-11-25-a10-0296-2026-201228",
   "sourceId": 201228,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Union procedures for the authorisation and supervision of medicinal products for human use and rules governing the European Medicines Agency",
@@ -17,13 +17,16 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A10-0296/2026"
   },
   "document": "A10-0296/2026",
+  "tabledBy": [
+    "Members"
+  ],
   "summary": "",
   "whatItMeans": [
     "Notes that the act is adopted in accordance with the Council position"
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 118 in favour, 536 against, 6 abstained. Result derived from the totals."
+    "headline": "Rejected — 118 in favour, 536 against, 6 abstained."
   },
   "committee": {
     "code": "SANT",
@@ -2671,6 +2674,40 @@
     [
       280663,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      23699,
+      0
+    ],
+    [
+      197463,
+      0
+    ],
+    [
+      197578,
+      0
+    ],
+    [
+      197786,
+      0
+    ],
+    [
+      220801,
+      1
+    ],
+    [
+      256891,
+      1
+    ],
+    [
+      256994,
+      1
+    ],
+    [
+      257131,
+      0
     ]
   ],
   "sources": [

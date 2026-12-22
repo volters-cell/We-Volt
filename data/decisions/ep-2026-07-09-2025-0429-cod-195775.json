@@ -2899,6 +2899,36 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      197421,
+      1
+    ],
+    [
+      197440,
+      0
+    ],
+    [
+      197718,
+      1
+    ],
+    [
+      220871,
+      0
+    ],
+    [
+      256954,
+      0
+    ],
+    [
+      257019,
+      0
+    ],
+    [
+      257115,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 9 July 2026",
@@ -2921,5 +2951,10 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "tabledBy": [
+    "The Left",
+    "Greens/EFA",
+    "ESN"
+  ]
 }

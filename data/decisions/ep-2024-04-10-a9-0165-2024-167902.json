@@ -2,7 +2,7 @@
   "id": "ep-2024-04-10-a9-0165-2024-167902",
   "sourceId": 167902,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Conclusion of an Agreement between the European Union and the Republic of Armenia on cooperation between the European Union Agency for Criminal Justice Cooperation (Eurojust) and the competent authorities for judicial cooperation in criminal matters of the Republic of Armenia",
@@ -21,7 +21,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 569 in favour, 6 against, 28 abstained. Result derived from the totals."
+    "headline": "Adopted — 569 in favour, 6 against, 28 abstained."
   },
   "committee": {
     "code": "LIBE",

@@ -2898,6 +2898,16 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      2152,
+      0
+    ],
+    [
+      197718,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 9 July 2025",
@@ -2921,5 +2931,8 @@
     }
   ],
   "countries": {},
-  "topics": []
+  "topics": [],
+  "tabledBy": [
+    "Members"
+  ]
 }

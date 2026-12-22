@@ -2,7 +2,7 @@
   "id": "ep-2026-10-20-2025-2121-198309",
   "sourceId": 198309,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Combating VAT fraud – the effectiveness of cross-border cooperation when it comes to VAT fraud and its impact on the EU budget",
@@ -23,7 +23,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 357 in favour, 274 against, 31 abstained. Result derived from the totals."
+    "headline": "Adopted — 357 in favour, 274 against, 31 abstained."
   },
   "committee": {
     "code": "CONT",
@@ -2679,6 +2679,32 @@
     [
       280663,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      96709,
+      0
+    ],
+    [
+      124691,
+      1
+    ],
+    [
+      197392,
+      1
+    ],
+    [
+      197558,
+      0
+    ],
+    [
+      256887,
+      2
+    ],
+    [
+      256906,
+      1
     ]
   ],
   "sources": [

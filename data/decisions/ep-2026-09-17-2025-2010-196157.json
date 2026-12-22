@@ -2,7 +2,7 @@
   "id": "ep-2026-09-17-2025-2010-196157",
   "sourceId": 196157,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Role of social, economic and environmental standards in safeguarding fair competition for all aquatic food products and improving food security",
@@ -21,7 +21,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 467 in favour, 92 against, 44 abstained. Result derived from the totals."
+    "headline": "Adopted — 467 in favour, 92 against, 44 abstained."
   },
   "committee": {
     "code": "PECH",
@@ -2441,6 +2441,28 @@
     [
       278815,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      189065,
+      0
+    ],
+    [
+      197533,
+      1
+    ],
+    [
+      256969,
+      1
+    ],
+    [
+      257020,
+      1
+    ],
+    [
+      257076,
+      2
     ]
   ],
   "sources": [

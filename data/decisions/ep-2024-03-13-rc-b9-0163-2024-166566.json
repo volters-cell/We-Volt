@@ -2,7 +2,7 @@
   "id": "ep-2024-03-13-rc-b9-0163-2024-166566",
   "sourceId": 166566,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Closer ties between the EU and Armenia and the need for a peace agreement between Azerbaijan and Armenia",
@@ -15,11 +15,18 @@
     "url": null
   },
   "document": "RC-B9-0163/2024",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "Renew",
+    "Greens/EFA",
+    "ECR"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 504 in favour, 4 against, 32 abstained. Result derived from the totals."
+    "headline": "Adopted — 504 in favour, 4 against, 32 abstained."
   },
   "committee": null,
   "rollCalls": 10,

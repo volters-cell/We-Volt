@@ -2898,6 +2898,36 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      197818,
+      2
+    ],
+    [
+      197845,
+      2
+    ],
+    [
+      204332,
+      2
+    ],
+    [
+      257019,
+      1
+    ],
+    [
+      257123,
+      2
+    ],
+    [
+      257297,
+      2
+    ],
+    [
+      257301,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 12 March 2025",
@@ -2923,5 +2953,12 @@
   "countries": {},
   "topics": [
     "Defence and security"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

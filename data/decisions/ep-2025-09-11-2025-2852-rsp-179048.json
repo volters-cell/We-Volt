@@ -2898,6 +2898,16 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      256846,
+      1
+    ],
+    [
+      257040,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 11 September 2025",
@@ -2924,5 +2934,10 @@
   "topics": [
     "Israel and Palestine"
   ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "votedOn": "Proposition de résolution (ensemble du texte)",
+  "tabledBy": [
+    "S&D",
+    "Greens/EFA",
+    "Renew"
+  ]
 }

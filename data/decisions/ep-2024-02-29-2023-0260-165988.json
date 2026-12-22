@@ -2,7 +2,7 @@
   "id": "ep-2024-02-29-2023-0260-165988",
   "sourceId": 165988,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "EU/Chile Advanced Framework Agreement (resolution)",
@@ -20,7 +20,7 @@
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 319 in favour, 113 against, 121 abstained. Result derived from the totals."
+    "headline": "Adopted — 319 in favour, 113 against, 121 abstained."
   },
   "committee": {
     "code": "INTA",
@@ -2239,6 +2239,16 @@
     ],
     [
       253043,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      197504,
+      2
+    ],
+    [
+      237224,
       0
     ]
   ],

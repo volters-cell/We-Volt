@@ -2890,6 +2890,12 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      204413,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 19 September 2024",
@@ -2916,5 +2922,13 @@
   "topics": [
     "Ukraine",
     "Defence and security"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "Members"
   ]
 }

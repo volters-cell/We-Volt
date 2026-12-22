@@ -2,7 +2,7 @@
   "id": "ep-2024-03-12-2020-0011-166228",
   "sourceId": 166228,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Council decision inviting Member States to ratify the Violence and Harassment Convention, 2019 (No 190) of the International Labour Organization",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 517 in favour, 59 against, 26 abstained. Result derived from the totals."
+    "headline": "Adopted — 517 in favour, 59 against, 26 abstained."
   },
   "committee": {
     "code": "EMPL",
@@ -2434,6 +2434,12 @@
     ],
     [
       253043,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      197786,
       0
     ]
   ],

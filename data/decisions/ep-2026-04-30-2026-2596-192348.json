@@ -2,7 +2,7 @@
   "id": "ep-2026-04-30-2026-2596-192348",
   "sourceId": 192348,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Enforcement of the Digital Markets Act",
@@ -15,6 +15,10 @@
     "url": null
   },
   "document": "B10-0190/2026",
+  "tabledBy": [
+    "Greens/EFA",
+    "S&D"
+  ],
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission to ensure complementarity, coherence and legal certainty between the DMA, the Data Act and the Artificial Intelligence Act[13], including through coordinated guidance and implementation",
@@ -22,7 +26,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 399 in favour, 104 against, 75 abstained. Result derived from the totals."
+    "headline": "Adopted — 399 in favour, 104 against, 75 abstained."
   },
   "committee": {
     "code": "IMCO",

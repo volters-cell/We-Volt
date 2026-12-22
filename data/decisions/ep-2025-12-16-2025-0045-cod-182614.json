@@ -2898,6 +2898,16 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      34232,
+      1
+    ],
+    [
+      197782,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 16 December 2025",
@@ -2920,5 +2930,8 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "tabledBy": [
+    "The Left"
+  ]
 }

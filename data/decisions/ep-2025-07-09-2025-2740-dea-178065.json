@@ -2898,6 +2898,24 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      197618,
+      2
+    ],
+    [
+      197718,
+      1
+    ],
+    [
+      256810,
+      1
+    ],
+    [
+      256824,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 9 July 2025",
@@ -2921,5 +2939,9 @@
     }
   ],
   "countries": {},
-  "topics": []
+  "topics": [],
+  "tabledBy": [
+    "Greens/EFA",
+    "Members"
+  ]
 }

@@ -2898,6 +2898,20 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      28419,
+      0
+    ],
+    [
+      257129,
+      1
+    ],
+    [
+      257132,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 12 March 2025",
@@ -2923,5 +2937,13 @@
   "countries": {},
   "topics": [
     "Ukraine"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "Members"
   ]
 }

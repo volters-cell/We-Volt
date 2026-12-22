@@ -2898,6 +2898,16 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      40224,
+      0
+    ],
+    [
+      197573,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 10 February 2026",
@@ -2928,5 +2938,8 @@
   },
   "topics": [
     "Food and farming"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

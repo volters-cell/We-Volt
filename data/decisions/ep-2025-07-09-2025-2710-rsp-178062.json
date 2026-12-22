@@ -2898,6 +2898,28 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      23868,
+      1
+    ],
+    [
+      112747,
+      0
+    ],
+    [
+      124985,
+      2
+    ],
+    [
+      256989,
+      1
+    ],
+    [
+      257012,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 9 July 2025",
@@ -2923,5 +2945,12 @@
   "countries": {},
   "topics": [
     "Ukraine"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

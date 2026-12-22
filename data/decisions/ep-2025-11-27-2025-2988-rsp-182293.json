@@ -2898,6 +2898,16 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      197545,
+      2
+    ],
+    [
+      257060,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 27 November 2025",
@@ -2924,5 +2934,13 @@
   "topics": [
     "Tunisia",
     "Human rights"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
   ]
 }

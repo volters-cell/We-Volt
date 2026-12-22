@@ -2,7 +2,7 @@
   "id": "ep-2024-04-23-2021-0296-168332",
   "sourceId": 168332,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Establishing a framework for the recovery and resolution of insurance and reinsurance undertakings",
@@ -15,11 +15,14 @@
     "url": null
   },
   "document": "A9-0251/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 475 in favour, 37 against, 99 abstained. Result derived from the totals."
+    "headline": "Adopted — 475 in favour, 37 against, 99 abstained."
   },
   "committee": {
     "code": "ECON",
@@ -2471,6 +2474,24 @@
     [
       254876,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      96801,
+      0
+    ],
+    [
+      197431,
+      2
+    ],
+    [
+      197767,
+      0
+    ],
+    [
+      197831,
+      2
     ]
   ],
   "sources": [

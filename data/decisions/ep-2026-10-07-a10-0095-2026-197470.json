@@ -2,7 +2,7 @@
   "id": "ep-2026-10-07-a10-0095-2026-197470",
   "sourceId": 197470,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Empowering France to accede to the Inter-American Convention for the Protection and Conservation of Sea Turtles",
@@ -17,11 +17,14 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A10-0095/2026"
   },
   "document": "A10-0095/2026",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 658 in favour, 2 against, 4 abstained. Result derived from the totals."
+    "headline": "Adopted — 658 in favour, 2 against, 4 abstained."
   },
   "committee": {
     "code": "PECH",
@@ -2684,6 +2687,16 @@
     ],
     [
       278815,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      28150,
+      0
+    ],
+    [
+      256971,
       0
     ]
   ],

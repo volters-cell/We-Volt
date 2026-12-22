@@ -2,7 +2,7 @@
   "id": "ep-2024-11-27-election-of-the-commission-170611",
   "sourceId": 170611,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Election of the Commission",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 370 in favour, 282 against, 36 abstained. Result derived from the totals."
+    "headline": "Adopted — 370 in favour, 282 against, 36 abstained."
   },
   "committee": null,
   "rollCalls": 1,

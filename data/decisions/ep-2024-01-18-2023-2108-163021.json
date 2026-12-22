@@ -2,7 +2,7 @@
   "id": "ep-2024-01-18-2023-2108-163021",
   "sourceId": 163021,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Shaping the EU’s position on the UN binding instrument on business and human rights, in particular on access to remedy and the protection of victims",
@@ -18,7 +18,7 @@
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 426 in favour, 43 against, 86 abstained. Result derived from the totals."
+    "headline": "Adopted — 426 in favour, 43 against, 86 abstained."
   },
   "committee": {
     "code": "AFET",
@@ -2245,6 +2245,12 @@
     ],
     [
       251324,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      112747,
       0
     ]
   ],

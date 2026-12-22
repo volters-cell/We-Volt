@@ -2898,6 +2898,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      96808,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 27 November 2025",
@@ -2923,5 +2929,13 @@
   "countries": {},
   "topics": [
     "Myanmar"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
   ]
 }

@@ -2898,6 +2898,16 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      256850,
+      0
+    ],
+    [
+      256957,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 28 November 2024",
@@ -2924,5 +2934,13 @@
   "topics": [
     "Iran",
     "Gender equality"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "Members"
   ]
 }

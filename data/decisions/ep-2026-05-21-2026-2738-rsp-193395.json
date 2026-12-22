@@ -2915,5 +2915,12 @@
   "countries": {},
   "topics": [
     "Environment"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

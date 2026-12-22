@@ -2898,6 +2898,12 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      257106,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 21 January 2026",
@@ -2923,5 +2929,8 @@
   "countries": {},
   "topics": [
     "Justice and policing"
+  ],
+  "tabledBy": [
+    "Members"
   ]
 }

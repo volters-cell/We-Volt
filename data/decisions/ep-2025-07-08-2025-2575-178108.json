@@ -2,7 +2,7 @@
   "id": "ep-2025-07-08-2025-2575-178108",
   "sourceId": 178108,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Preserving the memory of the victims of the post war communist period in Slovenia",
@@ -15,6 +15,9 @@
     "url": null
   },
   "document": "B10-0322/2025",
+  "tabledBy": [
+    "PETI"
+  ],
   "summary": "",
   "whatItMeans": [
     "Calls on Slovenia and the other Member States to strive to strengthen historical memory, mutual understanding and reconciliation based on truth and respect for all victims of totalitarian regimes",
@@ -23,7 +26,7 @@
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 278 in favour, 352 against, 21 abstained. Result derived from the totals."
+    "headline": "Rejected — 278 in favour, 352 against, 21 abstained."
   },
   "committee": {
     "code": "PETI",
@@ -2635,6 +2638,36 @@
     [
       267485,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      1294,
+      1
+    ],
+    [
+      86057,
+      0
+    ],
+    [
+      197820,
+      0
+    ],
+    [
+      256859,
+      0
+    ],
+    [
+      257065,
+      0
+    ],
+    [
+      257077,
+      0
+    ],
+    [
+      262021,
+      0
     ]
   ],
   "sources": [

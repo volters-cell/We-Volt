@@ -2,7 +2,7 @@
   "id": "ep-2024-12-17-c10-0119-2024-171182",
   "sourceId": 171182,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Deforestation Regulation: provisions relating to the date of application",
@@ -15,11 +15,14 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=C10-0119/2024"
   },
   "document": "C10-0119/2024",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 546 in favour, 97 against, 7 abstained. Result derived from the totals."
+    "headline": "Adopted — 546 in favour, 97 against, 7 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2623,6 +2626,20 @@
     [
       262021,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      96791,
+      0
+    ],
+    [
+      257083,
+      1
+    ],
+    [
+      257127,
+      1
     ]
   ],
   "sources": [

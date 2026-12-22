@@ -2,7 +2,7 @@
   "id": "ep-2026-12-16-2026-3002-203153",
   "sourceId": 203153,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "International Court of Justice’s judgment on Myanmar",
@@ -15,11 +15,18 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/3002"
   },
   "document": "B10-0563/2026",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 464 in favour, 42 against, 84 abstained. Result derived from the totals."
+    "headline": "Adopted — 464 in favour, 42 against, 84 abstained."
   },
   "committee": null,
   "rollCalls": 21,
@@ -2382,6 +2389,16 @@
     ],
     [
       280663,
+      2
+    ]
+  ],
+  "corrections": [
+    [
+      257262,
+      1
+    ],
+    [
+      267485,
       2
     ]
   ],

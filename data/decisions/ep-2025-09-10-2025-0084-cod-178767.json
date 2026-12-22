@@ -2898,6 +2898,20 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      96812,
+      0
+    ],
+    [
+      197579,
+      1
+    ],
+    [
+      257437,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 10 September 2025",
@@ -2921,5 +2935,8 @@
     }
   ],
   "countries": {},
-  "votedOn": "Accord provisoire - Am 77"
+  "votedOn": "Accord provisoire - Am 77",
+  "tabledBy": [
+    "committee"
+  ]
 }

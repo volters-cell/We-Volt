@@ -2890,6 +2890,24 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      197391,
+      2
+    ],
+    [
+      256901,
+      0
+    ],
+    [
+      257087,
+      2
+    ],
+    [
+      257301,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 19 September 2024",
@@ -2915,5 +2933,10 @@
   "countries": {},
   "topics": [
     "Cuba"
+  ],
+  "tabledBy": [
+    "EPP",
+    "ECR",
+    "Renew"
   ]
 }

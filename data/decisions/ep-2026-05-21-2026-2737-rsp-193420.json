@@ -2890,6 +2890,16 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      257054,
+      0
+    ],
+    [
+      257091,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 21 May 2026",
@@ -2916,5 +2926,12 @@
   "topics": [
     "Afghanistan",
     "Gender equality"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

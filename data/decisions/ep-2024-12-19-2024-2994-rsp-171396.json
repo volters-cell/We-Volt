@@ -2898,6 +2898,20 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      124861,
+      0
+    ],
+    [
+      256862,
+      2
+    ],
+    [
+      257076,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 19 December 2024",
@@ -2923,5 +2937,13 @@
   "countries": {},
   "topics": [
     "Armenia and Azerbaijan"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
   ]
 }

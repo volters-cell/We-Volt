@@ -2,7 +2,7 @@
   "id": "ep-2024-01-17-2023-2054-162986",
   "sourceId": 162986,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Cultural diversity and the conditions for authors in the European music streaming market",
@@ -18,7 +18,7 @@
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 532 in favour, 61 against, 33 abstained. Result derived from the totals."
+    "headline": "Adopted — 532 in favour, 61 against, 33 abstained."
   },
   "committee": {
     "code": "CULT",
@@ -2529,6 +2529,20 @@
     ],
     [
       251324,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      28372,
+      1
+    ],
+    [
+      124877,
+      1
+    ],
+    [
+      206158,
       0
     ]
   ],

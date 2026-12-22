@@ -2,7 +2,7 @@
   "id": "ep-2025-10-23-dates-of-application-and-transitional-provisions-for-chemi-180519",
   "sourceId": 180519,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Dates of application and transitional provisions for chemical products",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 441 in favour, 108 against, 11 abstained. Result derived from the totals."
+    "headline": "Adopted — 441 in favour, 108 against, 11 abstained."
   },
   "committee": null,
   "rollCalls": 2,
@@ -2262,6 +2262,44 @@
     ],
     [
       272024,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      125046,
+      0
+    ],
+    [
+      197433,
+      0
+    ],
+    [
+      197533,
+      1
+    ],
+    [
+      197697,
+      2
+    ],
+    [
+      199941,
+      0
+    ],
+    [
+      256911,
+      1
+    ],
+    [
+      257059,
+      0
+    ],
+    [
+      257102,
+      0
+    ],
+    [
+      257106,
       0
     ]
   ],

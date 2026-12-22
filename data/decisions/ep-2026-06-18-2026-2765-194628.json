@@ -2,7 +2,7 @@
   "id": "ep-2026-06-18-2026-2765-194628",
   "sourceId": 194628,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Political prisoners in Nicaragua – the cases of Carlos Brenes, Salvadora del Socorro Martínez Aburto and Brooklyn Rivera",
@@ -15,11 +15,14 @@
     "url": null
   },
   "document": "B10-0292/2026",
+  "tabledBy": [
+    "S&D"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 186 in favour, 336 against, 37 abstained. Result derived from the totals."
+    "headline": "Rejected — 186 in favour, 336 against, 37 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2258,6 +2261,12 @@
     ],
     [
       278406,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      197589,
       1
     ]
   ],

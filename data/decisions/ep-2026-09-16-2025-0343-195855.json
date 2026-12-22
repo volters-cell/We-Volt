@@ -2,7 +2,7 @@
   "id": "ep-2026-09-16-2025-0343-195855",
   "sourceId": 195855,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "EU-Switzerland Agreement on the transfer of passenger name record (PNR) data for the prevention, detection, investigation and prosecution of terrorist offences and serious crime",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 549 in favour, 75 against, 30 abstained. Result derived from the totals."
+    "headline": "Adopted — 549 in favour, 75 against, 30 abstained."
   },
   "committee": {
     "code": "LIBE",
@@ -2642,6 +2642,16 @@
     ],
     [
       278815,
+      2
+    ]
+  ],
+  "corrections": [
+    [
+      197504,
+      0
+    ],
+    [
+      256904,
       2
     ]
   ],

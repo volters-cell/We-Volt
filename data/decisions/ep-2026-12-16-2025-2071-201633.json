@@ -2,7 +2,7 @@
   "id": "ep-2026-12-16-2025-2071-201633",
   "sourceId": 201633,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Evaluating the successes achieved and lessons learned from EU enlargements since 2004 in the implementation of the EU budget",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 436 in favour, 123 against, 85 abstained. Result derived from the totals."
+    "headline": "Adopted — 436 in favour, 123 against, 85 abstained."
   },
   "committee": {
     "code": "CONT",
@@ -2603,6 +2603,32 @@
     [
       280663,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      72779,
+      2
+    ],
+    [
+      125068,
+      1
+    ],
+    [
+      256918,
+      2
+    ],
+    [
+      256947,
+      1
+    ],
+    [
+      256950,
+      1
+    ],
+    [
+      256989,
+      0
     ]
   ],
   "sources": [

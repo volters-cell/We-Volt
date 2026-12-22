@@ -2898,6 +2898,24 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      190517,
+      2
+    ],
+    [
+      197468,
+      2
+    ],
+    [
+      257050,
+      0
+    ],
+    [
+      270719,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 17 December 2025",
@@ -2924,5 +2942,8 @@
   "topics": [
     "Russia",
     "Energy"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

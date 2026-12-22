@@ -2898,6 +2898,16 @@
       3
     ]
   ],
+  "corrections": [
+    [
+      124834,
+      1
+    ],
+    [
+      256960,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 17 June 2026",
@@ -2925,5 +2935,8 @@
     "code": "LIBE",
     "label": "Civil Liberties, Justice and Home Affairs",
     "short": "Civil Liberties"
-  }
+  },
+  "tabledBy": [
+    "committee"
+  ]
 }

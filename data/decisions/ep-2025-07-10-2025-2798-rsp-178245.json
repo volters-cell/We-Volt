@@ -2898,6 +2898,16 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      220897,
+      2
+    ],
+    [
+      256806,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 10 July 2025",
@@ -2924,5 +2934,13 @@
   "topics": [
     "Syria",
     "Justice and policing"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "Members"
   ]
 }

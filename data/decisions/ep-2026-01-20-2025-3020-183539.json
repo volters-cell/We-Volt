@@ -2,7 +2,7 @@
   "id": "ep-2026-01-20-2025-3020-183539",
   "sourceId": 183539,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Murder of Mehdi Kessaci – urgent need for ambitious European action against drug trafficking",
@@ -15,6 +15,10 @@
     "url": null
   },
   "document": "B10-0057/2026",
+  "tabledBy": [
+    "PfE",
+    "ECR"
+  ],
   "summary": "",
   "whatItMeans": [
     "Stresses that actions by grassroots associations contribute to youth protection, social cohesion and democratic vitality and that they are often poorly recognised, supported or protected",
@@ -22,7 +26,7 @@
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 202 in favour, 442 against, 4 abstained. Result derived from the totals."
+    "headline": "Rejected — 202 in favour, 442 against, 4 abstained."
   },
   "committee": null,
   "rollCalls": 12,
@@ -2618,6 +2622,16 @@
     [
       272024,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      219652,
+      0
+    ],
+    [
+      256831,
+      1
     ]
   ],
   "sources": [

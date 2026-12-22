@@ -2898,6 +2898,28 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      28307,
+      0
+    ],
+    [
+      197722,
+      0
+    ],
+    [
+      197820,
+      2
+    ],
+    [
+      218347,
+      0
+    ],
+    [
+      256888,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 10 July 2025",
@@ -2920,5 +2942,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
+  ]
 }

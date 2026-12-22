@@ -2,7 +2,7 @@
   "id": "ep-2024-02-06-2022-0111-163750",
   "sourceId": 163750,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Amendments to the regulation on management, conservation and control measures applicable in the ICCAT Convention Area and the regulation on a multiannual management plan for bluefin tuna in the eastern Atlantic and the Mediterranean",
@@ -15,11 +15,14 @@
     "url": null
   },
   "document": "A9-0301/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 568 in favour, 44 against, 14 abstained. Result derived from the totals."
+    "headline": "Adopted — 568 in favour, 44 against, 14 abstained."
   },
   "committee": {
     "code": "PECH",
@@ -2531,6 +2534,20 @@
     [
       251874,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      124771,
+      1
+    ],
+    [
+      197623,
+      1
+    ],
+    [
+      197691,
+      1
     ]
   ],
   "sources": [

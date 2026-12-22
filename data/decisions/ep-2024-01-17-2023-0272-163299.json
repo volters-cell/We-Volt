@@ -2,7 +2,7 @@
   "id": "ep-2024-01-17-2023-0272-163299",
   "sourceId": 163299,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Mercury: dental amalgam and other mercury-added products subject to manufacturing, import and export restrictions",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 550 in favour, 14 against, 64 abstained. Result derived from the totals."
+    "headline": "Adopted — 550 in favour, 14 against, 64 abstained."
   },
   "committee": {
     "code": "ENVI",
@@ -2539,6 +2539,16 @@
     [
       251324,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      97968,
+      0
+    ],
+    [
+      236051,
+      2
     ]
   ],
   "sources": [

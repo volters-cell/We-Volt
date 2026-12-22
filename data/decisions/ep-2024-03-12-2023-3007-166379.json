@@ -2,7 +2,7 @@
   "id": "ep-2024-03-12-2023-3007-166379",
   "sourceId": 166379,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Union list of projects of common interest and projects of mutual interest",
@@ -16,11 +16,14 @@
     "url": null
   },
   "document": "B9-0161/2024",
+  "tabledBy": [
+    "Greens/EFA"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 131 in favour, 431 against, 35 abstained. Result derived from the totals."
+    "headline": "Rejected — 131 in favour, 431 against, 35 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2411,6 +2414,28 @@
     ],
     [
       253043,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      124812,
+      1
+    ],
+    [
+      136236,
+      0
+    ],
+    [
+      197584,
+      1
+    ],
+    [
+      197629,
+      1
+    ],
+    [
+      197701,
       1
     ]
   ],

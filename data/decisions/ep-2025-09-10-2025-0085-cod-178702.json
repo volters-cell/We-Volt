@@ -2898,6 +2898,28 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      30482,
+      1
+    ],
+    [
+      97236,
+      1
+    ],
+    [
+      256901,
+      0
+    ],
+    [
+      256915,
+      1
+    ],
+    [
+      256993,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 10 September 2025",
@@ -2924,5 +2946,8 @@
   "topics": [
     "Jobs and workers"
   ],
-  "votedOn": "Accord provisoire - Am 32"
+  "votedOn": "Accord provisoire - Am 32",
+  "tabledBy": [
+    "committee"
+  ]
 }

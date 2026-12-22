@@ -2,7 +2,7 @@
   "id": "ep-2024-04-23-2024-2688-168724",
   "sourceId": 168724,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Deleting Gibraltar from the table in Point I of the Annex to Delegated Regulation (EU) 2016/1675",
@@ -16,10 +16,17 @@
     "url": null
   },
   "document": "B9-0222/2024",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "Renew",
+    "Greens/EFA",
+    "Members"
+  ],
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 490 in favour, 64 against, 56 abstained. Result derived from the totals."
+    "headline": "Adopted — 490 in favour, 64 against, 56 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2462,6 +2469,28 @@
     ],
     [
       254876,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      4344,
+      0
+    ],
+    [
+      96775,
+      1
+    ],
+    [
+      124802,
+      2
+    ],
+    [
+      197772,
+      0
+    ],
+    [
+      249284,
       0
     ]
   ],

@@ -2,7 +2,7 @@
   "id": "ep-2026-09-17-2026-2870-197199",
   "sourceId": 197199,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Recent hybrid attacks and instrumentalisation of migrants in Ceuta and the need for a coordinated response to protect EU’s external borders",
@@ -15,6 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2870"
   },
   "document": "B10-0411/2026",
+  "tabledBy": [
+    "EPP"
+  ],
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission to strengthen operational cooperation with the Kingdom of Morocco and other countries of origin and transit",
@@ -22,7 +25,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 339 in favour, 225 against, 16 abstained. Result derived from the totals."
+    "headline": "Adopted — 339 in favour, 225 against, 16 abstained."
   },
   "committee": null,
   "rollCalls": 69,
@@ -2346,6 +2349,20 @@
     [
       278815,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      256815,
+      1
+    ],
+    [
+      257061,
+      0
+    ],
+    [
+      257438,
+      0
     ]
   ],
   "sources": [

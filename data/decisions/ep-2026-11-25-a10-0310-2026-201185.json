@@ -2,7 +2,7 @@
   "id": "ep-2026-11-25-a10-0310-2026-201185",
   "sourceId": 201185,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Draft amending budget No 3/2026: adjustments in expenditure, update of revenues and other technical updates",
@@ -22,7 +22,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 441 in favour, 97 against, 120 abstained. Result derived from the totals."
+    "headline": "Adopted — 441 in favour, 97 against, 120 abstained."
   },
   "committee": {
     "code": "BUDG",
@@ -2661,6 +2661,12 @@
     ],
     [
       280663,
+      2
+    ]
+  ],
+  "corrections": [
+    [
+      257088,
       2
     ]
   ],

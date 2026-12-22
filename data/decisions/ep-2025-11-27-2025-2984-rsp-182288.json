@@ -2898,6 +2898,12 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      220801,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 27 November 2025",
@@ -2923,5 +2929,11 @@
   "countries": {},
   "topics": [
     "Sudan"
+  ],
+  "tabledBy": [
+    "EPP",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

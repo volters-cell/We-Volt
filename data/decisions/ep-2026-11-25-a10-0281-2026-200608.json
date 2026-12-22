@@ -2,7 +2,7 @@
   "id": "ep-2026-11-25-a10-0281-2026-200608",
   "sourceId": 200608,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Towards an EU strategy to protect and strengthen the international justice system and its institutions, mechanisms and partners",
@@ -23,7 +23,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 438 in favour, 168 against, 38 abstained. Result derived from the totals."
+    "headline": "Adopted — 438 in favour, 168 against, 38 abstained."
   },
   "committee": {
     "code": "AFET",
@@ -2607,6 +2607,12 @@
     [
       280663,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      197534,
+      2
     ]
   ],
   "sources": [

@@ -2,7 +2,7 @@
   "id": "ep-2024-02-27-2023-0207-164491",
   "sourceId": 164491,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Amending Decision (EU) 2017/1324: continuation of the Union’s participation in PRIMA under Horizon Europe",
@@ -15,11 +15,14 @@
     "url": null
   },
   "document": "A9-0378/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 575 in favour, 29 against, 17 abstained. Result derived from the totals."
+    "headline": "Adopted — 575 in favour, 29 against, 17 abstained."
   },
   "committee": {
     "code": "ITRE",
@@ -2510,6 +2513,16 @@
     ],
     [
       253008,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      5565,
+      0
+    ],
+    [
+      72779,
       0
     ]
   ],

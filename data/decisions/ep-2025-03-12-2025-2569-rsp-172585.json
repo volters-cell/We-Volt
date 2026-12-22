@@ -2898,6 +2898,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      97399,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 12 March 2025",
@@ -2923,5 +2929,12 @@
   "countries": {},
   "topics": [
     "Syria"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

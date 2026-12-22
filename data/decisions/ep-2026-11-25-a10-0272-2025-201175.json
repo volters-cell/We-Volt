@@ -2,7 +2,7 @@
   "id": "ep-2026-11-25-a10-0272-2025-201175",
   "sourceId": 201175,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
@@ -17,11 +17,14 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A10-0272/2025"
   },
   "document": "A10-0272/2025",
+  "tabledBy": [
+    "ESN"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 46 in favour, 595 against, 14 abstained. Result derived from the totals."
+    "headline": "Rejected — 46 in favour, 595 against, 14 abstained."
   },
   "committee": {
     "code": "SANT",
@@ -2648,6 +2651,40 @@
     ],
     [
       280663,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      125325,
+      1
+    ],
+    [
+      197623,
+      1
+    ],
+    [
+      197831,
+      2
+    ],
+    [
+      220801,
+      1
+    ],
+    [
+      256872,
+      1
+    ],
+    [
+      256883,
+      1
+    ],
+    [
+      256891,
+      1
+    ],
+    [
+      256969,
       1
     ]
   ],

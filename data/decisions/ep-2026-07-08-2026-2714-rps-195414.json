@@ -2900,6 +2900,20 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      72779,
+      1
+    ],
+    [
+      125204,
+      1
+    ],
+    [
+      257078,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 8 July 2026",
@@ -2925,5 +2939,8 @@
   "countries": {},
   "topics": [
     "Fisheries"
+  ],
+  "tabledBy": [
+    "PfE"
   ]
 }

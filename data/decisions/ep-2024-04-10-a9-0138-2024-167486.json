@@ -2,7 +2,7 @@
   "id": "ep-2024-04-10-a9-0138-2024-167486",
   "sourceId": 167486,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Wednesday’s agenda – Request by the ECR Group",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 336 in favour, 242 against, 33 abstained. Result derived from the totals."
+    "headline": "Adopted — 336 in favour, 242 against, 33 abstained."
   },
   "committee": {
     "code": "ENVI",
@@ -2471,6 +2471,48 @@
     [
       254876,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      840,
+      1
+    ],
+    [
+      96868,
+      0
+    ],
+    [
+      125030,
+      2
+    ],
+    [
+      197394,
+      1
+    ],
+    [
+      197531,
+      0
+    ],
+    [
+      197546,
+      0
+    ],
+    [
+      197549,
+      0
+    ],
+    [
+      197574,
+      0
+    ],
+    [
+      197623,
+      1
+    ],
+    [
+      204336,
+      0
     ]
   ],
   "sources": [

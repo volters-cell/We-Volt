@@ -2898,6 +2898,40 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      28150,
+      1
+    ],
+    [
+      197475,
+      2
+    ],
+    [
+      256928,
+      2
+    ],
+    [
+      256942,
+      2
+    ],
+    [
+      256957,
+      2
+    ],
+    [
+      256959,
+      2
+    ],
+    [
+      257260,
+      2
+    ],
+    [
+      257262,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 24 October 2024",
@@ -2924,5 +2958,12 @@
   "topics": [
     "Armenia and Azerbaijan",
     "Human rights"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

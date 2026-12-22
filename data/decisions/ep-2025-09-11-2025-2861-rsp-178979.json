@@ -2898,6 +2898,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      197652,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 11 September 2025",
@@ -2921,5 +2927,12 @@
     }
   ],
   "countries": {},
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "votedOn": "Proposition de résolution (ensemble du texte)",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
+  ]
 }

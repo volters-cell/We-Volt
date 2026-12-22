@@ -2898,6 +2898,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      124858,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 22 January 2026",
@@ -2923,5 +2929,12 @@
   "countries": {},
   "topics": [
     "China"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

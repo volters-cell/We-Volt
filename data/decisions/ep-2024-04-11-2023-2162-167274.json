@@ -2,7 +2,7 @@
   "id": "ep-2024-04-11-2023-2162-167274",
   "sourceId": 167274,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Discharge 2022: European Securities and Markets Authority",
@@ -18,7 +18,7 @@
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 526 in favour, 35 against, 36 abstained. Result derived from the totals."
+    "headline": "Adopted — 526 in favour, 35 against, 36 abstained."
   },
   "committee": {
     "code": "CONT",
@@ -2414,6 +2414,24 @@
     [
       254876,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      28297,
+      0
+    ],
+    [
+      124780,
+      1
+    ],
+    [
+      197806,
+      1
+    ],
+    [
+      243912,
+      1
     ]
   ],
   "sources": [

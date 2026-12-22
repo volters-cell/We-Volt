@@ -2898,6 +2898,20 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      125106,
+      1
+    ],
+    [
+      185341,
+      1
+    ],
+    [
+      256884,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 23 October 2025",
@@ -2923,5 +2937,9 @@
   "countries": {},
   "topics": [
     "Environment"
+  ],
+  "tabledBy": [
+    "ESN",
+    "Members"
   ]
 }

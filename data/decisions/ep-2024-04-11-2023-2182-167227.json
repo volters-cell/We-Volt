@@ -2,7 +2,7 @@
   "id": "ep-2024-04-11-2023-2182-167227",
   "sourceId": 167227,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Discharge 2022: Performance, financial management and control of EU agencies",
@@ -18,7 +18,7 @@
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 520 in favour, 69 against, 4 abstained. Result derived from the totals."
+    "headline": "Adopted — 520 in favour, 69 against, 4 abstained."
   },
   "committee": {
     "code": "CONT",
@@ -2397,6 +2397,16 @@
     ],
     [
       254876,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      197520,
+      0
+    ],
+    [
+      197544,
       0
     ]
   ],

@@ -2923,5 +2923,8 @@
   "countries": {},
   "topics": [
     "Food and farming"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

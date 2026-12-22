@@ -2898,6 +2898,24 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      257046,
+      1
+    ],
+    [
+      257047,
+      1
+    ],
+    [
+      257054,
+      0
+    ],
+    [
+      257077,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 23 October 2025",
@@ -2923,5 +2941,8 @@
   "countries": {},
   "topics": [
     "Defence and security"
+  ],
+  "tabledBy": [
+    "The Left"
   ]
 }

@@ -2894,6 +2894,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      107212,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 10 March 2026",
@@ -2921,5 +2927,8 @@
     "code": "ITRE",
     "label": "Industry, Research and Energy",
     "short": "Industry and Energy"
-  }
+  },
+  "tabledBy": [
+    "ITRE"
+  ]
 }

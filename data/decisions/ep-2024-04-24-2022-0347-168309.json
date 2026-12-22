@@ -2,7 +2,7 @@
   "id": "ep-2024-04-24-2022-0347-168309",
   "sourceId": 168309,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Ambient air quality and cleaner air for Europe",
@@ -15,11 +15,14 @@
     "url": null
   },
   "document": "A9-0233/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 381 in favour, 225 against, 17 abstained. Result derived from the totals."
+    "headline": "Adopted — 381 in favour, 225 against, 17 abstained."
   },
   "committee": {
     "code": "ENVI",
@@ -2518,6 +2521,56 @@
     ],
     [
       254876,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      96791,
+      0
+    ],
+    [
+      125106,
+      0
+    ],
+    [
+      185341,
+      0
+    ],
+    [
+      197467,
+      0
+    ],
+    [
+      197469,
+      0
+    ],
+    [
+      197515,
+      0
+    ],
+    [
+      197536,
+      0
+    ],
+    [
+      197557,
+      0
+    ],
+    [
+      197652,
+      1
+    ],
+    [
+      204733,
+      2
+    ],
+    [
+      239257,
+      1
+    ],
+    [
+      240478,
       0
     ]
   ],

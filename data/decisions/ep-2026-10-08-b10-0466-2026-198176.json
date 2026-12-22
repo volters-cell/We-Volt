@@ -2,7 +2,7 @@
   "id": "ep-2026-10-08-b10-0466-2026-198176",
   "sourceId": 198176,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Monacolins from red yeast rice",
@@ -17,13 +17,16 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B10-0466/2026"
   },
   "document": "B10-0466/2026",
+  "tabledBy": [
+    "Members"
+  ],
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission to withdraw the draft regulation and submit a new one to the committee"
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 291 in favour, 276 against, 13 abstained. Result derived from the totals."
+    "headline": "Rejected — 291 in favour, 276 against, 13 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2346,6 +2349,24 @@
     ],
     [
       278815,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      2152,
+      1
+    ],
+    [
+      257024,
+      0
+    ],
+    [
+      257029,
+      0
+    ],
+    [
+      257130,
       1
     ]
   ],

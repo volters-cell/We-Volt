@@ -2898,6 +2898,12 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      257078,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 19 June 2025",
@@ -2920,5 +2926,8 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "tabledBy": [
+    "ITRE"
+  ]
 }

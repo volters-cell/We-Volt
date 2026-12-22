@@ -2,7 +2,7 @@
   "id": "ep-2026-10-08-2026-2790-197887",
   "sourceId": 197887,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Upcoming EU anti-corruption strategy",
@@ -15,6 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2790"
   },
   "document": "B10-0423/2026",
+  "tabledBy": [
+    "PfE"
+  ],
   "summary": "",
   "whatItMeans": [
     "Calls on the Member States that have yet to join the EPPO to do so without further delay",
@@ -23,7 +26,7 @@
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 198 in favour, 378 against, 12 abstained. Result derived from the totals."
+    "headline": "Rejected — 198 in favour, 378 against, 12 abstained."
   },
   "committee": {
     "code": "LIBE",
@@ -2383,6 +2386,20 @@
     [
       278815,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      96830,
+      1
+    ],
+    [
+      197648,
+      1
+    ],
+    [
+      204336,
+      0
     ]
   ],
   "sources": [

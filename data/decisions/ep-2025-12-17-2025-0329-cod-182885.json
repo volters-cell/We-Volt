@@ -2898,6 +2898,24 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      5392,
+      0
+    ],
+    [
+      112748,
+      1
+    ],
+    [
+      218347,
+      0
+    ],
+    [
+      257123,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 17 December 2025",
@@ -2923,5 +2941,9 @@
   "countries": {},
   "topics": [
     "Environment"
+  ],
+  "tabledBy": [
+    "Greens/EFA",
+    "The Left"
   ]
 }

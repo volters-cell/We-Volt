@@ -2,7 +2,7 @@
   "id": "ep-2024-04-10-a9-0329-2023-168148",
   "sourceId": 168148,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Wednesday’s agenda – Request by the ECR Group (A9-0329/2023, postponement of vote)",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 70 in favour, 277 against, 27 abstained. Result derived from the totals."
+    "headline": "Rejected — 70 in favour, 277 against, 27 abstained."
   },
   "committee": {
     "code": "ENVI",
@@ -1522,6 +1522,12 @@
     ],
     [
       254720,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      197445,
       1
     ]
   ],

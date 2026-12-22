@@ -2,7 +2,7 @@
   "id": "ep-2026-10-06-2025-0313-197472",
   "sourceId": 197472,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Funding arrangements and the use of a diversified funding strategy",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 462 in favour, 121 against, 75 abstained. Result derived from the totals."
+    "headline": "Adopted — 462 in favour, 121 against, 75 abstained."
   },
   "committee": {
     "code": "ECON",
@@ -2659,6 +2659,32 @@
     [
       280663,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      23788,
+      0
+    ],
+    [
+      96812,
+      0
+    ],
+    [
+      125042,
+      0
+    ],
+    [
+      197623,
+      1
+    ],
+    [
+      230085,
+      2
+    ],
+    [
+      256903,
+      2
     ]
   ],
   "sources": [

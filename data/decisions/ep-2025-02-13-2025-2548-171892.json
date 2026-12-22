@@ -2,7 +2,7 @@
   "id": "ep-2025-02-13-2025-2548-171892",
   "sourceId": 171892,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Continuing detention and risk of the death penalty for individuals in Nigeria charged with blasphemy, notably the case of Yahaya Sharif-Aminu",
@@ -15,6 +15,9 @@
     "url": null
   },
   "document": "B10-0104/2025",
+  "tabledBy": [
+    "PfE"
+  ],
   "summary": "",
   "whatItMeans": [
     "Calls on Nigerian authorities, pending Sharif-Aminuʼs release, to ensure his appropriate treatment in custody and allow regular access to his family and lawyer",
@@ -23,7 +26,7 @@
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 246 in favour, 259 against, 20 abstained. Result derived from the totals."
+    "headline": "Rejected — 246 in favour, 259 against, 20 abstained."
   },
   "committee": null,
   "rollCalls": 2,
@@ -2127,6 +2130,16 @@
     [
       261797,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      1927,
+      1
+    ],
+    [
+      257046,
+      2
     ]
   ],
   "sources": [

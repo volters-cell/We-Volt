@@ -2898,6 +2898,24 @@
       3
     ]
   ],
+  "corrections": [
+    [
+      96833,
+      2
+    ],
+    [
+      256850,
+      1
+    ],
+    [
+      257050,
+      0
+    ],
+    [
+      257054,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 18 June 2025",
@@ -2923,5 +2941,8 @@
   "countries": {},
   "topics": [
     "Egypt"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

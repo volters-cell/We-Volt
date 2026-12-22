@@ -2898,6 +2898,24 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      96810,
+      0
+    ],
+    [
+      124973,
+      2
+    ],
+    [
+      257022,
+      0
+    ],
+    [
+      257097,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 30 April 2026",
@@ -2923,5 +2941,12 @@
   "countries": {},
   "topics": [
     "Armenia and Azerbaijan"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

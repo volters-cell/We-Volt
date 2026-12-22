@@ -2924,5 +2924,12 @@
   "topics": [
     "Cyprus"
   ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "votedOn": "Proposition de résolution (ensemble du texte)",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "The Left"
+  ]
 }

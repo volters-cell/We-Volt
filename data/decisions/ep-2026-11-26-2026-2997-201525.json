@@ -2,7 +2,7 @@
   "id": "ep-2026-11-26-2026-2997-201525",
   "sourceId": 201525,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Supporting EU cities’ candidacies to host a new United Nations pillar for the independent assessment and ethical governance of AI",
@@ -15,6 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2997"
   },
   "document": "B10-0525/2026",
+  "tabledBy": [
+    "PfE"
+  ],
   "summary": "",
   "whatItMeans": [
     "Supports Milan’s candidacy, while remaining open to other European candidacies that may emerge",
@@ -22,7 +25,7 @@
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 184 in favour, 375 against, 20 abstained. Result derived from the totals."
+    "headline": "Rejected — 184 in favour, 375 against, 20 abstained."
   },
   "committee": null,
   "rollCalls": 9,
@@ -2342,6 +2345,12 @@
     [
       280663,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      230085,
+      2
     ]
   ],
   "sources": [

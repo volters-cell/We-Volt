@@ -2,7 +2,7 @@
   "id": "ep-2026-11-26-2026-2991-201490",
   "sourceId": 201490,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao",
@@ -15,11 +15,18 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2991"
   },
   "document": "B10-0544/2026",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 469 in favour, 9 against, 87 abstained. Result derived from the totals."
+    "headline": "Adopted — 469 in favour, 9 against, 87 abstained."
   },
   "committee": null,
   "rollCalls": 3,
@@ -2283,6 +2290,20 @@
     [
       278815,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      256851,
+      2
+    ],
+    [
+      256957,
+      2
+    ],
+    [
+      257012,
+      2
     ]
   ],
   "sources": [

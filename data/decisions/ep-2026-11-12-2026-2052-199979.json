@@ -2,7 +2,7 @@
   "id": "ep-2026-11-12-2026-2052-199979",
   "sourceId": 199979,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Amendment of the Statute for Members of the European Parliament, as regards proxy voting",
@@ -21,7 +21,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 578 in favour, 25 against, 4 abstained. Result derived from the totals."
+    "headline": "Adopted — 578 in favour, 25 against, 4 abstained."
   },
   "committee": {
     "code": "JURI",
@@ -2456,6 +2456,12 @@
     ],
     [
       280663,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      25758,
       0
     ]
   ],

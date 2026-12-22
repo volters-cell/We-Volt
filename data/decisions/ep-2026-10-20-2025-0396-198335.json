@@ -2,7 +2,7 @@
   "id": "ep-2026-10-20-2025-0396-198335",
   "sourceId": 198335,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Suspending the application of the rules on extended producer responsibility for waste, waste electrical and electronical equipment and single use plastic waste (Omnibus VIII on environmental legislation)",
@@ -19,11 +19,11 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 612 in favour, 8 against, 39 abstained. Result derived from the totals."
+    "headline": "Adopted — 612 in favour, 8 against, 39 abstained."
   },
   "committee": {
     "code": "ENVI",
-    "label": "Environment, Public Health and Food Safety",
+    "label": "Environment, Climate and Food Safety",
     "short": "Environment"
   },
   "rollCalls": 7,
@@ -2662,6 +2662,12 @@
     ],
     [
       280663,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      197699,
       0
     ]
   ],

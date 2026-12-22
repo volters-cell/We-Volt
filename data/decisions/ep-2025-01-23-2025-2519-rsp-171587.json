@@ -2898,6 +2898,20 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      220908,
+      0
+    ],
+    [
+      256966,
+      1
+    ],
+    [
+      257022,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 23 January 2025",
@@ -2924,5 +2938,10 @@
   "topics": [
     "Venezuela"
   ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "votedOn": "Proposition de résolution (ensemble du texte)",
+  "tabledBy": [
+    "EPP",
+    "ECR",
+    "Renew"
+  ]
 }

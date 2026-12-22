@@ -2898,6 +2898,16 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      193292,
+      1
+    ],
+    [
+      257085,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 27 November 2024",
@@ -2916,5 +2926,8 @@
     }
   ],
   "countries": {},
-  "topics": []
+  "topics": [],
+  "tabledBy": [
+    "PfE"
+  ]
 }

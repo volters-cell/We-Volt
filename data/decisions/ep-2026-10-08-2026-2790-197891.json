@@ -2,7 +2,7 @@
   "id": "ep-2026-10-08-2026-2790-197891",
   "sourceId": 197891,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Upcoming EU anti-corruption strategy",
@@ -23,7 +23,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 462 in favour, 115 against, 11 abstained. Result derived from the totals."
+    "headline": "Adopted — 462 in favour, 115 against, 11 abstained."
   },
   "committee": {
     "code": "LIBE",
@@ -2382,6 +2382,12 @@
     ],
     [
       278815,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      256917,
       0
     ]
   ],

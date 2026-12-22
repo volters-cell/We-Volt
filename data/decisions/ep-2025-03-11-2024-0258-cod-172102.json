@@ -2898,6 +2898,28 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      197500,
+      2
+    ],
+    [
+      197795,
+      1
+    ],
+    [
+      256844,
+      0
+    ],
+    [
+      257077,
+      0
+    ],
+    [
+      257118,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 11 March 2025",
@@ -2923,5 +2945,8 @@
   "countries": {},
   "topics": [
     "Moldova"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

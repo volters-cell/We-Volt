@@ -2898,6 +2898,16 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      197773,
+      0
+    ],
+    [
+      220896,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 7 October 2025",
@@ -2923,5 +2933,8 @@
   "countries": {},
   "topics": [
     "Transport"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

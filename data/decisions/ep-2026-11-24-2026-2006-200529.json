@@ -2,7 +2,7 @@
   "id": "ep-2026-11-24-2026-2006-200529",
   "sourceId": 200529,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Protection of the Union’s financial interests in the post-2027 multiannual financial framework through the revision of the anti-fraud architecture",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 552 in favour, 9 against, 101 abstained. Result derived from the totals."
+    "headline": "Adopted — 552 in favour, 9 against, 101 abstained."
   },
   "committee": {
     "code": "CONT",
@@ -2674,6 +2674,16 @@
     ],
     [
       280663,
+      2
+    ]
+  ],
+  "corrections": [
+    [
+      99878,
+      2
+    ],
+    [
+      257076,
       2
     ]
   ],

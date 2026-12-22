@@ -2,7 +2,7 @@
   "id": "ep-2024-04-24-2023-0227-168558",
   "sourceId": 168558,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Production and marketing of plant reproductive material",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 431 in favour, 104 against, 82 abstained. Result derived from the totals."
+    "headline": "Adopted — 431 in favour, 104 against, 82 abstained."
   },
   "committee": {
     "code": "AGRI",
@@ -2494,6 +2494,36 @@
     ],
     [
       254876,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      28219,
+      0
+    ],
+    [
+      96934,
+      0
+    ],
+    [
+      197470,
+      2
+    ],
+    [
+      197566,
+      1
+    ],
+    [
+      197621,
+      2
+    ],
+    [
+      197720,
+      0
+    ],
+    [
+      251268,
       0
     ]
   ],

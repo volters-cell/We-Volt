@@ -2,7 +2,7 @@
   "id": "ep-2026-11-25-a10-0298-2026-200537",
   "sourceId": 200537,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Amendments to Parliament’s Rules of Procedure on proxy voting during pregnancy and immediately after childbirth",
@@ -20,7 +20,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 627 in favour, 25 against, 5 abstained. Result derived from the totals."
+    "headline": "Adopted — 627 in favour, 25 against, 5 abstained."
   },
   "committee": {
     "code": "AFCO",
@@ -2656,6 +2656,24 @@
     [
       280663,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      197543,
+      0
+    ],
+    [
+      197557,
+      0
+    ],
+    [
+      204332,
+      0
+    ],
+    [
+      257125,
+      2
     ]
   ],
   "sources": [

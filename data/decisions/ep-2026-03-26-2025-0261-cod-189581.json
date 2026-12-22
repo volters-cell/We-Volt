@@ -2894,6 +2894,16 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      256908,
+      0
+    ],
+    [
+      256926,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 26 March 2026",
@@ -2924,5 +2934,8 @@
   },
   "topics": [
     "Trade"
+  ],
+  "tabledBy": [
+    "The Left"
   ]
 }

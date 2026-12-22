@@ -2,7 +2,7 @@
   "id": "ep-2024-04-23-2024-2663-168696",
   "sourceId": 168696,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Recommendation for a decision not to oppose a delegated act: rules on the ratio for GAEC Standard 1",
@@ -15,11 +15,14 @@
     "url": null
   },
   "document": "B9-0199/2024",
+  "tabledBy": [
+    "AGRI"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 417 in favour, 162 against, 25 abstained. Result derived from the totals."
+    "headline": "Adopted — 417 in favour, 162 against, 25 abstained."
   },
   "committee": {
     "code": "AGRI",
@@ -2442,6 +2445,24 @@
     ],
     [
       254876,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      112748,
+      0
+    ],
+    [
+      124985,
+      0
+    ],
+    [
+      197490,
+      0
+    ],
+    [
+      197844,
       0
     ]
   ],

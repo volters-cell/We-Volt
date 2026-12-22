@@ -2,7 +2,7 @@
   "id": "ep-2024-03-13-2023-0155-166034",
   "sourceId": 166034,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Minimum requirements on minimum breaks and daily and weekly rest periods in the occasional passenger transport sector",
@@ -15,11 +15,14 @@
     "url": null
   },
   "document": "A9-0370/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 482 in favour, 120 against, 20 abstained. Result derived from the totals."
+    "headline": "Adopted — 482 in favour, 120 against, 20 abstained."
   },
   "committee": {
     "code": "TRAN",
@@ -2514,6 +2517,20 @@
     ],
     [
       253043,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      197435,
+      2
+    ],
+    [
+      197889,
+      1
+    ],
+    [
+      204733,
       0
     ]
   ],

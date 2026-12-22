@@ -2898,6 +2898,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      220801,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 12 February 2026",
@@ -2923,5 +2929,13 @@
   "countries": {},
   "topics": [
     "Iran"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
   ]
 }

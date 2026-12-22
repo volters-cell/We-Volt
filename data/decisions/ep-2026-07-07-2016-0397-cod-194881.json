@@ -2898,6 +2898,28 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      99878,
+      1
+    ],
+    [
+      101585,
+      1
+    ],
+    [
+      256831,
+      2
+    ],
+    [
+      262021,
+      1
+    ],
+    [
+      277178,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 7 July 2026",
@@ -2925,5 +2947,8 @@
     "code": "EMPL",
     "label": "Employment and Social Affairs",
     "short": "Employment"
-  }
+  },
+  "tabledBy": [
+    "committee"
+  ]
 }

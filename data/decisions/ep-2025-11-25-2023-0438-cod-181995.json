@@ -2899,6 +2899,16 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      197466,
+      1
+    ],
+    [
+      197786,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 25 November 2025",
@@ -2924,5 +2934,8 @@
   "countries": {},
   "topics": [
     "Justice and policing"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

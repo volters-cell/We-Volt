@@ -2,7 +2,7 @@
   "id": "ep-2026-12-15-b10-0550-2026-202903",
   "sourceId": 202903,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: maximum residue levels for cycloxydim, ethofumesate, folpet, mepiquat and quinmerac",
@@ -17,6 +17,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B10-0550/2026"
   },
   "document": "B10-0550/2026",
+  "tabledBy": [
+    "PfE"
+  ],
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission to maintain the MRL for folpet in bananas at 0,03 mg/kg",
@@ -25,7 +28,7 @@
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 231 in favour, 397 against, 18 abstained. Result derived from the totals."
+    "headline": "Rejected — 231 in favour, 397 against, 18 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2613,6 +2616,12 @@
     [
       280663,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      206158,
+      1
     ]
   ],
   "sources": [

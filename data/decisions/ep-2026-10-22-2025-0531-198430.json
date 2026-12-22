@@ -2,7 +2,7 @@
   "id": "ep-2026-10-22-2025-0531-198430",
   "sourceId": 198430,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Simplification of certain requirements and procedures for chemical products",
@@ -15,11 +15,14 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0531"
   },
   "document": "A10-0104/2026",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 477 in favour, 59 against, 41 abstained. Result derived from the totals."
+    "headline": "Adopted — 477 in favour, 59 against, 41 abstained."
   },
   "committee": {
     "code": "IMCO",
@@ -2334,6 +2337,24 @@
     ],
     [
       280663,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      197470,
+      1
+    ],
+    [
+      256908,
+      0
+    ],
+    [
+      256915,
+      1
+    ],
+    [
+      260035,
       0
     ]
   ],

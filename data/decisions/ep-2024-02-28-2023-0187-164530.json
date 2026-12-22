@@ -2,7 +2,7 @@
   "id": "ep-2024-02-28-2023-0187-164530",
   "sourceId": 164530,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Faster and Safer Relief of Excess Withholding Taxes",
@@ -18,7 +18,7 @@
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 541 in favour, 36 against, 23 abstained. Result derived from the totals."
+    "headline": "Adopted — 541 in favour, 36 against, 23 abstained."
   },
   "committee": {
     "code": "ECON",
@@ -2425,6 +2425,20 @@
     ],
     [
       253043,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      96922,
+      0
+    ],
+    [
+      185771,
+      0
+    ],
+    [
+      197766,
       0
     ]
   ],

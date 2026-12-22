@@ -2,7 +2,7 @@
   "id": "ep-2025-04-03-2025-2627-174972",
   "sourceId": 174972,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Prosecution of journalists in Cameroon, notably the cases of Amadou Vamoulké, Kingsley Fomunyuy Njoka, Mancho Bibixy, Thomas Awah Junior, Tsi Conrad",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 418 in favour, 108 against, 59 abstained. Result derived from the totals."
+    "headline": "Adopted — 418 in favour, 108 against, 59 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2362,6 +2362,12 @@
     ],
     [
       262021,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      124736,
       0
     ]
   ],

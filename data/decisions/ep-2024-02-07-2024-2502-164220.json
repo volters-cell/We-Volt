@@ -2,7 +2,7 @@
   "id": "ep-2024-02-07-2024-2502-164220",
   "sourceId": 164220,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Rule of law and media freedom in Greece",
@@ -15,10 +15,16 @@
     "url": null
   },
   "document": "B9-0098/2024",
+  "tabledBy": [
+    "S&D",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
+  ],
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 330 in favour, 254 against, 26 abstained. Result derived from the totals."
+    "headline": "Adopted — 330 in favour, 254 against, 26 abstained."
   },
   "committee": null,
   "rollCalls": 2,
@@ -2462,6 +2468,24 @@
     [
       251874,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      5565,
+      1
+    ],
+    [
+      33982,
+      1
+    ],
+    [
+      124973,
+      1
+    ],
+    [
+      197769,
+      0
     ]
   ],
   "sources": [

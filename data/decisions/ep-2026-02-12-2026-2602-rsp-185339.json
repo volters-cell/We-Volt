@@ -2898,6 +2898,16 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      197831,
+      1
+    ],
+    [
+      204336,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 12 February 2026",
@@ -2923,5 +2933,13 @@
   "countries": {},
   "topics": [
     "Syria"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
   ]
 }

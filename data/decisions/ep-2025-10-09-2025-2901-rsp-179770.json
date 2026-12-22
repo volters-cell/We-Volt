@@ -2898,6 +2898,12 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      256896,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 9 October 2025",
@@ -2923,5 +2929,12 @@
   "countries": {},
   "topics": [
     "Russia"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

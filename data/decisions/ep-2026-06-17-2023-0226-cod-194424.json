@@ -2899,6 +2899,36 @@
       3
     ]
   ],
+  "corrections": [
+    [
+      112744,
+      0
+    ],
+    [
+      125068,
+      2
+    ],
+    [
+      185341,
+      0
+    ],
+    [
+      197553,
+      0
+    ],
+    [
+      197572,
+      0
+    ],
+    [
+      244571,
+      0
+    ],
+    [
+      257125,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 17 June 2026",
@@ -2924,10 +2954,14 @@
   "countries": {},
   "committee": {
     "code": "ENVI",
-    "label": "Environment, Public Health and Food Safety",
+    "label": "Environment, Climate and Food Safety",
     "short": "Environment"
   },
   "topics": [
     "Food and farming"
+  ],
+  "tabledBy": [
+    "The Left",
+    "Greens/EFA"
   ]
 }

@@ -2,7 +2,7 @@
   "id": "ep-2024-04-11-2023-2132-168071",
   "sourceId": 168071,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Discharge 2022: EU general budget – Court of Justice of the European Union",
@@ -18,7 +18,7 @@
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 550 in favour, 55 against, 6 abstained. Result derived from the totals."
+    "headline": "Adopted — 550 in favour, 55 against, 6 abstained."
   },
   "committee": {
     "code": "CONT",
@@ -2470,6 +2470,48 @@
     [
       254876,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      124712,
+      0
+    ],
+    [
+      124771,
+      1
+    ],
+    [
+      131580,
+      1
+    ],
+    [
+      197623,
+      1
+    ],
+    [
+      197627,
+      1
+    ],
+    [
+      197628,
+      1
+    ],
+    [
+      197687,
+      1
+    ],
+    [
+      197691,
+      1
+    ],
+    [
+      202352,
+      2
+    ],
+    [
+      236050,
+      1
     ]
   ],
   "sources": [

@@ -2,7 +2,7 @@
   "id": "ep-2024-04-25-2024-2698-169157",
   "sourceId": 169157,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Azerbaijan, notably the repression of civil society and the cases of Dr Gubad Ibadoghlu and Ilhamiz Guliyev",
@@ -15,6 +15,13 @@
     "url": null
   },
   "document": "B9-0231/2024",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
+  ],
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission to reconsider the ‘strategic partnership’ with Azerbaijan in the field of energy in light of the country’s alarming human rights record",
@@ -23,7 +30,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 474 in favour, 4 against, 51 abstained. Result derived from the totals."
+    "headline": "Adopted — 474 in favour, 4 against, 51 abstained."
   },
   "committee": null,
   "rollCalls": 4,

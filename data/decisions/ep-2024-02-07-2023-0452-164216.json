@@ -2,7 +2,7 @@
   "id": "ep-2024-02-07-2023-0452-164216",
   "sourceId": 164216,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Temporary derogation: combating online child sexual abuse",
@@ -21,7 +21,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 496 in favour, 111 against, 22 abstained. Result derived from the totals."
+    "headline": "Adopted — 496 in favour, 111 against, 22 abstained."
   },
   "committee": {
     "code": "LIBE",
@@ -2544,6 +2544,24 @@
     ],
     [
       251874,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      183916,
+      1
+    ],
+    [
+      197731,
+      1
+    ],
+    [
+      197817,
+      1
+    ],
+    [
+      250235,
       0
     ]
   ],

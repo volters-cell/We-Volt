@@ -2898,6 +2898,20 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      197581,
+      1
+    ],
+    [
+      256870,
+      1
+    ],
+    [
+      257020,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 10 February 2026",
@@ -2925,5 +2939,10 @@
     "code": "LIBE",
     "label": "Civil Liberties, Justice and Home Affairs",
     "short": "Civil Liberties"
-  }
+  },
+  "tabledBy": [
+    "The Left",
+    "S&D",
+    "Greens/EFA"
+  ]
 }

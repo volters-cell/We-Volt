@@ -2,7 +2,7 @@
   "id": "ep-2024-04-24-2021-0240-168456",
   "sourceId": 168456,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Establishing the Authority for Anti-Money Laundering and Countering the Financing of Terrorism",
@@ -15,11 +15,14 @@
     "url": null
   },
   "document": "A9-0128/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 482 in favour, 47 against, 38 abstained. Result derived from the totals."
+    "headline": "Adopted — 482 in favour, 47 against, 38 abstained."
   },
   "committee": {
     "code": "LIBE",

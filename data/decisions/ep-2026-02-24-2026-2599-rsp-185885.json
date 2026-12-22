@@ -2898,6 +2898,16 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      197636,
+      0
+    ],
+    [
+      257015,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 24 February 2026",
@@ -2923,5 +2933,13 @@
   "countries": {},
   "topics": [
     "Ukraine"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "Members"
   ]
 }

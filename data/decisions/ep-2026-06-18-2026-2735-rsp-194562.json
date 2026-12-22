@@ -2898,6 +2898,20 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      96791,
+      0
+    ],
+    [
+      190574,
+      2
+    ],
+    [
+      257132,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 18 June 2026",
@@ -2923,5 +2937,10 @@
   "countries": {},
   "topics": [
     "Cuba"
+  ],
+  "tabledBy": [
+    "EPP",
+    "ECR",
+    "Renew"
   ]
 }

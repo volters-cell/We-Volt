@@ -2,7 +2,7 @@
   "id": "ep-2024-04-10-a8-0212-2017-167678",
   "sourceId": 167678,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Establishment of ‘Eurodac’ for the comparison of fingerprints for the effective application of Regulation (EU) No 604/2013, for identifying an illegally staying third-country national or stateless person and on requests for the comparison with Eurodac data by Member States’ law enforcement authorities and Europol for law enforcement purposes",
@@ -17,10 +17,13 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A8-0212/2017"
   },
   "document": "A8-0212/2017",
+  "tabledBy": [
+    "ID"
+  ],
   "summary": "",
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 100 in favour, 519 against, 4 abstained. Result derived from the totals."
+    "headline": "Rejected — 100 in favour, 519 against, 4 abstained."
   },
   "committee": {
     "code": "LIBE",
@@ -2519,6 +2522,24 @@
     ],
     [
       254876,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      23699,
+      0
+    ],
+    [
+      124739,
+      1
+    ],
+    [
+      206158,
+      1
+    ],
+    [
+      254722,
       1
     ]
   ],

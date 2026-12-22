@@ -2,7 +2,7 @@
   "id": "ep-2024-02-28-2023-0128-164605",
   "sourceId": 164605,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Supplementary protection certificate for plant protection products",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 523 in favour, 26 against, 69 abstained. Result derived from the totals."
+    "headline": "Adopted — 523 in favour, 26 against, 69 abstained."
   },
   "committee": {
     "code": "JURI",
@@ -2498,6 +2498,16 @@
     ],
     [
       253043,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      28297,
+      0
+    ],
+    [
+      124877,
       0
     ]
   ],

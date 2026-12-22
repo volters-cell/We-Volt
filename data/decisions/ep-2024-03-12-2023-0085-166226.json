@@ -2,7 +2,7 @@
   "id": "ep-2024-03-12-2023-0085-166226",
   "sourceId": 166226,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Substantiation and communication of explicit environmental claims (Green Claims Directive)",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 467 in favour, 65 against, 74 abstained. Result derived from the totals."
+    "headline": "Adopted — 467 in favour, 65 against, 74 abstained."
   },
   "committee": {
     "code": "IMCO",
@@ -2451,6 +2451,12 @@
     [
       253043,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      96780,
+      1
     ]
   ],
   "sources": [

@@ -2,7 +2,7 @@
   "id": "ep-2024-04-10-a9-0144-2024-167032",
   "sourceId": 167032,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Agreement between the European Union and the Principality of Liechtenstein on supplementary rules in relation to the instrument for financial support for border management and visa policy, as part of the Integrated Border Management Fund",
@@ -21,7 +21,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 492 in favour, 32 against, 75 abstained. Result derived from the totals."
+    "headline": "Adopted — 492 in favour, 32 against, 75 abstained."
   },
   "committee": {
     "code": "LIBE",
@@ -2424,6 +2424,12 @@
     ],
     [
       254876,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      96830,
       0
     ]
   ],

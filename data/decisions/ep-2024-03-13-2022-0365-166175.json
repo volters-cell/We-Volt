@@ -2,7 +2,7 @@
   "id": "ep-2024-03-13-2022-0365-166175",
   "sourceId": 166175,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Type-approval of motor vehicles and engines with respect to their emissions and battery durability (Euro 7)",
@@ -15,11 +15,14 @@
     "url": null
   },
   "document": "A9-0298/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 297 in favour, 190 against, 37 abstained. Result derived from the totals."
+    "headline": "Adopted — 297 in favour, 190 against, 37 abstained."
   },
   "committee": {
     "code": "ENVI",
@@ -2122,6 +2125,36 @@
     ],
     [
       253043,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      2054,
+      1
+    ],
+    [
+      28340,
+      2
+    ],
+    [
+      34578,
+      2
+    ],
+    [
+      124799,
+      2
+    ],
+    [
+      124873,
+      1
+    ],
+    [
+      197792,
+      2
+    ],
+    [
+      197800,
       0
     ]
   ],

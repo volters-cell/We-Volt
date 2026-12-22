@@ -2,7 +2,7 @@
   "id": "ep-2026-11-12-2025-0207-199991",
   "sourceId": 199991,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "European Chemicals Agency",
@@ -16,6 +16,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0207"
   },
   "document": "A10-0093/2026",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [
     "Underlines the importance of regularly assessing the level of fees in the light of changes in costs, in line with Commission Delegated Regulation (EU) 2019/715[7]",
@@ -23,11 +26,11 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 561 in favour, 13 against, 39 abstained. Result derived from the totals."
+    "headline": "Adopted — 561 in favour, 13 against, 39 abstained."
   },
   "committee": {
     "code": "ENVI",
-    "label": "Environment, Public Health and Food Safety",
+    "label": "Environment, Climate and Food Safety",
     "short": "Environment"
   },
   "rollCalls": 1,

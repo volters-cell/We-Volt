@@ -2890,6 +2890,32 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      86057,
+      0
+    ],
+    [
+      257054,
+      0
+    ],
+    [
+      257061,
+      0
+    ],
+    [
+      257075,
+      0
+    ],
+    [
+      257112,
+      0
+    ],
+    [
+      257301,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 19 September 2024",
@@ -2916,5 +2942,13 @@
   "topics": [
     "Belarus",
     "Human rights"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
   ]
 }

@@ -2,7 +2,7 @@
   "id": "ep-2026-11-25-a10-0293-2026-200977",
   "sourceId": 200977,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Euratom research and training programme 2028-2032",
@@ -21,7 +21,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 512 in favour, 96 against, 48 abstained. Result derived from the totals."
+    "headline": "Adopted — 512 in favour, 96 against, 48 abstained."
   },
   "committee": {
     "code": "ITRE",
@@ -2653,6 +2653,48 @@
     [
       280663,
       2
+    ]
+  ],
+  "corrections": [
+    [
+      185619,
+      1
+    ],
+    [
+      190713,
+      2
+    ],
+    [
+      197440,
+      1
+    ],
+    [
+      197652,
+      2
+    ],
+    [
+      197670,
+      1
+    ],
+    [
+      220896,
+      2
+    ],
+    [
+      236053,
+      1
+    ],
+    [
+      256910,
+      1
+    ],
+    [
+      256912,
+      1
+    ],
+    [
+      257106,
+      0
     ]
   ],
   "sources": [

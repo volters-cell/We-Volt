@@ -2,7 +2,7 @@
   "id": "ep-2026-10-08-b10-0431-2026-198193",
   "sourceId": 198193,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Lead in gunshot",
@@ -17,6 +17,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B10-0431/2026"
   },
   "document": "B10-0431/2026",
+  "tabledBy": [
+    "ECR"
+  ],
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission to replace the fixed three-year recovery interval with a risk-based approach reflecting soil and water monitoring, actual lead accumulation and the technical and economic viability of recovery[14]",
@@ -24,7 +27,7 @@
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 166 in favour, 346 against, 21 abstained. Result derived from the totals."
+    "headline": "Rejected — 166 in favour, 346 against, 21 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2160,6 +2163,20 @@
     [
       278815,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      97968,
+      0
+    ],
+    [
+      124828,
+      1
+    ],
+    [
+      257062,
+      2
     ]
   ],
   "sources": [

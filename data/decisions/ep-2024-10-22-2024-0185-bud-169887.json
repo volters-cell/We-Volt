@@ -2898,6 +2898,16 @@
       3
     ]
   ],
+  "corrections": [
+    [
+      256900,
+      1
+    ],
+    [
+      257025,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 22 October 2024",

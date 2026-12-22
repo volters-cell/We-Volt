@@ -2,7 +2,7 @@
   "id": "ep-2024-02-29-2024-2579-165939",
   "sourceId": 165939,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Murder of Alexei Navalny and the need for EU action in support of political prisoners and oppressed civil society in Russia",
@@ -15,10 +15,18 @@
     "url": null
   },
   "document": "B9-0152/2024",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "Renew",
+    "Greens/EFA",
+    "ECR",
+    "Members"
+  ],
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 506 in favour, 9 against, 32 abstained. Result derived from the totals."
+    "headline": "Adopted — 506 in favour, 9 against, 32 abstained."
   },
   "committee": null,
   "rollCalls": 6,
@@ -2210,6 +2218,12 @@
     [
       253043,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      197468,
+      2
     ]
   ],
   "sources": [

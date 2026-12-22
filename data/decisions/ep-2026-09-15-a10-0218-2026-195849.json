@@ -2,7 +2,7 @@
   "id": "ep-2026-09-15-a10-0218-2026-195849",
   "sourceId": 195849,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Implementation of the Council Recommendation on a Bridge to Jobs – Reinforcing the Youth Guarantee",
@@ -23,7 +23,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 530 in favour, 77 against, 61 abstained. Result derived from the totals."
+    "headline": "Adopted — 530 in favour, 77 against, 61 abstained."
   },
   "committee": {
     "code": "EMPL",
@@ -2703,6 +2703,64 @@
     [
       278815,
       2
+    ]
+  ],
+  "corrections": [
+    [
+      96675,
+      0
+    ],
+    [
+      124877,
+      2
+    ],
+    [
+      124884,
+      2
+    ],
+    [
+      125023,
+      0
+    ],
+    [
+      187917,
+      0
+    ],
+    [
+      197398,
+      0
+    ],
+    [
+      197466,
+      0
+    ],
+    [
+      197500,
+      0
+    ],
+    [
+      197501,
+      2
+    ],
+    [
+      197545,
+      2
+    ],
+    [
+      197553,
+      2
+    ],
+    [
+      197780,
+      1
+    ],
+    [
+      256916,
+      0
+    ],
+    [
+      256969,
+      0
     ]
   ],
   "sources": [

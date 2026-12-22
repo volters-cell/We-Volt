@@ -2917,5 +2917,8 @@
     "code": "EMPL",
     "label": "Employment and Social Affairs",
     "short": "Employment"
-  }
+  },
+  "tabledBy": [
+    "EMPL"
+  ]
 }

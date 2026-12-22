@@ -2,7 +2,7 @@
   "id": "ep-2025-04-03-2025-2612-175000",
   "sourceId": 175000,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Targeted attacks against Christians in the Democratic Republic of the Congo – defending religious freedom and security",
@@ -15,13 +15,20 @@
     "url": null
   },
   "document": "B10-0215/2025",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
+  ],
   "summary": "",
   "whatItMeans": [
     "Condemns in the strongest terms the terrorist attacks and targeted massacre of Christians carried out by the ADF in the eastern DRC; expresses its solidarity with the families of the victims and with Christian communities"
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 46 in favour, 466 against, 14 abstained. Result derived from the totals."
+    "headline": "Rejected — 46 in favour, 466 against, 14 abstained."
   },
   "committee": null,
   "rollCalls": 2,
@@ -2129,6 +2136,28 @@
     [
       262021,
       2
+    ]
+  ],
+  "corrections": [
+    [
+      131580,
+      1
+    ],
+    [
+      256845,
+      1
+    ],
+    [
+      256878,
+      1
+    ],
+    [
+      256886,
+      1
+    ],
+    [
+      261796,
+      1
     ]
   ],
   "sources": [

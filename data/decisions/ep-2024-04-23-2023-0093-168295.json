@@ -2,7 +2,7 @@
   "id": "ep-2024-04-23-2023-0093-168295",
   "sourceId": 168295,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Transfer of proceedings in criminal matters",
@@ -15,10 +15,13 @@
     "url": null
   },
   "document": "A9-0008/2024",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 604 in favour, 2 against, 6 abstained. Result derived from the totals."
+    "headline": "Adopted — 604 in favour, 2 against, 6 abstained."
   },
   "committee": {
     "code": "LIBE",

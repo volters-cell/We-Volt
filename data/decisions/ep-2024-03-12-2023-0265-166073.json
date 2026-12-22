@@ -2,7 +2,7 @@
   "id": "ep-2024-03-12-2023-0265-166073",
   "sourceId": 166073,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Weights and dimensions of certain road vehicles",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 330 in favour, 207 against, 74 abstained. Result derived from the totals."
+    "headline": "Adopted — 330 in favour, 207 against, 74 abstained."
   },
   "committee": {
     "code": "TRAN",
@@ -2471,6 +2471,56 @@
     [
       253043,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      4246,
+      1
+    ],
+    [
+      124836,
+      1
+    ],
+    [
+      197501,
+      1
+    ],
+    [
+      197519,
+      1
+    ],
+    [
+      197526,
+      2
+    ],
+    [
+      197527,
+      1
+    ],
+    [
+      197538,
+      0
+    ],
+    [
+      197553,
+      1
+    ],
+    [
+      197559,
+      1
+    ],
+    [
+      197652,
+      1
+    ],
+    [
+      197677,
+      1
+    ],
+    [
+      249603,
+      1
     ]
   ],
   "sources": [

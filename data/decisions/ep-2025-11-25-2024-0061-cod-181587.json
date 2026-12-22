@@ -2898,6 +2898,40 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      124760,
+      0
+    ],
+    [
+      197553,
+      2
+    ],
+    [
+      197786,
+      1
+    ],
+    [
+      233862,
+      2
+    ],
+    [
+      257131,
+      1
+    ],
+    [
+      257132,
+      1
+    ],
+    [
+      262021,
+      0
+    ],
+    [
+      272024,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 25 November 2025",
@@ -2923,5 +2957,8 @@
   "countries": {},
   "topics": [
     "Defence and security"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

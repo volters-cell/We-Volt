@@ -2,7 +2,7 @@
   "id": "ep-2026-02-11-c10-0023-2026-184721",
   "sourceId": 184721,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Amending the multiannual financial framework for the years 2021 to 2027",
@@ -20,7 +20,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 490 in favour, 130 against, 32 abstained. Result derived from the totals."
+    "headline": "Adopted — 490 in favour, 130 against, 32 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2632,6 +2632,40 @@
     [
       272024,
       2
+    ]
+  ],
+  "corrections": [
+    [
+      23699,
+      1
+    ],
+    [
+      30123,
+      2
+    ],
+    [
+      256851,
+      1
+    ],
+    [
+      256925,
+      2
+    ],
+    [
+      256989,
+      1
+    ],
+    [
+      257007,
+      1
+    ],
+    [
+      257015,
+      2
+    ],
+    [
+      257070,
+      1
     ]
   ],
   "sources": [

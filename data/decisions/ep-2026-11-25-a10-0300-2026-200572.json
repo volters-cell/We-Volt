@@ -2,7 +2,7 @@
   "id": "ep-2026-11-25-a10-0300-2026-200572",
   "sourceId": 200572,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "VAT reverse-charge mechanism",
@@ -23,7 +23,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 409 in favour, 185 against, 30 abstained. Result derived from the totals."
+    "headline": "Adopted — 409 in favour, 185 against, 30 abstained."
   },
   "committee": {
     "code": "ECON",
@@ -2526,6 +2526,32 @@
     ],
     [
       280663,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      124691,
+      0
+    ],
+    [
+      127766,
+      0
+    ],
+    [
+      128483,
+      1
+    ],
+    [
+      197412,
+      0
+    ],
+    [
+      256900,
+      1
+    ],
+    [
+      256919,
       1
     ]
   ],

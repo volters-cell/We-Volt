@@ -2,7 +2,7 @@
   "id": "ep-2026-07-09-2026-2734-195609",
   "sourceId": 195609,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Joint communication on humanitarian aid",
@@ -15,6 +15,9 @@
     "url": null
   },
   "document": "B10-0339/2026",
+  "tabledBy": [
+    "Greens/EFA"
+  ],
   "summary": "",
   "whatItMeans": [
     "Stresses the importance of conflict-sensitive programming and calls on the Commission and partners to systematically integrate conflict analysis into humanitarian and development interventions in fragile contexts",
@@ -22,7 +25,7 @@
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 255 in favour, 315 against, 19 abstained. Result derived from the totals."
+    "headline": "Rejected — 255 in favour, 315 against, 19 abstained."
   },
   "committee": {
     "code": "DEVE",
@@ -2386,6 +2389,20 @@
     [
       278815,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      190713,
+      1
+    ],
+    [
+      197443,
+      2
+    ],
+    [
+      197445,
+      2
     ]
   ],
   "sources": [

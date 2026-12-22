@@ -2898,6 +2898,16 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      256994,
+      1
+    ],
+    [
+      257001,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 8 July 2026",
@@ -2928,5 +2938,8 @@
   },
   "topics": [
     "Energy"
+  ],
+  "tabledBy": [
+    "ITRE"
   ]
 }

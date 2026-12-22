@@ -2898,6 +2898,20 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      96709,
+      1
+    ],
+    [
+      197781,
+      1
+    ],
+    [
+      267485,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 28 April 2026",
@@ -2928,5 +2942,8 @@
   },
   "topics": [
     "The EU budget"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

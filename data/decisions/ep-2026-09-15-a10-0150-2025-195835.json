@@ -2,7 +2,7 @@
   "id": "ep-2026-09-15-a10-0150-2025-195835",
   "sourceId": 195835,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "General Fisheries Commission for the Mediterranean (GFCM): fishing in the GFCM Agreement area",
@@ -17,11 +17,14 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A10-0150/2025"
   },
   "document": "A10-0150/2025",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 580 in favour, 51 against, 39 abstained. Result derived from the totals."
+    "headline": "Adopted — 580 in favour, 51 against, 39 abstained."
   },
   "committee": {
     "code": "PECH",

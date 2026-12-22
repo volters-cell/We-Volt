@@ -2,7 +2,7 @@
   "id": "ep-2024-02-08-2021-0410-163742",
   "sourceId": 163742,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Automated data exchange for police cooperation (‘Prüm II’)",
@@ -15,11 +15,14 @@
     "url": null
   },
   "document": "A9-0200/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 451 in favour, 94 against, 10 abstained. Result derived from the totals."
+    "headline": "Adopted — 451 in favour, 94 against, 10 abstained."
   },
   "committee": {
     "code": "LIBE",
@@ -2247,6 +2250,12 @@
     [
       251874,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      197791,
+      1
     ]
   ],
   "sources": [

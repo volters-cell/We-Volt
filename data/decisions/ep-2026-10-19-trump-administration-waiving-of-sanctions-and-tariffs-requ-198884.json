@@ -2,7 +2,7 @@
   "id": "ep-2026-10-19-trump-administration-waiving-of-sanctions-and-tariffs-requ-198884",
   "sourceId": 198884,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Tuesday’s agenda – Request by the Renew Group – The Trump Administration waiving of sanctions and tariffs required on Russia",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 351 in favour, 38 against, 55 abstained. Result derived from the totals."
+    "headline": "Adopted — 351 in favour, 38 against, 55 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -1799,6 +1799,12 @@
     [
       280663,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      257054,
+      2
     ]
   ],
   "sources": [

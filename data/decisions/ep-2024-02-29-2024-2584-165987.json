@@ -2,7 +2,7 @@
   "id": "ep-2024-02-29-2024-2584-165987",
   "sourceId": 165987,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Critical situation in Cuba",
@@ -17,10 +17,15 @@
     "url": null
   },
   "document": "B9-0148/2024",
+  "tabledBy": [
+    "EPP",
+    "Renew",
+    "ECR"
+  ],
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 285 in favour, 172 against, 46 abstained. Result derived from the totals."
+    "headline": "Adopted — 285 in favour, 172 against, 46 abstained."
   },
   "committee": null,
   "rollCalls": 17,
@@ -2036,6 +2041,12 @@
     [
       253043,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      197435,
+      1
     ]
   ],
   "sources": [

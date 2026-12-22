@@ -2,7 +2,7 @@
   "id": "ep-2024-04-24-2022-0066-168703",
   "sourceId": 168703,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Combating violence against women and domestic violence",
@@ -15,11 +15,14 @@
     "url": null
   },
   "document": "A9-0234/2023",
+  "tabledBy": [
+    "Members"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 90 in favour, 518 against, 15 abstained. Result derived from the totals."
+    "headline": "Rejected — 90 in favour, 518 against, 15 abstained."
   },
   "committee": {
     "code": "LIBE",
@@ -2518,6 +2521,16 @@
     ],
     [
       254876,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      197638,
+      1
+    ],
+    [
+      197652,
       1
     ]
   ],

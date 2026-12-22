@@ -2,7 +2,7 @@
   "id": "ep-2026-10-20-2025-0385-198425",
   "sourceId": 198425,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Amendments to the Critical Raw Materials Act",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 470 in favour, 83 against, 108 abstained. Result derived from the totals."
+    "headline": "Adopted — 470 in favour, 83 against, 108 abstained."
   },
   "committee": {
     "code": "ITRE",
@@ -2670,6 +2670,24 @@
     ],
     [
       280663,
+      2
+    ]
+  ],
+  "corrections": [
+    [
+      23788,
+      2
+    ],
+    [
+      125068,
+      0
+    ],
+    [
+      257117,
+      1
+    ],
+    [
+      267485,
       2
     ]
   ],

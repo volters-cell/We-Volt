@@ -2,7 +2,7 @@
   "id": "ep-2024-02-29-2023-2114-164582",
   "sourceId": 164582,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Deepening EU integration in view of future enlargement",
@@ -18,7 +18,7 @@
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 305 in favour, 157 against, 71 abstained. Result derived from the totals."
+    "headline": "Adopted — 305 in favour, 157 against, 71 abstained."
   },
   "committee": {
     "code": "AFET",
@@ -2157,6 +2157,20 @@
     ],
     [
       253043,
+      2
+    ]
+  ],
+  "corrections": [
+    [
+      23781,
+      2
+    ],
+    [
+      197513,
+      2
+    ],
+    [
+      197517,
       2
     ]
   ],

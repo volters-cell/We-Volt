@@ -2898,6 +2898,12 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      96998,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 8 May 2025",
@@ -2924,5 +2930,8 @@
   "topics": [
     "Trade"
   ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "votedOn": "Proposition de résolution (ensemble du texte)",
+  "tabledBy": [
+    "IMCO"
+  ]
 }

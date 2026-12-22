@@ -2,7 +2,7 @@
   "id": "ep-2026-04-29-2025-0380-191549",
   "sourceId": 191549,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Market stability reserve for the buildings, road transport and additional sector",
@@ -19,11 +19,11 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 568 in favour, 24 against, 42 abstained. Result derived from the totals."
+    "headline": "Adopted — 568 in favour, 24 against, 42 abstained."
   },
   "committee": {
     "code": "ENVI",
-    "label": "Environment, Public Health and Food Safety",
+    "label": "Environment, Climate and Food Safety",
     "short": "Environment"
   },
   "rollCalls": 12,
@@ -2563,6 +2563,20 @@
     [
       277178,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      125027,
+      2
+    ],
+    [
+      197533,
+      0
+    ],
+    [
+      256910,
+      2
     ]
   ],
   "sources": [

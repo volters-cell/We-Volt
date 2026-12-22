@@ -2921,5 +2921,10 @@
     "code": "LIBE",
     "label": "Civil Liberties, Justice and Home Affairs",
     "short": "Civil Liberties"
-  }
+  },
+  "tabledBy": [
+    "ECR",
+    "ESN",
+    "PfE"
+  ]
 }

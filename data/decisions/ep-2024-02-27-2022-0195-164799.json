@@ -2,7 +2,7 @@
   "id": "ep-2024-02-27-2022-0195-164799",
   "sourceId": 164799,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Nature restoration",
@@ -15,10 +15,13 @@
     "url": null
   },
   "document": "A9-0220/2023",
+  "tabledBy": [
+    "ECR"
+  ],
   "summary": "",
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 201 in favour, 414 against, 12 abstained. Result derived from the totals."
+    "headline": "Rejected — 201 in favour, 414 against, 12 abstained."
   },
   "committee": {
     "code": "ENVI",
@@ -2534,6 +2537,24 @@
     [
       253008,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      197795,
+      1
+    ],
+    [
+      197798,
+      0
+    ],
+    [
+      197835,
+      1
+    ],
+    [
+      198096,
+      0
     ]
   ],
   "sources": [

@@ -2,7 +2,7 @@
   "id": "ep-2024-01-17-b9-0057-2024-163315",
   "sourceId": 163315,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Maximum residue levels for thiacloprid",
@@ -17,10 +17,13 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0057/2024"
   },
   "document": "B9-0057/2024",
+  "tabledBy": [
+    "ENVI"
+  ],
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 386 in favour, 186 against, 52 abstained. Result derived from the totals."
+    "headline": "Adopted — 386 in favour, 186 against, 52 abstained."
   },
   "committee": {
     "code": "ENVI",
@@ -2524,6 +2527,40 @@
     [
       251324,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      96756,
+      1
+    ],
+    [
+      96780,
+      1
+    ],
+    [
+      124806,
+      1
+    ],
+    [
+      124808,
+      1
+    ],
+    [
+      124861,
+      0
+    ],
+    [
+      124872,
+      0
+    ],
+    [
+      185341,
+      2
+    ],
+    [
+      247709,
+      0
     ]
   ],
   "sources": [

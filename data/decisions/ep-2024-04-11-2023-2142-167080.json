@@ -2,7 +2,7 @@
   "id": "ep-2024-04-11-2023-2142-167080",
   "sourceId": 167080,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Discharge 2022: Translation Centre for the Bodies of the European Union",
@@ -18,7 +18,7 @@
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 557 in favour, 39 against, 11 abstained. Result derived from the totals."
+    "headline": "Adopted — 557 in favour, 39 against, 11 abstained."
   },
   "committee": {
     "code": "CONT",
@@ -2453,6 +2453,16 @@
     ],
     [
       254876,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      124973,
+      0
+    ],
+    [
+      197587,
       0
     ]
   ],

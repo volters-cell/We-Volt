@@ -2898,6 +2898,16 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      124858,
+      2
+    ],
+    [
+      257043,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 13 March 2025",
@@ -2924,5 +2934,13 @@
   "topics": [
     "Sudan",
     "Human rights"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
   ]
 }

@@ -2898,6 +2898,16 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      96653,
+      1
+    ],
+    [
+      256966,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 19 June 2025",
@@ -2924,5 +2934,13 @@
   "topics": [
     "Georgia",
     "Education and culture"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "Members"
   ]
 }

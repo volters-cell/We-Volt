@@ -2,7 +2,7 @@
   "id": "ep-2024-01-17-2023-3021-163314",
   "sourceId": 163314,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Planned dissolution of key anti-corruption structures in Slovakia and its implications on the rule of law",
@@ -15,11 +15,18 @@
     "url": null
   },
   "document": "B9-0062/2024",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 496 in favour, 70 against, 64 abstained. Result derived from the totals."
+    "headline": "Adopted — 496 in favour, 70 against, 64 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2542,6 +2549,16 @@
     ],
     [
       251324,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      96880,
+      0
+    ],
+    [
+      197784,
       0
     ]
   ],

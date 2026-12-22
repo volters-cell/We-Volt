@@ -2,7 +2,7 @@
   "id": "ep-2026-12-15-a10-0329-2026-201688",
   "sourceId": 201688,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Simplification of some requirements and reduction of administrative burden in waste and industrial emissions legislation (Omnibus VIII on environmental legislation)",
@@ -21,11 +21,11 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 406 in favour, 223 against, 14 abstained. Result derived from the totals."
+    "headline": "Adopted — 406 in favour, 223 against, 14 abstained."
   },
   "committee": {
     "code": "ENVI",
-    "label": "Environment, Public Health and Food Safety",
+    "label": "Environment, Climate and Food Safety",
     "short": "Environment"
   },
   "rollCalls": 20,
@@ -2600,6 +2600,20 @@
     ],
     [
       280663,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      96940,
+      1
+    ],
+    [
+      197581,
+      0
+    ],
+    [
+      256954,
       0
     ]
   ],

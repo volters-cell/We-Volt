@@ -2894,6 +2894,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      257059,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 12 March 2026",
@@ -2919,5 +2925,13 @@
   "countries": {},
   "topics": [
     "Human rights"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
   ]
 }

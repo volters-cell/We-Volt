@@ -2,7 +2,7 @@
   "id": "ep-2026-10-21-2026-0137-198386",
   "sourceId": 198386,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Guidelines for the employment policies of the Member States",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 434 in favour, 212 against, 23 abstained. Result derived from the totals."
+    "headline": "Adopted — 434 in favour, 212 against, 23 abstained."
   },
   "committee": {
     "code": "EMPL",
@@ -2703,6 +2703,20 @@
     [
       280663,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      96812,
+      0
+    ],
+    [
+      197647,
+      1
+    ],
+    [
+      257238,
+      0
     ]
   ],
   "sources": [

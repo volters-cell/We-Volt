@@ -2898,6 +2898,16 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      34232,
+      2
+    ],
+    [
+      96932,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 22 January 2025",
@@ -2924,5 +2934,12 @@
   "topics": [
     "Belarus"
   ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "votedOn": "Proposition de résolution (ensemble du texte)",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
+  ]
 }

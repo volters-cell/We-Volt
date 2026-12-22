@@ -2,7 +2,7 @@
   "id": "ep-2024-04-24-2023-0111-168463",
   "sourceId": 168463,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Early intervention measures, conditions for resolution and funding of resolution action (SRMR3)",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 352 in favour, 213 against, 67 abstained. Result derived from the totals."
+    "headline": "Adopted — 352 in favour, 213 against, 67 abstained."
   },
   "committee": {
     "code": "ECON",
@@ -2555,6 +2555,48 @@
     [
       254876,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      1927,
+      1
+    ],
+    [
+      2323,
+      1
+    ],
+    [
+      4289,
+      1
+    ],
+    [
+      5565,
+      2
+    ],
+    [
+      28229,
+      1
+    ],
+    [
+      28390,
+      0
+    ],
+    [
+      197422,
+      1
+    ],
+    [
+      197425,
+      1
+    ],
+    [
+      197429,
+      1
+    ],
+    [
+      197473,
+      1
     ]
   ],
   "sources": [

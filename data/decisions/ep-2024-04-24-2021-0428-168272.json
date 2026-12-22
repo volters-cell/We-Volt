@@ -2,7 +2,7 @@
   "id": "ep-2024-04-24-2021-0428-168272",
   "sourceId": 168272,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Schengen Borders Code",
@@ -17,11 +17,14 @@
     "url": null
   },
   "document": "A9-0280/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 311 in favour, 267 against, 53 abstained. Result derived from the totals."
+    "headline": "Adopted — 311 in favour, 267 against, 53 abstained."
   },
   "committee": {
     "code": "LIBE",
@@ -2552,6 +2555,40 @@
     ],
     [
       254876,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      58766,
+      0
+    ],
+    [
+      125042,
+      2
+    ],
+    [
+      197459,
+      1
+    ],
+    [
+      197618,
+      1
+    ],
+    [
+      197702,
+      2
+    ],
+    [
+      197718,
+      2
+    ],
+    [
+      197721,
+      2
+    ],
+    [
+      249284,
       0
     ]
   ],

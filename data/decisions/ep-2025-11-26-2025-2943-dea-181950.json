@@ -2900,6 +2900,24 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      124784,
+      1
+    ],
+    [
+      197557,
+      1
+    ],
+    [
+      197818,
+      0
+    ],
+    [
+      272024,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 26 November 2025",
@@ -2926,5 +2944,8 @@
   "topics": [
     "Morocco",
     "How Parliament works"
+  ],
+  "tabledBy": [
+    "PfE"
   ]
 }

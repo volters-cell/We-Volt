@@ -2,7 +2,7 @@
   "id": "ep-2026-07-09-c10-0178-2026-195807",
   "sourceId": 195807,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Temporary derogation from the ePrivacy directive",
@@ -20,7 +20,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 276 in favour, 286 against, 30 abstained. Result derived from the totals."
+    "headline": "Rejected — 276 in favour, 286 against, 30 abstained."
   },
   "committee": null,
   "rollCalls": 28,
@@ -2392,6 +2392,40 @@
     [
       278815,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      197440,
+      0
+    ],
+    [
+      197491,
+      0
+    ],
+    [
+      220871,
+      0
+    ],
+    [
+      220908,
+      0
+    ],
+    [
+      256885,
+      1
+    ],
+    [
+      256919,
+      2
+    ],
+    [
+      257024,
+      0
+    ],
+    [
+      257117,
+      1
     ]
   ],
   "sources": [

@@ -2898,6 +2898,16 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      24922,
+      1
+    ],
+    [
+      257062,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 28 April 2026",
@@ -2928,5 +2938,8 @@
   },
   "topics": [
     "Trade"
+  ],
+  "tabledBy": [
+    "ESN"
   ]
 }

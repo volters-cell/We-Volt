@@ -2,7 +2,7 @@
   "id": "ep-2026-02-10-2025-0322-184684",
   "sourceId": 184684,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Bilateral safeguard clause of the EU-Mercosur Partnership Agreement and the EU-Mercosur Interim Trade Agreement for agricultural products",
@@ -15,6 +15,10 @@
     "url": null
   },
   "document": "A10-0254/2025",
+  "tabledBy": [
+    "Members",
+    "The Left"
+  ],
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission to establish clearer economic indicators to assess “serious injury”, as current criteria lack precision",
@@ -22,7 +26,7 @@
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 206 in favour, 430 against, 12 abstained. Result derived from the totals."
+    "headline": "Rejected — 206 in favour, 430 against, 12 abstained."
   },
   "committee": {
     "code": "INTA",
@@ -2622,6 +2626,32 @@
     [
       272024,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      23788,
+      0
+    ],
+    [
+      88882,
+      1
+    ],
+    [
+      256891,
+      1
+    ],
+    [
+      257076,
+      0
+    ],
+    [
+      257118,
+      0
+    ],
+    [
+      257120,
+      2
     ]
   ],
   "sources": [

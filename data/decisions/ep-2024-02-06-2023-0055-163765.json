@@ -2,7 +2,7 @@
   "id": "ep-2024-02-06-2023-0055-163765",
   "sourceId": 163765,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Union-wide effect of certain driving disqualifications",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 372 in favour, 220 against, 43 abstained. Result derived from the totals."
+    "headline": "Adopted — 372 in favour, 220 against, 43 abstained."
   },
   "committee": {
     "code": "TRAN",
@@ -2566,6 +2566,32 @@
     ],
     [
       251874,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      125067,
+      1
+    ],
+    [
+      197421,
+      0
+    ],
+    [
+      197537,
+      1
+    ],
+    [
+      197692,
+      0
+    ],
+    [
+      197840,
+      1
+    ],
+    [
+      249284,
       1
     ]
   ],

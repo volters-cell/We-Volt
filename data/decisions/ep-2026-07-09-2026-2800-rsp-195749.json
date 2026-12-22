@@ -2898,6 +2898,12 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      124877,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 9 July 2026",
@@ -2923,5 +2929,12 @@
   "countries": {},
   "topics": [
     "Nigeria"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

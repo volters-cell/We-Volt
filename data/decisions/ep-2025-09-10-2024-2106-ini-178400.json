@@ -2898,6 +2898,24 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      23788,
+      1
+    ],
+    [
+      197405,
+      1
+    ],
+    [
+      256966,
+      2
+    ],
+    [
+      257255,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 10 September 2025",

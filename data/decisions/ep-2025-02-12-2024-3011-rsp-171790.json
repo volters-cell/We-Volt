@@ -2899,6 +2899,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      124700,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 12 February 2025",
@@ -2924,5 +2930,8 @@
   "countries": {},
   "topics": [
     "Food and farming"
+  ],
+  "tabledBy": [
+    "ENVI"
   ]
 }

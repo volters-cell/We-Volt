@@ -2898,6 +2898,16 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      124877,
+      2
+    ],
+    [
+      197621,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 28 April 2026",
@@ -2925,5 +2935,8 @@
     "code": "AGRI",
     "label": "Agriculture and Rural Development",
     "short": "Agriculture"
-  }
+  },
+  "tabledBy": [
+    "committee"
+  ]
 }

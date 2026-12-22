@@ -2,7 +2,7 @@
   "id": "ep-2024-03-12-2022-0105-166133",
   "sourceId": 166133,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Industrial Emissions Portal",
@@ -17,11 +17,14 @@
     "url": null
   },
   "document": "A9-0211/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 506 in favour, 82 against, 25 abstained. Result derived from the totals."
+    "headline": "Adopted — 506 in favour, 82 against, 25 abstained."
   },
   "committee": {
     "code": "ENVI",
@@ -2481,6 +2484,84 @@
     [
       253043,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      28297,
+      1
+    ],
+    [
+      28353,
+      1
+    ],
+    [
+      28372,
+      1
+    ],
+    [
+      96796,
+      1
+    ],
+    [
+      96801,
+      1
+    ],
+    [
+      124884,
+      1
+    ],
+    [
+      197501,
+      1
+    ],
+    [
+      197519,
+      1
+    ],
+    [
+      197520,
+      1
+    ],
+    [
+      197530,
+      1
+    ],
+    [
+      197538,
+      1
+    ],
+    [
+      197544,
+      1
+    ],
+    [
+      197545,
+      1
+    ],
+    [
+      197547,
+      0
+    ],
+    [
+      197553,
+      1
+    ],
+    [
+      197559,
+      1
+    ],
+    [
+      197566,
+      1
+    ],
+    [
+      197629,
+      1
+    ],
+    [
+      204346,
+      1
     ]
   ],
   "sources": [

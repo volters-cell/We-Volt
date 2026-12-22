@@ -2,7 +2,7 @@
   "id": "ep-2024-04-24-2022-0140-168444",
   "sourceId": 168444,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "European Health Data Space",
@@ -15,11 +15,14 @@
     "url": null
   },
   "document": "A9-0395/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 445 in favour, 142 against, 39 abstained. Result derived from the totals."
+    "headline": "Adopted — 445 in favour, 142 against, 39 abstained."
   },
   "committee": {
     "code": "LIBE",
@@ -2531,6 +2534,44 @@
     [
       254876,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      5392,
+      1
+    ],
+    [
+      88715,
+      1
+    ],
+    [
+      96709,
+      2
+    ],
+    [
+      106936,
+      0
+    ],
+    [
+      124934,
+      0
+    ],
+    [
+      197457,
+      1
+    ],
+    [
+      197500,
+      1
+    ],
+    [
+      197574,
+      1
+    ],
+    [
+      197675,
+      1
     ]
   ],
   "sources": [

@@ -2898,6 +2898,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      256970,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 18 December 2025",
@@ -2923,5 +2929,12 @@
   "countries": {},
   "topics": [
     "Nigeria"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

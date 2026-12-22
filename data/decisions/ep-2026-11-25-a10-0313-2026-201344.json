@@ -2,7 +2,7 @@
   "id": "ep-2026-11-25-a10-0313-2026-201344",
   "sourceId": 201344,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Establishing the ‘AgoraEU’ programme for the period 2028-2034",
@@ -23,7 +23,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 448 in favour, 206 against, 10 abstained. Result derived from the totals."
+    "headline": "Adopted — 448 in favour, 206 against, 10 abstained."
   },
   "committee": {
     "code": "LIBE",

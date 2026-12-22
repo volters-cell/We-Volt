@@ -2,7 +2,7 @@
   "id": "ep-2026-09-16-2025-0176-196161",
   "sourceId": 196161,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Defence readiness and facilitating defence investments and conditions for the defence industry (Omnibus V)",
@@ -15,11 +15,14 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0176"
   },
   "document": "A10-0273/2025",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 530 in favour, 125 against, 12 abstained. Result derived from the totals."
+    "headline": "Adopted — 530 in favour, 125 against, 12 abstained."
   },
   "committee": {
     "code": "SEDE",
@@ -2695,6 +2698,16 @@
     [
       278815,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      197412,
+      0
+    ],
+    [
+      256954,
+      2
     ]
   ],
   "sources": [

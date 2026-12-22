@@ -2,7 +2,7 @@
   "id": "ep-2026-11-25-a10-0278-2026-200604",
   "sourceId": 200604,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "EU-Syria political relations",
@@ -21,7 +21,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 416 in favour, 126 against, 101 abstained. Result derived from the totals."
+    "headline": "Adopted — 416 in favour, 126 against, 101 abstained."
   },
   "committee": {
     "code": "AFET",
@@ -2601,6 +2601,24 @@
     [
       280663,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      72779,
+      1
+    ],
+    [
+      197497,
+      0
+    ],
+    [
+      256989,
+      0
+    ],
+    [
+      257059,
+      0
     ]
   ],
   "sources": [

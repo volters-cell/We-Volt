@@ -2898,6 +2898,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      257019,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 11 September 2025",
@@ -2924,5 +2930,10 @@
   "topics": [
     "Justice and policing"
   ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "votedOn": "Proposition de résolution (ensemble du texte)",
+  "tabledBy": [
+    "EPP",
+    "ECR",
+    "Renew"
+  ]
 }

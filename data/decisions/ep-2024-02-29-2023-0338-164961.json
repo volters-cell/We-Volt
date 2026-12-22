@@ -2,7 +2,7 @@
   "id": "ep-2024-02-29-2023-0338-164961",
   "sourceId": 164961,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Economic Partnership Agreement between the European Union and Republic of Kenya, Member of the East African Community",
@@ -21,7 +21,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 366 in favour, 86 against, 56 abstained. Result derived from the totals."
+    "headline": "Adopted — 366 in favour, 86 against, 56 abstained."
   },
   "committee": {
     "code": "INTA",
@@ -2061,6 +2061,36 @@
     [
       253043,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      5565,
+      1
+    ],
+    [
+      197449,
+      2
+    ],
+    [
+      197503,
+      1
+    ],
+    [
+      197567,
+      0
+    ],
+    [
+      197698,
+      1
+    ],
+    [
+      237224,
+      0
+    ],
+    [
+      249285,
+      1
     ]
   ],
   "sources": [

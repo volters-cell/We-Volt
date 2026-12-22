@@ -2924,5 +2924,8 @@
   "topics": [
     "Climate"
   ],
-  "votedOn": "Accord provisoire - Am 32"
+  "votedOn": "Accord provisoire - Am 32",
+  "tabledBy": [
+    "committee"
+  ]
 }

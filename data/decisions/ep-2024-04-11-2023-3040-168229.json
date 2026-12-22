@@ -2,7 +2,7 @@
   "id": "ep-2024-04-11-2023-3040-168229",
   "sourceId": 168229,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Specific hygiene requirements for certain meat, fishery products, dairy products and eggs",
@@ -16,10 +16,13 @@
     "url": null
   },
   "document": "B9-0211/2024",
+  "tabledBy": [
+    "EPP"
+  ],
   "summary": "",
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 179 in favour, 403 against, 28 abstained. Result derived from the totals."
+    "headline": "Rejected — 179 in favour, 403 against, 28 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2462,6 +2465,44 @@
     ],
     [
       254876,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      96775,
+      1
+    ],
+    [
+      197495,
+      0
+    ],
+    [
+      197534,
+      1
+    ],
+    [
+      197589,
+      1
+    ],
+    [
+      197606,
+      1
+    ],
+    [
+      202351,
+      1
+    ],
+    [
+      202352,
+      1
+    ],
+    [
+      204336,
+      1
+    ],
+    [
+      204443,
       1
     ]
   ],

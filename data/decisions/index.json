@@ -629,7 +629,7 @@
       "voteType": "Provisional agreement",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -656,7 +656,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 2,
@@ -668,7 +668,8 @@
         9
       ],
       "mepCount": 650,
-      "keywords": "a10-0276/2026 amending directive 2003/87/ec benchmarks period 2026 2030"
+      "keywords": "a10-0276/2026 amending directive 2003/87/ec benchmarks period 2026 2030",
+      "by": "The Left"
     },
     {
       "id": "ep-2026-12-15-a10-0285-2026-201778",
@@ -762,7 +763,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 75,
@@ -816,7 +817,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 10,
@@ -844,7 +845,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 20,
@@ -1029,7 +1030,8 @@
         15
       ],
       "mepCount": 581,
-      "keywords": "2026/2981 insists that respect for international law, including unclos, the sovereign rights of member states and good neighbourly relations be set as an explicit condition in all future agreements between the eu and libya recalls that unclos forms part of the eu acquis and constitutes the legal framework within which all activities in the oceans and seas must be carried out; reiterates its call on türkiye to sign and ratify unclos"
+      "keywords": "2026/2981 insists that respect for international law, including unclos, the sovereign rights of member states and good neighbourly relations be set as an explicit condition in all future agreements between the eu and libya recalls that unclos forms part of the eu acquis and constitutes the legal framework within which all activities in the oceans and seas must be carried out; reiterates its call on türkiye to sign and ratify unclos",
+      "by": "PfE"
     },
     {
       "id": "ep-2026-11-26-2026-2990-201482",
@@ -1122,7 +1124,8 @@
         20
       ],
       "mepCount": 579,
-      "keywords": "2026/2997 supports milan’s candidacy, while remaining open to other european candidacies that may emerge supports a new un pillar for the independent evaluation of ai, working with verifiable ethical criteria and aiming to ensure the mutual recognition of national assessments"
+      "keywords": "2026/2997 supports milan’s candidacy, while remaining open to other european candidacies that may emerge supports a new un pillar for the independent evaluation of ai, working with verifiable ethical criteria and aiming to ensure the mutual recognition of national assessments",
+      "by": "PfE"
     },
     {
       "id": "ep-2026-11-26-c10-0258-2026-201319",
@@ -1147,7 +1150,8 @@
         9
       ],
       "mepCount": 595,
-      "keywords": "c10-0258/2026"
+      "keywords": "c10-0258/2026",
+      "by": "S&D and Greens/EFA"
     },
     {
       "id": "ep-2026-11-25-2025-0102-200563",
@@ -1176,7 +1180,8 @@
       ],
       "mepCount": 657,
       "keywords": "2025/0102",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-11-25-a10-0235-2026-200558",
@@ -1258,7 +1263,8 @@
       ],
       "mepCount": 655,
       "keywords": "a10-0272/2025 regulation laying amending 2024/795",
-      "twin": true
+      "twin": true,
+      "by": "ESN"
     },
     {
       "id": "ep-2026-11-25-a10-0277-2026-200609",
@@ -1385,7 +1391,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 40,
@@ -1483,7 +1489,8 @@
         6
       ],
       "mepCount": 660,
-      "keywords": "a10-0296/2026 notes that the act is adopted in accordance with the council position laying down establishing amending regulation 1394/2007 536/2014 repealing 726/2004 141/2000 1901/2006"
+      "keywords": "a10-0296/2026 notes that the act is adopted in accordance with the council position laying down establishing amending regulation 1394/2007 536/2014 repealing 726/2004 141/2000 1901/2006",
+      "by": "individual members"
     },
     {
       "id": "ep-2026-11-25-a10-0297-2026-201232",
@@ -1512,7 +1519,8 @@
         7
       ],
       "mepCount": 661,
-      "keywords": "a10-0297/2026 notes that the act is adopted in accordance with the council position repealing directives 2001/83/ec 2009/35/ec"
+      "keywords": "a10-0297/2026 notes that the act is adopted in accordance with the council position repealing directives 2001/83/ec 2009/35/ec",
+      "by": "individual members"
     },
     {
       "id": "ep-2026-11-25-a10-0298-2026-200537",
@@ -1639,7 +1647,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 23,
@@ -1773,7 +1781,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -1946,7 +1954,8 @@
         61
       ],
       "mepCount": 662,
-      "keywords": "2025/0417"
+      "keywords": "2025/0417",
+      "by": "PfE"
     },
     {
       "id": "ep-2026-11-24-2026-0085-200575",
@@ -1962,7 +1971,7 @@
       "voteType": "Provisional agreement",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -2098,7 +2107,7 @@
       "voteType": "Provisional agreement",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -2381,7 +2390,8 @@
       ],
       "mepCount": 577,
       "keywords": "2025/0531",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-10-22-2026-2666-199350",
@@ -2399,7 +2409,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 8,
@@ -2412,7 +2422,8 @@
       ],
       "mepCount": 560,
       "keywords": "2026/2666 calls on the commission to provide data regarding the expected decrease of eu fossil fuel demand and imports over the coming decades, in order to provide greater predictability welcomes the eu’s and a number of eu member states’ exit from the energy charter treaty; calls on the member states who have not yet done so to move forward with their individual withdrawals notes that reducing fossil dependency is the best way to lessen inflationary pressure, while also acting as a security measure",
-      "twin": true
+      "twin": true,
+      "by": "Greens/EFA and The Left"
     },
     {
       "id": "ep-2026-10-22-2026-2666-199351",
@@ -2430,7 +2441,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 8,
@@ -2443,7 +2454,8 @@
       ],
       "mepCount": 555,
       "keywords": "2026/2666 calls on the commission to provide data regarding the expected decrease of eu fossil fuel demand and imports over the coming decades, in order to provide greater predictability welcomes the eu’s and a number of eu member states’ exit from the energy charter treaty; calls on the member states who have not yet done so to move forward with their individual withdrawals notes that reducing fossil dependency is the best way to lessen inflationary pressure, while also acting as a security measure",
-      "twin": true
+      "twin": true,
+      "by": "ECR"
     },
     {
       "id": "ep-2026-10-22-2026-2666-199353",
@@ -2461,7 +2473,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 8,
@@ -2474,7 +2486,8 @@
       ],
       "mepCount": 565,
       "keywords": "2026/2666 calls on the commission to provide data regarding the expected decrease of eu fossil fuel demand and imports over the coming decades, in order to provide greater predictability welcomes the eu’s and a number of eu member states’ exit from the energy charter treaty; calls on the member states who have not yet done so to move forward with their individual withdrawals notes that reducing fossil dependency is the best way to lessen inflationary pressure, while also acting as a security measure",
-      "twin": true
+      "twin": true,
+      "by": "ECR"
     },
     {
       "id": "ep-2026-10-22-2026-2939-199475",
@@ -2498,7 +2511,8 @@
       ],
       "mepCount": 562,
       "keywords": "2026/2939 condemns the systematic violations of women’s rights in yemen, including restrictions on freedom of movement and gender-based violence",
-      "twin": true
+      "twin": true,
+      "by": "PfE"
     },
     {
       "id": "ep-2026-10-22-2026-2939-199478",
@@ -2522,7 +2536,8 @@
       ],
       "mepCount": 562,
       "keywords": "2026/2939 condemns the systematic violations of women’s rights in yemen, including restrictions on freedom of movement and gender-based violence",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-10-22-2026-2939-199479",
@@ -2546,7 +2561,8 @@
       ],
       "mepCount": 574,
       "keywords": "2026/2939 condemns the systematic violations of women’s rights in yemen, including restrictions on freedom of movement and gender-based violence",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-10-22-2026-2939-199480",
@@ -2570,7 +2586,8 @@
       ],
       "mepCount": 572,
       "keywords": "2026/2939 condemns the systematic violations of women’s rights in yemen, including restrictions on freedom of movement and gender-based violence",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-10-22-2026-2939-199483",
@@ -2594,7 +2611,8 @@
       ],
       "mepCount": 574,
       "keywords": "2026/2939 condemns the systematic violations of women’s rights in yemen, including restrictions on freedom of movement and gender-based violence",
-      "twin": true
+      "twin": true,
+      "by": "PfE"
     },
     {
       "id": "ep-2026-10-22-a10-0104-2026-199380",
@@ -2624,7 +2642,8 @@
       ],
       "mepCount": 575,
       "keywords": "a10-0104/2026 amending regulations 1272/2008 1223/2009 2019/1009",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-10-22-a10-0257-2026-198405",
@@ -2692,7 +2711,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 8,
@@ -2722,7 +2741,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 8,
@@ -2735,7 +2754,8 @@
       ],
       "mepCount": 546,
       "keywords": "b10-0468/2026 calls on the commission to provide data regarding the expected decrease of eu fossil fuel demand and imports over the coming decades, in order to provide greater predictability welcomes the eu’s and a number of eu member states’ exit from the energy charter treaty; calls on the member states who have not yet done so to move forward with their individual withdrawals notes that reducing fossil dependency is the best way to lessen inflationary pressure, while also acting as a security measure",
-      "twin": true
+      "twin": true,
+      "by": "ECR"
     },
     {
       "id": "ep-2026-10-22-c10-0258-2026-199592",
@@ -2808,7 +2828,8 @@
       ],
       "mepCount": 563,
       "keywords": "rc-b10-0482/2026",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-10-21-2025-0258-198325",
@@ -3021,7 +3042,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -3183,7 +3204,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 8,
@@ -3211,7 +3232,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 7,
@@ -3488,7 +3509,8 @@
       ],
       "mepCount": 588,
       "keywords": "2026/2624 stresses that long-term, stable trade and investment relations must be mutually beneficial and constitute a win-win for all parties involved recalls that the eu has been a reliable partner that adheres to the international rules-based order, providing stability and predictability, which create a competitive advantage for its trade partners notes that several epas remain non-operational or only partially applied; calls on the commission to intensify political dialogue aimed at concluding mutually beneficial agreements and ensuring their swift implementation",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-10-08-2026-2624-198184",
@@ -3518,7 +3540,8 @@
       ],
       "mepCount": 580,
       "keywords": "2026/2624 stresses that long-term, stable trade and investment relations must be mutually beneficial and constitute a win-win for all parties involved recalls that the eu has been a reliable partner that adheres to the international rules-based order, providing stability and predictability, which create a competitive advantage for its trade partners notes that several epas remain non-operational or only partially applied; calls on the commission to intensify political dialogue aimed at concluding mutually beneficial agreements and ensuring their swift implementation",
-      "twin": true
+      "twin": true,
+      "by": "PfE"
     },
     {
       "id": "ep-2026-10-08-2026-2624-198187",
@@ -3578,7 +3601,8 @@
       ],
       "mepCount": 583,
       "keywords": "2026/2624 stresses that long-term, stable trade and investment relations must be mutually beneficial and constitute a win-win for all parties involved recalls that the eu has been a reliable partner that adheres to the international rules-based order, providing stability and predictability, which create a competitive advantage for its trade partners notes that several epas remain non-operational or only partially applied; calls on the commission to intensify political dialogue aimed at concluding mutually beneficial agreements and ensuring their swift implementation",
-      "twin": true
+      "twin": true,
+      "by": "ECR"
     },
     {
       "id": "ep-2026-10-08-2026-2790-197876",
@@ -3608,7 +3632,8 @@
       ],
       "mepCount": 581,
       "keywords": "2026/2790 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls on the commission to develop common indicators and an appropriate monitoring framework to assess the implementation and effectiveness of the strategy and of national anti-corruption policies across the eu",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-10-08-2026-2790-197877",
@@ -3638,7 +3663,8 @@
       ],
       "mepCount": 587,
       "keywords": "2026/2790 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls on the commission to develop common indicators and an appropriate monitoring framework to assess the implementation and effectiveness of the strategy and of national anti-corruption policies across the eu",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-10-08-2026-2790-197887",
@@ -3668,7 +3694,8 @@
       ],
       "mepCount": 588,
       "keywords": "2026/2790 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls on the commission to develop common indicators and an appropriate monitoring framework to assess the implementation and effectiveness of the strategy and of national anti-corruption policies across the eu",
-      "twin": true
+      "twin": true,
+      "by": "PfE"
     },
     {
       "id": "ep-2026-10-08-2026-2790-197891",
@@ -3758,7 +3785,8 @@
       ],
       "mepCount": 584,
       "keywords": "2026/2790 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls on the commission to develop common indicators and an appropriate monitoring framework to assess the implementation and effectiveness of the strategy and of national anti-corruption policies across the eu",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-10-08-2026-2790-197902",
@@ -3788,7 +3816,8 @@
       ],
       "mepCount": 588,
       "keywords": "2026/2790 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls on the commission to develop common indicators and an appropriate monitoring framework to assess the implementation and effectiveness of the strategy and of national anti-corruption policies across the eu",
-      "twin": true
+      "twin": true,
+      "by": "PfE"
     },
     {
       "id": "ep-2026-10-08-b10-0423-2026-197899",
@@ -3818,7 +3847,8 @@
       ],
       "mepCount": 587,
       "keywords": "b10-0423/2026 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls on the commission to develop common indicators and an appropriate monitoring framework to assess the implementation and effectiveness of the strategy and of national anti-corruption policies across the eu",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-10-08-b10-0424-2026-198051",
@@ -3865,7 +3895,8 @@
       ],
       "mepCount": 533,
       "keywords": "b10-0431/2026 calls on the commission to replace the fixed three-year recovery interval with a risk-based approach reflecting soil and water monitoring, actual lead accumulation and the technical and economic viability of recovery[14] calls on the commission to assess the environmental impacts of surface plastic coverings, including soil sealing and micro- and nanoplastic pollution, before treating them as a generally applicable containment measure[15] draft regulation amending annex xvii 1907/2006 concerning registration evaluation authorisation restriction chemicals reach",
-      "twin": "document"
+      "twin": true,
+      "by": "ECR"
     },
     {
       "id": "ep-2026-10-08-b10-0432-2026-198194",
@@ -3890,7 +3921,8 @@
       ],
       "mepCount": 548,
       "keywords": "b10-0432/2026 considers that the draft commission regulation is not compatible with the requirements laid down in article 68(1) of regulation (ec) no 1907/2006 amending annex xvii concerning registration evaluation authorisation restriction chemicals reach",
-      "twin": "document"
+      "twin": true,
+      "by": "PfE"
     },
     {
       "id": "ep-2026-10-08-b10-0435-2026-198190",
@@ -3920,7 +3952,8 @@
       ],
       "mepCount": 582,
       "keywords": "b10-0435/2026 stresses that long-term, stable trade and investment relations must be mutually beneficial and constitute a win-win for all parties involved recalls that the eu has been a reliable partner that adheres to the international rules-based order, providing stability and predictability, which create a competitive advantage for its trade partners notes that several epas remain non-operational or only partially applied; calls on the commission to intensify political dialogue aimed at concluding mutually beneficial agreements and ensuring their swift implementation",
-      "twin": true
+      "twin": true,
+      "by": "PfE"
     },
     {
       "id": "ep-2026-10-08-b10-0436-2026-198204",
@@ -3965,7 +3998,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -4418,7 +4451,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 2,
@@ -4487,7 +4520,8 @@
         24
       ],
       "mepCount": 647,
-      "keywords": "2026/0078"
+      "keywords": "2026/0078",
+      "by": "The Left"
     },
     {
       "id": "ep-2026-10-06-2026-2023-197484",
@@ -4884,7 +4918,8 @@
       ],
       "mepCount": 667,
       "keywords": "2025/0172",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-09-16-2025-0172-196482",
@@ -4914,7 +4949,8 @@
       ],
       "mepCount": 663,
       "keywords": "2025/0172",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-09-16-2025-0176-196161",
@@ -4943,7 +4979,8 @@
       ],
       "mepCount": 667,
       "keywords": "2025/0176",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-09-16-2025-0176-196519",
@@ -4973,7 +5010,8 @@
       ],
       "mepCount": 662,
       "keywords": "2025/0176",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-09-16-2025-0177-196116",
@@ -5263,7 +5301,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -5291,7 +5329,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -5319,7 +5357,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -5375,7 +5413,7 @@
       "voteType": "Provisional agreement",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -5457,7 +5495,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 18,
@@ -5483,7 +5521,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 10,
@@ -5652,7 +5690,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 4,
@@ -5743,7 +5781,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0429(cod)",
-      "twin": "document"
+      "twin": true,
+      "by": "The Left, Greens/EFA and ESN"
     },
     {
       "id": "ep-2026-07-09-2025-2211-ini-194869",
@@ -5798,7 +5837,8 @@
         19
       ],
       "mepCount": 589,
-      "keywords": "2026/2734 stresses the importance of conflict-sensitive programming and calls on the commission and partners to systematically integrate conflict analysis into humanitarian and development interventions in fragile contexts stresses the need to strengthen the eu’s capacity to monitor and document violations of ihl, including through support for independent accountability mechanisms and cooperation with international investigative bodies"
+      "keywords": "2026/2734 stresses the importance of conflict-sensitive programming and calls on the commission and partners to systematically integrate conflict analysis into humanitarian and development interventions in fragile contexts stresses the need to strengthen the eu’s capacity to monitor and document violations of ihl, including through support for independent accountability mechanisms and cooperation with international investigative bodies",
+      "by": "Greens/EFA"
     },
     {
       "id": "ep-2026-07-09-2026-2799-rsp-195769",
@@ -5870,7 +5910,8 @@
         32
       ],
       "mepCount": 589,
-      "keywords": "2026/2801"
+      "keywords": "2026/2801",
+      "by": "S&D, Greens/EFA and The Left"
     },
     {
       "id": "ep-2026-07-09-c10-0178-2026-195807",
@@ -5895,7 +5936,7 @@
       ],
       "mepCount": 592,
       "keywords": "c10-0178/2026",
-      "twin": "document"
+      "twin": true
     },
     {
       "id": "ep-2026-07-08-2023-0142-nle-194919",
@@ -6167,7 +6208,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -6276,7 +6317,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -6304,7 +6345,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -6737,7 +6778,8 @@
         43
       ],
       "mepCount": 652,
-      "keywords": "2026/2807 amending decision december 2024 setting"
+      "keywords": "2026/2807 amending decision december 2024 setting",
+      "by": "The Left"
     },
     {
       "id": "ep-2026-07-06-monday-s-agenda-request-by-the-ecr-group-italy-and-denmark-195333",
@@ -6801,7 +6843,7 @@
       "voteType": "Provisional agreement",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -6814,7 +6856,8 @@
       ],
       "mepCount": 719,
       "keywords": "2023/0284(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-06-18-2023-0284-cod-194417",
@@ -6829,7 +6872,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -6842,7 +6885,8 @@
       ],
       "mepCount": 719,
       "keywords": "2023/0284(cod)",
-      "twin": true
+      "twin": true,
+      "by": "ESN"
     },
     {
       "id": "ep-2026-06-18-2026-0099-cod-194546",
@@ -6915,7 +6959,8 @@
         36
       ],
       "mepCount": 566,
-      "keywords": "2026/2725 calls on europol to strengthen its work on the recruitment of minors into organised crime, including by examining the role of digital platforms, gaming environments and cross-border gang structures urges the member states to prioritise the identification, prosecution and severe punishment of adult recruiters, handlers, family members, gang leaders and intermediaries who use minors as criminal tools stresses that minors recruited into organised crime may be victims of exploitation, but that this status must not automatically exclude criminal responsibility where serious, violent or repeated offences have been committed"
+      "keywords": "2026/2725 calls on europol to strengthen its work on the recruitment of minors into organised crime, including by examining the role of digital platforms, gaming environments and cross-border gang structures urges the member states to prioritise the identification, prosecution and severe punishment of adult recruiters, handlers, family members, gang leaders and intermediaries who use minors as criminal tools stresses that minors recruited into organised crime may be victims of exploitation, but that this status must not automatically exclude criminal responsibility where serious, violent or repeated offences have been committed",
+      "by": "ECR"
     },
     {
       "id": "ep-2026-06-18-2026-2735-rsp-194562",
@@ -6965,7 +7010,8 @@
         37
       ],
       "mepCount": 559,
-      "keywords": "2026/2765"
+      "keywords": "2026/2765",
+      "by": "S&D"
     },
     {
       "id": "ep-2026-06-18-2026-2766-rsp-194644",
@@ -7080,7 +7126,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 18,
@@ -7093,7 +7139,8 @@
       ],
       "mepCount": 663,
       "keywords": "2023/0226 notes that the act is adopted in accordance with the council position",
-      "twin": true
+      "twin": true,
+      "by": "S&D, The Left and Greens/EFA"
     },
     {
       "id": "ep-2026-06-17-2023-0226-cod-194424",
@@ -7111,7 +7158,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -7124,7 +7171,8 @@
       ],
       "mepCount": 719,
       "keywords": "2023/0226(cod)",
-      "twin": true
+      "twin": true,
+      "by": "The Left and Greens/EFA"
     },
     {
       "id": "ep-2026-06-17-2025-0059-194444",
@@ -7152,7 +7200,8 @@
       ],
       "mepCount": 658,
       "keywords": "2025/0059",
-      "twin": true
+      "twin": true,
+      "by": "Renew"
     },
     {
       "id": "ep-2026-06-17-2025-0059-cod-194134",
@@ -7179,7 +7228,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0059(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-06-17-2025-0059-cod-194442",
@@ -7207,7 +7257,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0059(cod)",
-      "twin": true
+      "twin": true,
+      "by": "Greens/EFA and The Left"
     },
     {
       "id": "ep-2026-06-17-2025-0259-nle-193517",
@@ -7668,7 +7719,8 @@
       ],
       "mepCount": 718,
       "keywords": "2025/0261(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-06-16-2025-0359-cod-193665",
@@ -7697,7 +7749,8 @@
       ],
       "mepCount": 718,
       "keywords": "2025/0359(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-06-16-2025-0390-app-193493",
@@ -7885,7 +7938,8 @@
       ],
       "mepCount": 634,
       "keywords": "a10-0069/2026 notes that a potential expansion of bilateral trade may have second-round effects on other own resources bases, such as vat and gross national income imports",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-06-16-a10-0073-2026-193848",
@@ -7915,7 +7969,8 @@
       ],
       "mepCount": 654,
       "keywords": "a10-0073/2026 regulations 2024/1689 2018/1139",
-      "twin": true
+      "twin": true,
+      "by": "PfE"
     },
     {
       "id": "ep-2026-06-15-tuesday-s-agenda-request-by-the-renew-group-middle-east-193975",
@@ -8868,7 +8923,8 @@
         75
       ],
       "mepCount": 578,
-      "keywords": "2026/2596 calls on the commission to ensure complementarity, coherence and legal certainty between the dma, the data act and the artificial intelligence act[13], including through coordinated guidance and implementation calls on the commission to ensure sufficient human and financial resources for dma enforcement, in line with the regulation’s scope, complexity and strategic importance, and calls for a significant reinforcement of staffing"
+      "keywords": "2026/2596 calls on the commission to ensure complementarity, coherence and legal certainty between the dma, the data act and the artificial intelligence act[13], including through coordinated guidance and implementation calls on the commission to ensure sufficient human and financial resources for dma enforcement, in line with the regulation’s scope, complexity and strategic importance, and calls for a significant reinforcement of staffing",
+      "by": "Greens/EFA and S&D"
     },
     {
       "id": "ep-2026-04-30-2026-2693-192305",
@@ -9138,7 +9194,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -9193,7 +9249,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 12,
@@ -9222,7 +9278,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -9294,7 +9350,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0531(cod)",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-04-29-2025-0900-app-191581",
@@ -9806,7 +9863,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -9907,7 +9964,8 @@
       ],
       "mepCount": 719,
       "keywords": "2021/0297(cod)",
-      "twin": true
+      "twin": true,
+      "by": "ESN"
     },
     {
       "id": "ep-2026-04-28-2023-0447-cod-189922",
@@ -9977,7 +10035,7 @@
       "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -10335,7 +10393,8 @@
       ],
       "mepCount": 641,
       "keywords": "2023/0135",
-      "twin": true
+      "twin": true,
+      "by": "ECR"
     },
     {
       "id": "ep-2026-03-26-2023-0135-cod-189232",
@@ -10364,7 +10423,8 @@
       ],
       "mepCount": 718,
       "keywords": "2023/0135(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-03-26-2023-0183-nle-189251",
@@ -10561,7 +10621,8 @@
       ],
       "mepCount": 718,
       "keywords": "2025/0260(cod)",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-03-26-2025-0261-189901",
@@ -10650,7 +10711,8 @@
       ],
       "mepCount": 718,
       "keywords": "2025/0261(cod)",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-03-26-2025-0359-cod-189384",
@@ -10961,7 +11023,8 @@
       ],
       "mepCount": 718,
       "keywords": "2025/0423(cod)",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-03-12-2025-2138-ini-186166",
@@ -11014,7 +11077,8 @@
         25
       ],
       "mepCount": 543,
-      "keywords": "2025/2875 calls on the commission and the council to ensure that parliament continues to be closely involved in the preparation of mc14 and is promptly updated and consulted during mc14"
+      "keywords": "2025/2875 calls on the commission and the council to ensure that parliament continues to be closely involved in the preparation of mc14 and is promptly updated and consulted during mc14",
+      "by": "The Left"
     },
     {
       "id": "ep-2026-03-12-2026-2641-rsp-189169",
@@ -11171,7 +11235,8 @@
       ],
       "mepCount": 718,
       "keywords": "2025/0429(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-03-11-2025-0429-cod-186972",
@@ -11476,7 +11541,8 @@
       ],
       "mepCount": 618,
       "keywords": "2022/0408",
-      "twin": true
+      "twin": true,
+      "by": "PfE and ECR"
     },
     {
       "id": "ep-2026-03-10-2022-0408-cod-186380",
@@ -11503,7 +11569,8 @@
       ],
       "mepCount": 718,
       "keywords": "2022/0408(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-03-10-2023-0404-186904",
@@ -11531,7 +11598,8 @@
       ],
       "mepCount": 624,
       "keywords": "2023/0404",
-      "twin": true
+      "twin": true,
+      "by": "PfE and ECR"
     },
     {
       "id": "ep-2026-03-10-2023-0404-cod-186903",
@@ -11559,7 +11627,8 @@
       ],
       "mepCount": 718,
       "keywords": "2023/0404(cod)",
-      "twin": true
+      "twin": true,
+      "by": "ECR, ESN and PfE"
     },
     {
       "id": "ep-2026-03-10-2023-0404-cod-186921",
@@ -11586,7 +11655,8 @@
       ],
       "mepCount": 718,
       "keywords": "2023/0404(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-03-10-2025-0262-cod-186522",
@@ -12191,7 +12261,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -12219,7 +12289,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -12247,7 +12317,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -12275,7 +12345,7 @@
       "voteType": "Motion for a resolution",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -12419,7 +12489,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0132(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-02-10-2025-0132-cod-184418",
@@ -12447,7 +12518,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0132(cod)",
-      "twin": true
+      "twin": true,
+      "by": "The Left, S&D and Greens/EFA"
     },
     {
       "id": "ep-2026-02-10-2025-0190-cod-184118",
@@ -12503,7 +12575,8 @@
       ],
       "mepCount": 648,
       "keywords": "2025/0322 calls on the commission to establish clearer economic indicators to assess “serious injury”, as current criteria lack precision welcomes that any member state, association or representative of the union industry may request initiation or extension of safeguard measures, provided evidence is available",
-      "twin": true
+      "twin": true,
+      "by": "individual members and The Left"
     },
     {
       "id": "ep-2026-02-10-2025-0322-cod-184191",
@@ -12532,7 +12605,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0322(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-02-10-2025-0524-cod-184178",
@@ -12548,7 +12622,7 @@
       "voteType": "Provisional agreement",
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -12561,7 +12635,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0524(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-02-10-2025-0524-cod-184394",
@@ -12578,7 +12653,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -12591,7 +12666,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0524(cod)",
-      "twin": true
+      "twin": true,
+      "by": "ECR"
     },
     {
       "id": "ep-2026-02-10-2025-2182-ini-184164",
@@ -12845,7 +12921,8 @@
         39
       ],
       "mepCount": 616,
-      "keywords": "2026/2571"
+      "keywords": "2026/2571",
+      "by": "The Left"
     },
     {
       "id": "ep-2026-01-22-2026-2572-rsp-184066",
@@ -12921,7 +12998,8 @@
         9
       ],
       "mepCount": 656,
-      "keywords": "2013/0072 amending regulation 261/2004 establishing common rules compensation assistance passengers event denied boarding cancellation long delay flights 2027/97 carrier liability respect carriage baggage"
+      "keywords": "2013/0072 amending regulation 261/2004 establishing common rules compensation assistance passengers event denied boarding cancellation long delay flights 2027/97 carrier liability respect carriage baggage",
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2026-01-21-2024-0305-nle-183058",
@@ -13085,7 +13163,8 @@
       ],
       "mepCount": 719,
       "keywords": "2026/2560(rsp)",
-      "twin": "document"
+      "twin": "document",
+      "by": "individual members"
     },
     {
       "id": "ep-2026-01-21-2026-2560-rsp-183885",
@@ -13110,7 +13189,8 @@
       ],
       "mepCount": 719,
       "keywords": "2026/2560(rsp)",
-      "twin": "document"
+      "twin": "document",
+      "by": "individual members"
     },
     {
       "id": "ep-2026-01-21-c10-0004-2026-183870",
@@ -13193,7 +13273,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0102(cod)",
-      "twin": true
+      "twin": true,
+      "by": "ESN"
     },
     {
       "id": "ep-2026-01-20-2025-2028-ini-183166",
@@ -13352,7 +13433,8 @@
         4
       ],
       "mepCount": 648,
-      "keywords": "2025/3020 stresses that actions by grassroots associations contribute to youth protection, social cohesion and democratic vitality and that they are often poorly recognised, supported or protected stresses that the fight against drug trafficking and organised crime is a major challenge for the european union as a whole, in terms of both security and public health, social justice and respect for the rule of law"
+      "keywords": "2025/3020 stresses that actions by grassroots associations contribute to youth protection, social cohesion and democratic vitality and that they are often poorly recognised, supported or protected stresses that the fight against drug trafficking and organised crime is a major challenge for the european union as a whole, in terms of both security and public health, social justice and respect for the rule of law",
+      "by": "PfE and ECR"
     },
     {
       "id": "ep-2025-12-18-2024-2123-ini-182388",
@@ -13588,7 +13670,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0180(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2025-12-17-2025-0180-cod-182887",
@@ -13615,7 +13698,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0180(cod)",
-      "twin": true
+      "twin": true,
+      "by": "ESN"
     },
     {
       "id": "ep-2025-12-17-2025-0229-nle-182462",
@@ -13663,7 +13747,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0329(cod)",
-      "twin": true
+      "twin": true,
+      "by": "Greens/EFA and The Left"
     },
     {
       "id": "ep-2025-12-17-2025-0329-cod-182886",
@@ -13688,7 +13773,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0329(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2025-12-17-2025-2080-inl-182797",
@@ -13807,7 +13893,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/3007(rsp)",
-      "twin": "document"
+      "twin": true,
+      "by": "individual members"
     },
     {
       "id": "ep-2025-12-17-2025-3007-rsp-182767",
@@ -13830,7 +13917,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/3007(rsp)",
-      "twin": "document"
+      "twin": true,
+      "by": "the FEMM committee"
     },
     {
       "id": "ep-2025-12-16-2023-0129-182612",
@@ -13858,7 +13946,8 @@
         57
       ],
       "mepCount": 639,
-      "keywords": "2023/0129 notes that the act is adopted in accordance with the council position takes note of the statement by the commission annexed to this resolution, which will be published in the c series of the official journal of the european union"
+      "keywords": "2023/0129 notes that the act is adopted in accordance with the council position takes note of the statement by the commission annexed to this resolution, which will be published in the c series of the official journal of the european union",
+      "by": "ESN"
     },
     {
       "id": "ep-2025-12-16-2023-0376-182608",
@@ -13888,7 +13977,8 @@
         69
       ],
       "mepCount": 661,
-      "keywords": "2023/0376 notes that the act is adopted in accordance with the council position"
+      "keywords": "2023/0376 notes that the act is adopted in accordance with the council position",
+      "by": "ESN"
     },
     {
       "id": "ep-2025-12-16-2025-0045-182615",
@@ -13916,7 +14006,8 @@
       ],
       "mepCount": 659,
       "keywords": "2025/0045",
-      "twin": true
+      "twin": true,
+      "by": "S&D and The Left"
     },
     {
       "id": "ep-2025-12-16-2025-0045-cod-182518",
@@ -13939,7 +14030,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0045(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2025-12-16-2025-0045-cod-182614",
@@ -13963,7 +14055,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0045(cod)",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2025-12-16-2025-0103-cod-182483",
@@ -14658,7 +14751,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0329(cod)",
-      "twin": true
+      "twin": true,
+      "by": "The Left and Greens/EFA"
     },
     {
       "id": "ep-2025-11-26-2025-0806-cns-181563",
@@ -14800,7 +14894,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/2847(dea) pursuant rule 114 amending delegated regulation 2020/1818",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2025-11-26-2025-2943-dea-181950",
@@ -14827,7 +14922,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/2943(dea) pursuant rule 114 amending delegated regulation 2023/2429",
-      "twin": "document"
+      "twin": true,
+      "by": "PfE"
     },
     {
       "id": "ep-2025-11-26-2025-2943-dea-181951",
@@ -14854,7 +14950,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/2943(dea) pursuant rule 114 amending delegated regulation 2023/2429",
-      "twin": "document"
+      "twin": true,
+      "by": "EPP"
     },
     {
       "id": "ep-2025-11-26-2025-2971-182035",
@@ -14880,7 +14977,8 @@
       ],
       "mepCount": 640,
       "keywords": "2025/2971 emphasises that the recent findings concerning shein demonstrate systemic failures rather than isolated incidents and cannot be remedied merely through product withdrawal or public apologies",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2025-11-26-2025-2971-rsp-182008",
@@ -14905,7 +15003,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/2971(rsp)",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2025-11-25-2018-0902r-nle-181511",
@@ -14983,7 +15082,8 @@
       ],
       "mepCount": 644,
       "keywords": "2024/0061",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2025-11-25-2024-0061-cod-181587",
@@ -15008,7 +15108,8 @@
       ],
       "mepCount": 719,
       "keywords": "2024/0061(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2025-11-25-2024-0061-cod-181879",
@@ -15034,7 +15135,8 @@
       ],
       "mepCount": 719,
       "keywords": "2024/0061(cod)",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2025-11-25-2025-2013-ini-181542",
@@ -15519,7 +15621,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0045(cod)",
-      "twin": true
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2025-11-13-2025-0090-cod-180954",
@@ -15736,7 +15839,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 40,
@@ -15766,7 +15869,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 1,
@@ -15830,7 +15933,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0524(cod)",
-      "twin": true
+      "twin": true,
+      "by": "PfE and ECR"
     },
     {
       "id": "ep-2025-11-13-2025-2048-ini-180953",
@@ -15925,7 +16029,8 @@
         10
       ],
       "mepCount": 719,
-      "keywords": "2023/0232(cod)"
+      "keywords": "2023/0232(cod)",
+      "by": "ESN and individual members"
     },
     {
       "id": "ep-2025-10-23-2025-2618-180282",
@@ -15940,7 +16045,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 8,
@@ -15970,7 +16075,7 @@
       "aside": true,
       "committee": {
         "code": "ENVI",
-        "label": "Environment, Public Health and Food Safety",
+        "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
       "rollCalls": 21,
@@ -15982,7 +16087,8 @@
         10
       ],
       "mepCount": 570,
-      "keywords": "2025/2666 reiterates its call for loss and damage to be a standing agenda item at cop meetings stresses the importance of granular and transparent reporting to assess progress on the ndcs stresses the need to support and protect environmental defenders and to hold accountable those who threaten them"
+      "keywords": "2025/2666 reiterates its call for loss and damage to be a standing agenda item at cop meetings stresses the importance of granular and transparent reporting to assess progress on the ndcs stresses the need to support and protect environmental defenders and to hold accountable those who threaten them",
+      "by": "ESN"
     },
     {
       "id": "ep-2025-10-23-2025-2809-dea-180290",
@@ -16007,7 +16113,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/2809(dea)",
-      "twin": "document"
+      "twin": true,
+      "by": "ECR"
     },
     {
       "id": "ep-2025-10-23-2025-2809-dea-180291",
@@ -16032,7 +16139,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/2809(dea)",
-      "twin": "document"
+      "twin": true,
+      "by": "individual members"
     },
     {
       "id": "ep-2025-10-23-2025-2846-dea-180250",
@@ -16372,7 +16480,8 @@
         9
       ],
       "mepCount": 719,
-      "keywords": "2023/0413(cod)"
+      "keywords": "2023/0413(cod)",
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2025-10-21-2023-0453-cod-179786",
@@ -16731,7 +16840,8 @@
         10
       ],
       "mepCount": 586,
-      "keywords": "2025/2780 calls on the member states to take measures to ensure the safety of women, particularly regarding border protection calls on the member states to put in place early childhood care policies to help women who wish to have children do so in good conditions calls on the commission and the council to condemn all forms of commercial exploitation of women’s bodies and motherhood, in particular surrogacy"
+      "keywords": "2025/2780 calls on the member states to take measures to ensure the safety of women, particularly regarding border protection calls on the member states to put in place early childhood care policies to help women who wish to have children do so in good conditions calls on the commission and the council to condemn all forms of commercial exploitation of women’s bodies and motherhood, in particular surrogacy",
+      "by": "ESN"
     },
     {
       "id": "ep-2025-10-09-2025-2872-rsp-179720",
@@ -17726,7 +17836,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0084(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2025-09-10-2025-0085-cod-178702",
@@ -18435,7 +18546,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/2740(dea)",
-      "twin": "document"
+      "twin": true,
+      "by": "PfE"
     },
     {
       "id": "ep-2025-07-09-2025-2740-dea-178065",
@@ -18458,7 +18570,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/2740(dea)",
-      "twin": "document"
+      "twin": true,
+      "by": "Greens/EFA and individual members"
     },
     {
       "id": "ep-2025-07-09-2025-2740-dea-178066",
@@ -18481,7 +18594,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/2740(dea)",
-      "twin": "document"
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2025-07-09-2025-2740-dea-178067",
@@ -18504,7 +18618,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/2740(dea)",
-      "twin": "document"
+      "twin": true,
+      "by": "individual members"
     },
     {
       "id": "ep-2025-07-09-c10-0137-2025-178111",
@@ -18675,7 +18790,8 @@
       ],
       "mepCount": 671,
       "keywords": "2025/0051",
-      "twin": true
+      "twin": true,
+      "by": "ESN"
     },
     {
       "id": "ep-2025-07-08-2025-0051-cod-177670",
@@ -18700,7 +18816,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/0051(cod)",
-      "twin": true
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2025-07-08-2025-0158-178107",
@@ -18782,7 +18899,8 @@
         21
       ],
       "mepCount": 651,
-      "keywords": "2025/2575 calls on slovenia and the other member states to strive to strengthen historical memory, mutual understanding and reconciliation based on truth and respect for all victims of totalitarian regimes underlines that all totalitarian regimes should be condemned and that their symbols should not be promoted underlines the importance of including historical facts in educational programmes and history textbooks to ensure that young people understand the importance of democracy and human rights"
+      "keywords": "2025/2575 calls on slovenia and the other member states to strive to strengthen historical memory, mutual understanding and reconciliation based on truth and respect for all victims of totalitarian regimes underlines that all totalitarian regimes should be condemned and that their symbols should not be promoted underlines the importance of including historical facts in educational programmes and history textbooks to ensure that young people understand the importance of democracy and human rights",
+      "by": "the Petitions committee"
     },
     {
       "id": "ep-2025-07-08-2025-2575-rsp-177733",
@@ -19836,7 +19954,8 @@
         12
       ],
       "mepCount": 555,
-      "keywords": "2025/2690 calls on the tanzanian government to bring the country’s cybercrime and media laws in line with international human rights law standards calls on the eu and its member states to step up engagement with the tanzanian authorities and to ensure observation of trials against government critics and opposition members calls on the tanzanian authorities to immediately and unconditionally release tundu lissu and to withdraw the charges brought against him without respect for fair trial standards"
+      "keywords": "2025/2690 calls on the tanzanian government to bring the country’s cybercrime and media laws in line with international human rights law standards calls on the eu and its member states to step up engagement with the tanzanian authorities and to ensure observation of trials against government critics and opposition members calls on the tanzanian authorities to immediately and unconditionally release tundu lissu and to withdraw the charges brought against him without respect for fair trial standards",
+      "by": "ESN"
     },
     {
       "id": "ep-2025-05-08-2025-2691-rsp-176309",
@@ -21046,7 +21165,8 @@
         59
       ],
       "mepCount": 607,
-      "keywords": "2025/2536 reiterates its commitment to the eu’s decarbonisation objectives and to stable and predictable climate and industrial policies"
+      "keywords": "2025/2536 reiterates its commitment to the eu’s decarbonisation objectives and to stable and predictable climate and industrial policies",
+      "by": "ECR"
     },
     {
       "id": "ep-2025-04-03-2025-2612-175000",
@@ -21069,7 +21189,8 @@
         14
       ],
       "mepCount": 526,
-      "keywords": "2025/2612 condemns in the strongest terms the terrorist attacks and targeted massacre of christians carried out by the adf in the eastern drc; expresses its solidarity with the families of the victims and with christian communities"
+      "keywords": "2025/2612 condemns in the strongest terms the terrorist attacks and targeted massacre of christians carried out by the adf in the eastern drc; expresses its solidarity with the families of the victims and with christian communities",
+      "by": "EPP, S&D, ECR, Renew and Greens/EFA"
     },
     {
       "id": "ep-2025-04-03-2025-2627-174972",
@@ -21119,7 +21240,8 @@
         13
       ],
       "mepCount": 597,
-      "keywords": "2025/2628 calls on member states to facilitate visas, asylum and emergency grants for those who need to flee iran demands iranian authorities to grant ehsani and hassani access to their families, independently lawyers of their choice, and to adequate medical assistance urges member states to launch criminal investigations into iranian officials responsible for grave human rights violations, particularly under universal jurisdiction"
+      "keywords": "2025/2628 calls on member states to facilitate visas, asylum and emergency grants for those who need to flee iran demands iranian authorities to grant ehsani and hassani access to their families, independently lawyers of their choice, and to adequate medical assistance urges member states to launch criminal investigations into iranian officials responsible for grave human rights violations, particularly under universal jurisdiction",
+      "by": "PfE"
     },
     {
       "id": "ep-2025-04-03-2025-2629-rsp-174988",
@@ -21839,7 +21961,8 @@
       ],
       "mepCount": 677,
       "keywords": "2025/2528",
-      "twin": true
+      "twin": true,
+      "by": "PfE"
     },
     {
       "id": "ep-2025-03-12-2025-2528-rsp-172663",
@@ -21864,7 +21987,8 @@
       ],
       "mepCount": 719,
       "keywords": "2025/2528(rsp)",
-      "twin": true
+      "twin": true,
+      "by": "EPP, S&D, ECR, Renew, Greens/EFA and individual members"
     },
     {
       "id": "ep-2025-03-12-2025-2565-rsp-172867",
@@ -22124,7 +22248,8 @@
         12
       ],
       "mepCount": 541,
-      "keywords": "2025/2546"
+      "keywords": "2025/2546",
+      "by": "PfE"
     },
     {
       "id": "ep-2025-02-13-2025-2547-171890",
@@ -22150,7 +22275,8 @@
         19
       ],
       "mepCount": 438,
-      "keywords": "2025/2547 requests the nicaraguan regime to implement the recommendations made by the ghren, as well as those of the united nations high commissioner for human rights urges the eu to increase support for members of the nicaraguan opposition and csos in exile, and to support countries receiving migrants fleeing nicaragua, like costa rica calls on the eu member states and the un security council, in accordance with the rome statute, to open investigations through the international criminal court into nicaragua and daniel ortega for crimes against humanity"
+      "keywords": "2025/2547 requests the nicaraguan regime to implement the recommendations made by the ghren, as well as those of the united nations high commissioner for human rights urges the eu to increase support for members of the nicaraguan opposition and csos in exile, and to support countries receiving migrants fleeing nicaragua, like costa rica calls on the eu member states and the un security council, in accordance with the rome statute, to open investigations through the international criminal court into nicaragua and daniel ortega for crimes against humanity",
+      "by": "PfE"
     },
     {
       "id": "ep-2025-02-13-2025-2548-171892",
@@ -22176,7 +22302,8 @@
         20
       ],
       "mepCount": 525,
-      "keywords": "2025/2548 calls on nigerian authorities, pending sharif-aminuʼs release, to ensure his appropriate treatment in custody and allow regular access to his family and lawyer calls on the nigerian authorities to promptly and unconditionally release yahaya sharif-aminu and withdraw the appeal against the court of appeal's decision overturning his conviction calls on the government of nigeria to declare an immediate moratorium on all executions nationwide and, pending the abolition of the death penalty, to commute all death sentences into life sentences"
+      "keywords": "2025/2548 calls on nigerian authorities, pending sharif-aminuʼs release, to ensure his appropriate treatment in custody and allow regular access to his family and lawyer calls on the nigerian authorities to promptly and unconditionally release yahaya sharif-aminu and withdraw the appeal against the court of appeal's decision overturning his conviction calls on the government of nigeria to declare an immediate moratorium on all executions nationwide and, pending the abolition of the death penalty, to commute all death sentences into life sentences",
+      "by": "PfE"
     },
     {
       "id": "ep-2025-02-13-2025-2553-rsp-171859",
@@ -22463,7 +22590,8 @@
         12
       ],
       "mepCount": 610,
-      "keywords": "2025/2510"
+      "keywords": "2025/2510",
+      "by": "The Left"
     },
     {
       "id": "ep-2025-01-23-2025-2511-rsp-171607",
@@ -23318,7 +23446,8 @@
       ],
       "mepCount": 719,
       "keywords": "2024/2877(rsp)",
-      "twin": "document"
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2024-11-27-2024-2877-rsp-170726",
@@ -23341,7 +23470,8 @@
       ],
       "mepCount": 719,
       "keywords": "2024/2877(rsp)",
-      "twin": "document"
+      "twin": true,
+      "by": "PfE"
     },
     {
       "id": "ep-2024-11-27-election-of-the-commission-170611",

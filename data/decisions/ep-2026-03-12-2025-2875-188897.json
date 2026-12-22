@@ -2,7 +2,7 @@
   "id": "ep-2026-03-12-2025-2875-188897",
   "sourceId": 188897,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Multilateral negotiations in view of the WTO’s 14th Ministerial Conference in Yaoundé, 26 to 29 March 2026",
@@ -15,13 +15,16 @@
     "url": null
   },
   "document": "B10-0155/2026",
+  "tabledBy": [
+    "The Left"
+  ],
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission and the Council to ensure that Parliament continues to be closely involved in the preparation of MC14 and is promptly updated and consulted during MC14"
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 133 in favour, 385 against, 25 abstained. Result derived from the totals."
+    "headline": "Rejected — 133 in favour, 385 against, 25 abstained."
   },
   "committee": {
     "code": "INTA",

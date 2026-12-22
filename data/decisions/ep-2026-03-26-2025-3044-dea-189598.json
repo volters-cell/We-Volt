@@ -2894,6 +2894,24 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      38542,
+      1
+    ],
+    [
+      197406,
+      1
+    ],
+    [
+      197470,
+      0
+    ],
+    [
+      256920,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 26 March 2026",
@@ -2917,5 +2935,8 @@
     }
   ],
   "countries": {},
-  "topics": []
+  "topics": [],
+  "tabledBy": [
+    "PfE"
+  ]
 }

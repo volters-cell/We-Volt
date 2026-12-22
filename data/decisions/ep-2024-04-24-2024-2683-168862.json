@@ -2,7 +2,7 @@
   "id": "ep-2024-04-24-2024-2683-168862",
   "sourceId": 168862,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Ongoing hearings under Article 7(1) TEU regarding Hungary to strengthen the rule of law and its budgetary implications",
@@ -15,11 +15,18 @@
     "url": null
   },
   "document": "B9-0223/2024",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 399 in favour, 117 against, 28 abstained. Result derived from the totals."
+    "headline": "Adopted — 399 in favour, 117 against, 28 abstained."
   },
   "committee": null,
   "rollCalls": 8,
@@ -2199,6 +2206,12 @@
     [
       254722,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      97968,
+      2
     ]
   ],
   "sources": [

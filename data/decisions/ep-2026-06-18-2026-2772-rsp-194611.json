@@ -2898,6 +2898,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      267485,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 18 June 2026",
@@ -2923,5 +2929,13 @@
   "countries": {},
   "topics": [
     "Russia"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "Members"
   ]
 }

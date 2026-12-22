@@ -2898,6 +2898,24 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      199941,
+      1
+    ],
+    [
+      257015,
+      0
+    ],
+    [
+      257016,
+      0
+    ],
+    [
+      262021,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 27 November 2024",
@@ -2920,5 +2938,8 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "tabledBy": [
+    "The Left"
+  ]
 }

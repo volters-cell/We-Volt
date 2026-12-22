@@ -2,7 +2,7 @@
   "id": "ep-2025-05-08-2025-2690-176344",
   "sourceId": 176344,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Arrest and risk of execution of Tundu Lissu, Chair of Chadema, the main opposition party in Tanzania",
@@ -15,6 +15,9 @@
     "url": null
   },
   "document": "B10-0261/2025",
+  "tabledBy": [
+    "ESN"
+  ],
   "summary": "",
   "whatItMeans": [
     "Calls on the Tanzanian government to bring the country’s cybercrime and media laws in line with international human rights law standards",
@@ -23,7 +26,7 @@
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 154 in favour, 389 against, 12 abstained. Result derived from the totals."
+    "headline": "Rejected — 154 in favour, 389 against, 12 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2247,6 +2250,12 @@
     [
       267485,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      197533,
+      1
     ]
   ],
   "sources": [

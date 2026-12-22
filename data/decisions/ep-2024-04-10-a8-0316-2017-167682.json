@@ -2,7 +2,7 @@
   "id": "ep-2024-04-10-a8-0316-2017-167682",
   "sourceId": 167682,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Union Resettlement Framework",
@@ -17,11 +17,14 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A8-0316/2017"
   },
   "document": "A8-0316/2017",
+  "tabledBy": [
+    "ID"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 146 in favour, 471 against, 5 abstained. Result derived from the totals."
+    "headline": "Rejected — 146 in favour, 471 against, 5 abstained."
   },
   "committee": {
     "code": "LIBE",
@@ -2516,6 +2519,56 @@
     ],
     [
       254876,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      99945,
+      1
+    ],
+    [
+      124766,
+      1
+    ],
+    [
+      124973,
+      0
+    ],
+    [
+      190464,
+      1
+    ],
+    [
+      197460,
+      1
+    ],
+    [
+      197461,
+      1
+    ],
+    [
+      197462,
+      1
+    ],
+    [
+      197650,
+      1
+    ],
+    [
+      197675,
+      1
+    ],
+    [
+      197870,
+      1
+    ],
+    [
+      212855,
+      1
+    ],
+    [
+      229519,
       1
     ]
   ],

@@ -2898,6 +2898,20 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      197449,
+      2
+    ],
+    [
+      256929,
+      0
+    ],
+    [
+      256990,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 29 April 2026",
@@ -2923,7 +2937,7 @@
   "countries": {},
   "committee": {
     "code": "ENVI",
-    "label": "Environment, Public Health and Food Safety",
+    "label": "Environment, Climate and Food Safety",
     "short": "Environment"
   },
   "topics": [

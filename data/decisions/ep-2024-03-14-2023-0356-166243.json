@@ -2,7 +2,7 @@
   "id": "ep-2024-03-14-2023-0356-166243",
   "sourceId": 166243,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Reporting requirements for infrastructures for spatial information",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 550 in favour, 1 against, 2 abstained. Result derived from the totals."
+    "headline": "Adopted — 550 in favour, 1 against, 2 abstained."
   },
   "committee": {
     "code": "ENVI",

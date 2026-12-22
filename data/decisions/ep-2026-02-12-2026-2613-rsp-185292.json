@@ -2898,6 +2898,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      124736,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 12 February 2026",
@@ -2924,5 +2930,13 @@
   "topics": [
     "Türkiye",
     "Education and culture"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "Members"
   ]
 }

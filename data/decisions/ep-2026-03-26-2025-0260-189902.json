@@ -2,7 +2,7 @@
   "id": "ep-2026-03-26-2025-0260-189902",
   "sourceId": 189902,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Non-application of customs duties on imports of certain goods",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 174 in favour, 450 against, 16 abstained. Result derived from the totals."
+    "headline": "Rejected — 174 in favour, 450 against, 16 abstained."
   },
   "committee": {
     "code": "INTA",
@@ -2587,6 +2587,28 @@
     [
       276060,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      125001,
+      1
+    ],
+    [
+      197831,
+      2
+    ],
+    [
+      256954,
+      1
+    ],
+    [
+      256976,
+      1
+    ],
+    [
+      257069,
+      0
     ]
   ],
   "sources": [

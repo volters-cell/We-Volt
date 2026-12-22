@@ -2,7 +2,7 @@
   "id": "ep-2024-04-10-a9-0158-2024-167076",
   "sourceId": 167076,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Amendments to Parliament’s Rules of Procedure implementing the parliamentary reform ‘Parliament 2024’",
@@ -20,7 +20,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 429 in favour, 148 against, 47 abstained. Result derived from the totals."
+    "headline": "Adopted — 429 in favour, 148 against, 47 abstained."
   },
   "committee": {
     "code": "AFCO",
@@ -2523,6 +2523,24 @@
     ],
     [
       254876,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      124713,
+      1
+    ],
+    [
+      189065,
+      0
+    ],
+    [
+      197690,
+      0
+    ],
+    [
+      254722,
       0
     ]
   ],

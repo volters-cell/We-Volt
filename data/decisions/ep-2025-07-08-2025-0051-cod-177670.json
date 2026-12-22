@@ -2898,6 +2898,20 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      197416,
+      1
+    ],
+    [
+      249982,
+      1
+    ],
+    [
+      256863,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 8 July 2025",
@@ -2923,5 +2937,8 @@
   "countries": {},
   "topics": [
     "Energy"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

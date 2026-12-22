@@ -2894,6 +2894,20 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      98582,
+      0
+    ],
+    [
+      190517,
+      2
+    ],
+    [
+      261038,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 9 October 2024",
@@ -2919,5 +2933,13 @@
   "countries": {},
   "topics": [
     "Russia"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
   ]
 }

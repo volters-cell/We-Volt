@@ -2,7 +2,7 @@
   "id": "ep-2026-10-08-b10-0436-2026-198204",
   "sourceId": 198204,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Pilot project on European Schools Alliances and its contribution to citizenship education, democratic competences and European values",
@@ -15,6 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B10-0436/2026"
   },
   "document": "B10-0436/2026",
+  "tabledBy": [
+    "CULT"
+  ],
   "summary": "",
   "whatItMeans": [
     "Requests that Parliament be regularly informed during the preparatory phase and implementation of the pilot, including through timely exchanges on objectives, governance, selection criteria and interim results",
@@ -22,7 +25,7 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 443 in favour, 98 against, 47 abstained. Result derived from the totals."
+    "headline": "Adopted — 443 in favour, 98 against, 47 abstained."
   },
   "committee": {
     "code": "CULT",
@@ -2381,6 +2384,12 @@
     ],
     [
       278815,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      257097,
       0
     ]
   ],

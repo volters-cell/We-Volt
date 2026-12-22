@@ -2895,6 +2895,40 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      33998,
+      0
+    ],
+    [
+      197475,
+      0
+    ],
+    [
+      198490,
+      0
+    ],
+    [
+      256806,
+      0
+    ],
+    [
+      256929,
+      0
+    ],
+    [
+      256956,
+      0
+    ],
+    [
+      257106,
+      1
+    ],
+    [
+      257255,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 11 March 2026",
@@ -2922,5 +2956,8 @@
     "code": "LIBE",
     "label": "Civil Liberties, Justice and Home Affairs",
     "short": "Civil Liberties"
-  }
+  },
+  "tabledBy": [
+    "committee"
+  ]
 }

@@ -2899,6 +2899,32 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      256861,
+      0
+    ],
+    [
+      256862,
+      0
+    ],
+    [
+      256864,
+      0
+    ],
+    [
+      256865,
+      0
+    ],
+    [
+      256866,
+      0
+    ],
+    [
+      257118,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 26 November 2024",
@@ -2924,5 +2950,8 @@
   "countries": {},
   "topics": [
     "Food and farming"
+  ],
+  "tabledBy": [
+    "ENVI"
   ]
 }

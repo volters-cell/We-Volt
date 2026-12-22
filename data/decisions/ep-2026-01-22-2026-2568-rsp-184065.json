@@ -2898,6 +2898,12 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      197831,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 22 January 2026",
@@ -2920,5 +2926,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "Renew",
+    "Greens/EFA",
+    "The Left"
+  ]
 }

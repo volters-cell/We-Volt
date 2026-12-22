@@ -2898,6 +2898,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      257082,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 9 July 2025",
@@ -2923,5 +2929,8 @@
   "countries": {},
   "topics": [
     "Fisheries"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

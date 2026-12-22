@@ -2898,6 +2898,28 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      96933,
+      2
+    ],
+    [
+      125104,
+      2
+    ],
+    [
+      220908,
+      2
+    ],
+    [
+      256814,
+      2
+    ],
+    [
+      256861,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 21 October 2025",
@@ -2920,5 +2942,8 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "tabledBy": [
+    "committee"
+  ]
 }

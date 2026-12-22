@@ -2,7 +2,7 @@
   "id": "ep-2024-11-13-wednesday-s-agenda-request-by-the-renew-and-ppe-groups-170541",
   "sourceId": 170541,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Wednesday’s agenda – Request by the Renew and EPP groups",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 309 in favour, 191 against, 34 abstained. Result derived from the totals."
+    "headline": "Adopted — 309 in favour, 191 against, 34 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2159,6 +2159,32 @@
     [
       262021,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      28122,
+      0
+    ],
+    [
+      197552,
+      0
+    ],
+    [
+      220801,
+      0
+    ],
+    [
+      256906,
+      0
+    ],
+    [
+      257001,
+      1
+    ],
+    [
+      257083,
+      1
     ]
   ],
   "sources": [

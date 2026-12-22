@@ -2894,6 +2894,20 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      101585,
+      1
+    ],
+    [
+      197529,
+      0
+    ],
+    [
+      257059,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 16 June 2026",
@@ -2919,5 +2933,8 @@
   "countries": {},
   "topics": [
     "Food and farming"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

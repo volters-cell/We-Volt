@@ -2,7 +2,7 @@
   "id": "ep-2024-02-08-2024-2550-164378",
   "sourceId": 164378,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "New wave of mass arrests in Belarus of opposition activists and their family members",
@@ -15,10 +15,18 @@
     "url": null
   },
   "document": "B9-0129/2024",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "Renew",
+    "Greens/EFA",
+    "ECR",
+    "Members"
+  ],
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 459 in favour, 14 against, 33 abstained. Result derived from the totals."
+    "headline": "Adopted — 459 in favour, 14 against, 33 abstained."
   },
   "committee": null,
   "rollCalls": 1,

@@ -2,7 +2,7 @@
   "id": "ep-2026-11-26-c10-0258-2026-201319",
   "sourceId": 201319,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Reduction of methane emissions in the energy sector: postponement of certain obligations",
@@ -15,11 +15,15 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=C10-0258/2026"
   },
   "document": "C10-0258/2026",
+  "tabledBy": [
+    "S&D",
+    "Greens/EFA"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 240 in favour, 346 against, 9 abstained. Result derived from the totals."
+    "headline": "Rejected — 240 in favour, 346 against, 9 abstained."
   },
   "committee": null,
   "rollCalls": 3,
@@ -2402,6 +2406,28 @@
     ],
     [
       280663,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      197445,
+      1
+    ],
+    [
+      197653,
+      1
+    ],
+    [
+      256841,
+      2
+    ],
+    [
+      257098,
+      1
+    ],
+    [
+      257103,
       1
     ]
   ],

@@ -2,7 +2,7 @@
   "id": "ep-2024-04-10-a8-0171-2018-167704",
   "sourceId": 167704,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Common procedure for international protection in the Union",
@@ -17,11 +17,14 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A8-0171/2018"
   },
   "document": "A8-0171/2018",
+  "tabledBy": [
+    "ID"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 135 in favour, 476 against, 11 abstained. Result derived from the totals."
+    "headline": "Rejected — 135 in favour, 476 against, 11 abstained."
   },
   "committee": {
     "code": "LIBE",
@@ -2516,6 +2519,24 @@
     ],
     [
       254876,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      28400,
+      1
+    ],
+    [
+      202351,
+      1
+    ],
+    [
+      202352,
+      1
+    ],
+    [
+      230085,
       1
     ]
   ],

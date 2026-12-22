@@ -2,7 +2,7 @@
   "id": "ep-2024-03-12-2022-0272-166177",
   "sourceId": 166177,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Horizontal cybersecurity requirements for products with digital elements",
@@ -16,11 +16,14 @@
     "url": null
   },
   "document": "A9-0253/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 517 in favour, 12 against, 78 abstained. Result derived from the totals."
+    "headline": "Adopted — 517 in favour, 12 against, 78 abstained."
   },
   "committee": {
     "code": "ITRE",
@@ -2456,6 +2459,12 @@
     [
       253043,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      124973,
+      2
     ]
   ],
   "sources": [

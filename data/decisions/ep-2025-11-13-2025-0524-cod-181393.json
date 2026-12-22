@@ -2898,6 +2898,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      256918,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 13 November 2025",
@@ -2923,5 +2929,9 @@
   "countries": {},
   "topics": [
     "Climate"
+  ],
+  "tabledBy": [
+    "PfE",
+    "ECR"
   ]
 }

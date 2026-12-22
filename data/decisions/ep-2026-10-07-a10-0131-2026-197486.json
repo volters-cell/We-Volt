@@ -2,7 +2,7 @@
   "id": "ep-2026-10-07-a10-0131-2026-197486",
   "sourceId": 197486,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "CO2 emission class of heavy-duty vehicles with trailers",
@@ -17,11 +17,14 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A10-0131/2026"
   },
   "document": "A10-0131/2026",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 475 in favour, 96 against, 70 abstained. Result derived from the totals."
+    "headline": "Adopted — 475 in favour, 96 against, 70 abstained."
   },
   "committee": {
     "code": "TRAN",
@@ -2593,6 +2596,48 @@
     [
       278815,
       2
+    ]
+  ],
+  "corrections": [
+    [
+      58766,
+      2
+    ],
+    [
+      111412,
+      0
+    ],
+    [
+      197395,
+      2
+    ],
+    [
+      198076,
+      2
+    ],
+    [
+      208722,
+      2
+    ],
+    [
+      220896,
+      1
+    ],
+    [
+      256916,
+      2
+    ],
+    [
+      256995,
+      2
+    ],
+    [
+      257130,
+      2
+    ],
+    [
+      257132,
+      1
     ]
   ],
   "sources": [

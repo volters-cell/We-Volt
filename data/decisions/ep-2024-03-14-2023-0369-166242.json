@@ -2,7 +2,7 @@
   "id": "ep-2024-03-14-2023-0369-166242",
   "sourceId": 166242,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Reporting requirements in the fields of food and food ingredients, outdoor noise, patients’ rights, and radio equipment",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 538 in favour, 2 against, 7 abstained. Result derived from the totals."
+    "headline": "Adopted — 538 in favour, 2 against, 7 abstained."
   },
   "committee": {
     "code": "ENVI",
@@ -2215,6 +2215,12 @@
     [
       253043,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      38511,
+      2
     ]
   ],
   "sources": [

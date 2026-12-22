@@ -2898,6 +2898,12 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      106936,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 28 November 2024",
@@ -2923,5 +2929,12 @@
   "countries": {},
   "topics": [
     "Jobs and workers"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

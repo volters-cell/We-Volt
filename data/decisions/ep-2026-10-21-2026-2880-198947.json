@@ -2,7 +2,7 @@
   "id": "ep-2026-10-21-2026-2880-198947",
   "sourceId": 198947,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Genetically modified soybean MON 87769",
@@ -16,6 +16,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2880"
   },
   "document": "B10-0469/2026",
+  "tabledBy": [
+    "ENVI"
+  ],
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission to withdraw its draft implementing decision",
@@ -24,11 +27,11 @@
   ],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 442 in favour, 196 against, 9 abstained. Result derived from the totals."
+    "headline": "Adopted — 442 in favour, 196 against, 9 abstained."
   },
   "committee": {
     "code": "ENVI",
-    "label": "Environment, Public Health and Food Safety",
+    "label": "Environment, Climate and Food Safety",
     "short": "Environment"
   },
   "rollCalls": 1,
@@ -2620,6 +2623,48 @@
     [
       280663,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      840,
+      1
+    ],
+    [
+      96791,
+      0
+    ],
+    [
+      197490,
+      0
+    ],
+    [
+      197818,
+      1
+    ],
+    [
+      204332,
+      1
+    ],
+    [
+      256865,
+      0
+    ],
+    [
+      257046,
+      0
+    ],
+    [
+      257110,
+      1
+    ],
+    [
+      257151,
+      1
+    ],
+    [
+      257297,
+      1
     ]
   ],
   "sources": [

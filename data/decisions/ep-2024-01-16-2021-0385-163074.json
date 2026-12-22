@@ -2,7 +2,7 @@
   "id": "ep-2024-01-16-2021-0385-163074",
   "sourceId": 163074,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Amendments to the Markets in Financial Instruments Regulation (MiFIR)",
@@ -15,11 +15,14 @@
     "url": null
   },
   "document": "A9-0040/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 518 in favour, 46 against, 34 abstained. Result derived from the totals."
+    "headline": "Adopted — 518 in favour, 46 against, 34 abstained."
   },
   "committee": {
     "code": "ECON",
@@ -2418,6 +2421,32 @@
     ],
     [
       251324,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      28229,
+      1
+    ],
+    [
+      124807,
+      1
+    ],
+    [
+      197412,
+      1
+    ],
+    [
+      197416,
+      2
+    ],
+    [
+      197427,
+      1
+    ],
+    [
+      197558,
       0
     ]
   ],

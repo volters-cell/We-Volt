@@ -2898,6 +2898,12 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      113523,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 23 October 2025",
@@ -2920,5 +2926,11 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "Renew",
+    "Greens/EFA"
+  ]
 }

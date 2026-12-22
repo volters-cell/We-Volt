@@ -2898,6 +2898,24 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      125001,
+      2
+    ],
+    [
+      197580,
+      2
+    ],
+    [
+      257013,
+      0
+    ],
+    [
+      257061,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 19 December 2024",
@@ -2924,5 +2942,13 @@
   "topics": [
     "Russia",
     "Human rights"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "Members"
   ]
 }

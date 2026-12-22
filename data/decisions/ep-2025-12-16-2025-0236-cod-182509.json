@@ -2899,6 +2899,40 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      101039,
+      0
+    ],
+    [
+      190464,
+      0
+    ],
+    [
+      197533,
+      2
+    ],
+    [
+      197786,
+      0
+    ],
+    [
+      256833,
+      0
+    ],
+    [
+      256928,
+      0
+    ],
+    [
+      256989,
+      0
+    ],
+    [
+      257131,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 16 December 2025",
@@ -2924,5 +2958,8 @@
   "countries": {},
   "topics": [
     "Food and farming"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }

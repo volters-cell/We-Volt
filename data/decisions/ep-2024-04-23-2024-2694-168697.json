@@ -2,7 +2,7 @@
   "id": "ep-2024-04-23-2024-2694-168697",
   "sourceId": 168697,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Feedstock for the production of biofuels and biogas",
@@ -16,11 +16,14 @@
     "url": null
   },
   "document": "B9-0218/2024",
+  "tabledBy": [
+    "Greens/EFA"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 245 in favour, 331 against, 31 abstained. Result derived from the totals."
+    "headline": "Rejected — 245 in favour, 331 against, 31 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2451,6 +2454,20 @@
     ],
     [
       254876,
+      1
+    ]
+  ],
+  "corrections": [
+    [
+      125670,
+      1
+    ],
+    [
+      197445,
+      1
+    ],
+    [
+      197547,
       1
     ]
   ],

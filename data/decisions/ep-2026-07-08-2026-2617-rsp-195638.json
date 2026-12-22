@@ -2898,6 +2898,20 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      197500,
+      0
+    ],
+    [
+      256952,
+      0
+    ],
+    [
+      267485,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 8 July 2026",
@@ -2928,5 +2942,8 @@
   },
   "topics": [
     "Gender equality"
+  ],
+  "tabledBy": [
+    "FEMM"
   ]
 }

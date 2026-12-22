@@ -2,7 +2,7 @@
   "id": "ep-2026-06-17-2023-0226-194434",
   "sourceId": 194434,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Plants obtained by certain new genomic techniques and their food and feed",
@@ -16,17 +16,22 @@
     "url": null
   },
   "document": "A10-0175/2026",
+  "tabledBy": [
+    "S&D",
+    "The Left",
+    "Greens/EFA"
+  ],
   "summary": "",
   "whatItMeans": [
     "Notes that the act is adopted in accordance with the Council position"
   ],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 280 in favour, 343 against, 40 abstained. Result derived from the totals."
+    "headline": "Rejected — 280 in favour, 343 against, 40 abstained."
   },
   "committee": {
     "code": "ENVI",
-    "label": "Environment, Public Health and Food Safety",
+    "label": "Environment, Climate and Food Safety",
     "short": "Environment"
   },
   "rollCalls": 18,
@@ -2682,6 +2687,16 @@
     [
       277777,
       2
+    ]
+  ],
+  "corrections": [
+    [
+      257059,
+      0
+    ],
+    [
+      257081,
+      1
     ]
   ],
   "sources": [

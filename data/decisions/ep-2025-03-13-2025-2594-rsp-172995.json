@@ -2898,6 +2898,24 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      124813,
+      2
+    ],
+    [
+      198176,
+      2
+    ],
+    [
+      257083,
+      1
+    ],
+    [
+      257138,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 13 March 2025",
@@ -2923,5 +2941,12 @@
   "countries": {},
   "topics": [
     "Migration"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

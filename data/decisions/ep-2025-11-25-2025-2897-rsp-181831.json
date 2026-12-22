@@ -2899,6 +2899,12 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      257096,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 25 November 2025",
@@ -2924,5 +2930,8 @@
   "countries": {},
   "topics": [
     "Food and farming"
+  ],
+  "tabledBy": [
+    "ENVI"
   ]
 }

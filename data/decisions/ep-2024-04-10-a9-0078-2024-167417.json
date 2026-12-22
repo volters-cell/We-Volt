@@ -2,7 +2,7 @@
   "id": "ep-2024-04-10-a9-0078-2024-167417",
   "sourceId": 167417,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Agreement in the form of an Exchange of Letters between the European Union and the Arab Republic of Egypt pursuant to Article XXVIII of the General Agreement on Tariffs and Trade (GATT) 1994 relating to the modification of concessions on all the tariff rate quotas included in the EU Schedule CLXXV as a consequence of the United Kingdom’s withdrawal from the European Union",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 493 in favour, 5 against, 107 abstained. Result derived from the totals."
+    "headline": "Adopted — 493 in favour, 5 against, 107 abstained."
   },
   "committee": {
     "code": "INTA",
@@ -2447,6 +2447,20 @@
     [
       254876,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      197539,
+      2
+    ],
+    [
+      197546,
+      2
+    ],
+    [
+      197549,
+      2
     ]
   ],
   "sources": [

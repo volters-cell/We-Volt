@@ -2898,6 +2898,24 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      197490,
+      1
+    ],
+    [
+      197618,
+      1
+    ],
+    [
+      197831,
+      2
+    ],
+    [
+      256943,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 20 January 2026",
@@ -2928,5 +2946,8 @@
   },
   "topics": [
     "Public health"
+  ],
+  "tabledBy": [
+    "ESN"
   ]
 }

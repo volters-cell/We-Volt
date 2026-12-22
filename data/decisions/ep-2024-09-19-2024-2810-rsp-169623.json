@@ -2890,6 +2890,12 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      257123,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 19 September 2024",
@@ -2915,5 +2921,10 @@
   "countries": {},
   "topics": [
     "Venezuela"
+  ],
+  "tabledBy": [
+    "EPP",
+    "PfE",
+    "ECR"
   ]
 }

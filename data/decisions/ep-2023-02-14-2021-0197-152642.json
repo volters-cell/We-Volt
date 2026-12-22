@@ -2616,6 +2616,20 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      58789,
+      1
+    ],
+    [
+      197552,
+      0
+    ],
+    [
+      197806,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 14 February 2023",

@@ -2,7 +2,7 @@
   "id": "ep-2026-02-09-tuesday-s-agenda-request-by-the-renew-group-ukraine-184681",
   "sourceId": 184681,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Tuesday’s agenda – Request by the Renew Group – Ukraine",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 278 in favour, 121 against, 16 abstained. Result derived from the totals."
+    "headline": "Adopted — 278 in favour, 121 against, 16 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -1682,6 +1682,12 @@
     ],
     [
       270719,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      256889,
       0
     ]
   ],

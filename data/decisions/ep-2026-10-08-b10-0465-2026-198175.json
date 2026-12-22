@@ -2,7 +2,7 @@
   "id": "ep-2026-10-08-b10-0465-2026-198175",
   "sourceId": 198175,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Certain botanical species containing hydroxyanthracene derivatives",
@@ -17,15 +17,18 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B10-0465/2026"
   },
   "document": "B10-0465/2026",
+  "tabledBy": [
+    "ENVI"
+  ],
   "summary": "",
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 282 in favour, 259 against, 23 abstained. Result derived from the totals."
+    "headline": "Rejected — 282 in favour, 259 against, 23 abstained."
   },
   "committee": {
     "code": "ENVI",
-    "label": "Environment, Public Health and Food Safety",
+    "label": "Environment, Climate and Food Safety",
     "short": "Environment"
   },
   "rollCalls": 1,
@@ -2285,6 +2288,48 @@
     [
       278815,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      190713,
+      0
+    ],
+    [
+      197591,
+      0
+    ],
+    [
+      230085,
+      0
+    ],
+    [
+      257062,
+      0
+    ],
+    [
+      257102,
+      0
+    ],
+    [
+      257108,
+      0
+    ],
+    [
+      257121,
+      0
+    ],
+    [
+      257123,
+      0
+    ],
+    [
+      257124,
+      0
+    ],
+    [
+      257727,
+      0
     ]
   ],
   "sources": [

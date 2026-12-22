@@ -2,7 +2,7 @@
   "id": "ep-2024-04-11-2023-2155-167250",
   "sourceId": 167250,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Discharge 2022: European Labour Authority",
@@ -20,7 +20,7 @@
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 477 in favour, 50 against, 65 abstained. Result derived from the totals."
+    "headline": "Adopted — 477 in favour, 50 against, 65 abstained."
   },
   "committee": {
     "code": "CONT",
@@ -2396,6 +2396,24 @@
     [
       254876,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      28372,
+      2
+    ],
+    [
+      197530,
+      2
+    ],
+    [
+      197541,
+      2
+    ],
+    [
+      197544,
+      2
     ]
   ],
   "sources": [

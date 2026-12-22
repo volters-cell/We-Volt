@@ -2,7 +2,7 @@
   "id": "ep-2026-10-06-2025-0393-197467",
   "sourceId": 197467,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Simplification of certain requirements for spatial information infrastructure in the Union (INSPIRE) (Omnibus VIII on environmental legislation)",
@@ -19,11 +19,11 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 515 in favour, 108 against, 35 abstained. Result derived from the totals."
+    "headline": "Adopted — 515 in favour, 108 against, 35 abstained."
   },
   "committee": {
     "code": "ENVI",
-    "label": "Environment, Public Health and Food Safety",
+    "label": "Environment, Climate and Food Safety",
     "short": "Environment"
   },
   "rollCalls": 2,
@@ -2659,6 +2659,12 @@
     [
       280663,
       2
+    ]
+  ],
+  "corrections": [
+    [
+      23788,
+      1
     ]
   ],
   "sources": [

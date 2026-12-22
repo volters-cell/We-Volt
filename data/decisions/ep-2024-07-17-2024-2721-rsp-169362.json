@@ -2898,6 +2898,20 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      256916,
+      0
+    ],
+    [
+      256999,
+      0
+    ],
+    [
+      257262,
+      1
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 17 July 2024",
@@ -2923,5 +2937,12 @@
   "countries": {},
   "topics": [
     "Ukraine"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

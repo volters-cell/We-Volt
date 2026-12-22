@@ -2899,6 +2899,20 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      256946,
+      1
+    ],
+    [
+      256978,
+      0
+    ],
+    [
+      257296,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 29 April 2026",

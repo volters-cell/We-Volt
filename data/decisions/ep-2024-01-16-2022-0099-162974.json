@@ -2,7 +2,7 @@
   "id": "ep-2024-01-16-2022-0099-162974",
   "sourceId": 162974,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Fluorinated gases regulation",
@@ -17,10 +17,13 @@
     "url": null
   },
   "document": "A9-0048/2023",
+  "tabledBy": [
+    "committee"
+  ],
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 457 in favour, 92 against, 32 abstained. Result derived from the totals."
+    "headline": "Adopted — 457 in favour, 92 against, 32 abstained."
   },
   "committee": {
     "code": "ENVI",
@@ -2352,6 +2355,32 @@
     [
       251324,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      28353,
+      1
+    ],
+    [
+      96780,
+      2
+    ],
+    [
+      96796,
+      1
+    ],
+    [
+      124873,
+      2
+    ],
+    [
+      197558,
+      0
+    ],
+    [
+      197849,
+      2
     ]
   ],
   "sources": [

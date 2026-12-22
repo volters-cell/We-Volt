@@ -2,7 +2,7 @@
   "id": "ep-2024-04-11-2023-2175-167302",
   "sourceId": 167302,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Discharge 2022: Clean Hydrogen Joint Undertaking",
@@ -20,7 +20,7 @@
   "summary": "",
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 552 in favour, 26 against, 12 abstained. Result derived from the totals."
+    "headline": "Adopted — 552 in favour, 26 against, 12 abstained."
   },
   "committee": {
     "code": "CONT",
@@ -2388,6 +2388,16 @@
     [
       254876,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      124780,
+      0
+    ],
+    [
+      136236,
+      2
     ]
   ],
   "sources": [

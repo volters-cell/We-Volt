@@ -2898,6 +2898,20 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      101585,
+      0
+    ],
+    [
+      125046,
+      0
+    ],
+    [
+      257106,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 23 January 2025",
@@ -2925,5 +2939,12 @@
     "Iran",
     "Human rights"
   ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "votedOn": "Proposition de résolution (ensemble du texte)",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
+  ]
 }

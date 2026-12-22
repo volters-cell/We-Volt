@@ -2898,6 +2898,16 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      199941,
+      0
+    ],
+    [
+      256887,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 19 June 2025",
@@ -2923,5 +2933,12 @@
   "countries": {},
   "topics": [
     "Sahel"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
   ]
 }

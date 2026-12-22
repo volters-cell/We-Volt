@@ -2898,6 +2898,24 @@
       0
     ]
   ],
+  "corrections": [
+    [
+      190574,
+      2
+    ],
+    [
+      256949,
+      2
+    ],
+    [
+      256956,
+      1
+    ],
+    [
+      256957,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 9 July 2026",
@@ -2924,5 +2942,13 @@
   "topics": [
     "Sudan",
     "Human rights"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "Renew",
+    "Greens/EFA",
+    "The Left",
+    "Members"
   ]
 }

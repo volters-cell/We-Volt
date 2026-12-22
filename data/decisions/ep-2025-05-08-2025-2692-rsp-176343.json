@@ -2898,6 +2898,32 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      23699,
+      1
+    ],
+    [
+      124701,
+      0
+    ],
+    [
+      124813,
+      2
+    ],
+    [
+      197795,
+      2
+    ],
+    [
+      257059,
+      0
+    ],
+    [
+      257138,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 8 May 2025",
@@ -2921,5 +2947,12 @@
     }
   ],
   "countries": {},
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "votedOn": "Proposition de résolution (ensemble du texte)",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA"
+  ]
 }

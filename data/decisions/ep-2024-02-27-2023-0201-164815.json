@@ -2,7 +2,7 @@
   "id": "ep-2024-02-27-2023-0201-164815",
   "sourceId": 164815,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Multiannual financial framework for the years 2021 to 2027",
@@ -20,7 +20,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 499 in favour, 67 against, 31 abstained. Result derived from the totals."
+    "headline": "Adopted — 499 in favour, 67 against, 31 abstained."
   },
   "committee": {
     "code": "BUDG",
@@ -2416,6 +2416,28 @@
     [
       253008,
       0
+    ]
+  ],
+  "corrections": [
+    [
+      124891,
+      2
+    ],
+    [
+      190519,
+      2
+    ],
+    [
+      197552,
+      0
+    ],
+    [
+      197567,
+      0
+    ],
+    [
+      197574,
+      1
     ]
   ],
   "sources": [

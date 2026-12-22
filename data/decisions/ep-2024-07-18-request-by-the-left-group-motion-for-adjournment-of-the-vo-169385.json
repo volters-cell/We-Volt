@@ -2,7 +2,7 @@
   "id": "ep-2024-07-18-request-by-the-left-group-motion-for-adjournment-of-the-vo-169385",
   "sourceId": 169385,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Request by The Left Group – Motion for adjournment of the vote on the election of the President of the Commission",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "rejected",
-    "headline": "Rejected — 101 in favour, 531 against, 8 abstained. Result derived from the totals."
+    "headline": "Rejected — 101 in favour, 531 against, 8 abstained."
   },
   "committee": null,
   "rollCalls": 1,
@@ -2583,6 +2583,12 @@
     [
       257727,
       1
+    ]
+  ],
+  "corrections": [
+    [
+      256806,
+      0
     ]
   ],
   "sources": [

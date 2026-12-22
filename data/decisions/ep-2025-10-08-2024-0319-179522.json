@@ -2,7 +2,7 @@
   "id": "ep-2025-10-08-2024-0319-179522",
   "sourceId": 179522,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Strengthening of the position of farmers in the food supply chain",
@@ -19,7 +19,7 @@
   "whatItMeans": [],
   "outcome": {
     "result": "adopted",
-    "headline": "Adopted — 487 in favour, 134 against, 24 abstained. Result derived from the totals."
+    "headline": "Adopted — 487 in favour, 134 against, 24 abstained."
   },
   "committee": {
     "code": "AGRI",
@@ -2606,6 +2606,24 @@
     ],
     [
       270719,
+      0
+    ]
+  ],
+  "corrections": [
+    [
+      101585,
+      1
+    ],
+    [
+      256989,
+      0
+    ],
+    [
+      257070,
+      1
+    ],
+    [
+      257106,
       0
     ]
   ],

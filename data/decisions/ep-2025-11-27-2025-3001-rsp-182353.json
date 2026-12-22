@@ -2898,6 +2898,20 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      197795,
+      1
+    ],
+    [
+      204333,
+      0
+    ],
+    [
+      257077,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 27 November 2025",
@@ -2923,5 +2937,13 @@
   "countries": {},
   "topics": [
     "Ukraine"
+  ],
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "Members"
   ]
 }

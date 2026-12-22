@@ -2899,6 +2899,24 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      124836,
+      0
+    ],
+    [
+      197818,
+      1
+    ],
+    [
+      256850,
+      0
+    ],
+    [
+      257163,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 8 May 2025",
@@ -2925,5 +2943,8 @@
   "topics": [
     "Food and farming"
   ],
-  "votedOn": "Proposition de résolution"
+  "votedOn": "Proposition de résolution",
+  "tabledBy": [
+    "ENVI"
+  ]
 }

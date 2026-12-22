@@ -2898,6 +2898,12 @@
       2
     ]
   ],
+  "corrections": [
+    [
+      256989,
+      2
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 8 May 2025",
@@ -2924,5 +2930,13 @@
   "topics": [
     "Ukraine"
   ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "votedOn": "Proposition de résolution (ensemble du texte)",
+  "tabledBy": [
+    "EPP",
+    "S&D",
+    "ECR",
+    "Renew",
+    "Greens/EFA",
+    "Members"
+  ]
 }

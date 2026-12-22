@@ -2898,6 +2898,12 @@
       1
     ]
   ],
+  "corrections": [
+    [
+      257116,
+      0
+    ]
+  ],
   "sources": [
     {
       "label": "Roll-call results, 21 October 2025",
@@ -2923,5 +2929,8 @@
   "countries": {},
   "topics": [
     "Environment"
+  ],
+  "tabledBy": [
+    "committee"
   ]
 }
