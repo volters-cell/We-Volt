@@ -254,6 +254,11 @@ try {
 if (directory) {
   const ids = Object.keys(directory);
   const faceless = ids.filter((id) => !directory[id].photo);
+  // One or two new members wait for the monthly profile run. Most of them
+  // without one means that something wrote the directory anew and lost it.
+  if (faceless.length > ids.length / 10) {
+    fail('data/reference/meps.json', `${faceless.length} of ${ids.length} members have no portrait — run node scripts/fetch-profiles.mjs --all`);
+  }
   const partyless = ids.filter((id) => !directory[id].party);
   if (faceless.length) {
     note('meps.json', `${faceless.length} of ${ids.length} members have no portrait — ` +

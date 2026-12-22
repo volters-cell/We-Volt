@@ -6,7 +6,7 @@
     10,
     9
   ],
-  "note": "Every member who has held a seat in this Parliament: name, country, political group, the national party they were elected for, and the address of the portrait the Parliament publishes. Where someone has sat with more than one group or party since July 2019, \"groups\" and \"parties\" say which from which day. Vote records reference members by id rather than repeating this, which keeps a whole term of votes at tens of megabytes. Members marked former have left the House; the portal no longer states their group.",
+  "note": "Every member who has held a seat in this Parliament: name, country and political group, stored once. Vote records reference members by id rather than repeating this, which keeps a whole term of votes at tens of megabytes. Members marked former have left the House; the portal no longer states their group. Where someone has sat with more than one group or party since July 2019, \"groups\" and \"parties\" say which from which day.",
   "members": {
     "840": {
       "name": "Charles GOERENS",
@@ -112,7 +112,6 @@
       "country": "IT",
       "group": "Greens/EFA",
       "party": "Independent",
-      "photo": "https://www.europarl.europa.eu/mepphoto/2152.jpg",
       "parties": [
         [
           "2024-07-16",
@@ -122,7 +121,8 @@
           "2024-07-29",
           "Independent"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/2152.jpg"
     },
     "2187": {
       "name": "Antonio TAJANI",
@@ -347,8 +347,6 @@
       "country": "NL",
       "group": "S&D",
       "party": "Netherlands - PRO Europa",
-      "photo": "https://www.europarl.europa.eu/mepphoto/5392.jpg",
-      "partyShort": "PRO",
       "parties": [
         [
           "2019-07-15",
@@ -362,7 +360,9 @@
           "2026-06-13",
           "Netherlands - PRO Europa"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/5392.jpg",
+      "partyShort": "PRO"
     },
     "5565": {
       "name": "Brice HORTEFEUX",
@@ -376,7 +376,6 @@
       "country": "BE",
       "group": "S&D",
       "party": "Vooruit",
-      "photo": "https://www.europarl.europa.eu/mepphoto/5729.jpg",
       "parties": [
         [
           "2019-07-15",
@@ -386,7 +385,8 @@
           "2021-03-21",
           "Vooruit"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/5729.jpg"
     },
     "5736": {
       "name": "Alexandre VARAUT",
@@ -409,9 +409,6 @@
       "country": "FR",
       "group": "Renew",
       "party": "Renaissance",
-      "photo": "https://www.europarl.europa.eu/mepphoto/22858.jpg",
-      "partyShort": "Ren",
-      "homepage": "https://fabiennekeller.eu/",
       "parties": [
         [
           "2019-07-15",
@@ -421,19 +418,16 @@
           "2024-07-16",
           "Renaissance"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/22858.jpg",
+      "partyShort": "Ren",
+      "homepage": "https://fabiennekeller.eu/"
     },
     "23699": {
       "name": "Kateřina KONEČNÁ",
       "country": "CZ",
       "group": "PfE",
       "party": "Komunistická strana Čech a Moravy",
-      "photo": "https://www.europarl.europa.eu/mepphoto/23699.jpg",
-      "partyShort": "KSČM",
-      "homepage": [
-        "https://www.konecna.cz",
-        "http://www.konecna.cz"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -447,6 +441,12 @@
           "2026-10-21",
           "PfE"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/23699.jpg",
+      "partyShort": "KSČM",
+      "homepage": [
+        "https://www.konecna.cz",
+        "http://www.konecna.cz"
       ]
     },
     "23712": {
@@ -482,9 +482,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/23781.jpg",
-      "partyShort": "KO",
-      "homepage": "http://www.januszlewandowski.pl",
       "parties": [
         [
           "2019-07-15",
@@ -494,16 +491,16 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/23781.jpg",
+      "partyShort": "KO",
+      "homepage": "http://www.januszlewandowski.pl"
     },
     "23788": {
       "name": "Adam BIELAN",
       "country": "PL",
       "group": "ECR",
       "party": "Prawo i Sprawiedliwość",
-      "photo": "https://www.europarl.europa.eu/mepphoto/23788.jpg",
-      "partyShort": "PiS",
-      "homepage": "http://www.bielan.pl",
       "parties": [
         [
           "2019-07-15",
@@ -517,7 +514,10 @@
           "2023-12-16",
           "Prawo i Sprawiedliwość"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/23788.jpg",
+      "partyShort": "PiS",
+      "homepage": "http://www.bielan.pl"
     },
     "23816": {
       "name": "András GYÜRK",
@@ -525,8 +525,6 @@
       "group": "PfE",
       "party": "Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt",
       "former": true,
-      "photo": "https://www.europarl.europa.eu/mepphoto/23816.jpg",
-      "partyShort": "Fidesz-KDNP",
       "groups": [
         [
           "2019-07-15",
@@ -540,7 +538,9 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/23816.jpg",
+      "partyShort": "Fidesz-KDNP"
     },
     "23821": {
       "name": "József SZÁJER",
@@ -556,8 +556,6 @@
       "country": "SK",
       "group": "NI",
       "party": "SMER-Sociálna demokracia",
-      "photo": "https://www.europarl.europa.eu/mepphoto/23868.jpg",
-      "partyShort": "SMER-SD",
       "groups": [
         [
           "2019-07-15",
@@ -567,7 +565,9 @@
           "2023-10-18",
           "NI"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/23868.jpg",
+      "partyShort": "SMER-SD"
     },
     "24505": {
       "name": "Emmanuel MAUREL",
@@ -610,8 +610,6 @@
       "country": "DE",
       "group": "NI",
       "party": "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft",
-      "photo": "https://www.europarl.europa.eu/mepphoto/25758.jpg",
-      "partyShort": "BSW",
       "parties": [
         [
           "2024-07-16",
@@ -621,7 +619,9 @@
           "2026-10-01",
           "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/25758.jpg",
+      "partyShort": "BSW"
     },
     "26837": {
       "name": "Lefteris CHRISTOFOROU",
@@ -692,11 +692,6 @@
       "country": "HU",
       "group": "PfE",
       "party": "Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt",
-      "photo": "https://www.europarl.europa.eu/mepphoto/28150.jpg",
-      "partyShort": "Fidesz-KDNP",
-      "homepage": [
-        "https://galkinga.hu/en/"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -710,6 +705,11 @@
           "2024-07-16",
           "PfE"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/28150.jpg",
+      "partyShort": "Fidesz-KDNP",
+      "homepage": [
+        "https://galkinga.hu/en/"
       ]
     },
     "28161": {
@@ -987,11 +987,6 @@
       "country": "LV",
       "group": "EPP",
       "party": "Jaunā Vienotība",
-      "photo": "https://www.europarl.europa.eu/mepphoto/28617.jpg",
-      "partyShort": "JV",
-      "homepage": [
-        "https://vaidere.lv/"
-      ],
       "parties": [
         [
           "2019-07-15",
@@ -1001,6 +996,11 @@
           "2024-07-16",
           "Jaunā Vienotība"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/28617.jpg",
+      "partyShort": "JV",
+      "homepage": [
+        "https://vaidere.lv/"
       ]
     },
     "28619": {
@@ -1055,8 +1055,6 @@
       "country": "FR",
       "group": "ECR",
       "party": "Identité Libertés",
-      "photo": "https://www.europarl.europa.eu/mepphoto/30123.jpg",
-      "partyShort": "IDL",
       "parties": [
         [
           "2024-07-16",
@@ -1066,7 +1064,9 @@
           "2024-10-08",
           "Identité Libertés"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/30123.jpg",
+      "partyShort": "IDL"
     },
     "30482": {
       "name": "Younous OMARJEE",
@@ -1145,8 +1145,6 @@
       "country": "IT",
       "group": "PfE",
       "party": "Lega",
-      "photo": "https://www.europarl.europa.eu/mepphoto/36392.jpg",
-      "partyShort": "L",
       "groups": [
         [
           "2019-07-15",
@@ -1174,7 +1172,9 @@
           "2024-01-30",
           "Lega"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/36392.jpg",
+      "partyShort": "L"
     },
     "37229": {
       "name": "Kati PIRI",
@@ -1227,8 +1227,6 @@
       "country": "AT",
       "group": "PfE",
       "party": "Freiheitliche Partei Österreichs",
-      "photo": "https://www.europarl.europa.eu/mepphoto/38511.jpg",
-      "partyShort": "FPÖ",
       "groups": [
         [
           "2019-07-15",
@@ -1238,7 +1236,9 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/38511.jpg",
+      "partyShort": "FPÖ"
     },
     "38542": {
       "name": "Johan DANIELSSON",
@@ -1290,10 +1290,6 @@
       "country": "RO",
       "group": "Greens/EFA",
       "party": "Independent",
-      "photo": "https://www.europarl.europa.eu/mepphoto/58766.jpg",
-      "homepage": [
-        "https://www.stefanuta.ro/"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -1313,6 +1309,10 @@
           "2023-01-30",
           "Independent"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/58766.jpg",
+      "homepage": [
+        "https://www.stefanuta.ro/"
       ]
     },
     "58789": {
@@ -1337,8 +1337,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/86057.jpg",
-      "partyShort": "KO",
       "parties": [
         [
           "2024-07-16",
@@ -1348,7 +1346,9 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/86057.jpg",
+      "partyShort": "KO"
     },
     "86793": {
       "name": "Anna CAVAZZINI",
@@ -1389,8 +1389,6 @@
       "country": "NL",
       "group": "S&D",
       "party": "Netherlands - PRO Europa",
-      "photo": "https://www.europarl.europa.eu/mepphoto/91636.jpg",
-      "partyShort": "PRO",
       "parties": [
         [
           "2024-07-16",
@@ -1404,15 +1402,15 @@
           "2026-06-13",
           "Netherlands - PRO Europa"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/91636.jpg",
+      "partyShort": "PRO"
     },
     "94649": {
       "name": "Catherine GRISET",
       "country": "FR",
       "group": "PfE",
       "party": "Rassemblement national",
-      "photo": "https://www.europarl.europa.eu/mepphoto/94649.jpg",
-      "partyShort": "RN",
       "groups": [
         [
           "2019-07-15",
@@ -1422,7 +1420,9 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/94649.jpg",
+      "partyShort": "RN"
     },
     "95074": {
       "name": "Jeroen LENAERS",
@@ -1457,9 +1457,6 @@
       "country": "SK",
       "group": "NI",
       "party": "SMER-Sociálna demokracia",
-      "photo": "https://www.europarl.europa.eu/mepphoto/96653.jpg",
-      "partyShort": "SMER-SD",
-      "homepage": "http://europoslankyna.sk",
       "groups": [
         [
           "2022-12-30",
@@ -1469,7 +1466,10 @@
           "2023-10-18",
           "NI"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/96653.jpg",
+      "partyShort": "SMER-SD",
+      "homepage": "http://europoslankyna.sk"
     },
     "96668": {
       "name": "Seán KELLY",
@@ -1554,8 +1554,6 @@
       "country": "FR",
       "group": "Renew",
       "party": "Renaissance",
-      "photo": "https://www.europarl.europa.eu/mepphoto/96711.jpg",
-      "partyShort": "Ren",
       "parties": [
         [
           "2019-07-15",
@@ -1565,7 +1563,9 @@
           "2024-07-16",
           "Renaissance"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/96711.jpg",
+      "partyShort": "Ren"
     },
     "96713": {
       "name": "Evžen TOŠENOVSKÝ",
@@ -1582,8 +1582,6 @@
       "group": "Greens/EFA",
       "party": "GroenLinks-PvdA",
       "former": true,
-      "photo": "https://www.europarl.europa.eu/mepphoto/96725.jpg",
-      "partyShort": "GL-PvdA",
       "parties": [
         [
           "2019-07-15",
@@ -1593,7 +1591,9 @@
           "2025-02-13",
           "GroenLinks-PvdA"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/96725.jpg",
+      "partyShort": "GL-PvdA"
     },
     "96730": {
       "name": "Sven GIEGOLD",
@@ -1782,11 +1782,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/96791.jpg",
-      "partyShort": "KO",
-      "homepage": [
-        "http://www.lukacijewska.pl/"
-      ],
       "parties": [
         [
           "2019-07-15",
@@ -1796,6 +1791,11 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/96791.jpg",
+      "partyShort": "KO",
+      "homepage": [
+        "http://www.lukacijewska.pl/"
       ]
     },
     "96796": {
@@ -1870,11 +1870,6 @@
       "country": "HU",
       "group": "PfE",
       "party": "Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt",
-      "photo": "https://www.europarl.europa.eu/mepphoto/96826.jpg",
-      "partyShort": "Fidesz-KDNP",
-      "homepage": [
-        "http://deutsch.fidesz-eu.hu/"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -1888,6 +1883,11 @@
           "2024-07-16",
           "PfE"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/96826.jpg",
+      "partyShort": "Fidesz-KDNP",
+      "homepage": [
+        "http://deutsch.fidesz-eu.hu/"
       ]
     },
     "96829": {
@@ -1914,11 +1914,6 @@
       "country": "HU",
       "group": "PfE",
       "party": "Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt",
-      "photo": "https://www.europarl.europa.eu/mepphoto/96830.jpg",
-      "partyShort": "Fidesz-KDNP",
-      "homepage": [
-        "https://gyori.fidesz-eu.hu/hu/"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -1932,6 +1927,11 @@
           "2024-07-16",
           "PfE"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/96830.jpg",
+      "partyShort": "Fidesz-KDNP",
+      "homepage": [
+        "https://gyori.fidesz-eu.hu/hu/"
       ]
     },
     "96833": {
@@ -2113,8 +2113,6 @@
       "country": "LV",
       "group": "EPP",
       "party": "Jaunā Vienotība",
-      "photo": "https://www.europarl.europa.eu/mepphoto/96934.jpg",
-      "partyShort": "JV",
       "parties": [
         [
           "2019-07-15",
@@ -2124,7 +2122,9 @@
           "2024-07-16",
           "Jaunā Vienotība"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/96934.jpg",
+      "partyShort": "JV"
     },
     "96936": {
       "name": "Gabriel MATO",
@@ -2237,7 +2237,6 @@
       "country": "FR",
       "group": "Greens/EFA",
       "party": "Les Écologistes",
-      "photo": "https://www.europarl.europa.eu/mepphoto/97236.jpg",
       "parties": [
         [
           "2019-07-15",
@@ -2247,17 +2246,14 @@
           "2024-07-17",
           "Les Écologistes"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/97236.jpg"
     },
     "97399": {
       "name": "Dirk GOTINK",
       "country": "NL",
       "group": "EPP",
       "party": "Independent",
-      "photo": "https://www.europarl.europa.eu/mepphoto/97399.jpg",
-      "homepage": [
-        "https://bsky.app/profile/dirkgotink.bsky.social"
-      ],
       "parties": [
         [
           "2024-07-16",
@@ -2267,6 +2263,10 @@
           "2026-10-07",
           "Independent"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/97399.jpg",
+      "homepage": [
+        "https://bsky.app/profile/dirkgotink.bsky.social"
       ]
     },
     "97968": {
@@ -2331,8 +2331,6 @@
       "country": "PL",
       "group": "ECR",
       "party": "Rozwój Plus Ruch Mateusza Morawieckiego",
-      "photo": "https://www.europarl.europa.eu/mepphoto/99878.jpg",
-      "partyShort": "Rozwój Plus",
       "parties": [
         [
           "2024-07-16",
@@ -2342,7 +2340,9 @@
           "2026-09-22",
           "Rozwój Plus Ruch Mateusza Morawieckiego"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/99878.jpg",
+      "partyShort": "Rozwój Plus"
     },
     "99945": {
       "name": "Lena DÜPONT",
@@ -2360,8 +2360,6 @@
       "country": "IT",
       "group": "PfE",
       "party": "Lega",
-      "photo": "https://www.europarl.europa.eu/mepphoto/101039.jpg",
-      "partyShort": "L",
       "groups": [
         [
           "2019-07-15",
@@ -2371,7 +2369,9 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/101039.jpg",
+      "partyShort": "L"
     },
     "101585": {
       "name": "Niels FUGLSANG",
@@ -2486,7 +2486,6 @@
       "country": "HR",
       "group": "S&D",
       "party": null,
-      "photo": "https://www.europarl.europa.eu/mepphoto/112747.jpg",
       "parties": [
         [
           "2020-02-01",
@@ -2496,7 +2495,8 @@
           "2026-10-08",
           "-"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/112747.jpg"
     },
     "112748": {
       "name": "Biljana BORZAN",
@@ -2561,7 +2561,6 @@
       "group": "PfE",
       "party": "ANO 2011",
       "former": true,
-      "photo": "https://www.europarl.europa.eu/mepphoto/118949.jpg",
       "groups": [
         [
           "2019-07-15",
@@ -2571,7 +2570,8 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/118949.jpg"
     },
     "119431": {
       "name": "Ruža TOMAŠIĆ",
@@ -2711,9 +2711,6 @@
       "country": "CZ",
       "group": "EPP",
       "party": "TOP 09",
-      "photo": "https://www.europarl.europa.eu/mepphoto/124701.jpg",
-      "partyShort": "TOP09/STAN",
-      "homepage": "https://www.niedermayer.cz/",
       "parties": [
         [
           "2019-07-15",
@@ -2723,7 +2720,10 @@
           "2024-07-16",
           "TOP 09"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/124701.jpg",
+      "partyShort": "TOP09/STAN",
+      "homepage": "https://www.niedermayer.cz/"
     },
     "124704": {
       "name": "Stanislav POLČÁK",
@@ -2852,9 +2852,6 @@
       "country": "HU",
       "group": "PfE",
       "party": "Kereszténydemokrata Néppárt",
-      "photo": "https://www.europarl.europa.eu/mepphoto/124715.jpg",
-      "partyShort": "KDNP",
-      "homepage": "https://holvenyigyorgy.hu/en/",
       "groups": [
         [
           "2019-07-15",
@@ -2864,7 +2861,10 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/124715.jpg",
+      "partyShort": "KDNP",
+      "homepage": "https://holvenyigyorgy.hu/en/"
     },
     "124722": {
       "name": "Csaba MOLNÁR",
@@ -2941,8 +2941,6 @@
       "country": "FR",
       "group": "ECR",
       "party": "Identité Libertés",
-      "photo": "https://www.europarl.europa.eu/mepphoto/124760.jpg",
-      "partyShort": "IDL",
       "groups": [
         [
           "2019-07-15",
@@ -2974,7 +2972,9 @@
           "2024-10-08",
           "Identité Libertés"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/124760.jpg",
+      "partyShort": "IDL"
     },
     "124765": {
       "name": "Joëlle MÉLIN",
@@ -2990,9 +2990,6 @@
       "country": "LT",
       "group": "Renew",
       "party": "Liberalų sąjūdis",
-      "photo": "https://www.europarl.europa.eu/mepphoto/124766.jpg",
-      "partyShort": "LS",
-      "homepage": "http://www.austrevicius.lt",
       "parties": [
         [
           "2019-07-15",
@@ -3002,7 +2999,10 @@
           "2024-07-16",
           "Liberalų sąjūdis"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/124766.jpg",
+      "partyShort": "LS",
+      "homepage": "http://www.austrevicius.lt"
     },
     "124770": {
       "name": "Jean-François JALKH",
@@ -3095,8 +3095,6 @@
       "country": "RO",
       "group": "S&D",
       "party": "Partidul Umanist Social Liberal",
-      "photo": "https://www.europarl.europa.eu/mepphoto/124785.jpg",
-      "partyShort": "PUSL",
       "parties": [
         [
           "2019-07-15",
@@ -3118,7 +3116,9 @@
           "2026-01-01",
           "Partidul Umanist Social Liberal"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/124785.jpg",
+      "partyShort": "PUSL"
     },
     "124795": {
       "name": "Flavio TOSI",
@@ -3425,8 +3425,6 @@
       "country": "IT",
       "group": "Renew",
       "party": "Spazio Pubblico",
-      "photo": "https://www.europarl.europa.eu/mepphoto/124846.jpg",
-      "partyShort": "SP",
       "groups": [
         [
           "2019-07-15",
@@ -3446,7 +3444,9 @@
           "2026-06-07",
           "Spazio Pubblico"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/124846.jpg",
+      "partyShort": "SP"
     },
     "124850": {
       "name": "Emil RADEV",
@@ -3498,9 +3498,6 @@
       "country": "DE",
       "group": "NI",
       "party": "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft",
-      "photo": "https://www.europarl.europa.eu/mepphoto/124858.jpg",
-      "partyShort": "BSW",
-      "homepage": "https://www.fabio-de-masi.de/",
       "parties": [
         [
           "2024-07-16",
@@ -3510,15 +3507,16 @@
           "2026-10-01",
           "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/124858.jpg",
+      "partyShort": "BSW",
+      "homepage": "https://www.fabio-de-masi.de/"
     },
     "124861": {
       "name": "Caterina CHINNICI",
       "country": "IT",
       "group": "EPP",
       "party": "Forza Italia",
-      "photo": "https://www.europarl.europa.eu/mepphoto/124861.jpg",
-      "partyShort": "FI",
       "groups": [
         [
           "2019-07-15",
@@ -3538,7 +3536,9 @@
           "2023-04-27",
           "Forza Italia"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/124861.jpg",
+      "partyShort": "FI"
     },
     "124862": {
       "name": "Ulrike MÜLLER",
@@ -3602,8 +3602,6 @@
       "group": "PfE",
       "party": "Dansk Folkeparti",
       "former": true,
-      "photo": "https://www.europarl.europa.eu/mepphoto/124875.jpg",
-      "partyShort": "O",
       "groups": [
         [
           "2022-11-22",
@@ -3613,7 +3611,9 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/124875.jpg",
+      "partyShort": "O"
     },
     "124877": {
       "name": "Jadwiga WIŚNIEWSKA",
@@ -3657,11 +3657,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/124893.jpg",
-      "partyShort": "KO",
-      "homepage": [
-        "http://www.zdrojewski.info"
-      ],
       "parties": [
         [
           "2024-07-16",
@@ -3671,6 +3666,11 @@
           "2025-10-25",
           "Koalicja Obywatelska"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/124893.jpg",
+      "partyShort": "KO",
+      "homepage": [
+        "http://www.zdrojewski.info"
       ]
     },
     "124895": {
@@ -3784,7 +3784,6 @@
       "country": "BE",
       "group": "PfE",
       "party": "Vlaams Belang",
-      "photo": "https://www.europarl.europa.eu/mepphoto/124973.jpg",
       "groups": [
         [
           "2019-07-15",
@@ -3794,7 +3793,8 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/124973.jpg"
     },
     "124984": {
       "name": "Lynn BOYLAN",
@@ -3874,11 +3874,6 @@
       "country": "AT",
       "group": "PfE",
       "party": "Freiheitliche Partei Österreichs",
-      "photo": "https://www.europarl.europa.eu/mepphoto/125001.jpg",
-      "partyShort": "FPÖ",
-      "homepage": [
-        "https://www.fpoe.eu/"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -3888,6 +3883,11 @@
           "2024-07-16",
           "PfE"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/125001.jpg",
+      "partyShort": "FPÖ",
+      "homepage": [
+        "https://www.fpoe.eu/"
       ]
     },
     "125004": {
@@ -4265,8 +4265,6 @@
       "country": "NL",
       "group": "ECR",
       "party": "BoerBurgerBeweging",
-      "photo": "https://www.europarl.europa.eu/mepphoto/125325.jpg",
-      "partyShort": "BBB",
       "groups": [
         [
           "2024-07-16",
@@ -4276,7 +4274,9 @@
           "2026-03-11",
           "ECR"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/125325.jpg",
+      "partyShort": "BBB"
     },
     "125670": {
       "name": "Massimiliano SALINI",
@@ -4336,8 +4336,6 @@
       "country": "DE",
       "group": "ESN",
       "party": "Alternative für Deutschland",
-      "photo": "https://www.europarl.europa.eu/mepphoto/128483.jpg",
-      "partyShort": "AfD",
       "groups": [
         [
           "2019-07-15",
@@ -4351,7 +4349,9 @@
           "2024-07-16",
           "ESN"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/128483.jpg",
+      "partyShort": "AfD"
     },
     "129073": {
       "name": "Urmas PAET",
@@ -4385,10 +4385,6 @@
       "country": "BE",
       "group": "Renew",
       "party": "Anders",
-      "photo": "https://www.europarl.europa.eu/mepphoto/130100.jpg",
-      "homepage": [
-        "http://www.hildevautmans.be/"
-      ],
       "parties": [
         [
           "2019-07-15",
@@ -4398,6 +4394,10 @@
           "2026-01-19",
           "Anders"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/130100.jpg",
+      "homepage": [
+        "http://www.hildevautmans.be/"
       ]
     },
     "130256": {
@@ -4486,8 +4486,6 @@
       "country": "FR",
       "group": "PfE",
       "party": "Rassemblement national",
-      "photo": "https://www.europarl.europa.eu/mepphoto/131580.jpg",
-      "partyShort": "RN",
       "groups": [
         [
           "2019-07-15",
@@ -4497,7 +4495,9 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/131580.jpg",
+      "partyShort": "RN"
     },
     "132191": {
       "name": "Gunnar BECK",
@@ -4555,11 +4555,6 @@
       "country": "FR",
       "group": "Renew",
       "party": "Renaissance",
-      "photo": "https://www.europarl.europa.eu/mepphoto/135511.jpg",
-      "partyShort": "Ren",
-      "homepage": [
-        "https://valeriehayer.eu/"
-      ],
       "parties": [
         [
           "2019-07-15",
@@ -4569,6 +4564,11 @@
           "2022-09-17",
           "Renaissance"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/135511.jpg",
+      "partyShort": "Ren",
+      "homepage": [
+        "https://valeriehayer.eu/"
       ]
     },
     "136236": {
@@ -4644,10 +4644,6 @@
       "country": "BE",
       "group": "PfE",
       "party": "Vlaams Belang",
-      "photo": "https://www.europarl.europa.eu/mepphoto/185771.jpg",
-      "homepage": [
-        "https://www.tomvandendriessche.eu/"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -4657,6 +4653,10 @@
           "2024-07-16",
           "PfE"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/185771.jpg",
+      "homepage": [
+        "https://www.tomvandendriessche.eu/"
       ]
     },
     "185974": {
@@ -4673,7 +4673,6 @@
       "country": "BE",
       "group": "The Left",
       "party": "PVDA-PTB",
-      "photo": "https://www.europarl.europa.eu/mepphoto/187917.jpg",
       "parties": [
         [
           "2019-07-15",
@@ -4683,7 +4682,8 @@
           "2024-07-16",
           "PVDA-PTB"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/187917.jpg"
     },
     "188096": {
       "name": "Jüri RATAS",
@@ -4725,11 +4725,6 @@
       "country": "FR",
       "group": "PfE",
       "party": "Rassemblement national",
-      "photo": "https://www.europarl.europa.eu/mepphoto/189065.jpg",
-      "partyShort": "RN",
-      "homepage": [
-        "https://francejamet.com/"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -4739,6 +4734,11 @@
           "2024-07-16",
           "PfE"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/189065.jpg",
+      "partyShort": "RN",
+      "homepage": [
+        "https://francejamet.com/"
       ]
     },
     "189391": {
@@ -5493,11 +5493,6 @@
       "country": "SI",
       "group": "Renew",
       "party": "Gibanje Svoboda",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197447.jpg",
-      "partyShort": "GS",
-      "homepage": [
-        "https://www.irenajoveva.si/"
-      ],
       "parties": [
         [
           "2019-07-15",
@@ -5507,6 +5502,11 @@
           "2022-07-12",
           "Gibanje Svoboda"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197447.jpg",
+      "partyShort": "GS",
+      "homepage": [
+        "https://www.irenajoveva.si/"
       ]
     },
     "197448": {
@@ -5750,8 +5750,6 @@
       "country": "DE",
       "group": "ESN",
       "party": "Alternative für Deutschland",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197475.jpg",
-      "partyShort": "AfD",
       "groups": [
         [
           "2019-07-15",
@@ -5765,7 +5763,9 @@
           "2024-07-16",
           "ESN"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197475.jpg",
+      "partyShort": "AfD"
     },
     "197478": {
       "name": "Lars Patrick BERG",
@@ -5833,8 +5833,6 @@
       "group": "NI",
       "party": "Alternative für Deutschland",
       "former": true,
-      "photo": "https://www.europarl.europa.eu/mepphoto/197481.jpg",
-      "partyShort": "AfD",
       "groups": [
         [
           "2019-07-15",
@@ -5844,7 +5842,9 @@
           "2024-05-23",
           "NI"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197481.jpg",
+      "partyShort": "AfD"
     },
     "197482": {
       "name": "Joachim KUHS",
@@ -5936,11 +5936,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197490.jpg",
-      "partyShort": "KO",
-      "homepage": [
-        "https://adamowiczmagdalena.pl"
-      ],
       "parties": [
         [
           "2019-07-15",
@@ -5954,6 +5949,11 @@
           "2025-10-25",
           "Koalicja Obywatelska"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197490.jpg",
+      "partyShort": "KO",
+      "homepage": [
+        "https://adamowiczmagdalena.pl"
       ]
     },
     "197491": {
@@ -5969,8 +5969,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197492.jpg",
-      "partyShort": "KO",
       "parties": [
         [
           "2019-07-15",
@@ -5980,16 +5978,15 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197492.jpg",
+      "partyShort": "KO"
     },
     "197493": {
       "name": "Jaak MADISON",
       "country": "EE",
       "group": "ECR",
       "party": "Eesti Keskerakond",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197493.jpg",
-      "partyShort": "KE",
-      "homepage": "https://jaakmadison.ee/",
       "groups": [
         [
           "2019-07-15",
@@ -6013,15 +6010,16 @@
           "2024-08-22",
           "Eesti Keskerakond"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197493.jpg",
+      "partyShort": "KE",
+      "homepage": "https://jaakmadison.ee/"
     },
     "197494": {
       "name": "Nathalie LOISEAU",
       "country": "FR",
       "group": "Renew",
       "party": "Horizons",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197494.jpg",
-      "partyShort": "Hor",
       "parties": [
         [
           "2019-07-15",
@@ -6031,7 +6029,9 @@
           "2024-07-16",
           "Horizons"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197494.jpg",
+      "partyShort": "Hor"
     },
     "197495": {
       "name": "Marek Paweł BALT",
@@ -6084,8 +6084,6 @@
       "country": "PL",
       "group": "S&D",
       "party": "Nowa Lewica",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197498.jpg",
-      "partyShort": "NL",
       "parties": [
         [
           "2019-07-15",
@@ -6095,7 +6093,9 @@
           "2021-10-09",
           "Nowa Lewica"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197498.jpg",
+      "partyShort": "NL"
     },
     "197499": {
       "name": "Chrysoula ZACHAROPOULOU",
@@ -6111,7 +6111,6 @@
       "country": "FR",
       "group": "Greens/EFA",
       "party": "Les Écologistes",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197500.jpg",
       "parties": [
         [
           "2019-07-15",
@@ -6121,7 +6120,8 @@
           "2024-07-16",
           "Les Écologistes"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197500.jpg"
     },
     "197501": {
       "name": "Joachim Stanisław BRUDZIŃSKI",
@@ -6148,10 +6148,6 @@
       "country": "FR",
       "group": "Greens/EFA",
       "party": "Les Écologistes",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197503.jpg",
-      "homepage": [
-        "https://www.davidcormand.fr/"
-      ],
       "parties": [
         [
           "2019-07-15",
@@ -6161,6 +6157,10 @@
           "2024-07-17",
           "Les Écologistes"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197503.jpg",
+      "homepage": [
+        "https://www.davidcormand.fr/"
       ]
     },
     "197504": {
@@ -6168,8 +6168,6 @@
       "country": "FR",
       "group": "Renew",
       "party": "Renaissance",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197504.jpg",
-      "partyShort": "Ren",
       "parties": [
         [
           "2019-07-15",
@@ -6183,7 +6181,9 @@
           "2025-10-12",
           "Renaissance"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197504.jpg",
+      "partyShort": "Ren"
     },
     "197505": {
       "name": "Catherine CHABAUD",
@@ -6290,11 +6290,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197514.jpg",
-      "partyShort": "KO",
-      "homepage": [
-        "https://halicki.pl/"
-      ],
       "parties": [
         [
           "2019-07-15",
@@ -6304,6 +6299,11 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197514.jpg",
+      "partyShort": "KO",
+      "homepage": [
+        "https://halicki.pl/"
       ]
     },
     "197515": {
@@ -6320,9 +6320,6 @@
       "country": "PL",
       "group": "ECR",
       "party": "Prawo i Sprawiedliwość",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197516.jpg",
-      "partyShort": "PiS",
-      "homepage": "https://www.jaki.pl",
       "parties": [
         [
           "2019-07-15",
@@ -6332,7 +6329,10 @@
           "2024-10-12",
           "Prawo i Sprawiedliwość"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197516.jpg",
+      "partyShort": "PiS",
+      "homepage": "https://www.jaki.pl"
     },
     "197517": {
       "name": "Adam JARUBAS",
@@ -6423,10 +6423,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Independent",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197523.jpg",
-      "homepage": [
-        "https://lukaszkohut.pl/"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -6454,6 +6450,10 @@
           "2024-04-24",
           "Independent"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197523.jpg",
+      "homepage": [
+        "https://lukaszkohut.pl/"
       ]
     },
     "197525": {
@@ -6461,8 +6461,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197525.jpg",
-      "partyShort": "KO",
       "parties": [
         [
           "2019-07-15",
@@ -6472,7 +6470,9 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197525.jpg",
+      "partyShort": "KO"
     },
     "197526": {
       "name": "Martin HLAVÁČEK",
@@ -6480,7 +6480,6 @@
       "group": "PfE",
       "party": "ANO 2011",
       "former": true,
-      "photo": "https://www.europarl.europa.eu/mepphoto/197526.jpg",
       "groups": [
         [
           "2019-07-15",
@@ -6490,7 +6489,8 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197526.jpg"
     },
     "197527": {
       "name": "Anne-Sophie PELLETIER",
@@ -6515,10 +6515,6 @@
       "country": "CZ",
       "group": "PfE",
       "party": "ANO 2011",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197528.jpg",
-      "homepage": [
-        "https://ondrejknotek.eu/"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -6528,6 +6524,10 @@
           "2024-07-16",
           "PfE"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197528.jpg",
+      "homepage": [
+        "https://ondrejknotek.eu/"
       ]
     },
     "197529": {
@@ -6677,10 +6677,6 @@
       "country": "FR",
       "group": "Renew",
       "party": "Sans parti",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197543.jpg",
-      "homepage": [
-        "http://www.bernard-guetta.eu"
-      ],
       "parties": [
         [
           "2019-07-15",
@@ -6690,6 +6686,10 @@
           "2024-07-16",
           "Sans parti"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197543.jpg",
+      "homepage": [
+        "http://www.bernard-guetta.eu"
       ]
     },
     "197544": {
@@ -6829,8 +6829,6 @@
       "country": "CZ",
       "group": "ESN",
       "party": "Svoboda a přímá demokracie",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197556.jpg",
-      "partyShort": "SPD",
       "groups": [
         [
           "2019-07-15",
@@ -6840,7 +6838,9 @@
           "2024-07-16",
           "ESN"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197556.jpg",
+      "partyShort": "SPD"
     },
     "197557": {
       "name": "Christophe GRUDLER",
@@ -6975,9 +6975,6 @@
       "country": "FR",
       "group": "The Left",
       "party": "La France Insoumise",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197574.jpg",
-      "partyShort": "LFI",
-      "homepage": "http://damiencareme.fr",
       "groups": [
         [
           "2019-07-15",
@@ -6997,7 +6994,10 @@
           "2024-07-16",
           "La France Insoumise"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197574.jpg",
+      "partyShort": "LFI",
+      "homepage": "http://damiencareme.fr"
     },
     "197576": {
       "name": "Sylvie BRUNET",
@@ -7013,8 +7013,6 @@
       "country": "FR",
       "group": "Renew",
       "party": "Horizons",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197577.jpg",
-      "partyShort": "Hor",
       "parties": [
         [
           "2019-07-15",
@@ -7024,18 +7022,15 @@
           "2021-10-01",
           "Horizons"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197577.jpg",
+      "partyShort": "Hor"
     },
     "197578": {
       "name": "Silvia SARDONE",
       "country": "IT",
       "group": "PfE",
       "party": "Lega",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197578.jpg",
-      "partyShort": "L",
-      "homepage": [
-        "https://silviasardone.it/"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -7045,6 +7040,11 @@
           "2024-07-16",
           "PfE"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197578.jpg",
+      "partyShort": "L",
+      "homepage": [
+        "https://silviasardone.it/"
       ]
     },
     "197579": {
@@ -7060,8 +7060,6 @@
       "country": "IT",
       "group": "PfE",
       "party": "Lega",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197580.jpg",
-      "partyShort": "L",
       "groups": [
         [
           "2019-07-15",
@@ -7071,15 +7069,15 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197580.jpg",
+      "partyShort": "L"
     },
     "197581": {
       "name": "Stéphanie YON-COURTIN",
       "country": "FR",
       "group": "Renew",
       "party": "Renaissance",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197581.jpg",
-      "partyShort": "Ren",
       "parties": [
         [
           "2019-07-15",
@@ -7089,7 +7087,9 @@
           "2024-07-16",
           "Renaissance"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197581.jpg",
+      "partyShort": "Ren"
     },
     "197582": {
       "name": "Gianna GANCIA",
@@ -7506,8 +7506,6 @@
       "country": "IT",
       "group": "Renew",
       "party": "Azione",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197618.jpg",
-      "partyShort": "AZ",
       "groups": [
         [
           "2019-07-15",
@@ -7527,7 +7525,9 @@
           "2026-02-24",
           "Azione"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197618.jpg",
+      "partyShort": "AZ"
     },
     "197619": {
       "name": "Sabrina PIGNEDOLI",
@@ -7560,11 +7560,6 @@
       "country": "FR",
       "group": "PfE",
       "party": "Rassemblement national",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197623.jpg",
-      "partyShort": "RN",
-      "homepage": [
-        "http://www.thierrymariani.com/"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -7574,6 +7569,11 @@
           "2024-07-16",
           "PfE"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197623.jpg",
+      "partyShort": "RN",
+      "homepage": [
+        "http://www.thierrymariani.com/"
       ]
     },
     "197624": {
@@ -7581,8 +7581,6 @@
       "country": "LV",
       "group": "Renew",
       "party": "Latvijas attīstībai",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197624.jpg",
-      "partyShort": "AP!",
       "parties": [
         [
           "2019-07-15",
@@ -7592,7 +7590,9 @@
           "2024-07-16",
           "Latvijas attīstībai"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197624.jpg",
+      "partyShort": "AP!"
     },
     "197625": {
       "name": "Irina VON WIESE",
@@ -7636,8 +7636,6 @@
       "country": "FR",
       "group": "PfE",
       "party": "Rassemblement national",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197627.jpg",
-      "partyShort": "RN",
       "groups": [
         [
           "2019-07-15",
@@ -7647,15 +7645,15 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197627.jpg",
+      "partyShort": "RN"
     },
     "197628": {
       "name": "Jean-Paul GARRAUD",
       "country": "FR",
       "group": "PfE",
       "party": "Rassemblement national",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197628.jpg",
-      "partyShort": "RN",
       "groups": [
         [
           "2019-07-15",
@@ -7665,7 +7663,9 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197628.jpg",
+      "partyShort": "RN"
     },
     "197629": {
       "name": "Maxette PIRBAKAS",
@@ -7923,8 +7923,6 @@
       "country": "RO",
       "group": "ECR",
       "party": "Partidului Național Conservator Român (PNCR)",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197655.jpg",
-      "partyShort": "PNCR",
       "groups": [
         [
           "2019-07-15",
@@ -7952,7 +7950,9 @@
           "2023-12-01",
           "Partidului Național Conservator Român (PNCR)"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197655.jpg",
+      "partyShort": "PNCR"
     },
     "197656": {
       "name": "Simone SCHMIEDTBAUER",
@@ -8112,8 +8112,6 @@
       "country": "RO",
       "group": "Renew",
       "party": "Partidul Mișcarea Populară",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197672.jpg",
-      "partyShort": "PMP",
       "groups": [
         [
           "2019-07-15",
@@ -8123,7 +8121,9 @@
           "2024-07-16",
           "Renew"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197672.jpg",
+      "partyShort": "PMP"
     },
     "197675": {
       "name": "Sarah WIENER",
@@ -8242,8 +8242,6 @@
       "country": "FR",
       "group": "PfE",
       "party": "Rassemblement national",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197687.jpg",
-      "partyShort": "RN",
       "groups": [
         [
           "2019-07-15",
@@ -8253,15 +8251,15 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197687.jpg",
+      "partyShort": "RN"
     },
     "197690": {
       "name": "André ROUGÉ",
       "country": "FR",
       "group": "PfE",
       "party": "Rassemblement national",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197690.jpg",
-      "partyShort": "RN",
       "groups": [
         [
           "2019-07-15",
@@ -8271,15 +8269,15 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197690.jpg",
+      "partyShort": "RN"
     },
     "197691": {
       "name": "Mathilde ANDROUËT",
       "country": "FR",
       "group": "PfE",
       "party": "Rassemblement national",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197691.jpg",
-      "partyShort": "RN",
       "groups": [
         [
           "2019-07-15",
@@ -8289,7 +8287,9 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197691.jpg",
+      "partyShort": "RN"
     },
     "197692": {
       "name": "Stelios KYMPOUROPOULOS",
@@ -8841,8 +8841,6 @@
       "country": "SK",
       "group": "ESN",
       "party": "Hnutie Republika",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197763.jpg",
-      "partyShort": "HREP",
       "groups": [
         [
           "2019-07-15",
@@ -8866,7 +8864,9 @@
           "2021-03-09",
           "Hnutie Republika"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197763.jpg",
+      "partyShort": "HREP"
     },
     "197764": {
       "name": "Miroslav RADAČOVSKÝ",
@@ -8939,9 +8939,6 @@
       "country": "SK",
       "group": "Renew",
       "party": "Progresívne Slovensko",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197769.jpg",
-      "partyShort": "PS",
-      "homepage": "https://www.michalwiezik.sk/",
       "groups": [
         [
           "2019-07-15",
@@ -8961,7 +8958,10 @@
           "2021-12-03",
           "Progresívne Slovensko"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197769.jpg",
+      "partyShort": "PS",
+      "homepage": "https://www.michalwiezik.sk/"
     },
     "197770": {
       "name": "Martin HOJSÍK",
@@ -9003,8 +9003,6 @@
       "country": "NL",
       "group": "Greens/EFA",
       "party": "Netherlands - PRO Europa",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197772.jpg",
-      "partyShort": "PRO",
       "parties": [
         [
           "2019-07-15",
@@ -9018,7 +9016,9 @@
           "2026-06-13",
           "Netherlands - PRO Europa"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197772.jpg",
+      "partyShort": "PRO"
     },
     "197773": {
       "name": "Bert-Jan RUISSEN",
@@ -9101,8 +9101,6 @@
       "country": "NL",
       "group": "S&D",
       "party": "Netherlands - PRO Europa",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197782.jpg",
-      "partyShort": "PRO",
       "parties": [
         [
           "2019-07-15",
@@ -9116,7 +9114,9 @@
           "2026-06-13",
           "Netherlands - PRO Europa"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197782.jpg",
+      "partyShort": "PRO"
     },
     "197783": {
       "name": "Andris AMERIKS",
@@ -9132,8 +9132,6 @@
       "country": "ES",
       "group": "EPP",
       "party": "Partido Popular",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197784.jpg",
-      "partyShort": "PP",
       "groups": [
         [
           "2019-07-15",
@@ -9153,7 +9151,9 @@
           "2024-07-16",
           "Partido Popular"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197784.jpg",
+      "partyShort": "PP"
     },
     "197785": {
       "name": "Eugenia RODRÍGUEZ PALOP",
@@ -9168,11 +9168,6 @@
       "country": "IT",
       "group": "PfE",
       "party": "Lega",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197786.jpg",
-      "partyShort": "L",
-      "homepage": [
-        "https://www.susannaceccardi.it/"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -9182,6 +9177,11 @@
           "2024-07-16",
           "PfE"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197786.jpg",
+      "partyShort": "L",
+      "homepage": [
+        "https://www.susannaceccardi.it/"
       ]
     },
     "197787": {
@@ -9315,8 +9315,6 @@
       "country": "IT",
       "group": "ECR",
       "party": "FRATELLI D' ITALIA",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197794.jpg",
-      "partyShort": "FdL",
       "groups": [
         [
           "2019-07-15",
@@ -9348,18 +9346,15 @@
           "2023-05-29",
           "FRATELLI D' ITALIA"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197794.jpg",
+      "partyShort": "FdL"
     },
     "197795": {
       "name": "Mario FURORE",
       "country": "IT",
       "group": "The Left",
       "party": "Movimento 5 Stelle",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197795.jpg",
-      "partyShort": "M5S",
-      "homepage": [
-        "http://www.mariofurore.it/"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -9369,6 +9364,11 @@
           "2024-07-16",
           "The Left"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197795.jpg",
+      "partyShort": "M5S",
+      "homepage": [
+        "http://www.mariofurore.it/"
       ]
     },
     "197796": {
@@ -9596,7 +9596,6 @@
       "country": "LV",
       "group": "S&D",
       "party": null,
-      "photo": "https://www.europarl.europa.eu/mepphoto/197810.jpg",
       "parties": [
         [
           "2019-07-15",
@@ -9606,7 +9605,8 @@
           "2026-12-01",
           "-"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197810.jpg"
     },
     "197811": {
       "name": "Shaffaq MOHAMMED",
@@ -9762,8 +9762,6 @@
       "country": "IT",
       "group": "ECR",
       "party": "FRATELLI D' ITALIA",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197824.jpg",
-      "partyShort": "FdL",
       "groups": [
         [
           "2019-07-15",
@@ -9783,15 +9781,15 @@
           "2021-06-17",
           "FRATELLI D' ITALIA"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197824.jpg",
+      "partyShort": "FdL"
     },
     "197825": {
       "name": "Raffaele STANCANELLI",
       "country": "IT",
       "group": "PfE",
       "party": "Lega",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197825.jpg",
-      "partyShort": "L",
       "groups": [
         [
           "2019-07-15",
@@ -9811,7 +9809,9 @@
           "2024-07-16",
           "Lega"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197825.jpg",
+      "partyShort": "L"
     },
     "197826": {
       "name": "Matteo ADINOLFI",
@@ -9844,10 +9844,6 @@
       "country": "ES",
       "group": "PfE",
       "party": "VOX",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197829.jpg",
-      "homepage": [
-        "https://www.jorgebuxade.es"
-      ],
       "groups": [
         [
           "2019-07-15",
@@ -9857,6 +9853,10 @@
           "2024-07-16",
           "PfE"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197829.jpg",
+      "homepage": [
+        "https://www.jorgebuxade.es"
       ]
     },
     "197831": {
@@ -9864,7 +9864,6 @@
       "country": "ES",
       "group": "PfE",
       "party": "VOX",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197831.jpg",
       "groups": [
         [
           "2019-07-15",
@@ -9874,7 +9873,8 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197831.jpg"
     },
     "197832": {
       "name": "Diana RIBA I GINER",
@@ -9962,8 +9962,6 @@
       "country": "BG",
       "group": "ECR",
       "party": "Movement for Rights and Freedoms",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197842.jpg",
-      "partyShort": "DPS",
       "groups": [
         [
           "2019-07-15",
@@ -9995,7 +9993,9 @@
           "2024-07-16",
           "Movement for Rights and Freedoms"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197842.jpg",
+      "partyShort": "DPS"
     },
     "197843": {
       "name": "Andrius KUBILIUS",
@@ -10095,9 +10095,6 @@
       "country": "NL",
       "group": "Greens/EFA",
       "party": "Netherlands - PRO Europa",
-      "photo": "https://www.europarl.europa.eu/mepphoto/197870.jpg",
-      "partyShort": "PRO",
-      "homepage": "https://bsky.app/profile/kimvsparrentak.bsky.social",
       "parties": [
         [
           "2019-07-15",
@@ -10111,7 +10108,10 @@
           "2026-06-13",
           "Netherlands - PRO Europa"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/197870.jpg",
+      "partyShort": "PRO",
+      "homepage": "https://bsky.app/profile/kimvsparrentak.bsky.social"
     },
     "197889": {
       "name": "Grace O'SULLIVAN",
@@ -10226,8 +10226,6 @@
       "country": "AT",
       "group": "PfE",
       "party": "Freiheitliche Partei Österreichs",
-      "photo": "https://www.europarl.europa.eu/mepphoto/198176.jpg",
-      "partyShort": "FPÖ",
       "groups": [
         [
           "2019-07-15",
@@ -10237,15 +10235,15 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/198176.jpg",
+      "partyShort": "FPÖ"
     },
     "198183": {
       "name": "Mihai TUDOSE",
       "country": "RO",
       "group": "S&D",
       "party": "Partidul Social Democrat",
-      "photo": "https://www.europarl.europa.eu/mepphoto/198183.jpg",
-      "partyShort": "PSD",
       "parties": [
         [
           "2019-07-15",
@@ -10255,7 +10253,9 @@
           "2020-01-06",
           "Partidul Social Democrat"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/198183.jpg",
+      "partyShort": "PSD"
     },
     "198329": {
       "name": "Estrella DURÁ FERRANDIS",
@@ -10368,8 +10368,6 @@
       "country": "ES",
       "group": "NI",
       "party": "Junts i Lliures per Europa",
-      "photo": "https://www.europarl.europa.eu/mepphoto/202352.jpg",
-      "partyShort": "JUNTS-UE",
       "parties": [
         [
           "2019-07-15",
@@ -10379,7 +10377,9 @@
           "2026-10-22",
           "Junts i Lliures per Europa"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/202352.jpg",
+      "partyShort": "JUNTS-UE"
     },
     "204129": {
       "name": "Nikolina BRNJAC",
@@ -10495,8 +10495,6 @@
       "country": "ES",
       "group": "EPP",
       "party": "Partido Popular",
-      "photo": "https://www.europarl.europa.eu/mepphoto/204400.jpg",
-      "partyShort": "PP",
       "groups": [
         [
           "2020-02-04",
@@ -10516,7 +10514,9 @@
           "2024-07-16",
           "Partido Popular"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/204400.jpg",
+      "partyShort": "PP"
     },
     "204413": {
       "name": "Marcos ROS SEMPERE",
@@ -10531,7 +10531,6 @@
       "country": "ES",
       "group": "PfE",
       "party": "VOX",
-      "photo": "https://www.europarl.europa.eu/mepphoto/204414.jpg",
       "groups": [
         [
           "2020-02-01",
@@ -10541,7 +10540,8 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/204414.jpg"
     },
     "204416": {
       "name": "Ilana CICUREL",
@@ -10568,8 +10568,6 @@
       "country": "FR",
       "group": "Renew",
       "party": "Mouvement Démocrate",
-      "photo": "https://www.europarl.europa.eu/mepphoto/204419.jpg",
-      "partyShort": "MoDem",
       "parties": [
         [
           "2020-02-01",
@@ -10579,7 +10577,9 @@
           "2024-07-16",
           "Mouvement Démocrate"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/204419.jpg",
+      "partyShort": "MoDem"
     },
     "204420": {
       "name": "Claude GRUFFAT",
@@ -10672,11 +10672,6 @@
       "country": "DE",
       "group": "EPP",
       "party": "Ökologisch-Demokratische Partei",
-      "photo": "https://www.europarl.europa.eu/mepphoto/206158.jpg",
-      "partyShort": "ÖDP",
-      "homepage": [
-        "https://manuela-ripa.eu/"
-      ],
       "groups": [
         [
           "2020-07-16",
@@ -10690,6 +10685,11 @@
           "2024-07-04",
           "EPP"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/206158.jpg",
+      "partyShort": "ÖDP",
+      "homepage": [
+        "https://manuela-ripa.eu/"
       ]
     },
     "208722": {
@@ -10796,8 +10796,6 @@
       "country": "HU",
       "group": "PfE",
       "party": "Fidesz-Magyar Polgári Szövetség-Kereszténydemokrata Néppárt",
-      "photo": "https://www.europarl.europa.eu/mepphoto/213330.jpg",
-      "partyShort": "Fidesz-KDNP",
       "groups": [
         [
           "2021-01-12",
@@ -10811,7 +10809,9 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/213330.jpg",
+      "partyShort": "Fidesz-KDNP"
     },
     "214839": {
       "name": "Emma YTTERELL",
@@ -10827,11 +10827,6 @@
       "country": "NL",
       "group": "S&D",
       "party": "Netherlands - PRO Europa",
-      "photo": "https://www.europarl.europa.eu/mepphoto/218347.jpg",
-      "partyShort": "PRO",
-      "homepage": [
-        "https://thijsineuropa.nl"
-      ],
       "groups": [
         [
           "2021-04-15",
@@ -10855,6 +10850,11 @@
           "2026-06-13",
           "Netherlands - PRO Europa"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/218347.jpg",
+      "partyShort": "PRO",
+      "homepage": [
+        "https://thijsineuropa.nl"
       ]
     },
     "218349": {
@@ -10933,8 +10933,6 @@
       "country": "SI",
       "group": "PfE",
       "party": "Slovenska demokratska stranka",
-      "photo": "https://www.europarl.europa.eu/mepphoto/220908.jpg",
-      "partyShort": "SDS",
       "groups": [
         [
           "2024-07-16",
@@ -10948,7 +10946,9 @@
           "2026-11-17",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/220908.jpg",
+      "partyShort": "SDS"
     },
     "221463": {
       "name": "Ladislav ILČIĆ",
@@ -11075,8 +11075,6 @@
       "country": "FR",
       "group": "PfE",
       "party": "Rassemblement national",
-      "photo": "https://www.europarl.europa.eu/mepphoto/236050.jpg",
-      "partyShort": "RN",
       "groups": [
         [
           "2022-07-29",
@@ -11086,7 +11084,9 @@
           "2024-07-16",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/236050.jpg",
+      "partyShort": "RN"
     },
     "236051": {
       "name": "Eric MINARDI",
@@ -11442,8 +11442,6 @@
       "country": "ES",
       "group": "S&D",
       "party": "Partit dels Socialistes de Catalunya (PSC-PSOE)",
-      "photo": "https://www.europarl.europa.eu/mepphoto/247735.jpg",
-      "partyShort": "PSC-PSOE",
       "parties": [
         [
           "2023-09-06",
@@ -11453,7 +11451,9 @@
           "2024-07-17",
           "Partit dels Socialistes de Catalunya (PSC-PSOE)"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/247735.jpg",
+      "partyShort": "PSC-PSOE"
     },
     "247737": {
       "name": "Ana COLLADO JIMÉNEZ",
@@ -11512,8 +11512,6 @@
       "country": "SK",
       "group": "ESN",
       "party": "Hnutie Republika",
-      "photo": "https://www.europarl.europa.eu/mepphoto/249982.jpg",
-      "partyShort": "HREP",
       "groups": [
         [
           "2024-07-16",
@@ -11523,7 +11521,9 @@
           "2025-01-22",
           "ESN"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/249982.jpg",
+      "partyShort": "HREP"
     },
     "250235": {
       "name": "Witold PAHL",
@@ -11589,8 +11589,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/251324.jpg",
-      "partyShort": "KO",
       "parties": [
         [
           "2024-01-03",
@@ -11600,7 +11598,9 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/251324.jpg",
+      "partyShort": "KO"
     },
     "251859": {
       "name": "Guy LAVOCAT",
@@ -11616,8 +11616,6 @@
       "country": "DE",
       "group": "EPP",
       "party": "Familien-Partei Deutschlands",
-      "photo": "https://www.europarl.europa.eu/mepphoto/251874.jpg",
-      "partyShort": "Familien-Partei DE",
       "groups": [
         [
           "2024-02-05",
@@ -11627,7 +11625,9 @@
           "2024-02-21",
           "EPP"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/251874.jpg",
+      "partyShort": "Familien-Partei DE"
     },
     "253008": {
       "name": "Linus GLANZELIUS",
@@ -11793,11 +11793,6 @@
       "country": "SI",
       "group": "Greens/EFA",
       "party": "Prerod – Stranka Vladimirja Prebiliča",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256813.jpg",
-      "partyShort": "Prerod",
-      "homepage": [
-        "https://prebilic.si/"
-      ],
       "parties": [
         [
           "2024-07-16",
@@ -11807,6 +11802,11 @@
           "2025-10-24",
           "Prerod – Stranka Vladimirja Prebiliča"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256813.jpg",
+      "partyShort": "Prerod",
+      "homepage": [
+        "https://prebilic.si/"
       ]
     },
     "256814": {
@@ -11838,11 +11838,6 @@
       "country": "GR",
       "group": "S&D",
       "party": "PASOK-KINAL",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256823.jpg",
-      "partyShort": "KINAL",
-      "homepage": [
-        "https://farantouris.eu/%ce%b2%ce%b9%ce%bf%ce%b3%cf%81%ce%b1%cf%86%ce%b9%ce%ba%cf%8c/"
-      ],
       "groups": [
         [
           "2024-07-16",
@@ -11870,6 +11865,11 @@
           "2026-04-30",
           "PASOK-KINAL"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256823.jpg",
+      "partyShort": "KINAL",
+      "homepage": [
+        "https://farantouris.eu/%ce%b2%ce%b9%ce%bf%ce%b3%cf%81%ce%b1%cf%86%ce%b9%ce%ba%cf%8c/"
       ]
     },
     "256824": {
@@ -12008,8 +12008,6 @@
       "country": "CZ",
       "group": "ESN",
       "party": "Independent",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256851.jpg",
-      "partyShort": "Ind.",
       "groups": [
         [
           "2024-07-16",
@@ -12019,15 +12017,15 @@
           "2026-12-08",
           "ESN"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256851.jpg",
+      "partyShort": "Ind."
     },
     "256852": {
       "name": "Nikola BARTŮŠEK",
       "country": "CZ",
       "group": "ECR",
       "party": "Independent",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256852.jpg",
-      "partyShort": "Ind.",
       "groups": [
         [
           "2024-07-16",
@@ -12051,7 +12049,9 @@
           "2026-04-23",
           "Independent"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256852.jpg",
+      "partyShort": "Ind."
     },
     "256853": {
       "name": "Klara DOSTALOVA",
@@ -12192,7 +12192,6 @@
       "country": "FR",
       "group": "NI",
       "party": "Sans parti",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256871.jpg",
       "groups": [
         [
           "2024-07-16",
@@ -12212,7 +12211,8 @@
           "2024-07-17",
           "Sans parti"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256871.jpg"
     },
     "256872": {
       "name": "Fabrice LEGGERI",
@@ -12360,8 +12360,6 @@
       "country": "BE",
       "group": "The Left",
       "party": "Independent",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256890.jpg",
-      "homepage": "https://web-cdn.bsky.app/profile/rudikennes.bsky.social",
       "parties": [
         [
           "2024-07-16",
@@ -12371,7 +12369,9 @@
           "2025-02-17",
           "Independent"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256890.jpg",
+      "homepage": "https://web-cdn.bsky.app/profile/rudikennes.bsky.social"
     },
     "256891": {
       "name": "Benoit CASSART",
@@ -12444,8 +12444,6 @@
       "country": "LU",
       "group": "NI",
       "party": "Alternativ Demokratesch Reformpartei",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256900.jpg",
-      "partyShort": "ADR",
       "groups": [
         [
           "2024-07-16",
@@ -12455,7 +12453,9 @@
           "2025-06-04",
           "NI"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256900.jpg",
+      "partyShort": "ADR"
     },
     "256901": {
       "name": "Jean-Marc GERMAIN",
@@ -12609,8 +12609,6 @@
       "group": "PfE",
       "party": "Union des droites pour la République",
       "former": true,
-      "photo": "https://www.europarl.europa.eu/mepphoto/256921.jpg",
-      "partyShort": "UDR",
       "groups": [
         [
           "2024-07-16",
@@ -12630,15 +12628,15 @@
           "2024-08-31",
           "Union des droites pour la République"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256921.jpg",
+      "partyShort": "UDR"
     },
     "256922": {
       "name": "Marion MARÉCHAL",
       "country": "FR",
       "group": "ECR",
       "party": "Identité Libertés",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256922.jpg",
-      "partyShort": "IDL",
       "parties": [
         [
           "2024-07-16",
@@ -12648,7 +12646,9 @@
           "2024-10-08",
           "Identité Libertés"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256922.jpg",
+      "partyShort": "IDL"
     },
     "256924": {
       "name": "Sarah KNAFO",
@@ -12663,8 +12663,6 @@
       "country": "FR",
       "group": "ECR",
       "party": "Identité Libertés",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256925.jpg",
-      "partyShort": "IDL",
       "parties": [
         [
           "2024-07-16",
@@ -12674,7 +12672,9 @@
           "2024-10-08",
           "Identité Libertés"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256925.jpg",
+      "partyShort": "IDL"
     },
     "256926": {
       "name": "Marie-Agnes STRACK-ZIMMERMANN",
@@ -12756,8 +12756,6 @@
       "country": "DE",
       "group": "NI",
       "party": "Independent",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256939.jpg",
-      "homepage": "https://www.thomas-geisel.eu/",
       "parties": [
         [
           "2024-07-16",
@@ -12767,7 +12765,9 @@
           "2026-07-08",
           "Independent"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256939.jpg",
+      "homepage": "https://www.thomas-geisel.eu/"
     },
     "256941": {
       "name": "Alexander JUNGBLUTH",
@@ -12861,7 +12861,6 @@
       "country": "GR",
       "group": "The Left",
       "party": "Independent",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256952.jpg",
       "parties": [
         [
           "2024-07-16",
@@ -12871,7 +12870,8 @@
           "2026-02-10",
           "Independent"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256952.jpg"
     },
     "256954": {
       "name": "Afroditi LATINOPOULOU",
@@ -12961,8 +12961,6 @@
       "country": "DE",
       "group": "NI",
       "party": "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256966.jpg",
-      "partyShort": "BSW",
       "parties": [
         [
           "2024-07-16",
@@ -12972,15 +12970,15 @@
           "2026-10-01",
           "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256966.jpg",
+      "partyShort": "BSW"
     },
     "256967": {
       "name": "Jan-Peter WARNKE",
       "country": "DE",
       "group": "NI",
       "party": "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256967.jpg",
-      "partyShort": "BSW",
       "parties": [
         [
           "2024-07-16",
@@ -12990,7 +12988,9 @@
           "2026-10-01",
           "Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256967.jpg",
+      "partyShort": "BSW"
     },
     "256968": {
       "name": "Ingeborg TER LAAK",
@@ -13005,10 +13005,6 @@
       "country": "DE",
       "group": "NI",
       "party": "Independent",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256969.jpg",
-      "homepage": [
-        "https://www.friedrich-puerner.de/"
-      ],
       "parties": [
         [
           "2024-07-16",
@@ -13018,6 +13014,10 @@
           "2025-02-06",
           "Independent"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256969.jpg",
+      "homepage": [
+        "https://www.friedrich-puerner.de/"
       ]
     },
     "256970": {
@@ -13033,11 +13033,6 @@
       "country": "DE",
       "group": "Renew",
       "party": "Partei des Fortschritts",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256971.jpg",
-      "partyShort": "PdF",
-      "homepage": [
-        "https://partei-des-fortschritts.de/"
-      ],
       "groups": [
         [
           "2024-07-16",
@@ -13047,6 +13042,11 @@
           "2026-03-25",
           "Renew"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256971.jpg",
+      "partyShort": "PdF",
+      "homepage": [
+        "https://partei-des-fortschritts.de/"
       ]
     },
     "256973": {
@@ -13123,8 +13123,6 @@
       "country": "NL",
       "group": "ECR",
       "party": "BoerBurgerBeweging",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256983.jpg",
-      "partyShort": "BBB",
       "groups": [
         [
           "2024-07-16",
@@ -13134,7 +13132,9 @@
           "2026-03-11",
           "ECR"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256983.jpg",
+      "partyShort": "BBB"
     },
     "256985": {
       "name": "Michalis HADJIPANTELA",
@@ -13171,7 +13171,6 @@
       "country": "CY",
       "group": "NI",
       "party": "Direct Democracy Cyprus",
-      "photo": "https://www.europarl.europa.eu/mepphoto/256989.jpg",
       "parties": [
         [
           "2024-07-16",
@@ -13181,7 +13180,8 @@
           "2026-02-20",
           "Direct Democracy Cyprus"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/256989.jpg"
     },
     "256990": {
       "name": "Anna STROLENBERG",
@@ -13274,9 +13274,6 @@
       "country": "HR",
       "group": "ECR",
       "party": "Dom i nacionalno okupljanje",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257000.jpg",
-      "partyShort": "DOMiNO",
-      "homepage": "https://bartulica.hr/",
       "parties": [
         [
           "2024-07-16",
@@ -13286,7 +13283,10 @@
           "2024-09-28",
           "Dom i nacionalno okupljanje"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257000.jpg",
+      "partyShort": "DOMiNO",
+      "homepage": "https://bartulica.hr/"
     },
     "257001": {
       "name": "Elena SANCHO MURILLO",
@@ -13384,8 +13384,6 @@
       "country": "SK",
       "group": "Renew",
       "party": "Progresívne Slovensko",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257014.jpg",
-      "partyShort": "PS",
       "parties": [
         [
           "2024-07-16",
@@ -13395,15 +13393,15 @@
           "2024-07-17",
           "Progresívne Slovensko"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257014.jpg",
+      "partyShort": "PS"
     },
     "257015": {
       "name": "Jaume ASENS LLODRÀ",
       "country": "ES",
       "group": "Greens/EFA",
       "party": "Comuns",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257015.jpg",
-      "partyShort": "Catalunya en Comú",
       "parties": [
         [
           "2024-07-16",
@@ -13413,7 +13411,9 @@
           "2026-01-27",
           "Comuns"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257015.jpg",
+      "partyShort": "Catalunya en Comú"
     },
     "257016": {
       "name": "Vicent MARZÀ IBÁÑEZ",
@@ -13451,7 +13451,6 @@
       "country": "ES",
       "group": "ECR",
       "party": "Independiente",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257021.jpg",
       "groups": [
         [
           "2024-07-16",
@@ -13471,14 +13470,14 @@
           "2024-12-18",
           "Independiente"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257021.jpg"
     },
     "257022": {
       "name": "Nora JUNCO GARCÍA",
       "country": "ES",
       "group": "ECR",
       "party": "Independiente",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257022.jpg",
       "groups": [
         [
           "2024-07-16",
@@ -13498,7 +13497,8 @@
           "2024-12-18",
           "Independiente"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257022.jpg"
     },
     "257023": {
       "name": "Per CLAUSEN",
@@ -13527,8 +13527,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257026.jpg",
-      "partyShort": "KO",
       "parties": [
         [
           "2024-07-16",
@@ -13538,7 +13536,9 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257026.jpg",
+      "partyShort": "KO"
     },
     "257027": {
       "name": "Fernando NAVARRETE ROJAS",
@@ -13576,9 +13576,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257031.jpg",
-      "partyShort": "KO",
-      "homepage": "https://dariuszjonski.eu",
       "parties": [
         [
           "2024-07-16",
@@ -13588,18 +13585,16 @@
           "2025-10-25",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257031.jpg",
+      "partyShort": "KO",
+      "homepage": "https://dariuszjonski.eu"
     },
     "257032": {
       "name": "Kamila GASIUK-PIHOWICZ",
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257032.jpg",
-      "partyShort": "KO",
-      "homepage": [
-        "http://gasiuk-pihowicz.pl/"
-      ],
       "parties": [
         [
           "2024-07-16",
@@ -13609,6 +13604,11 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257032.jpg",
+      "partyShort": "KO",
+      "homepage": [
+        "http://gasiuk-pihowicz.pl/"
       ]
     },
     "257033": {
@@ -13640,10 +13640,6 @@
       "country": "PL",
       "group": "Renew",
       "party": "Unia Centrum",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257037.jpg",
-      "homepage": [
-        "https://michalkobosko.pl/"
-      ],
       "parties": [
         [
           "2024-07-16",
@@ -13657,6 +13653,10 @@
           "2026-07-12",
           "Unia Centrum"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257037.jpg",
+      "homepage": [
+        "https://michalkobosko.pl/"
       ]
     },
     "257038": {
@@ -13691,8 +13691,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257041.jpg",
-      "partyShort": "KO",
       "parties": [
         [
           "2024-07-16",
@@ -13702,7 +13700,9 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257041.jpg",
+      "partyShort": "KO"
     },
     "257042": {
       "name": "Marcin KIERWIŃSKI",
@@ -13734,8 +13734,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257045.jpg",
-      "partyShort": "KO",
       "parties": [
         [
           "2024-07-16",
@@ -13745,15 +13743,15 @@
           "2026-10-31",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257045.jpg",
+      "partyShort": "KO"
     },
     "257046": {
       "name": "Marta WCISŁO",
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257046.jpg",
-      "partyShort": "KO",
       "parties": [
         [
           "2024-07-16",
@@ -13763,15 +13761,15 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257046.jpg",
+      "partyShort": "KO"
     },
     "257047": {
       "name": "Borys BUDKA",
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257047.jpg",
-      "partyShort": "KO",
       "parties": [
         [
           "2024-07-16",
@@ -13781,7 +13779,9 @@
           "2026-04-21",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257047.jpg",
+      "partyShort": "KO"
     },
     "257048": {
       "name": "Paulo DO NASCIMENTO CABRAL",
@@ -13796,8 +13796,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257049.jpg",
-      "partyShort": "KO",
       "parties": [
         [
           "2024-07-16",
@@ -13807,7 +13805,9 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257049.jpg",
+      "partyShort": "KO"
     },
     "257050": {
       "name": "António TÂNGER CORRÊA",
@@ -13824,8 +13824,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257051.jpg",
-      "partyShort": "KO",
       "parties": [
         [
           "2024-07-16",
@@ -13835,7 +13833,9 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257051.jpg",
+      "partyShort": "KO"
     },
     "257052": {
       "name": "Maciej WĄSIK",
@@ -13940,8 +13940,6 @@
       "country": "PL",
       "group": "PfE",
       "party": "Konfederacja Wolność i Niepodległość",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257064.jpg",
-      "partyShort": "Konfederacja",
       "groups": [
         [
           "2024-07-16",
@@ -13951,7 +13949,9 @@
           "2024-10-01",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257064.jpg",
+      "partyShort": "Konfederacja"
     },
     "257065": {
       "name": "Sérgio HUMBERTO",
@@ -13993,8 +13993,6 @@
       "country": "PL",
       "group": "PfE",
       "party": "Konfederacja Wolność i Niepodległość",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257069.jpg",
-      "partyShort": "Konfederacja",
       "groups": [
         [
           "2024-07-16",
@@ -14004,7 +14002,9 @@
           "2026-03-25",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257069.jpg",
+      "partyShort": "Konfederacja"
     },
     "257070": {
       "name": "Marcin SYPNIEWSKI",
@@ -14030,8 +14030,6 @@
       "country": "PL",
       "group": "PfE",
       "party": "Konfederacja Wolność i Niepodległość",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257072.jpg",
-      "partyShort": "Konfederacja",
       "groups": [
         [
           "2024-07-16",
@@ -14041,7 +14039,9 @@
           "2024-10-01",
           "PfE"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257072.jpg",
+      "partyShort": "Konfederacja"
     },
     "257073": {
       "name": "Tobiasz BOCHEŃSKI",
@@ -14099,11 +14099,6 @@
       "country": "PL",
       "group": "ECR",
       "party": "Rozwój Plus Ruch Mateusza Morawieckiego",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257080.jpg",
-      "partyShort": "Rozwój Plus",
-      "homepage": [
-        "https://piotrmuller.pl/"
-      ],
       "parties": [
         [
           "2024-07-16",
@@ -14113,6 +14108,11 @@
           "2026-09-22",
           "Rozwój Plus Ruch Mateusza Morawieckiego"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257080.jpg",
+      "partyShort": "Rozwój Plus",
+      "homepage": [
+        "https://piotrmuller.pl/"
       ]
     },
     "257081": {
@@ -14120,8 +14120,6 @@
       "country": "PT",
       "group": "EPP",
       "party": "Partido Social Democrata",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257081.jpg",
-      "partyShort": "PSD",
       "parties": [
         [
           "2024-07-16",
@@ -14131,18 +14129,15 @@
           "2024-10-22",
           "Partido Social Democrata"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257081.jpg",
+      "partyShort": "PSD"
     },
     "257082": {
       "name": "Jagna MARCZUŁAJTIS-WALCZAK",
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257082.jpg",
-      "partyShort": "KO",
-      "homepage": [
-        "https://marczulajtiswalczak.pl"
-      ],
       "parties": [
         [
           "2024-07-16",
@@ -14152,6 +14147,11 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257082.jpg",
+      "partyShort": "KO",
+      "homepage": [
+        "https://marczulajtiswalczak.pl"
       ]
     },
     "257083": {
@@ -14183,8 +14183,6 @@
       "country": "PL",
       "group": "ECR",
       "party": "Prawo i Sprawiedliwość",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257086.jpg",
-      "partyShort": "PiS",
       "parties": [
         [
           "2024-07-16",
@@ -14194,7 +14192,9 @@
           "2024-10-12",
           "Prawo i Sprawiedliwość"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257086.jpg",
+      "partyShort": "PiS"
     },
     "257087": {
       "name": "Adnan DIBRANI",
@@ -14426,8 +14426,6 @@
       "country": "RO",
       "group": "ECR",
       "party": "Partidul Acțiunea Conservatoare",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257114.jpg",
-      "partyShort": "ACT",
       "parties": [
         [
           "2024-07-16",
@@ -14441,7 +14439,9 @@
           "2025-06-21",
           "Partidul Acțiunea Conservatoare"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257114.jpg",
+      "partyShort": "ACT"
     },
     "257115": {
       "name": "Gheorghe PIPEREA",
@@ -14472,8 +14472,6 @@
       "country": "RO",
       "group": "ESN",
       "party": "Dreptate și Frăție",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257118.jpg",
-      "partyShort": "DsF",
       "groups": [
         [
           "2024-07-16",
@@ -14493,15 +14491,15 @@
           "2025-10-19",
           "Dreptate și Frăție"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257118.jpg",
+      "partyShort": "DsF"
     },
     "257119": {
       "name": "Şerban Dimitrie STURDZA",
       "country": "RO",
       "group": "ECR",
       "party": "Partidul Acțiunea Conservatoare",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257119.jpg",
-      "partyShort": "ACT",
       "parties": [
         [
           "2024-07-16",
@@ -14515,7 +14513,9 @@
           "2025-06-21",
           "Partidul Acțiunea Conservatoare"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257119.jpg",
+      "partyShort": "ACT"
     },
     "257120": {
       "name": "Diana IOVANOVICI ŞOŞOACĂ",
@@ -14563,8 +14563,6 @@
       "country": "IT",
       "group": "ESN",
       "party": "Futuro Nazionale",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257125.jpg",
-      "partyShort": "FN",
       "groups": [
         [
           "2024-07-16",
@@ -14588,7 +14586,9 @@
           "2026-02-06",
           "Futuro Nazionale"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257125.jpg",
+      "partyShort": "FN"
     },
     "257126": {
       "name": "Gaetano PEDULLA'",
@@ -14603,8 +14603,6 @@
       "country": "IT",
       "group": "The Left",
       "party": "Sinistra Italiana",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257127.jpg",
-      "partyShort": "SI",
       "parties": [
         [
           "2024-07-16",
@@ -14614,7 +14612,9 @@
           "2026-06-06",
           "Sinistra Italiana"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257127.jpg",
+      "partyShort": "SI"
     },
     "257128": {
       "name": "Giusi PRINCI",
@@ -14705,8 +14705,6 @@
       "country": "IT",
       "group": "Greens/EFA",
       "party": "Europa Verde - Verdi",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257139.jpg",
-      "partyShort": "E.Verde",
       "parties": [
         [
           "2024-07-16",
@@ -14716,7 +14714,9 @@
           "2024-07-17",
           "Europa Verde - Verdi"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257139.jpg",
+      "partyShort": "E.Verde"
     },
     "257140": {
       "name": "Carolina MORACE",
@@ -14859,8 +14859,6 @@
       "country": "BG",
       "group": "ECR",
       "party": "Movement for Rights and Freedoms",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257256.jpg",
-      "partyShort": "DPS",
       "groups": [
         [
           "2024-07-16",
@@ -14874,7 +14872,9 @@
           "2026-07-08",
           "ECR"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257256.jpg",
+      "partyShort": "DPS"
     },
     "257257": {
       "name": "Hristo PETROV",
@@ -14976,11 +14976,6 @@
       "country": "NL",
       "group": "Greens/EFA",
       "party": "Netherlands - PRO Europa",
-      "photo": "https://www.europarl.europa.eu/mepphoto/257437.jpg",
-      "partyShort": "PRO",
-      "homepage": [
-        "https://bsky.app/profile/catarina-europe.bsky.social"
-      ],
       "parties": [
         [
           "2024-07-16",
@@ -14994,6 +14989,11 @@
           "2026-06-13",
           "Netherlands - PRO Europa"
         ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/257437.jpg",
+      "partyShort": "PRO",
+      "homepage": [
+        "https://bsky.app/profile/catarina-europe.bsky.social"
       ]
     },
     "257438": {
@@ -15079,8 +15079,6 @@
       "country": "PL",
       "group": "EPP",
       "party": "Koalicja Obywatelska",
-      "photo": "https://www.europarl.europa.eu/mepphoto/262021.jpg",
-      "partyShort": "KO",
       "parties": [
         [
           "2024-10-10",
@@ -15090,15 +15088,15 @@
           "2025-12-01",
           "Koalicja Obywatelska"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/262021.jpg",
+      "partyShort": "KO"
     },
     "267485": {
       "name": "Volker SCHNURRBUSCH",
       "country": "DE",
       "group": "ESN",
       "party": "Alternative für Deutschland",
-      "photo": "https://www.europarl.europa.eu/mepphoto/267485.jpg",
-      "partyShort": "AfD",
       "groups": [
         [
           "2025-04-04",
@@ -15108,7 +15106,9 @@
           "2025-05-08",
           "ESN"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/267485.jpg",
+      "partyShort": "AfD"
     },
     "270261": {
       "name": "Jaroslav KNOT",
@@ -15133,8 +15133,6 @@
       "country": "CZ",
       "group": "PfE",
       "party": "Motoristé sobě",
-      "photo": "https://www.europarl.europa.eu/mepphoto/272024.jpg",
-      "partyShort": "AUTO",
       "parties": [
         [
           "2025-10-04",
@@ -15144,7 +15142,9 @@
           "2026-05-20",
           "Motoristé sobě"
         ]
-      ]
+      ],
+      "photo": "https://www.europarl.europa.eu/mepphoto/272024.jpg",
+      "partyShort": "AUTO"
     },
     "275087": {
       "name": "Georgia TRAMACERE",
