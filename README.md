@@ -261,7 +261,7 @@ data/
     <member-id>.json             every vote that member cast
 ```
 
-The two folders are the same 495,164 ballots seen from opposite ends: `decisions/`
+The two folders are the same ballots seen from opposite ends: `decisions/`
 answers "who voted how on this", `meps/` answers "how did this person vote on
 everything". Both are built by scripts; neither is edited by hand.
 

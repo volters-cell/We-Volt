@@ -18,14 +18,14 @@ import {
   buildRecord, isFinalVote, procedureReference, documentReference, voteRuleOf, outcomeOf, slug,
   plainTitle
 } from '../scripts/fetch-plenary.mjs';
-import { authorsOf, correctionsOf, unknownAuthors } from '../scripts/lib/published.mjs';
+import { authorsOf, correctionsOf, unknownAuthors, rightText } from '../scripts/lib/published.mjs';
 import { setAfter } from '../scripts/lib/record.mjs';
 import { committeeOn } from '../scripts/lib/committees.mjs';
 import { foldSessions, locationOf, termNumber } from '../scripts/fetch-sessions.mjs';
 import { sittingOn, dayAfter } from '../scripts/sitting-day.mjs';
 import { shorten, looksEnglish, looksVerbStripped, englishPart } from '../scripts/lib/titles.mjs';
 import { splitLabel } from '../scripts/lib/headlines.mjs';
-import { nameVotes, subjectsByCode, tidyCode } from '../scripts/lib/naming.mjs';
+import { nameVotes, subjectsByCode, tidyCode, nameOnFile } from '../scripts/lib/naming.mjs';
 import { topicsFor } from '../scripts/lib/topics.mjs';
 import { compareWords } from '../scripts/lib/compare-pages.mjs';
 import { memberWords } from '../scripts/lib/member-pages.mjs';
@@ -35,7 +35,9 @@ import { scriptWithoutNotes, styleWithoutNotes, pageWithoutNotes } from '../scri
 import { opensOnOeil } from '../scripts/lib/ep-sources.mjs';
 import { bulletsFrom, quotesFrom, operativeParagraphs, isProcedural } from '../scripts/lib/operative.mjs';
 import { votedText, textOf, settleText } from '../scripts/lib/voted-text.mjs';
-import { voteType, NOT_THE_TEXT, MEANING } from '../scripts/lib/vote-types.mjs';
+import { placeOn, groupOn, linesOf } from '../scripts/lib/group-lines.mjs';
+import { voteType, isPiece, NOT_THE_TEXT, MEANING } from '../scripts/lib/vote-types.mjs';
+import { folded } from '../scripts/fold-pieces.mjs';
 import { seatsOn, majorityOfAll, ruleOf, carried, settle, shortOf, derived } from '../scripts/lib/majority.mjs';
 import { figures, stamp } from '../scripts/stamp-coverage.mjs';
 import { restamp, toGitLab } from '../scripts/stamp-repo.mjs';
@@ -363,6 +365,28 @@ for (const country of Object.values(expanded.countries)) {
   // The rows per group are made of the same groups.
   const old = shim.Data.expandBallots({ date: '2020-12-18', countries: {}, ballots: [[1, 0]] }, people);
   assert.deepEqual(old.countries.FR.mepGroups.map((row) => row.group), ['ID']);
+}
+
+/* How most of a group voted: more than half of those of it who cast a vote, by
+   the group each sat with that day. */
+{
+  const people = {};
+  const put = (from, n, group, more) => { for (let i = 0; i < n; i += 1) people[from + i] = { group: group, ...more }; };
+  put(100, 5, 'EPP');
+  put(200, 4, 'ECR');
+  put(300, 3, 'NI');
+  put(400, 3, 'PfE', { groups: [['2019-07-15', 'ID'], ['2024-07-16', 'PfE']] });
+  const ballots = [[100, 0], [101, 0], [102, 0], [103, 1], [104, 2], [200, 0], [201, 0], [202, 1], [203, 1],
+    [300, 1], [301, 1], [302, 1], [400, 2], [401, 2], [402, 3], [999, 0]];
+  const lines = linesOf({ date: '2020-04-16', ballots: ballots }, people);
+  assert.deepEqual([...lines], [['EPP', 0], ['ID', 2]], 'half is not most, no group is none, and staying away is no vote');
+  assert.deepEqual([...linesOf({ date: '2024-07-17', ballots: ballots }, people)], [['EPP', 0], ['PfE', 2]]);
+  assert.equal(groupOn(people[400], '2024-07-15'), 'ID');
+  assert.equal(groupOn(undefined, '2024-07-15'), 'NI');
+  // One rule for the day, here and in the page.
+  const page = await readFile(path.join(here, '..', 'assets/js/data.js'), 'utf8');
+  assert.ok(page.includes('function placeOn(places, day)'));
+  assert.equal(placeOn([['2019-07-15', 'ID'], ['2024-07-16', 'PfE']], '2019-07-02'), 'ID', 'before the first is the first');
 }
 
 // A ballot for somebody the directory has never heard of is counted, not crashed on.
@@ -735,6 +759,47 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   const budget = [1, 2, 3].map((n) => vote('5' + n, 'Am ' + n, { decisionAboutId: 'x' }))
     .concat([vote('59', 'Motion for a resolution')]);
   assert.equal(oneVotePerText(budget).length, 1, 'a hundred amendments still make one card');
+
+  /* A law's adoption is tabled as an amendment, and is no amendment. On
+     10 April 2024 the Migration and Asylum Pact was adopted, and what the site
+     had of it was the request to vote on the amendments first, refused. */
+  const law = (id, last, extra) => {
+    const label = 'A9-0152/2023 – Tomas Tobé – ' + last;
+    return Object.assign(vote(id, label, extra), { code: 'A9-0152/2023', part: !isFinalVote({ activity_label: { en: label }, ...extra }) });
+  };
+  const pact = [
+    law('1', 'Provisional agreement – Am 473', { decisionAboutId: 'x' }),
+    law('2', 'Request to vote on the amendments to the draft legislative act'),
+    law('3', 'Article 7, § 2 – Am 489', { decisionAboutId: 'x' }),
+    law('4', 'Proposal for rejection – Am 2', { decisionAboutId: 'x' })
+  ];
+  const cards = oneVotePerText(pact);
+  assert.deepEqual(cards.map((v) => v.decision.notation_votingId).sort(), ['1', '2', '4'],
+    'the adoption, the request and the motion to reject; the amendment is folded');
+  assert.equal(cards.find((v) => v.rollCalls === 4).decision.notation_votingId, '1', 'the adoption stands for the text');
+
+  const pieces = ['Am 5', 'After § 14 – Am 33', 'A9-0001/2021 - Gilles Lebreton - § 22/1 09/03/2021 16:47:58.618', 'Annex, recommendation 16/3',
+    'A10-0223/2025 – Ondřej Knotek – Article 1 – § 1 – point 2; Regulation (EU) 2021/1119 – Article 4 – paragraph 3/2',
+    'Block 3', 'After § 10 - am: 8', '04 02 02 - Am 386'];
+  assert.deepEqual(pieces.filter((label) => !isPiece(label)), [], 'an amendment or a part, however it is written');
+  const own = ['Provisional agreement – Am 190', 'Accord provisoire - Am 69', 'Proposal for rejection – Am 1= 2= 7=', 'Rejection – Am 682',
+    'Motion for a resolution (as a whole)', 'Commission proposal', 'Request to vote on the amendments to the draft legislative act',
+    'Election of the Commission', 'Ongoing hearings under Article 7(1) TEU regarding Hungary'];
+  assert.deepEqual(own.filter((label) => isPiece(label)), [], 'a decision on the text, or on what becomes of it');
+  assert.ok(isPiece('Something nobody has seen', 'x'), 'the portal marks it as an amendment');
+
+  // The two side by side on file: the piece goes, and what it counted stays.
+  const filed = (id, label, more) => ({ sourceId: id, date: '2026-10-06', subtitle: label + ' — vote in plenary', ...more });
+  const whole = filed(197484, 'A10-0225/2026 – Estelle Ceulemans – Motion for a resolution (as a whole)', { rollCalls: 1 });
+  const annex = filed(197643, 'A10-0225/2026 – Estelle Ceulemans – Annex, recommendation 16/3', { rollCalls: 17 });
+  const eve = filed(197001, 'A10-0225/2026 – Estelle Ceulemans – § 4', { date: '2026-10-05' });
+  const lone = filed(197002, 'B10-0423/2026 – § 24', { rollCalls: 3 });
+  const put = folded([annex, whole, eve, lone]);
+  assert.deepEqual(put.away, [annex], 'not the one of another day, nor the one that is all its text has');
+  assert.deepEqual([...put.counted], [[whole, 17]]);
+
+  assert.equal(rightText(126314, 'B9-0425/2020 - Recital N'), 'RC-B9-0426/2020 - Recital N', 'the label had the wrong text');
+  assert.equal(rightText(126203, 'B9-0425/2020 - Resolution'), 'B9-0425/2020 - Resolution');
 }
 
 // package.json must stay valid JSON: the publish step runs npm, and on
@@ -1100,6 +1165,15 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   nameVotes(agenda);
   assert.deepEqual(agenda.map((record) => record.title), ['Tuesday’s agenda – Request by the ID Group',
     'Monday’s agenda – Request by the ECR Group – Émeutes de lycéens en France']);
+  // And it is the name of no text: the portal ties the vote on the Soil
+  // Monitoring Law to an item about the agenda.
+  const soil = [vote('Wednesday’s agenda – Request by the ECR Group', 'A9-0138/2024 – Martin Hojsík – Commission proposal — vote in plenary', { date: '2024-04-10' })];
+  const tied = new Map([[String(soil[0].sourceId), { name: 'Wednesday’s agenda – Request by the ECR Group', label: 'A9-0138/2024 – Martin Hojsík – Commission proposal' }]]);
+  assert.match(nameOnFile(soil[0]), /^A9-0138\/2024/, 'its number is all there is to go on');
+  nameVotes(soil, { names: tied, found: new Map([[String(soil[0].sourceId),
+    'REPORT on the proposal for a directive of the European Parliament and of the Council on Soil Monitoring and Resilience (Soil Monitoring Law)']]) });
+  assert.equal(soil[0].title, 'Soil Monitoring and Resilience (Soil Monitoring Law)');
+  assert.equal(nameVotes(soil, { names: tied }).length, 0, 'and it keeps that name');
   const unknown = [vote('RC-B9-0375/2020 - Resolution', 'vote in plenary', { date: '2020-11-26' })];
   nameVotes(unknown, { known: new Map() });
   assert.equal(unknown[0].title, 'RC-B9-0375/2020 - Resolution');

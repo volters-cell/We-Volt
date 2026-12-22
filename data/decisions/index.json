@@ -64,7 +64,7 @@
       "label": "This Parliament",
       "span": "2024–2029",
       "start": "2024-07-16",
-      "votes": 957,
+      "votes": 952,
       "from": "2024-07-17",
       "until": "2026-12-17",
       "file": null
@@ -74,7 +74,7 @@
       "label": "Previous Parliament",
       "span": "2019–2024",
       "start": "2019-07-02",
-      "votes": 2982,
+      "votes": 2975,
       "from": "2019-07-15",
       "until": "2024-04-25",
       "file": "data/decisions/term-9.json"
@@ -4541,7 +4541,7 @@
         "label": "Employment and Social Affairs",
         "short": "Employment"
       },
-      "rollCalls": 1,
+      "rollCalls": 17,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -4550,38 +4550,7 @@
         29
       ],
       "mepCount": 652,
-      "keywords": "2026/2023 stresses that individual resilience training or wellbeing programmes cannot replace employers’ legal obligations to prevent work-related psychosocial risks through proper work organisation",
-      "twin": true
-    },
-    {
-      "id": "ep-2026-10-06-2026-2023-197643",
-      "sourceId": 197643,
-      "title": "Psychosocial risks, stress and mental health at work",
-      "subtitle": "A10-0225/2026 – Estelle Ceulemans – Annex, recommendation 16/3 — vote in plenary",
-      "date": "2026-10-06",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Public health"
-      ],
-      "voteType": "Part of the text",
-      "aside": true,
-      "committee": {
-        "code": "EMPL",
-        "label": "Employment and Social Affairs",
-        "short": "Employment"
-      },
-      "rollCalls": 17,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        298,
-        226,
-        130
-      ],
-      "mepCount": 654,
-      "keywords": "2026/2023 stresses that individual resilience training or wellbeing programmes cannot replace employers’ legal obligations to prevent work-related psychosocial risks through proper work organisation",
-      "twin": true
+      "keywords": "2026/2023 stresses that individual resilience training or wellbeing programmes cannot replace employers’ legal obligations to prevent work-related psychosocial risks through proper work organisation"
     },
     {
       "id": "ep-2026-10-05-request-from-the-ecr-group-student-riots-in-france-197673",
@@ -7111,38 +7080,6 @@
       "keywords": "2021/0042(nle)"
     },
     {
-      "id": "ep-2026-06-17-2023-0226-194434",
-      "sourceId": 194434,
-      "title": "Plants obtained by certain new genomic techniques and their food and feed",
-      "subtitle": "A10-0175/2026 – Jessica Polfjärd – After Article 37 – Am 15,16= 24= 36= — vote in plenary",
-      "date": "2026-06-17",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "needs": "361 votes",
-      "topics": [
-        "Food and farming"
-      ],
-      "voteType": "Amendments",
-      "aside": true,
-      "committee": {
-        "code": "ENVI",
-        "label": "Environment, Climate and Food Safety",
-        "short": "Environment"
-      },
-      "rollCalls": 18,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        280,
-        343,
-        40
-      ],
-      "mepCount": 663,
-      "keywords": "2023/0226 notes that the act is adopted in accordance with the council position",
-      "twin": true,
-      "by": "S&D, The Left and Greens/EFA"
-    },
-    {
       "id": "ep-2026-06-17-2023-0226-cod-194424",
       "sourceId": 194424,
       "title": "Plants obtained by certain new genomic techniques and their food and feed",
@@ -7161,7 +7098,7 @@
         "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
-      "rollCalls": 1,
+      "rollCalls": 18,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -7171,7 +7108,6 @@
       ],
       "mepCount": 719,
       "keywords": "2023/0226(cod) notes that the act is adopted in accordance with the council position",
-      "twin": true,
       "by": "The Left and Greens/EFA"
     },
     {
@@ -15825,36 +15761,6 @@
       "keywords": "2025/0318(bud) reiterates the importance of communicating to the public the tangible benefits brought about by the european union solidarity fund (eusf), also to further increase citizens’ awareness of union tools and programmes"
     },
     {
-      "id": "ep-2025-11-13-2025-0524-181418",
-      "sourceId": 181418,
-      "title": "Framework for achieving climate neutrality",
-      "subtitle": "A10-0223/2025 – Ondřej Knotek – Article 1 – § 1 – point 2; Regulation (EU) 2021/1119 – Article 4 – paragraph 3/2 — vote in plenary",
-      "date": "2025-11-13",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Climate"
-      ],
-      "voteType": "Part of the text",
-      "aside": true,
-      "committee": {
-        "code": "ENVI",
-        "label": "Environment, Climate and Food Safety",
-        "short": "Environment"
-      },
-      "rollCalls": 40,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        378,
-        244,
-        14
-      ],
-      "mepCount": 636,
-      "keywords": "2025/0524",
-      "twin": true
-    },
-    {
       "id": "ep-2025-11-13-2025-0524-181446",
       "sourceId": 181446,
       "title": "Framework for achieving climate neutrality",
@@ -15872,7 +15778,7 @@
         "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
-      "rollCalls": 1,
+      "rollCalls": 40,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16961,36 +16867,6 @@
       "keywords": "2017/0159(nle)"
     },
     {
-      "id": "ep-2025-10-08-2024-0319-179522",
-      "sourceId": 179522,
-      "title": "Strengthening of the position of farmers in the food supply chain",
-      "subtitle": "A10-0161/2025 – Céline Imart – Article 1 – paragraph 1 – point 6; Regulation (EU) No 1308/2013; Article 168 – paragraph 1 – subparagraph 1 – original text — vote in plenary",
-      "date": "2025-10-08",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Food and farming"
-      ],
-      "voteType": "Part of the text",
-      "aside": true,
-      "committee": {
-        "code": "AGRI",
-        "label": "Agriculture and Rural Development",
-        "short": "Agriculture"
-      },
-      "rollCalls": 22,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        487,
-        134,
-        24
-      ],
-      "mepCount": 645,
-      "keywords": "2024/0319",
-      "twin": true
-    },
-    {
       "id": "ep-2025-10-08-2024-0319-cod-179275",
       "sourceId": 179275,
       "title": "Strengthening of the position of farmers in the food supply chain",
@@ -17003,7 +16879,7 @@
       ],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 22,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17012,8 +16888,7 @@
         25
       ],
       "mepCount": 719,
-      "keywords": "2024/0319(cod)",
-      "twin": true
+      "keywords": "2024/0319(cod)"
     },
     {
       "id": "ep-2025-10-08-2025-0046-nle-179281",
@@ -21938,33 +21813,6 @@
       "keywords": "2024/2112(ini) encourages the member states to align the technical definition of their national operational indicator to the european primary net expenditure indicator recalls that any eu funding must be accompanied by robust controls ensuring transparency, accountability and the efficient use of funds, so as to avoid unjustified increases in public spending notes that the commission has not been able to present the annual sustainable growth survey, the alert mechanism report, the draft euro area recommendation and the draft joint employment report at the same time"
     },
     {
-      "id": "ep-2025-03-12-2025-2528-172953",
-      "sourceId": 172953,
-      "title": "Continuing the unwavering EU support for Ukraine, after three years of Russia’s war of aggression",
-      "subtitle": "RC-B10-0156/2025 – After § 13 – Am 4 — vote in plenary",
-      "date": "2025-03-12",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Ukraine"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "committee": null,
-      "rollCalls": 1,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        188,
-        456,
-        33
-      ],
-      "mepCount": 677,
-      "keywords": "2025/2528",
-      "twin": true,
-      "by": "PfE"
-    },
-    {
       "id": "ep-2025-03-12-2025-2528-rsp-172663",
       "sourceId": 172663,
       "title": "Continuing the unwavering EU support for Ukraine, after three years of Russia’s war of aggression",
@@ -21986,9 +21834,7 @@
         126
       ],
       "mepCount": 719,
-      "keywords": "2025/2528(rsp)",
-      "twin": true,
-      "by": "EPP, S&D, ECR, Renew, Greens/EFA and individual members"
+      "keywords": "2025/2528(rsp)"
     },
     {
       "id": "ep-2025-03-12-2025-2565-rsp-172867",

@@ -121,7 +121,8 @@ export function buildMemberPages(ROOT, BASE, dayInWords) {
   ${m.face ? `<noscript><img src="../../${m.face}" width="240" height="240" alt="${esc(words.alt)}"></noscript>` : ''}
   <h1>${esc(words.title)}</h1>
   <p>${esc(words.description)}</p>
-  <p>${totals.for.toLocaleString('en-GB')} in favour · ${totals.against.toLocaleString('en-GB')} against · ${totals.abstain.toLocaleString('en-GB')} abstained.</p>
+  <p>${totals.for.toLocaleString('en-GB')} in favour · ${totals.against.toLocaleString('en-GB')} against · ${totals.abstain.toLocaleString('en-GB')} abstained.${(own.apart || []).length
+      ? ` In ${own.apart.length.toLocaleString('en-GB')} of these votes they voted differently from most of their group.` : ''}</p>
   <p><a class="member-go" href="../../#/mep/${m.id}">See and search all their votes</a></p>
   <h2>${m.former ? 'Their last votes here' : 'Their newest votes'}</h2>
   <ul>

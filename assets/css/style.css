@@ -1155,6 +1155,9 @@ tbody tr.is-dimmed { opacity: .35; }
    anything paints; app.js takes it off as it fills the card's place. */
 .opening { display: none; }
 [data-opening] .opening { display: block; }
+/* The card comes late in the page and stands first on a phone. A slow one
+   paints before it has read that far: the map, and then the map gone. */
+[data-opening]:not(:has(#opening)) main { visibility: hidden; }
 [data-opening="vote"] .opening-pair, [data-opening="vote"] .opening-one,
 [data-opening="compare"] .opening-vote, [data-opening="compare"] .opening-one,
 [data-opening="member"] .opening-vote, [data-opening="member"] .opening-pair { display: none; }
@@ -1587,6 +1590,7 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
 .member-summary, .member-past { margin: 0 0 .3rem; font-size: .88rem; line-height: 1.45; color: var(--ink-soft); }
 .member-past { color: var(--ink-faint); }
 .member-past span { display: block; }
+.member-apart { display: block; line-height: 1.45; }
 
 .mep-hit:hover { background: var(--surface-sunken); border-color: var(--line); }
 /* Wherever a face joins a hit row, the row becomes a grid: face, then the name

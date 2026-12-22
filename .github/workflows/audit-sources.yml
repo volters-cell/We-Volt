@@ -11,6 +11,11 @@
 # again: it used to report the gap and leave it, and fail every month for the
 # same votes. It fails loudly only when something is still missing after
 # that, which is the point.
+#
+# By hand it can start earlier than this term: since 2019-07-02 is everything
+# the site covers, some four hundred sittings and ten minutes. The report the
+# About page quotes is about this term, and is written only by a run over it.
+# "look" prints the list of what is missing and imports nothing.
 
 name: Audit the sources
 
@@ -22,6 +27,10 @@ on:
       since:
         description: "Audit from this date (YYYY-MM-DD). Default: the whole term."
         required: false
+      look:
+        description: "Only say what is missing; import nothing"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -36,6 +45,8 @@ jobs:
     timeout-minutes: 120
     outputs:
       changed: ${{ steps.commit.outputs.changed }}
+    env:
+      SINCE: ${{ inputs.since }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
@@ -46,25 +57,22 @@ jobs:
         id: first
         continue-on-error: true
         run: |
-          node scripts/audit-sources.mjs --write \
-            ${{ inputs.since && format('--since {0}', inputs.since) || '' }}
+          node scripts/audit-sources.mjs ${{ inputs.look && ' ' || '--write' }} ${SINCE:+--since "$SINCE"} \
+            --missing "$RUNNER_TEMP/missing.txt"
 
+      # A day at a time: every vote missing from it is read from one answer. The
+      # days before this term lie below the importer's floor, which --from sets.
       - name: Import what the audit found missing
-        if: steps.first.outcome == 'failure'
+        if: steps.first.outcome == 'failure' && !inputs.look
         run: |
           set -euo pipefail
-          pairs=$(node -e "
-            const c = require('./data/reference/coverage.json');
-            console.log((c.missing || []).filter((m) => m.ballots > 0)
-              .map((m) => m.date + ':' + m.votingId).join(' '));")
-          echo "Missing: ${pairs:-none}"
-          refresh="--refresh-meps"
-          for pair in $pairs; do
-            date="${pair%%:*}"; id="${pair#*:}"
-            [[ "$date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ && "$id" =~ ^[0-9]+$ ]] || continue
-            node scripts/fetch-plenary.mjs $refresh --date "$date" --ids "$id"
-            refresh=""
-          done
+          touch "$RUNNER_TEMP/missing.txt"
+          echo "Missing on $(wc -l < "$RUNNER_TEMP/missing.txt") days."
+          while IFS=: read -r date ids; do
+            [[ "$date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ && "$ids" =~ ^[0-9,]+$ ]] || continue
+            node scripts/fetch-plenary.mjs --from "$date" --date "$date" --ids "$ids"
+          done < "$RUNNER_TEMP/missing.txt"
+          node scripts/fold-pieces.mjs
           node scripts/tag-topics.mjs
           node scripts/build-index.mjs
           node scripts/build-members.mjs
@@ -73,15 +81,14 @@ jobs:
 
       - name: Audit again
         id: second
-        if: steps.first.outcome == 'failure'
+        if: steps.first.outcome == 'failure' && !inputs.look
         continue-on-error: true
-        run: |
-          node scripts/audit-sources.mjs --write \
-            ${{ inputs.since && format('--since {0}', inputs.since) || '' }}
+        run: node scripts/audit-sources.mjs --write ${SINCE:+--since "$SINCE"}
 
       # The audit also puts a result the Parliament states, and that is not the
       # one on file, in its place, and the lists carry it.
       - name: Carry the results to the lists
+        if: ${{ !inputs.look }}
         run: |
           node scripts/build-index.mjs
           node tests/import.test.mjs
@@ -89,6 +96,7 @@ jobs:
 
       - name: Commit the report, the results and any votes imported
         id: commit
+        if: ${{ !inputs.look }}
         env:
           REBUILD: node scripts/tag-topics.mjs && node scripts/build-index.mjs && node scripts/build-members.mjs && node scripts/validate-data.mjs
         run: |
@@ -101,7 +109,7 @@ jobs:
           one worked out from the totals." data/
 
       - name: Fail if anything is still missing
-        if: steps.first.outcome == 'failure' && steps.second.outcome != 'success'
+        if: steps.first.outcome == 'failure' && !inputs.look && steps.second.outcome != 'success'
         run: |
           echo "::error::The audit still finds votes the site does not hold, after importing. See data/reference/coverage.json."
           exit 1

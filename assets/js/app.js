@@ -922,7 +922,11 @@
       dom['member-party'].textContent = label;
       dom['member-party'].hidden = !label;
     }
-    dom['member-summary'].textContent = memberSpan(member);
+    // The one thing about them their own numbers do not show, and the way to it.
+    const apart = (member.apart || []).length;
+    dom['member-summary'].innerHTML = esc(memberSpan(member)) + (apart
+      ? '<button type="button" class="voted-who member-apart" data-show="apart">In ' + apart.toLocaleString('en-GB') +
+        ' they voted differently from most of their group</button>' : '');
     if (dom['member-past']) {
       const past = [['Political group', member.groups], ['National party', member.parties]]
         .filter(function (row) { return row[1] && row[1].length > 1; });
@@ -1018,8 +1022,11 @@
     ['for', 'In favour', ' in favour'],
     ['against', 'Against', ' against'],
     ['abstain', 'Abstained', ' where they abstained'],
-    ['absent', 'Did not vote', ' they did not take part in']
+    ['absent', 'Did not vote', ' they did not take part in'],
+    ['apart', 'Not with their group', ' cast differently from most of their group']
   ];
+  // What most of the group did, where they did not (scripts/lib/group-lines.mjs).
+  const GROUP_DID = { for: 'voted in favour', against: 'voted against', abstain: 'abstained' };
 
   function renderMemberVotes() {
     const member = state.member;
@@ -1028,20 +1035,24 @@
     const test = Finder.finder(filter, { strict: true });
     let waiting = false;
 
+    const apart = new Map(member.apart || []);
     const base = member.votes.map(function (entry) {
-      return { record: bySourceId[entry[0]], position: POSITIONS[entry[1]], meant: POSITIONS[entry[2]] };
+      return { record: bySourceId[entry[0]], position: POSITIONS[entry[1]], meant: POSITIONS[entry[2]],
+        group: GROUP_DID[POSITIONS[apart.get(entry[0])]] };
     }).filter(function (row) {
       if (!row.record) waiting = true;
       return row.record && (!filter || test(searchText(row.record)));
     });
     const shows = function (show) {
-      return show === 'all' ? base : base.filter(function (row) { return row.position === show; });
+      return show === 'all' ? base : base.filter(function (row) {
+        return show === 'apart' ? row.group : row.position === show;
+      });
     };
 
     // A way of voting they never used is not offered.
     if (dom['member-show']) {
       dom['member-show'].innerHTML = MEMBER_SHOW.filter(function (option) {
-        return option[0] === 'all' || member.totals[option[0]];
+        return option[0] === 'all' || (option[0] === 'apart' ? apart.size : member.totals[option[0]]);
       }).map(function (option) {
         return '<button type="button" data-show="' + option[0] + '" aria-pressed="' +
           (memberShow === option[0]) + '">' + option[1] + ' <span class="compare-show-count">' +
@@ -1055,7 +1066,8 @@
       (filter ? ', matching “' + filter + '”' : '') +
       (waiting && loadingTerms.size ? ' · loading the previous Parliament’s votes…' : '') +
       (memberShow === 'absent' ? '. Who was missing is on record for some votes only, so this is not ' +
-        'how often they were away.' : '');
+        'how often they were away.' : '') +
+      (memberShow === 'apart' ? '. Most is more than half of those who voted, in the group they sat with that day.' : '');
 
     const LIMIT = memberLimit;
     dom['member-votes'].innerHTML = rows.slice(0, LIMIT).map(function (row) {
@@ -1064,6 +1076,7 @@
         '<span class="mv-title">' + esc(row.record.title) + '</span>' +
         '<span class="vote-pill vote-' + key + '">' + esc(Panel.VOTE_LABEL[key]) + '</span>' +
         '<span class="mv-date">' + votedOn(row.record) + esc(Data.formatDate(row.record.date)) +
+          (row.group ? '<span class="meant">Most of their group ' + row.group + '</span>' : '') +
           meantOn(key, row.meant) + '</span>' +
         '<span class="result result-' + esc(row.record.result) + '">' +
         esc(RESULT_LABEL[row.record.result] || row.record.result) + '</span>' +
@@ -4740,7 +4753,7 @@
       });
       // The numbers at the top, and the buttons over the list, choose which of
       // their votes it shows.
-      [['member-totals', true], ['member-show', false]].forEach(function (place) {
+      [['member-totals', true], ['member-summary', true], ['member-show', false]].forEach(function (place) {
         if (dom[place[0]]) dom[place[0]].addEventListener('click', function (event) {
           const button = event.target.closest('[data-show]');
           if (button) showMemberVotes(button.getAttribute('data-show'), place[1]);

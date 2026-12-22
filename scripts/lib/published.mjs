@@ -42,6 +42,21 @@ export function documentReference(uri) {
   return match ? `${match[1]}${match[2]}-${match[4]}/${match[3]}` : null;
 }
 
+/* Roll-calls whose label names the wrong text, as the Parliament's own minutes
+   show. Each has the number it carries and the one it should.
+
+   18 December 2020, "B9-0425/2020 - Recital N", 665 for, 7 against and 13
+   abstentions: that motion on Egypt had been voted down the day before, and
+   the recital is one of the joint motion's (results of votes, item 41). */
+const MISLABELLED = new Map([
+  ['126314', ['B9-0425/2020', 'RC-B9-0426/2020']]
+]);
+
+export function rightText(id, label) {
+  const [wrong, right] = MISLABELLED.get(String(id)) || [];
+  return wrong ? String(label).replace(wrong, right) : label;
+}
+
 /* The Parliament's own number for one roll-call: what a record's sourceId is
    and what the audit names a missing vote by. */
 export function votingIdOf(decision) {
@@ -145,7 +160,7 @@ export function correctionsOf(decision) {
 export function namesOf(decision, item) {
   return {
     name: englishOnly(item && item.activity_label),
-    label: englishOnly(decision && decision.activity_label)
+    label: rightText(decision && votingIdOf(decision), englishOnly(decision && decision.activity_label))
   };
 }
 

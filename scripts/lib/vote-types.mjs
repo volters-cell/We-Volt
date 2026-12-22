@@ -19,6 +19,8 @@
 
 */
 
+import { isPartOfAText, STAMPED } from './ep-sources.mjs';
+
 // Order matters: the first that matches wins, so the specific comes before
 // the general ("Commission proposal and amendments" is the proposal).
 const SPECIFIC = [
@@ -138,6 +140,31 @@ export const NOT_THE_TEXT = new Set([
   'Inadmissibility motion',
   'Agenda request'
 ]);
+
+/* Is this roll-call on one amendment or one part of a text, and not on the
+   text? The label says, and says it better than the number of an amendment in
+   it does. A deal struck with the Council comes to the vote as an amendment,
+   "Provisional agreement – Am 190", and so does a motion to throw a law out:
+   the one is the law's adoption, the other would be its end.
+
+   Both were taken for amendments until 22 December 2026. A text's amendments
+   share one card, so where another roll-call on the same law followed, the
+   card was that one's: of the Migration and Asylum Pact the site had the
+   requests to vote on the amendments, refused, and not one adoption.
+
+   `amends` is the portal's own mark on an amendment, which these two carry as
+   well. A label with nothing in it this file knows is judged by the marks of
+   an amendment or a paragraph alone. */
+const PIECES = new Set(['Amendment', 'Amendments', 'Part of the text']);
+const TABLED_AS_AMENDMENT = new Set(['Provisional agreement', 'Motion to reject']);
+const NUMBERED = /\b(?:am|amendement|amendment)s?\s*\d+/i;
+
+export function isPiece(label, amends) {
+  const text = String(label || '').replace(STAMPED, '').trim();
+  const type = voteType({ title: text, subtitle: text });
+  if (TABLED_AS_AMENDMENT.has(type)) return false;
+  return Boolean(amends) || PIECES.has(type) || isPartOfAText(text) || (!type && NUMBERED.test(text));
+}
 
 /* What the result means, for each of those. Said once under the result on
    the vote's page and on its share page. Each is true of the type by

@@ -34,7 +34,7 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { documentTitle, documentPath } from './lib/portal.mjs';
 import { looksEnglish, looksVerbStripped } from './lib/titles.mjs';
-import { nameVotes, subjectsByCode, codesOf, englishName, shortName } from './lib/naming.mjs';
+import { nameVotes, subjectsByCode, codesOf, englishName, shortName, nameOnFile } from './lib/naming.mjs';
 import { publishedNames, unknownAuthors } from './lib/published.mjs';
 import { setAfter } from './lib/record.mjs';
 import { committeeOn, isCommittee } from './lib/committees.mjs';
@@ -177,7 +177,7 @@ for (const date of newestFirst.filter(function (day) { return days.has(day); }))
   const documents = new Map(records.map(function (record) { return [record, record.document || null]; }));
 
   for (const record of records) {
-    const subject = splitLabel(record.officialTitle || record.title).title;
+    const subject = splitLabel(nameOnFile(record)).title;
     const named = shortName(record, called.get(String(record.sourceId))) || englishName(record, subject, known);
     if (named && !looksVerbStripped(named)) continue;
     if (OFFLINE || outOfTime || Date.now() > DEADLINE) {

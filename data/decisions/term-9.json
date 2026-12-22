@@ -5093,16 +5093,15 @@
     {
       "id": "ep-2024-04-10-a9-0138-2024-167486",
       "sourceId": 167486,
-      "title": "Wednesday’s agenda – Request by the ECR Group",
+      "title": "Soil Monitoring and Resilience (Soil Monitoring Law)",
       "subtitle": "A9-0138/2024 – Martin Hojsík – Commission proposal — vote in plenary",
       "date": "2024-04-10",
       "body": "parliament",
       "bodyLabel": "European Parliament",
       "topics": [
-        "How Parliament works"
+        "Environment"
       ],
-      "voteType": "Agenda request",
-      "aside": true,
+      "voteType": "Commission proposal",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -5117,7 +5116,7 @@
         33
       ],
       "mepCount": 611,
-      "keywords": "a9-0138/2024"
+      "keywords": "a9-0138/2024 report directive"
     },
     {
       "id": "ep-2024-04-10-a9-0140-2024-166975",
@@ -14253,8 +14252,7 @@
         66
       ],
       "mepCount": 517,
-      "keywords": "2023/2901 urges the government to create, as a matter of priority, the position of human rights and equality commissioner in line with the paris principles and eu equality acquis calls on the venice commission to draw up an opinion on strengthening the maltese national legal framework in order to effectively and forcefully punish corruption, including high-level corruption and abuses of power expresses concern about the impunity afforded to the former prime minister, his chief of staff and the former minister for tourism, also formerly the minister for energy",
-      "twin": true
+      "keywords": "2023/2901 urges the government to create, as a matter of priority, the position of human rights and equality commissioner in line with the paris principles and eu equality acquis calls on the venice commission to draw up an opinion on strengthening the maltese national legal framework in order to effectively and forcefully punish corruption, including high-level corruption and abuses of power expresses concern about the impunity afforded to the former prime minister, his chief of staff and the former minister for tourism, also formerly the minister for energy"
     },
     {
       "id": "ep-2023-10-19-rc-b9-0436-2023-159664",
@@ -14280,33 +14278,6 @@
       ],
       "mepCount": 545,
       "keywords": "rc-b9-0436/2023 calls on the commission and the council to promptly initiate de-escalation measures aimed at averting the potential escalation of current tensions along the israeli-lebanese border into a full-scale conflict expresses its deepest sorrow and full solidarity with the innocent victims on both sides, their families and loved ones underlines the importance of differentiating between the palestinian people and their legitimate aspirations on the one hand, and the hamas terrorist organisation and its acts of terror on the other hand"
-    },
-    {
-      "id": "ep-2023-10-19-rule-of-law-in-malta-6-years-after-the-assassination-of-da-159669",
-      "sourceId": 159669,
-      "title": "Rule of Law in Malta: 6 years after the assassination of Daphne Caruana Galizia and the need to protect journalists",
-      "subtitle": "Rule of Law in Malta: 6 years after the assassination of Daphne Caruana Galizia and the need to protect journalists – B9-0449/2023 – § 7 – Am 1 — vote in plenary",
-      "date": "2023-10-19",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Malta",
-        "Rule of law"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "committee": null,
-      "rollCalls": 1,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        111,
-        383,
-        6
-      ],
-      "mepCount": 500,
-      "keywords": "urges the government to create, as a matter of priority, the position of human rights and equality commissioner in line with the paris principles and eu equality acquis calls on the venice commission to draw up an opinion on strengthening the maltese national legal framework in order to effectively and forcefully punish corruption, including high-level corruption and abuses of power expresses concern about the impunity afforded to the former prime minister, his chief of staff and the former minister for tourism, also formerly the minister for energy",
-      "twin": true
     },
     {
       "id": "ep-2023-10-18-2022-0132-159002",
@@ -21627,8 +21598,7 @@
         55
       ],
       "mepCount": 627,
-      "keywords": "2021/0423 amending regulation 2019/942",
-      "twin": true
+      "keywords": "2021/0423 amending regulation 2019/942"
     },
     {
       "id": "ep-2023-05-09-2021-2205-154611",
@@ -21654,8 +21624,7 @@
         23
       ],
       "mepCount": 614,
-      "keywords": "2021/2205 calls on the commission to periodically assess the possibility of gradually increasing the scheme’s budget, given its benefits to society as a whole implementation common market organisation regulation",
-      "twin": true
+      "keywords": "2021/2205 calls on the commission to periodically assess the possibility of gradually increasing the scheme’s budget, given its benefits to society as a whole implementation common market organisation regulation"
     },
     {
       "id": "ep-2023-05-09-2022-2003-154612",
@@ -21936,32 +21905,6 @@
       "keywords": ""
     },
     {
-      "id": "ep-2023-05-09-methane-emissions-reduction-in-the-energy-sector-a9-0162-2-155086",
-      "sourceId": 155086,
-      "title": "Methane emissions reduction in the energy sector",
-      "subtitle": "Methane emissions reduction in the energy sector - A9-0162/2023 - Pascal Canfin, Jutta Paulus - Article 27, after § 2 - Am 278 — vote in plenary",
-      "date": "2023-05-09",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Climate"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "committee": null,
-      "rollCalls": 1,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        205,
-        328,
-        89
-      ],
-      "mepCount": 622,
-      "keywords": "",
-      "twin": true
-    },
-    {
       "id": "ep-2023-05-09-mobilisation-of-the-european-globalisation-adjustment-fund-154632",
       "sourceId": 154632,
       "title": "Mobilisation of the European Globalisation Adjustment Fund: Alu Ibérica – Spain",
@@ -22006,30 +21949,6 @@
       ],
       "mepCount": 629,
       "keywords": "calls on the member states to develop urban transport systems that are safe, accessible, inclusive, affordable, smart, resilient and sustainable calls for the development of an appropriate legal, ethical and policy framework for the use of ai in sustainable and smart mobility and transport and user-data calls for sumps to reflect the differing mobility patterns and needs of groups with special needs; highlights that the active involvement of groups with special needs in those plans is of great importance"
-    },
-    {
-      "id": "ep-2023-05-09-school-scheme-for-fruit-vegetables-milk-and-dairy-products-155059",
-      "sourceId": 155059,
-      "title": "School scheme for fruit, vegetables, milk and dairy products",
-      "subtitle": "School scheme for fruit, vegetables, milk and dairy products - A9-0096/2023 - Carmen Avram - § 3/2 — vote in plenary",
-      "date": "2023-05-09",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [],
-      "voteType": "Part of the text",
-      "aside": true,
-      "committee": null,
-      "rollCalls": 1,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        589,
-        20,
-        7
-      ],
-      "mepCount": 616,
-      "keywords": "calls on the commission to periodically assess the possibility of gradually increasing the scheme’s budget, given its benefits to society as a whole",
-      "twin": true
     },
     {
       "id": "ep-2023-05-09-specific-rules-relating-to-medicinal-products-for-human-us-154628",
@@ -26145,31 +26064,6 @@
       "keywords": "rc-b9-0581/2022 demands that a dedicated vice-president be put in charge of integrity and fighting corruption and foreign interference in parliament urges the commission to put forward a proposal to set up the ethics body as soon as possible, in line with parliament’s resolution of 16 september 2021 urgently calls for the access badges of representatives of qatari interests to be suspended, in line with rule 123 of its rules of procedure, until the judicial investigations provide relevant information and clarification"
     },
     {
-      "id": "ep-2022-12-15-the-case-of-human-rights-defender-abdulhadi-al-khawaja-in--151463",
-      "sourceId": 151463,
-      "title": "Case of human rights defender Abdulhadi Al-Khawaja in Bahrain – RC-B9-0558/s2022",
-      "subtitle": "The case of human rights defender Abdulhadi Al-Khawaja in Bahrain – RC-B9-0558/s2022 – § 5/2 — vote in plenary",
-      "date": "2022-12-15",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Human rights"
-      ],
-      "voteType": "Part of the text",
-      "aside": true,
-      "committee": null,
-      "rollCalls": 1,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        354,
-        2,
-        6
-      ],
-      "mepCount": 362,
-      "keywords": "calls on bahrain to restore bahraini citizenship to the almost 300 individuals who have been stripped of it calls on the eu and member states to increase their protection and support for human rights defenders and prisoners of conscience in bahrain, including through emergency grants calls on the eu delegation in riyadh and all member state diplomatic missions covering bahrain to attend future hearings concerning abdulhadi al-khawaja and monitor developments in these hearings"
-    },
-    {
       "id": "ep-2022-12-14-2021-2236-150983",
       "sourceId": 150983,
       "title": "Annual implementing report on the EU association agreement with Georgia",
@@ -26223,8 +26117,7 @@
         181
       ],
       "mepCount": 622,
-      "keywords": "2022/0160 amending directive 2018/2001 promotion use sources 2010/31/eu 2012/27/eu",
-      "twin": true
+      "keywords": "2022/0160 amending directive 2018/2001 promotion use sources 2010/31/eu 2012/27/eu"
     },
     {
       "id": "ep-2022-12-14-2022-0337-150937",
@@ -26280,8 +26173,7 @@
         44
       ],
       "mepCount": 613,
-      "keywords": "2022/2047 calls on the member states to take due account of parliament’s position when approving the work plan for culture 2023-2026 asks the commission to protect the intellectual property of the digitalised european landscape, which must remain european regrets the gradual disappearance of cultural material in paper form and the repercussions of this trend on the publishing sector, particularly on small and medium-sized publishing houses and bookshops",
-      "twin": true
+      "keywords": "2022/2047 calls on the member states to take due account of parliament’s position when approving the work plan for culture 2023-2026 asks the commission to protect the intellectual property of the digitalised european landscape, which must remain european regrets the gradual disappearance of cultural material in paper form and the repercussions of this trend on the publishing sector, particularly on small and medium-sized publishing houses and bookshops"
     },
     {
       "id": "ep-2022-12-14-2022-2949-151310",
@@ -26307,58 +26199,6 @@
       ],
       "mepCount": 606,
       "keywords": "2022/2949"
-    },
-    {
-      "id": "ep-2022-12-14-implementation-of-the-new-european-agenda-for-culture-and--151111",
-      "sourceId": 151111,
-      "title": "Implementation of the New European Agenda for Culture and the EU Strategy for International Cultural Relations",
-      "subtitle": "Implementation of the New European Agenda for Culture and the EU Strategy for International Cultural Relations – A9-0279/2022 – Salima Yenbou – § 13 — vote in plenary",
-      "date": "2022-12-14",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Education and culture"
-      ],
-      "voteType": "Part of the text",
-      "aside": true,
-      "committee": null,
-      "rollCalls": 1,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        467,
-        101,
-        41
-      ],
-      "mepCount": 609,
-      "keywords": "calls on the member states to take due account of parliament’s position when approving the work plan for culture 2023-2026 asks the commission to protect the intellectual property of the digitalised european landscape, which must remain european regrets the gradual disappearance of cultural material in paper form and the repercussions of this trend on the publishing sector, particularly on small and medium-sized publishing houses and bookshops",
-      "twin": true
-    },
-    {
-      "id": "ep-2022-12-14-renewable-energy-energy-performance-of-buildings-and-energ-151119",
-      "sourceId": 151119,
-      "title": "Renewable Energy, Energy Performance of Buildings and Energy Efficiency Directives: amendments (REPowerEU)",
-      "subtitle": "Renewable Energy, Energy Performance of Buildings and Energy Efficiency Directives: amendments (REPowerEU) – A9-0283/2022 – Markus Pieper – Article 1 – paragraph 1 – point 1 Directive (EU) 2018/2001 Article 2, point 9a – Am 3= 38= — vote in plenary",
-      "date": "2022-12-14",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Energy"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "committee": null,
-      "rollCalls": 1,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        304,
-        294,
-        10
-      ],
-      "mepCount": 608,
-      "keywords": "",
-      "twin": true
     },
     {
       "id": "ep-2022-12-13-2021-0204-150939",
@@ -57182,31 +57022,6 @@
       "keywords": "a9-0267/2020 notes that the overall level of appropriations in budget 2021 for the parliament is set at eur 2 063 million"
     },
     {
-      "id": "ep-2020-12-18-b9-0425-2020-126314",
-      "sourceId": 126314,
-      "title": "Situation en Egypte, notamment le cas des dirigeants de l’EIPR",
-      "subtitle": "B9-0425/2020 - Recital N — vote in plenary",
-      "date": "2020-12-18",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Egypt"
-      ],
-      "voteType": "Part of the text",
-      "aside": true,
-      "committee": null,
-      "rollCalls": 21,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        665,
-        7,
-        13
-      ],
-      "mepCount": 685,
-      "keywords": "b9-0425/2020"
-    },
-    {
       "id": "ep-2020-12-18-c9-0396-2020-126356",
       "sourceId": 126356,
       "title": "Fishing authorisations for Union fishing vessels in United Kingdom waters and fishing operations of United Kingdom fishing vessels in Union waters",
@@ -57318,7 +57133,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 21,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -57751,18 +57566,20 @@
         24
       ],
       "mepCount": 694,
-      "keywords": "b9-0424/2020"
+      "keywords": "b9-0424/2020",
+      "twin": "document"
     },
     {
       "id": "ep-2020-12-17-b9-0425-2020-126203",
       "sourceId": 126203,
-      "title": "Situation en Egypte, notamment le cas des dirigeants de l’EIPR",
+      "title": "Deteriorating situation of human rights in Egypt, in particular the case of the activists of the Egyptian Initiative for Personal Rights (EIPR)",
       "subtitle": "B9-0425/2020 - Resolution — vote in plenary",
       "date": "2020-12-17",
       "body": "parliament",
       "bodyLabel": "European Parliament",
       "topics": [
-        "Egypt"
+        "Egypt",
+        "Human rights"
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
@@ -57775,7 +57592,8 @@
         21
       ],
       "mepCount": 686,
-      "keywords": "b9-0425/2020"
+      "keywords": "b9-0425/2020",
+      "twin": "document"
     },
     {
       "id": "ep-2020-12-17-c9-0379-2020-126260",
@@ -64776,7 +64594,7 @@
     {
       "id": "ep-2020-09-17-rc-b9-0287-2020-117277",
       "sourceId": 117277,
-      "title": "Situation le cas du Dr. Denis Mukwege en République Démocratique du Congo (RDC)",
+      "title": "Case of Dr Denis Mukwege in the Democratic Republic of the Congo",
       "subtitle": "RC-B9-0287/2020 - Resolution — vote in plenary",
       "date": "2020-09-17",
       "body": "parliament",
@@ -71638,7 +71456,7 @@
     {
       "id": "ep-2020-03-26-c9-0083-2020-112995",
       "sourceId": 112995,
-      "title": "Demande d'application de la procédure d'urgence: Mesures spécifiques visant à mobiliser des investissements dans les systèmes de soins de santé des États membres et dans d’autres secteurs de leur économie en réaction à la propagation du COVID-19",
+      "title": "Specific measures to mobilise investments in the health care systems of the Member States and in other sectors of their economies in response to the COVID-19 outbreak (Coronavirus Response Investment Initiative)",
       "subtitle": "C9-0083/2020 - Vote final — vote in plenary",
       "date": "2020-03-26",
       "body": "parliament",
@@ -71662,13 +71480,13 @@
     {
       "id": "ep-2020-03-26-c9-0084-2020-112997",
       "sourceId": 112997,
-      "title": "Demande d'application de la procédure d'urgence: Aide financière aux États membres et aux pays dont l’adhésion à l’Union est en cours de négociation qui sont gravement touchés par une urgence de santé publique majeure",
+      "title": "Financial assistance to Member States and countries negotiating their accession to the Union that are seriously affected by a major public health emergency",
       "subtitle": "C9-0084/2020 - Vote final — vote in plenary",
       "date": "2020-03-26",
       "body": "parliament",
       "bodyLabel": "European Parliament",
       "topics": [
-        "Enlargement"
+        "Public health"
       ],
       "voteType": "Single vote",
       "committee": null,

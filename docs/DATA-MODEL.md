@@ -159,7 +159,8 @@ member for search; `<member-id>.json` holds one member's whole record:
   "name": "…", "country": "MT", "group": "EPP", "party": null,
   "since": "2024-07-17", "until": "2026-12-17",   // days of the first and the last vote
   "totals": { "for": 398, "against": 75, "abstain": 5, "absent": 136 },
-  "votes": [[195775, 3], [195774, 0]]      // [vote id, position], newest first
+  "votes": [[195775, 3], [195774, 0]],     // [vote id, position], newest first
+  "apart": [[195701, 1]]                   // cast differently from most of their group: [vote id, what most of it did]
 }
 ```
 
@@ -170,6 +171,12 @@ no measure of attendance and the page says so.
 
 An entry with a third number, `[198194, 1, 2]`, is a vote the member corrected: cast
 against, meant as an abstention.
+
+`apart` is counted, not published by anybody. *Most* is more than half of the members of
+the group who voted, an abstention being a vote of its own, and the group is the one they
+sat with that day (`scripts/lib/group-lines.mjs`). Where a group split with no such
+majority there is nothing to differ from, and nothing is counted for the non-attached, who
+are no group, or for a vote the member corrected afterwards.
 
 Built by `node scripts/build-members.mjs` after any import, never by hand. A reader
 following one MEP would otherwise have to download every vote file to answer a question

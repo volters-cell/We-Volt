@@ -36,9 +36,14 @@ Four things follow from how the Parliament publishes:
   result from the totals and says so in its `dataNote`; a later run replaces it with
   the Parliament's own and drops the caveat. This is why the schedule re-imports the
   past fortnight every night.
-- **An amendment says what it amends.** A decision on an amendment carries
-  `decisionAboutId`; a vote on the text as a whole does not. The default filter is
-  that fact, not a guess at the wording of a title.
+- **An amendment says what it amends, and so does the adoption of a law.** A decision on
+  an amendment carries `decisionAboutId`. But a deal struck with the Council is tabled as
+  an amendment too, "Provisional agreement – Am 190", and so is a motion to throw a law
+  out. Until 22 December 2026 the filter took both for amendments, and where another
+  roll-call on the same law followed that day the adoption was left out, by the importer
+  and by the audit alike: of the Migration and Asylum Pact the site had the refused
+  requests to vote on its amendments. Now the label decides (`isPiece`,
+  `scripts/lib/vote-types.mjs`).
 
 ## Running it by hand
 
@@ -59,11 +64,13 @@ one starts.
 With no arguments the importer covers the last fortnight, which takes in a plenary that
 has just finished.
 
-**Only final votes are imported by default.** A plenary produces hundreds of roll
-calls, and the overwhelming majority are amendments — importing them all would bury
-the decisions that matter under procedural noise. The filter skips any decision the portal marks
-as being about an amendment. `--all` overrides it. It is `isFinalVote` in
-`scripts/fetch-plenary.mjs`, four lines long.
+**Votes on a text are imported, votes on its amendments are not.** A plenary produces
+hundreds of roll calls, and the overwhelming majority are on one amendment or one
+paragraph — importing them all would bury the decisions that matter. `isFinalVote` in
+`scripts/fetch-plenary.mjs` tells them apart, for the importer and the audit. Where a
+text had no other roll-call on a day, the last of them stands for it (`oneVotePerText`),
+marked as what it is, until the text's own vote comes on file: then
+`scripts/fold-pieces.mjs` takes it away again. `--all` imports everything.
 
 ## Running it on a schedule
 
@@ -135,8 +142,9 @@ be true.
 ## Checking that nothing is missing
 
 ```bash
-node scripts/audit-sources.mjs            # the whole term
-node scripts/audit-sources.mjs --write    # and save the report
+node scripts/audit-sources.mjs                      # the whole term
+node scripts/audit-sources.mjs --write              # and save the report
+node scripts/audit-sources.mjs --since 2019-07-02   # everything the site covers
 ```
 
 This asks the opposite question to the importer's: not "what did I write" but "is
@@ -150,8 +158,8 @@ directory cannot identify.
 Two differences are counted rather than flagged, because they are not errors:
 
 - **A roll call with no ballots published.** The Parliament sometimes records a vote as a
-  roll call without publishing who voted how. There is nothing to hold; 32 of the term's
-  679 votes on a text are like this.
+  roll call without publishing who voted how. There is nothing to hold, for about one in
+  sixteen of the term's votes on a text.
 - **Absences held here.** The portal publishes who voted for, against and abstained, and
   not who was absent. Where a record carries absences they came from the fuller archive
   this project started from, so the audit compares only the three positions the portal
@@ -161,7 +169,8 @@ Two differences are counted rather than flagged, because they are not errors:
 `data/reference/coverage.json`, which is what the About page's completeness table quotes.
 Any vote it finds missing — usually one that shared a text with another decision and was
 folded into it — it imports as a record of its own (`fetch-plenary.mjs --ids`), then
-audits again; it fails only if something is still missing after that.
+audits again; it fails only if something is still missing after that. Started by hand it
+takes an earlier first day (`since`) and can be told only to look (`look`).
 
 ## Verify a real run before trusting the schedule
 

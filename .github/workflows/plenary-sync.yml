@@ -116,6 +116,12 @@ jobs:
             ${{ inputs.since && format('--since {0}', inputs.since) || '' }} \
             ${{ inputs.all && '--all' || '' }}
 
+      # A text's own vote can come hours after the votes on its amendments. The
+      # card that stood for it until then goes.
+      - name: Keep one card per text
+        if: steps.sitting.outputs.go == 'true'
+        run: node scripts/fold-pieces.mjs
+
       # What each new vote is about, read from its own title. Cheap, offline,
       # and it has to run before the index, which carries the topics to the
       # cards. Without it a newly imported vote arrives with no chip.

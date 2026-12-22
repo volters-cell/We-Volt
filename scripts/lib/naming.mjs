@@ -71,6 +71,17 @@ export function labelOf(record) {
   return text === BARE ? '' : text.replace(/\s*—\s*vote in plenary$/i, '');
 }
 
+/* The name a record has to go on. One vote had another's: the portal ties the
+   vote on the Soil Monitoring Law, "A9-0138/2024 – Martin Hojsík – Commission
+   proposal", to an item of that day called "Wednesday’s agenda – Request by the
+   ECR Group". A request about the agenda is no text's name, so such a vote has
+   none, and goes by its label until its document is asked. */
+export function nameOnFile(record) {
+  const label = labelOf(record);
+  if (isAgendaRequest(record.title) && CODE_FIRST.test(label)) return label;
+  return plainTitle(plainCharacters(record.officialTitle || record.title));
+}
+
 /* The subject the Parliament writes at the head of a label, before the filing
    number: "Renewable Energy Directive – A9-0208/2022 – Markus Pieper – …". */
 function headOf(label) {
@@ -86,7 +97,7 @@ export function shortName(record, given) {
   const plain = function (text) { return plainTitle(plainCharacters(text)); };
   const named = function (text) {
     const name = looksEnglish(plain(text)) ? plain(text) : englishPart(plain(text));
-    return looksVerbStripped(name) ? '' : name;
+    return looksVerbStripped(name) || isAgendaRequest(name) ? '' : name;
   };
   const published = [given && splitLabel(plain(given.name)).title, headOf(plain(given && given.label)),
     record.shortTitle].map(named).find(Boolean);
@@ -203,7 +214,7 @@ export function nameVotes(records, options) {
     // what the request was about.
     const whole = budgetLabel(published) ? published
       : isAgendaRequest(published) ? longer(published, plainTitle(plainCharacters(given.name)))
-        : plainTitle(plainCharacters(record.officialTitle || record.title));
+        : nameOnFile(record);
     let subject = whole;
     let label = '';
     let official = '';

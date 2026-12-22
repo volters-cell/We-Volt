@@ -5,7 +5,8 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted and states whether the text carried.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Wednesday’s agenda – Request by the ECR Group",
+  "title": "Soil Monitoring and Resilience (Soil Monitoring Law)",
+  "officialTitle": "REPORT on the proposal for a directive of the European Parliament and of the Council on Soil Monitoring and Resilience (Soil Monitoring Law)",
   "subtitle": "A9-0138/2024 – Martin Hojsík – Commission proposal — vote in plenary",
   "date": "2024-04-10",
   "voteRule": "simple-majority",
@@ -2539,6 +2540,6 @@
   ],
   "countries": {},
   "topics": [
-    "How Parliament works"
+    "Environment"
   ]
 }

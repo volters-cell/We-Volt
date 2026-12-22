@@ -15,12 +15,18 @@
  * member's whole term at a few kilobytes and the whole Parliament at a few
  * megabytes of static files. A third number is the position the member said
  * afterwards they had meant, in the few votes they corrected.
+ *
+ * "apart" lists the votes they cast differently from most of their group, as
+ * [vote id, how most of the group voted] (lib/group-lines.mjs). A vote they
+ * corrected afterwards is not in it: what they pressed was a mistake, and what
+ * they meant is not how they voted.
  
 
 */
 
 import { readFile, writeFile, mkdir, readdir, rm } from 'node:fs/promises';
 import path from 'node:path';
+import { groupOn, linesOf } from './lib/group-lines.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const OUT = 'data/meps';
@@ -38,6 +44,7 @@ const files = (await readdir(path.join(ROOT, 'data/decisions')))
   .filter((name) => name.endsWith('.json') && name !== 'index.json');
 
 const byMember = new Map();
+const apart = new Map();
 const dayOf = new Map();
 let counted = 0;
 
@@ -47,6 +54,7 @@ for (const name of files) {
   const voteId = decision.sourceId || decision.id;
   dayOf.set(voteId, decision.date);
   const meant = new Map(decision.corrections || []);
+  const lines = linesOf(decision, directory);
 
   for (const [memberId, position] of decision.ballots) {
     if (!byMember.has(memberId)) byMember.set(memberId, []);
@@ -54,6 +62,12 @@ for (const name of files) {
     if (meant.has(memberId)) entry.push(meant.get(memberId));
     byMember.get(memberId).push(entry);
     counted += 1;
+
+    const line = lines.get(groupOn(directory[memberId], decision.date));
+    if (position < 3 && line !== undefined && line !== position && !meant.has(memberId)) {
+      if (!apart.has(memberId)) apart.set(memberId, []);
+      apart.get(memberId).push([voteId, line]);
+    }
   }
 }
 
@@ -98,7 +112,8 @@ for (const [memberId, votes] of byMember) {
     since: dayOf.get(votes[votes.length - 1][0]),
     until: dayOf.get(votes[0][0]),
     totals: totals,
-    votes: votes
+    votes: votes,
+    apart: (apart.get(memberId) || []).sort((a, b) => b[0] - a[0])
   }) + '\n', 'utf8');
 
   index.push({

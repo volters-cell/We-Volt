@@ -102,7 +102,8 @@ async function blankTail(page, label) {
 
 /* Each check has a page of its own, so they run side by side: three at a time,
    which is what a small machine does without making any of them wait for a
-   processor. ONLY=back,search runs those whose name says so. */
+   processor. ONLY=back,search runs those whose name says so, and PART=1/2 every
+   second one, for two of these beside each other. */
 const checks = [];
 function check(name, run) { checks.push({ name: name, run: run }); }
 
@@ -483,13 +484,30 @@ const spot = (page) => page.evaluate(() => {
   };
 });
 
+/* Until the page has stopped growing and moving, and for at least so long: a
+   search answers at once from this Parliament's votes and the ones before it
+   come in behind, and the way to a vote is scrolled, not jumped. A machine
+   with several of these running takes its time over both. */
+const steady = (page, least, still) => page.evaluate(([least, still]) => new Promise((resolve) => {
+  const began = performance.now();
+  let last = '';
+  let since = began;
+  const look = () => {
+    const now = performance.now();
+    const state = document.documentElement.scrollHeight + ' ' + Math.round(window.scrollY);
+    if (state !== last) { last = state; since = now; }
+    if ((now - began >= least && now - since >= still) || now - began > 9000) resolve(); else setTimeout(look, 40);
+  };
+  look();
+}), [least, still]);
+
 for (const width of [390, 1280]) check('back to the same place at ' + width, async function () {
   const page = await open(width, false);
   const say = (what, got) => problems.push(`back ${width}: ${what} ${JSON.stringify(got).slice(0, 220)}`);
-  const settled = () => page.waitForTimeout(900);
+  const settled = () => steady(page, 700, 300);
   await page.goto(base + '/index.html', { waitUntil: 'networkidle' });
   await page.fill('#search-input', 'ukraine');
-  await page.waitForTimeout(2200);
+  await steady(page, 1500, 700);
 
   const card = page.locator('.decision-card').nth(9);
   const id = await card.getAttribute('data-id');
@@ -755,6 +773,22 @@ check('a link to a member, and their votes by how they voted', async function ()
   await page.waitForTimeout(300);
   if (await page.locator('#member-votes .vote-pill:not(.vote-against)').count() === 0) say('“All” does not show all', 0);
 
+  // The votes they cast differently from most of their group: the line under
+  // the name leads to them, and each says what most of the group did.
+  const record = JSON.parse(await readFile(path.join(ROOT, 'data/meps/256990.json'), 'utf8'));
+  await page.locator('#member-summary [data-show="apart"]').click();
+  await page.waitForTimeout(900);
+  const apart = await page.evaluate(() => ({
+    pressed: (document.querySelector('#member-show [aria-pressed="true"]') || {}).textContent,
+    said: document.querySelector('#member-count').textContent,
+    rows: document.querySelectorAll('#member-votes .member-vote').length,
+    noted: [...document.querySelectorAll('#member-votes .member-vote')].filter((row) => /Most of their group (voted|abstained)/.test(row.textContent)).length
+  }));
+  if (!apart.pressed || !apart.pressed.endsWith(String(record.apart.length)) || !apart.rows || apart.rows !== apart.noted ||
+      !/^\d+ votes cast differently from most of their group/.test(apart.said)) {
+    say('the votes that differ from their group are not listed', apart);
+  }
+
   // Where someone sat before is on their page, and an old vote knows it.
   await page.goto('about:blank');
   await page.goto(base + '/#/mep/131580', { waitUntil: 'load' });
@@ -805,7 +839,9 @@ check('a link to a member, and their votes by how they voted', async function ()
 });
 
 const only = (process.env.ONLY || '').split(',').filter(Boolean);
-const queue = checks.filter((entry) => !only.length || only.some((word) => entry.name.includes(word)));
+const [part, parts] = (process.env.PART || '1/1').split('/').map(Number);
+const queue = checks.filter((entry) => !only.length || only.some((word) => entry.name.includes(word)))
+  .filter((entry, index) => index % parts === part - 1);
 await Promise.all([0, 1, 2].map(async function () {
   while (queue.length) {
     const entry = queue.shift();

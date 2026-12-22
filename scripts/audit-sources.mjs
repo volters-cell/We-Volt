@@ -3,8 +3,10 @@
  * Check what the site holds against what the Parliament holds.
  *
  *   node scripts/audit-sources.mjs                  the whole term
- *   node scripts/audit-sources.mjs --since 2026-01-01
+ *   node scripts/audit-sources.mjs --since 2019-07-02
  *   node scripts/audit-sources.mjs --write          save the report
+ *   node scripts/audit-sources.mjs --missing <file> the votes to import, a day
+ *                                                   a line: "2024-04-10:167500,167502"
  *
  * The importer says what it wrote. This says whether that is everything, by
  * asking the portal for every sitting of the term and comparing, vote by vote:
@@ -31,8 +33,8 @@
 
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
-import { getAll, isRollCall, ballotsOf, tallyOf } from './lib/portal.mjs';
-import { isFinalVote } from './fetch-plenary.mjs';
+import { getAll, isRollCall, ballotsOf, tallyOf, english } from './lib/portal.mjs';
+import { isFinalVote, sittingDates } from './fetch-plenary.mjs';
 import { outcomeOf } from './lib/published.mjs';
 import { settle, derived } from './lib/majority.mjs';
 import { currentTerm } from './lib/terms.mjs';
@@ -92,18 +94,8 @@ async function main() {
   const held = await localRecords();
   const directory = JSON.parse(await readFile(path.join(ROOT, 'data/reference/meps.json'), 'utf8')).members || {};
 
-  const years = [];
-  for (let year = Number(from.slice(0, 4)); year <= Number(until.slice(0, 4)); year += 1) years.push(year);
-  const sittings = new Set();
-  for (const year of years) {
-    (await getAll('/meetings', { year: year }, 400)).forEach(function (meeting) {
-      const date = meeting.activity_date;
-      if (!date || date < from || date > until) return;
-      if (meeting.had_activity_type && meeting.had_activity_type.indexOf('PLENARY') === -1) return;
-      sittings.add(date);
-    });
-  }
-  const dates = [...sittings].sort();
+  const dates = await sittingDates(from, until);
+  const sittings = new Set(dates);
   console.log(`${dates.length} sittings between ${from} and ${until}; ${held.size} records on file.\n`);
 
   const days = [];
@@ -152,7 +144,7 @@ async function main() {
         const where = list.length ? missing : unpublished;
         where.push({
           date: date, votingId: id,
-          title: (decision.activity_label && decision.activity_label.en) || null,
+          title: english(decision.activity_label) || null,
           ballots: list.length
         });
         continue;
@@ -242,10 +234,9 @@ async function main() {
     (silent.length ? `, the last on ${silent[silent.length - 1]}` : ''));
   corrected.forEach(function (item) { console.log('  result   ', JSON.stringify(item)); });
 
-  missing.slice(0, 20).forEach(function (item) {
-    console.log(`  missing  ${item.date}  ${item.votingId}  ${String(item.title || '').slice(0, 70)}`);
+  missing.forEach(function (item) {
+    console.log(`  missing  ${item.date}  ${item.votingId}  ${String(item.title || '').slice(0, 150)}`);
   });
-  if (missing.length > 20) console.log(`  … and ${missing.length - 20} more`);
   disagreeing.slice(0, 20).forEach(function (item) { console.log('  disagrees', JSON.stringify(item)); });
   orphans.slice(0, 10).forEach(function (item) { console.log('  here only', JSON.stringify(item)); });
 
@@ -255,6 +246,12 @@ async function main() {
   } else if (args.write) {
     await writeFile(path.join(ROOT, REPORT), JSON.stringify(report, null, 2) + '\n', 'utf8');
     console.log(`\n${REPORT} written.`);
+  }
+
+  if (typeof args.missing === 'string') {
+    const byDay = new Map();
+    missing.forEach(function (item) { byDay.set(item.date, (byDay.get(item.date) || []).concat(item.votingId)); });
+    await writeFile(args.missing, [...byDay].map(([date, ids]) => `${date}:${ids.join(',')}\n`).join(''), 'utf8');
   }
 
   const wrong = missing.length + disagreeing.length + strangers.size;

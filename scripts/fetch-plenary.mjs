@@ -36,12 +36,15 @@ import {
   PORTAL, get, getAll, english, lastSegment, fetchMembers, meetingDate,
   documentTitle, documentCommittee, englishOnly, isRollCall, ballotsOf, tallyOf
 } from './lib/portal.mjs';
-import { sourcesFor, procedureUrl, isPartOfAText } from './lib/ep-sources.mjs';
+import { sourcesFor, procedureUrl } from './lib/ep-sources.mjs';
+import { voteType, isPiece, NOT_THE_TEXT } from './lib/vote-types.mjs';
 import { committeeOn } from './lib/committees.mjs';
 import { looksEnglish, shorten, englishPart, officialFor } from './lib/titles.mjs';
 import { splitLabel, budgetLabel, plainCharacters, plainTitle } from './lib/headlines.mjs';
 import { nameVotes, subjectsByCode, setAfterTitle } from './lib/naming.mjs';
-import { idsOf, documentReference, votingIdOf, itemFinder, namesOf, outcomeOf, authorsOf, correctionsOf } from './lib/published.mjs';
+import {
+  idsOf, documentReference, votingIdOf, itemFinder, namesOf, outcomeOf, authorsOf, correctionsOf, rightText
+} from './lib/published.mjs';
 import { currentTerm } from './lib/terms.mjs';
 import { voteRuleOf, settle } from './lib/majority.mjs';
 import { setAfter } from './lib/record.mjs';
@@ -57,12 +60,6 @@ const TERM = currentTerm().term;
 // where this importer's own history begins. It does not stop a later term.
 const TERM_START = '2024-07-16';
 const MEP_CACHE = 'data/reference/meps.json';
-
-/* Amendments are the bulk of a plenary and the least of its meaning. By default
-   only the votes on a text as a whole are kept. The portal marks an amendment
-   plainly — the decision carries the number it is about — so this is a reading
-   of the record rather than a guess at its wording. */
-const AMENDMENT = /\b(am|amendement|amendment)s?\s*\d+/i;
 
 /* ------------------------------------------------------------------ helpers */
 
@@ -215,7 +212,7 @@ export function buildRecord(decision, item, members, date, subject, code, rollCa
   const ballots = ballotsOf(decision);
 
   const itemTitle = plainTitle(english(item && item.activity_label).replace(/\s+/g, ' '));
-  const decisionTitle = plainTitle(english(decision.activity_label).replace(/\s+/g, ' '));
+  const decisionTitle = plainTitle(rightText(votingIdOf(decision), english(decision.activity_label)).replace(/\s+/g, ' '));
   // The report's own title, where the sitting's items reach neither this
   // decision nor its report. It is the last thing that names a subject, and
   // without it a ninth-term vote is titled by its filing reference.
@@ -304,17 +301,13 @@ export function buildRecord(decision, item, members, date, subject, code, rollCa
   return record;
 }
 
-/* A vote on the text as a whole, rather than on one amendment to it. The portal
-   marks an amendment by the thing it amends, which is a fact in the record
-   rather than a reading of its title. */
+/* A vote on the text as a whole, rather than on one amendment to it or on one
+   part of it: a paragraph, a recital, a split vote (isPiece, vote-types.mjs).
+   Amendments are the bulk of a plenary and the least of its meaning. The
+   importer folds them into the text's own card, and the audit, which uses this
+   same rule, does not count them. */
 export function isFinalVote(decision) {
-  if (decision.decisionAboutId) return false;
-  const label = english(decision.activity_label);
-  // Nor a vote on one part of it — a paragraph, a recital, a split vote — which
-  // the portal does not mark as an amendment on the day it is held: "§ 1,
-  // point au/2", "Considérant F/2". The importer folds these into the text's
-  // own card, and the audit, which uses this same rule, does not count them.
-  return !AMENDMENT.test(label) && !isPartOfAText(label);
+  return !isPiece(english(decision.activity_label), decision.decisionAboutId);
 }
 
 /* One card per text, which is what a sitting actually decided.
@@ -367,10 +360,16 @@ export function oneVotePerText(rollCalls) {
 
   const chosen = [];
   groups.forEach(function (members) {
-    // The vote on the text as a whole, where the sitting held one; otherwise
-    // the last roll-call on it, which is as close as the day came to deciding.
+    // The vote on the text as a whole, where the sitting held one, and on its
+    // own fate before one on how to handle it: its adoption, not the request to
+    // vote on the amendments first. Otherwise the last roll-call on it, which is
+    // as close as the day came to deciding.
     const whole = members.filter(function (vote) { return !vote.part; });
-    const pick = (whole.length ? whole : members)[(whole.length ? whole : members).length - 1];
+    const fate = whole.filter(function (vote) {
+      return !NOT_THE_TEXT.has(voteType({ title: vote.label, subtitle: vote.label }));
+    });
+    const among = [fate, whole, members].find(function (list) { return list.length; });
+    const pick = among[among.length - 1];
 
     // The subject may be written on any of the sibling roll-calls: the label
     // that opens "Sustainable carbon cycles – A9-0066/2023 – …" names the text
@@ -428,7 +427,7 @@ export async function sittingVotes(date, everyRollCall, only) {
   const itemOf = itemFinder(items);
 
   const rollCalls = decisions.filter(isRollCall).map(function (decision) {
-    const label = english(decision.activity_label);
+    const label = rightText(votingIdOf(decision), english(decision.activity_label));
     const code = votedText(label, date);
     return {
       decision: decision,
@@ -436,7 +435,7 @@ export async function sittingVotes(date, everyRollCall, only) {
       code: code,
       label: label,
       subject: subjectFromLabel(label),
-      part: isPartOfAText(label)
+      part: !isFinalVote(decision)
     };
   });
 
