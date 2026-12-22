@@ -1,16 +1,16 @@
 {
-  "checked": "2026-12-05",
+  "checked": "2026-12-22",
   "window": {
     "from": "2024-07-16",
-    "until": "2026-12-05"
+    "until": "2026-12-22"
   },
-  "sittings": 130,
-  "rollCallVotes": 7111,
-  "finalVotes": 809,
-  "onFile": 762,
-  "withoutBallotsAtSource": 47,
+  "sittings": 134,
+  "rollCallVotes": 7567,
+  "finalVotes": 846,
+  "onFile": 794,
+  "withoutBallotsAtSource": 52,
   "absencesHeldHere": 47684,
-  "recordsHere": 3904,
+  "recordsHere": 3939,
   "missing": [],
   "unpublished": [
     {
@@ -225,13 +225,13 @@
     },
     {
       "date": "2026-09-17",
-      "votingId": "197205",
+      "votingId": "197202",
       "title": null,
       "ballots": 0
     },
     {
       "date": "2026-09-17",
-      "votingId": "197202",
+      "votingId": "197205",
       "title": null,
       "ballots": 0
     },
@@ -294,10 +294,43 @@
       "votingId": "201339",
       "title": null,
       "ballots": 0
+    },
+    {
+      "date": "2026-12-15",
+      "votingId": "203017",
+      "title": null,
+      "ballots": 0
+    },
+    {
+      "date": "2026-12-15",
+      "votingId": "203018",
+      "title": null,
+      "ballots": 0
+    },
+    {
+      "date": "2026-12-15",
+      "votingId": "203019",
+      "title": null,
+      "ballots": 0
+    },
+    {
+      "date": "2026-12-15",
+      "votingId": "203024",
+      "title": null,
+      "ballots": 0
+    },
+    {
+      "date": "2026-12-15",
+      "votingId": "203025",
+      "title": null,
+      "ballots": 0
     }
   ],
   "disagreeing": [],
   "unknownVoters": [],
+  "resultsTaken": 0,
+  "resultsCorrected": [],
+  "resultsNotStated": 0,
   "hereOnly": [],
   "days": [
     {
@@ -1079,6 +1112,30 @@
       "rollCalls": 40,
       "finalVotes": 5,
       "onFile": 4
+    },
+    {
+      "date": "2026-12-14",
+      "rollCalls": 4,
+      "finalVotes": 4,
+      "onFile": 4
+    },
+    {
+      "date": "2026-12-15",
+      "rollCalls": 298,
+      "finalVotes": 14,
+      "onFile": 9
+    },
+    {
+      "date": "2026-12-16",
+      "rollCalls": 84,
+      "finalVotes": 10,
+      "onFile": 10
+    },
+    {
+      "date": "2026-12-17",
+      "rollCalls": 70,
+      "finalVotes": 9,
+      "onFile": 9
     }
   ]
 }
