@@ -110,26 +110,39 @@ function firstMatch(table, title) {
    is treated this way, because no other pair runs together so often — a
    recovery plan, an amending budget, the monetary side of a financial
    framework are all one subject in the Parliament's own hands. */
+const DISCHARGE = /\bdischarge\b|\bd(?:é|e)charge\b/i;
+
 function economyAndBudget(text) {
   // A discharge is a vote on whether a body spent its money properly, and the
   // body's own name is not the subject: "Discharge 2018: European Banking
   // Authority" is budget, not economy, however many economic words its title
   // happens to contain. Every joined label this rule produced at first was one
   // of these.
-  if (/\bdischarge\b|\bd(?:é|e)charge\b/i.test(text)) return false;
+  if (DISCHARGE.test(text)) return false;
 
   const economy = THEMES.find(function (row) { return row[0] === 'Economy'; });
   const budget = THEMES.find(function (row) { return row[0] === 'The EU budget'; });
   return economy && budget && economy[1].test(text) && budget[1].test(text);
 }
 
-export function topicsFor(title) {
-  const text = String(title || '');
-  if (!text.trim()) return [];
+/* The title first, and then the formal name behind it where the record keeps
+   one: "Draft Commission regulation on lead in gunshot" says less than the
+   citation it is short for, and a subject named only in the long form is still
+   named. */
+export function topicsFor(title, formal) {
+  const texts = [title, formal].map(function (text) { return String(text || ''); })
+    .filter(function (text) { return text.trim(); });
+  const first = function (read) { return texts.map(read).find(Boolean) || null; };
+
   const found = [];
-  const place = firstMatch(PLACES, text);
+  const place = first(function (text) { return firstMatch(PLACES, text); });
   if (place) found.push(place);
-  const theme = economyAndBudget(text) ? 'Economy and Budget' : firstMatch(THEMES, text);
+  const theme = first(function (text) {
+    // However the body is called: "Discharge 2019: EU general budget –
+    // European Economic and Social Committee" is not about the economy.
+    if (DISCHARGE.test(text)) return 'The EU budget';
+    return economyAndBudget(text) ? 'Economy and Budget' : firstMatch(THEMES, text);
+  });
   if (theme && theme !== place) found.push(theme);
   return found;
 }

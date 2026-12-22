@@ -38,7 +38,9 @@ import {
 } from './lib/portal.mjs';
 import { sourcesFor, procedureUrl, isPartOfAText, STAMPED } from './lib/ep-sources.mjs';
 import { committeeName, committeeShort } from './lib/committees.mjs';
-import { looksEnglish, shorten, englishHalf } from './lib/titles.mjs';
+import { looksEnglish, shorten, englishPart, officialFor } from './lib/titles.mjs';
+import { splitLabel, budgetLabel, plainCharacters } from './lib/headlines.mjs';
+import { nameVotes, subjectsByCode } from './lib/naming.mjs';
 import { currentTerm } from './lib/terms.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -292,10 +294,14 @@ export function buildRecord(decision, item, members, date, subject, code, rollCa
   /* A candidate published in three languages at once counts as the English
      one it contains, not as the paragraph of all three. */
   const chosen = candidates.find(looksEnglish) ||
-    candidates.map(englishHalf).find(Boolean) ||
+    candidates.map(englishPart).find(Boolean) ||
     candidates[0] || 'Roll-call vote';
-  const title = shorten(chosen);
-  const detail = title !== decisionTitle ? decisionTitle : '';
+  // The subject, without the label some sittings write behind it.
+  const subjectOnly = splitLabel(chosen).title;
+  const title = shorten(subjectOnly);
+  const officialTitle = officialFor(subjectOnly, title);
+  const labelled = plainCharacters(decisionTitle);
+  const detail = title !== labelled ? (budgetLabel(labelled) || labelled) : '';
 
   const structured = english(item && item.structuredLabel);
   const rule = voteRuleOf(structured);
@@ -326,6 +332,8 @@ export function buildRecord(decision, item, members, date, subject, code, rollCa
     body: 'parliament',
     bodyLabel: 'European Parliament',
     title: title,
+    // The formal name, where the title above is short for it.
+    ...(officialTitle ? { officialTitle: officialTitle } : {}),
     subtitle: (detail ? detail + ' — ' : '') + 'vote in plenary',
     date: date,
     voteRule: rule.rule,
@@ -570,10 +578,15 @@ export async function sittingVotes(date, everyRollCall, only) {
 /* Every voting id already on file, and the record that holds it. The
    Parliament numbers each vote once, so holding the same number twice would
    put the same vote on the page twice — which is what a backfill over records
-   written before this importer existed would otherwise do. */
+   written before this importer existed would otherwise do.
+
+   Read on the way past, because every record is opened here anyway: what each
+   filing number stands for, wherever a vote on file says so. */
 async function alreadyHeld(outDir) {
   const directory = path.resolve(ROOT, outDir);
   const held = new Map();
+  const cited = [];
+  held.subjects = new Map();
   let names;
   try {
     names = await readdir(directory);
@@ -583,12 +596,15 @@ async function alreadyHeld(outDir) {
   for (const name of names) {
     if (!name.endsWith('.json') || name === 'index.json') continue;
     try {
-      const record = JSON.parse(await readFile(path.join(directory, name), 'utf8'));
-      if (record.sourceId !== undefined && record.sourceId !== null) held.set(String(record.sourceId), name);
+      const { sourceId, date, title, officialTitle, subtitle, document, procedure, votedOn } =
+        JSON.parse(await readFile(path.join(directory, name), 'utf8'));
+      if (sourceId !== undefined && sourceId !== null) held.set(String(sourceId), name);
+      if (title) cited.push({ date, title, officialTitle, subtitle, document, procedure, votedOn });
     } catch (error) {
       // a file that will not parse is the validator's problem, not this one's
     }
   }
+  held.subjects = subjectsByCode(cited);
   return held;
 }
 
@@ -644,13 +660,19 @@ async function main() {
        mistake that left 18 April 2023 showing four votes where the Parliament
        decided ten things. --all now means "every roll-call, ungrouped", for
        anyone who wants the ballots rather than the decisions. */
-    for (const vote of votes) {
+    const built = votes.map(function (vote) {
       collapsed += Number(vote.rollCalls) || 1;
       const record = buildRecord(vote.decision, vote.item, members, date,
         vote.subject, vote.code, vote.rollCalls, vote.committee);
       const counted = record._counted;
       delete record._counted;
+      return { vote: vote, record: record, counted: counted };
+    });
+    /* The day's names are settled together: the budget is named once for
+       ninety votes, and two laws can shorten to the same words. */
+    nameVotes(built.map(function (one) { return one.record; }), { known: held.subjects });
 
+    for (const { vote, record, counted } of built) {
       if (!record.ballots.length) continue;
 
       // Held already, under whatever name it was first written with.

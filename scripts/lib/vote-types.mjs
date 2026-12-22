@@ -70,8 +70,20 @@ export function voteLabel(record) {
 // not one.
 const AGENDA_TITLE = /\b(?:agenda|ordre du jour|tagesordnung)\b.*\b(?:request|demande|antrag)/i;
 
+// So is a vote on hurrying a text along, on the days the label is a filing
+// number alone.
+const URGENT_TITLE = /^request for (?:an )?urgent procedure\b/i;
+
+// Several amendments put to one vote: "Block 3 - Ams 512, 879, 946", and the
+// blocks the budget is voted in.
+const SEVERAL = /^ams\b|^ams?\s*\d+\s*(?:,|and|to|-)\s*\d/i;
+const BLOCK_TITLE = /\bblock \d+ of amendments$/i;
+
 export function voteType(record) {
-  if (AGENDA_TITLE.test(String(record.title || ''))) return 'Agenda request';
+  const title = String(record.title || '');
+  if (AGENDA_TITLE.test(title)) return 'Agenda request';
+  if (URGENT_TITLE.test(title)) return 'Urgent procedure request';
+  if (BLOCK_TITLE.test(title)) return 'Amendments';
   const label = voteLabel(record);
   if (!label) return null;
   const parts = label.split(SPLIT).map(function (part) { return part.trim(); }).filter(Boolean);
@@ -80,7 +92,8 @@ export function voteType(record) {
   for (const [name, pattern] of SPECIFIC.concat(GENERAL)) {
     if (pattern.test(last)) return name;
   }
-  const piece = AMENDMENT.test(last) ? 'Amendment' : PART.test(last) ? 'Part of the text' : null;
+  const piece = SEVERAL.test(last) ? 'Amendments'
+    : AMENDMENT.test(last) ? 'Amendment' : PART.test(last) ? 'Part of the text' : null;
   if (piece) {
     // "Provisional agreement – Am 2": the agreement is tabled as an
     // amendment, and the vote is on the agreement. The same for a motion to
@@ -106,6 +119,7 @@ export function voteType(record) {
 export const NOT_THE_TEXT = new Set([
   'Motion to reject',
   'Amendment',
+  'Amendments',
   'Part of the text',
   'Mandate for negotiations',
   'Referral back to committee',
@@ -125,6 +139,8 @@ export const MEANING = {
     'the motion failed and the text was not thrown out; “Adopted” means the House ' +
     'rejected the text.',
   'Amendment': 'This was a vote on one amendment to the text, not on the text as a whole.',
+  'Amendments': 'This was one vote on several amendments to the text, not on the text ' +
+    'as a whole.',
   'Part of the text': 'This was a vote on one part of the text — a paragraph, a recital or ' +
     'a block of them — not on the text as a whole.',
   'Referral back to committee': 'This was a vote on sending the text back to committee, ' +

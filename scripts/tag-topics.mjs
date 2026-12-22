@@ -38,7 +38,7 @@ const tally = new Map();
 for (const name of files) {
   const file = path.join(ROOT, DIR, name);
   const record = JSON.parse(await readFile(file, 'utf8'));
-  const topics = topicsFor(record.title);
+  const topics = topicsFor(record.title, record.officialTitle);
 
   const before = JSON.stringify(record.topics || []);
   if (topics.length) {

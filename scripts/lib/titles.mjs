@@ -15,6 +15,8 @@
  * about this one.
  */
 
+import { headline } from './headlines.mjs';
+
 /* Enough English to serve as an English title.
 
    The test used to be "does it contain an English function word", and it
@@ -37,18 +39,23 @@ const ACCENTED = /[éèêëàâîïôöûüçäÄÖÜßÉÈÊÀÂÎÔÛÇ]/;
 /* "RC-B9-0280/2020", "C9-0161/2020", "A9-0088/202" — the Parliament's filing
    reference, at the head of a label that names a procedure rather than a
    subject. */
-const FILING = /^(?:RC-)?[A-Z]{1,3}\d?-\d{3,4}\/\d{3,4}\b/;
+const FILING = /^(?:RC-)?[A-Z]{1,3}\d{0,2}-\d{3,4}\/\d{3,4}\b/;
+/* The same reference anywhere in a label. */
+const REFERENCE = /\b(?:RC-)?[A-Z]{1,3}\d{1,2}-\d{2,4}\/\d{4}\b/;
 
 export function looksEnglish(text) {
   const value = String(text || '').trim();
   if (!value) return false;
+  if (FILING.test(value)) return false;
+  /* The words, without the codes. "DAS-81419-2" is a genetically modified
+     soybean, and the "das" in it had every vote on it read as German. */
+  const words = value.replace(/\S*\d\S*/g, ' ');
   // "(" is a title the Parliament published and it is not English, or any
   // other language. Anything with no word in it has to be looked up again.
-  if (!/[\p{L}]{3}/u.test(value)) return false;
-  if (FILING.test(value)) return false;
-  if (NOT_ENGLISH.test(value)) return false;
-  if (ENGLISH.test(value)) return true;
-  if (ACCENTED.test(value)) return false;
+  if (!/[\p{L}]{3}/u.test(words)) return false;
+  if (NOT_ENGLISH.test(words)) return false;
+  if (ENGLISH.test(words)) return true;
+  if (ACCENTED.test(words)) return false;
   return true;
 }
 
@@ -57,9 +64,12 @@ export function looksEnglish(text) {
    Regulation (EU) No 575/2013 … - Änderung der Verordnung (EU) Nr. 575/2013 …".
    All three say the same thing and one of them is English, so the English one
    is the title and the other two are a copy of it in a language this site is
-   not written in.
+   not written in. */
+export function englishPart(title) {
+  return englishBlock(title) || englishHalf(title);
+}
 
-   The languages are joined with a plain hyphen; a dash inside one of them is
+/* The languages are joined with a plain hyphen; a dash inside one of them is
    the Parliament separating a subject from its subtitle — "Electric aviation
    – a solution for short- and mid-range flights" is one title, not two — so
    only the hyphen splits.
@@ -78,11 +88,62 @@ export function englishHalf(title) {
   return english.length === 1 ? english[0] : '';
 }
 
+/* The same three languages where each is short, or is several short parts. A
+   change to the agenda is written like this:
+
+     Ordre du jour de lundi - Demande du groupe The Left - Grèce -
+     Monday’s Agenda - Request from The Left Group - Greece -
+     Tagesordnung für Montag - Antrag der Fraktion The Left - Griechenland
+
+   No part is long enough for the rule above, and it was these that stood at
+   the top of the start page after a plenary, all three languages in one line.
+   The order is always French, English, German, and each says the same number
+   of things, so the English is the middle third — taken only where the first
+   third is not English, the middle one plainly is and the last is German. Now
+   and then the whole line comes twice over; once is enough.
+
+   The parts are joined again with the dash the Parliament uses when it writes
+   them in English alone: "Thursday’s agenda – Request by The Left Group". */
+const GERMAN = /\b(der|die|das|und|für|über|von|vom|zur|zum|eine|einer|Lage|Tagesordnung|Antrag|Fraktion)\b|[äöüß]/i;
+
+export function englishBlock(title) {
+  let parts = String(title || '').split(/\s+-\s+/)
+    .map(function (part) { return part.trim(); }).filter(Boolean);
+  const half = parts.length / 2;
+  if (parts.length >= 6 && parts.length % 2 === 0 &&
+      parts.slice(0, half).join('\n') === parts.slice(half).join('\n')) {
+    parts = parts.slice(0, half);
+  }
+  const blocks = function (languages) {
+    const size = parts.length / languages;
+    return Array.from({ length: languages }, function (_, n) {
+      return parts.slice(n * size, (n + 1) * size).join(' – ');
+    });
+  };
+  // "A9-0002/2020 - Geert Bourgeois - Consent procedure" is three parts too,
+  // and its middle one is a person.
+  if (parts.some(function (part) { return REFERENCE.test(part); })) return '';
+  const plainly = function (text) {
+    return looksEnglish(text) && (ENGLISH.test(text) || text.split(/\s+/).length >= 4);
+  };
+  if (parts.length >= 3 && parts.length % 3 === 0) {
+    const [first, second, third] = blocks(3);
+    if (!looksEnglish(first) && plainly(second) && GERMAN.test(third)) return second;
+  }
+  // Two languages, each in several parts: "Certificat vert numérique -
+  // citoyens de l'Union - Digital Green Certificate - Union citizens".
+  if (parts.length >= 4 && parts.length % 2 === 0) {
+    const [first, second] = blocks(2);
+    if (!looksEnglish(first) && plainly(second)) return second;
+  }
+  return '';
+}
+
 /* The wrapper a formal title carries before it says anything. Each of these is
    the Parliament's own boilerplate, repeated identically across hundreds of
    documents, and what follows it is the subject. */
 const WRAPPERS = [
-  /^(?:draft\s+)?report\s+on\s+the\s+proposal\s+for\s+an?\s+[a-z ]*?\bof\s+the\s+european\s+parliament\s+and\s+of\s+the\s+council\s+(?=\b(?:on|amending|establishing|laying\s+down|as\s+regards)\b)/i,
+  /^(?:(?:draft|second|third)\s+)?report\s+on\s+the\s+proposal\s+for\s+an?\s+[a-z ]*?\bof\s+the\s+european\s+parliament\s+and\s+of\s+the\s+council\s+(?=\b(?:on|amending|establishing|laying\s+down|as\s+regards)\b)/i,
   // "…on the conclusion, on behalf of the Union, of the Free Trade Agreement
   // between…" — everything up to that last "of" is the machinery of ratifying
   // a treaty, and the treaty is what the vote was about.
@@ -113,7 +174,7 @@ const RULE = /^objection\s+pursuant\s+to\s+rule\s+[\d()\sand,;.\/c-]*?:\s*/i;
    vote that changed it. The verb is not recoverable from what is left, so such
    a title is read again from the document. */
 const VERB_STRIPPED =
-  /^(?:council\s+|commission\s+)?(?:regulation|directive|decision|recommendation)\b\s*(?:\((?:EU|EC|EEC|Euratom)[^)]*\)|No\b|\(\w+\))/i;
+  /^(?![^:]{0,40}\d:\s)(?:council\s+|commission\s+)?(?:regulations?|directives?|decisions?|recommendation)\b\s*(?:\((?:EU|EC|EEC|Euratom)[^)]*\)|No\b|\(\w+\)|\d{1,4}\/\d)/i;
 
 export function looksVerbStripped(title) {
   return VERB_STRIPPED.test(String(title || '').trim());
@@ -144,7 +205,7 @@ const ARTICLE = /^the\s+(?=\p{L})/iu;
    reading. */
 const TAIL = /\s*(?:\(codification\)|\(recast\)|\(codified text\))\s*$/i;
 
-export function shorten(title) {
+export function shorten(title, options) {
   let text = String(title || '').replace(/\s+/g, ' ').trim();
   if (!text) return '';
 
@@ -171,6 +232,9 @@ export function shorten(title) {
   }
   text = text.replace(TAIL, '').trim();
 
+  // The forms that are readable only to a lawyer (scripts/lib/headlines.mjs).
+  text = headline(text, options);
+
   /* A title that is still a paragraph is usually the Parliament listing
      several things at once, separated by semicolons. The first of them is the
      one the title leads with; the rest can be read on the vote's own page. Cut
@@ -182,4 +246,41 @@ export function shorten(title) {
     if (at.length) text = text.slice(0, Math.min.apply(null, at)).trim();
   }
   return text.replace(/[\s,;:–—-]+$/, '').trim();
+}
+
+/* What a vote is called, and the name it is called that in full where that
+   says more. The long one is kept beside the short one, for the vote's own
+   page: a short title is this site's, and the reader can see what it is short
+   for. A few words of wrapper are not worth a second line. */
+export function officialFor(full, short) {
+  const text = String(full || '').replace(/\s+/g, ' ').trim();
+  return text && looksEnglish(text) && text.length - String(short || '').length > 24 ? text : null;
+}
+
+/* Two laws put to the vote on one day can both be changed "as regards
+   simplification of some requirements and reduction of administrative burden",
+   and then only the number tells them apart. So where one day would show one
+   title over two different texts, those keep the law in it.
+
+   Takes a day's records and corrects their titles in place; returns those it
+   changed. */
+export function tellApart(records) {
+  const byTitle = new Map();
+  records.forEach(function (record) {
+    if (!byTitle.has(record.title)) byTitle.set(record.title, []);
+    byTitle.get(record.title).push(record);
+  });
+  const changed = [];
+  byTitle.forEach(function (same) {
+    const texts = new Set(same.map(function (record) { return record.officialTitle || record.title; }));
+    if (texts.size < 2) return;
+    same.forEach(function (record) {
+      if (!record.officialTitle) return;
+      const longer = shorten(record.officialTitle, { keepLaw: true });
+      if (!longer || longer === record.title) return;
+      record.title = longer;
+      changed.push(record);
+    });
+  });
+  return changed;
 }

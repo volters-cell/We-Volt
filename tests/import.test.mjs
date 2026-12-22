@@ -17,7 +17,10 @@ import {
 } from '../scripts/fetch-plenary.mjs';
 import { foldSessions, locationOf, termNumber } from '../scripts/fetch-sessions.mjs';
 import { sittingOn, dayAfter } from '../scripts/sitting-day.mjs';
-import { shorten } from '../scripts/lib/titles.mjs';
+import { shorten, looksEnglish, looksVerbStripped, englishPart } from '../scripts/lib/titles.mjs';
+import { splitLabel } from '../scripts/lib/headlines.mjs';
+import { nameVotes, subjectsByCode, tidyCode } from '../scripts/lib/naming.mjs';
+import { topicsFor } from '../scripts/lib/topics.mjs';
 import { compareWords } from '../scripts/lib/compare-pages.mjs';
 import { compareFacts } from '../scripts/lib/compare-cards.mjs';
 import { opensOnOeil } from '../scripts/lib/ep-sources.mjs';
@@ -618,6 +621,161 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
     const w = compareWords(m);
     assert.ok(!/undefined|null|NaN/.test(w.title + w.description + w.alt), 'no gap in the words for ' + m.id);
   }
+}
+
+/* Titles a reader can read. Every one of these is on file, as the Parliament
+   wrote it. */
+{
+  const reads = (title, expected) => assert.equal(shorten(title), expected);
+
+  // A law by what it changes, not by its number.
+  reads('Amending Directives 2001/18/EC and 2010/53/EU as regards the placing on the market of genetically modified ' +
+    'micro-organisms and the processing of organs',
+  'Placing on the market of genetically modified micro-organisms and the processing of organs');
+  reads('Amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European ' +
+    'Parliament and of the Council as regards the simplification of technical requirements and testing procedures for ' +
+    'motor vehicles and repealing Council Directives 70/157/EEC and 80/1269/EEC',
+  'Simplification of technical requirements and testing procedures for motor vehicles');
+  reads('Draft Commission regulation amending Annex XVII to Regulation (EC) No 1907/2006 of the European Parliament and ' +
+    'of the Council concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH) as ' +
+    'regards lead in gunshot', 'Draft Commission regulation on lead in gunshot');
+  reads('Draft Commission implementing decision amending Implementing Decision (EU) 2016/2323 as regards updates to the ' +
+    'European List of ship recycling facilities',
+  'Draft Commission implementing decision on updates to the European List of ship recycling facilities');
+  reads('Payment services in the internal market and amending Regulation (EU) No 1093/2010',
+    'Payment services in the internal market');
+  reads('Asylum and migration management and amending Council Directive (EC) 2003/109 and the proposed Regulation (EU) ' +
+    'XXX/XXX [Asylum and Migration Fund]', 'Asylum and migration management');
+  // Where nothing says what is changed, the law is what there is to say.
+  reads('Amending Regulation (EU) 2021/1232 of the European Parliament and of the Council on a temporary derogation from ' +
+    'certain provisions of Directive 2002/58/EC for the purpose of combating online child sexual abuse',
+  'Amending Regulation (EU) 2021/1232 on a temporary derogation from certain provisions of Directive 2002/58/EC for ' +
+    'the purpose of combating online child sexual abuse');
+
+  // One shape for every discharge.
+  reads('Discharge in respect of the implementation of the general budget of the European Union for the financial year ' +
+    '2019, Section VIII – European Ombudsman', 'Discharge 2019: EU general budget – European Ombudsman');
+  reads('Discharge in respect of the implementation of the general budget of the European Union for the financial year ' +
+    '2020, Section IX', 'Discharge 2020: EU general budget – European Data Protection Supervisor');
+  reads('Discharge in respect of the implementation of the budget of the European Environment Agency for the financial ' +
+    'year 2022', 'Discharge 2022: European Environment Agency');
+  reads('2022 discharge: EU general budget - European Economic and Social Committee',
+    'Discharge 2022: EU general budget – European Economic and Social Committee');
+
+  // The agenda, with the groups under the names this site uses.
+  reads('Wednesday’s agenda – Request by the PPE, S&D, Renew and Verts/ALE groups – Ukraine (resolution)',
+    'Wednesday’s agenda – Request by the EPP, S&D, Renew and Greens/EFA groups – Ukraine (resolution)');
+  reads('Wednesday’s Agenda - Request from the Verts/ALE group', 'Wednesday’s agenda – Request from the Greens/EFA Group');
+
+  reads('INTERIM REPORT on the proposal for a Council decision on the conclusion, on behalf of the European Union, of the ' +
+    'Advanced Framework Agreement between the European Union and its Member States, of the one part, and the Republic of ' +
+    'Chile, of the other part',
+  'Interim report: Advanced Framework Agreement between the European Union and its Member States and the Republic of Chile');
+  reads('REPORT with recommendations to the Commission on the right to disconnect', 'Right to disconnect');
+  reads('Draft Commission implementing decision renewing the authorisation for the placing on the market of products ' +
+    'containing, consisting of or produced from genetically modified soybean MON 89788 (MON-89788-1) pursuant to ' +
+    'Regulation (EC) No 1829/2003 of the European Parliament and of the Council',
+  'Draft Commission implementing decision renewing the authorisation for genetically modified soybean MON 89788 (MON-89788-1)');
+
+  // Shortening a short title leaves it alone.
+  for (const short of ['Discharge 2022: European Environment Agency', 'Simplification of technical requirements and testing ' +
+    'procedures for motor vehicles', 'Situation in Venezuela', 'EU Digital COVID Certificate - Union citizens',
+  'Wednesday’s agenda – Request by the EPP Group', 'Regulation (EU) 2016/1628: Extension of the empowerment to adopt delegated acts']) {
+    assert.equal(shorten(short), short);
+  }
+
+  // Three languages in one line give up the English one.
+  assert.equal(englishPart('Ordre du jour de lundi - Demande du groupe The Left - Grèce - Monday’s Agenda - Request from ' +
+    'The Left Group - Greece - Tagesordnung für Montag - Antrag der Fraktion The Left - Griechenland'),
+  'Monday’s Agenda – Request from The Left Group – Greece');
+  assert.equal(englishPart('Stratégie européenne pour les données - European strategy for data - Eine europäische Datenstrategie'),
+    'European strategy for data');
+  assert.equal(englishPart('A9-0002/2020 - Geert Bourgeois - Consent procedure'), '', 'a rapporteur is not a subject');
+
+  assert.equal(looksEnglish('Genetically modified soybean DAS-81419-2'), true, 'a code is not a German article');
+  assert.equal(looksEnglish('B10-0380/2026 – Motion for a resolution'), false, 'a filing number is not a subject');
+  assert.equal(looksEnglish('Banking Union – annual report 2019'), true);
+  assert.equal(looksEnglish('Union bancaire - rapport annuel 2019'), false);
+  assert.equal(looksVerbStripped('Regulations (EU) No 575/2013 and (EU) 2019/876 as regards adjustments'), true);
+  assert.equal(looksVerbStripped('Regulation (EU) 2016/1628: Extension of the empowerment to adopt delegated acts'), false);
+
+  // The label some sittings write behind the subject.
+  assert.deepEqual(splitLabel('Macro-financial assistance to Moldova - A9\u20110166/2023 - Markéta Gregorová - Commission proposal'),
+    { title: 'Macro-financial assistance to Moldova', label: 'A9-0166/2023 - Markéta Gregorová - Commission proposal' });
+  assert.deepEqual(splitLabel('Situation in Venezuela'), { title: 'Situation in Venezuela', label: '' });
+  assert.deepEqual(splitLabel('Tuesday’s agenda – Request from The Left Group – Motions for resolutions').label, '');
+
+  // A filing number mistyped at the Parliament can only be one thing.
+  assert.equal(tidyCode('A9-057/2021', '2021-04-29'), 'A9-0057/2021');
+  assert.equal(tidyCode('A-0269/2020', '2021-01-21'), 'A9-0269/2020');
+  assert.equal(tidyCode('A9-0088/202', '2020-05-13'), 'A9-0088/2020');
+  assert.equal(tidyCode('RC-B9-0375/2020', '2020-11-26'), 'RC-B9-0375/2020');
+  assert.equal(tidyCode('20 03 13 01', '2023-10-18'), null);
+}
+
+/* A day's votes, named together. */
+{
+  let next = 1;
+  const vote = (title, subtitle, more) => Object.assign({ sourceId: next++, title, subtitle: subtitle || 'vote in plenary', date: '2022-10-19' }, more);
+
+  // The budget is named once, for the whole run of votes on it.
+  const budget = [
+    vote('Draft general budget of the European Union for the financial year 2023 – all sections - 04 02 01 - Am 385'),
+    vote('20 03 13 01 - Am 131'),
+    vote('Block 3 - Ams 512, 879, 946')
+  ];
+  nameVotes(budget);
+  assert.deepEqual(budget.map((r) => r.title), [
+    'Draft EU budget for 2023 – budget line 04 02 01, amendment 385',
+    'Draft EU budget for 2023 – budget line 20 03 13 01, amendment 131',
+    'Draft EU budget for 2023 – block 3 of amendments']);
+  assert.deepEqual(budget.map(voteType), ['Amendment', 'Amendment', 'Amendments'], 'and each says it was an amendment');
+  assert.equal(budget[1].subtitle, '20 03 13 01 - Am 131 — vote in plenary');
+  assert.equal(budget[1].officialTitle, undefined, 'the name it was given on another vote is not its own formal title');
+  assert.equal(nameVotes(budget).length, 0, 'a second pass changes nothing');
+
+  // A number is looked up among the votes that say what it stands for.
+  const earlier = vote('Request for urgent procedure: temporary measures in relation to value added tax for COVID-19 vaccines',
+    'Request for urgent procedure: temporary measures in relation to value added tax for COVID-19 vaccines - C9-0352/2020 - ' +
+    '2020/0311(CNS) — vote in plenary', { date: '2020-11-23' });
+  const later = vote('C9-0352/2020 - Commission Proposal', 'vote in plenary', { date: '2020-11-26' });
+  const known = subjectsByCode([earlier, later]);
+  nameVotes([later], { known });
+  assert.equal(later.title, 'Temporary measures in relation to value added tax for COVID-19 vaccines');
+  assert.equal(later.subtitle, 'C9-0352/2020 - Commission Proposal — vote in plenary');
+  assert.equal(voteType(later), 'Commission proposal');
+  nameVotes([earlier], { known });
+  assert.equal(voteType(earlier), 'Urgent procedure request');
+
+  // Two laws that would shorten to the same words keep what tells them apart.
+  const twins = [
+    vote('Amending certain Directives as regards digitalisation and common specifications (Omnibus IV)'),
+    vote('Amending certain Regulations as regards digitalisation and common specifications (Omnibus IV)')
+  ];
+  nameVotes(twins);
+  assert.notEqual(twins[0].title, twins[1].title);
+  // Two votes on one text do not.
+  const same = [vote('Amending Directives 2001/18/EC and 2010/53/EU as regards the placing on the market of modified micro-organisms', 'A10-0001/2026 – Am 1 — vote in plenary'),
+    vote('Amending Directives 2001/18/EC and 2010/53/EU as regards the placing on the market of modified micro-organisms', 'A10-0001/2026 – Commission proposal — vote in plenary')];
+  nameVotes(same);
+  assert.equal(same[0].title, 'Placing on the market of modified micro-organisms');
+  assert.equal(same[1].title, same[0].title);
+  assert.equal(same[0].officialTitle, 'Amending Directives 2001/18/EC and 2010/53/EU as regards the placing on the market of modified micro-organisms');
+  assert.deepEqual(Object.keys(same[0]).slice(0, 3), ['sourceId', 'title', 'officialTitle'], 'the formal title sits behind the title');
+
+  // No English anywhere: what the Parliament published stays.
+  const french = [vote('Ordre du jour de mardi - demande du groupe ID')];
+  nameVotes(french);
+  assert.match(french[0].title, /^Ordre du jour de mardi/);
+  const unknown = [vote('RC-B9-0375/2020 - Resolution', 'vote in plenary', { date: '2020-11-26' })];
+  nameVotes(unknown, { known: new Map() });
+  assert.equal(unknown[0].title, 'RC-B9-0375/2020 - Resolution');
+  assert.equal(nameVotes(unknown, { found: new Map([[String(unknown[0].sourceId), 'MOTION FOR A RESOLUTION on EU Trade Policy Review']]) }).length, 1);
+  assert.equal(unknown[0].title, 'EU Trade Policy Review');
+  assert.equal(unknown[0].subtitle, 'RC-B9-0375/2020 - Resolution — vote in plenary');
+
+  assert.deepEqual(topicsFor('Discharge 2019: EU general budget – European Economic and Social Committee'), ['The EU budget']);
+  assert.deepEqual(topicsFor('Lead in gunshot', 'Restriction of Chemicals (REACH) as regards lead in gunshot').length > 0, true);
 }
 
 console.log('import.test.mjs: ok');

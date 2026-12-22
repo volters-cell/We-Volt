@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /*
- * Put the English title on votes that came out in another language.
+ * Put a readable English title on every vote on file.
  *
- *   node scripts/retitle.mjs --dry-run
+ *   node scripts/retitle.mjs --offline --dry-run
  *   node scripts/retitle.mjs --from 2020-01-01 --until 2024-07-15
  *   node scripts/retitle.mjs --minutes 90
  *
@@ -14,19 +14,28 @@
  * language this site is not written in.
  *
  * So for those, and only those, the document is asked for its English title.
+ * Everything else is settled from what is already on file, by the same code
+ * the importer uses (scripts/lib/naming.mjs), a day at a time: a title written
+ * in three languages gives up its English third, a filing number is looked up
+ * among the votes that say what it stands for, and a law's full citation is
+ * brought down to the words that say what the vote was about. --offline does
+ * that part alone, in a minute, for both Parliaments.
+ *
  * Nothing is translated and nothing is invented: a vote whose document has no
  * English title either keeps what the Parliament published, because a French
  * title is worth more than no title.
- 
  */
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { documentTitle, documentPath } from './lib/portal.mjs';
-import { looksEnglish, shorten, englishHalf, looksVerbStripped } from './lib/titles.mjs';
+import { looksEnglish, looksVerbStripped } from './lib/titles.mjs';
+import { nameVotes, subjectsByCode, codesOf, englishName } from './lib/naming.mjs';
+import { splitLabel } from './lib/headlines.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const DIR = 'data/decisions';
 const DRY = process.argv.includes('--dry-run');
+const OFFLINE = process.argv.includes('--offline');
 
 function arg(name) {
   const at = process.argv.indexOf(`--${name}`);
@@ -42,15 +51,6 @@ const UNTIL = arg('until');
    that are still not English. */
 const MINUTES = Number(arg('minutes') || 0);
 const DEADLINE = MINUTES > 0 ? Date.now() + MINUTES * 60000 : Infinity;
-
-/* A vote nobody has named is titled by its filing reference:
-   "RC-B9-0102/2020 - Am 4". The reference is a document the Parliament
-   publishes, and that document has a subject — so the code is taken out of the
-   title and read, for the fifty-six votes that have nothing else. */
-function codeInTitle(title) {
-  const match = /([A-Z]+(?:-[A-Z]+)?\d{1,2}-\d{4}\/\d{4})/.exec(String(title || ''));
-  return match && documentPath(match[1]) ? match[1] : null;
-}
 
 /* The title the Parliament holds for a reference, and whether that reference
    is the vote's own document.
@@ -83,85 +83,94 @@ function within(promise, budget) {
     new Promise(function (resolve) { setTimeout(function () { resolve(null); }, budget || 20000); })]);
 }
 
-const files = (await readdir(path.join(ROOT, DIR)))
+const names = (await readdir(path.join(ROOT, DIR)))
   .filter((n) => n.endsWith('.json') && n !== 'index.json' && !/^term-\d+\.json$/.test(n));
+
+const files = new Map();
+const days = new Map();
+const archive = [];
+for (const name of names) {
+  const record = JSON.parse(await readFile(path.join(ROOT, DIR, name), 'utf8'));
+  archive.push(record);
+  if (FROM && record.date < FROM) continue;
+  if (UNTIL && record.date > UNTIL) continue;
+  files.set(record, name);
+  if (!days.has(record.date)) days.set(record.date, []);
+  days.get(record.date).push(record);
+}
+
+/* What each filing number is, wherever on file a vote says so. Read from the
+   whole archive, not from the days asked for: the vote that names
+   C9-0352/2020 was taken three days before the one that only cites it. */
+const known = subjectsByCode(archive);
 
 let looked = 0;
 let rewritten = 0;
-let trimmed = 0;
 let stillOther = 0;
 let linked = 0;
 let leftForNextTime = 0;
 let outOfTime = false;
 
-for (const name of files) {
-  const file = path.join(ROOT, DIR, name);
-  const record = JSON.parse(await readFile(file, 'utf8'));
-  if (FROM && record.date < FROM) continue;
-  if (UNTIL && record.date > UNTIL) continue;
-  if (outOfTime) {
-    if (!looksEnglish(String(record.title || ''))) leftForNextTime += 1;
-    continue;
-  }
-
-  const before = String(record.title || '');
-  const documentBefore = record.document || null;
-  let title = before;
-
-  /* Free: the English is already in the title, beside the French and the
-     German. No document to read and no portal to ask. */
-  if (!looksEnglish(title)) {
-    const half = englishHalf(title);
-    if (half) title = half;
-  }
-
-  if (looksEnglish(title) && looksVerbStripped(title)) {
-    if (Date.now() > DEADLINE) { outOfTime = true; leftForNextTime += 1; continue; }
-    const reference = record.document;
-    if (reference) {
-      looked += 1;
-      const english = await within(documentTitle(reference));
-      if (english && looksEnglish(english)) title = english;
-    }
-  }
-
-  if (!looksEnglish(title)) {
-    if (Date.now() > DEADLINE) { outOfTime = true; leftForNextTime += 1; continue; }
-    const reference = record.document ||
-      (record.procedure && documentPath(record.procedure.reference) ? record.procedure.reference : null) ||
-      codeInTitle(title);
-    if (reference) {
-      looked += 1;
-      const found = await englishTitleFor(reference);
-      /* The document answered, so it exists. A vote still titled by its filing
-         reference usually has no document recorded either, and this is the
-         same one — so the vote's page gets a source link it did not have. */
-      if (found.document && !record.document && codeInTitle(title) === found.document) {
-        record.document = found.document;
-      }
-      if (found.title && looksEnglish(found.title)) title = found.title;
-    }
-    if (!looksEnglish(title)) stillOther += 1;
-  }
-
-  // Boilerplate comes off whatever language the title ended in.
-  const short = shorten(title);
-  if (short && short !== title) trimmed += 1;
-  title = short || title;
-
-  const foundDocument = (record.document || null) !== documentBefore;
-  if (title === before && !foundDocument) continue;
-  if (title !== before) rewritten += 1;
-  record.title = title;
-  if (foundDocument) linked += 1;
-  if (looked % 25 === 0 && looked) console.log(`  ${rewritten} rewritten (${record.date})`);
-  if (!DRY) await writeFile(file, JSON.stringify(record, null, 2) + '\n', 'utf8');
+/* The documents this vote names, in the order worth asking: its own, then the
+   ones its label cites. "C9-0186/2020" is the Commission's proposal as it was
+   referred to a committee, which the document service does not hold; it is
+   asked for last, and mostly in vain. */
+function documentsOf(record) {
+  const codes = codesOf(record).filter(documentPath);
+  return codes.sort(function (a, b) { return Number(/^C/.test(a)) - Number(/^C/.test(b)); });
 }
 
-console.log(`${files.length} records: ${looked} asked the portal for English, ` +
-  `${rewritten} rewritten, ${trimmed} had boilerplate removed, ` +
-  `${stillOther} the Parliament publishes in no English at all. ` +
+async function readTitle(record) {
+  for (const reference of documentsOf(record)) {
+    looked += 1;
+    const answer = await englishTitleFor(reference);
+    /* The document answered, so it exists. A vote titled by its filing
+       reference usually has no document recorded either, and this is the same
+       one — so the vote's page gets a source link it did not have. */
+    if (answer.document && !record.document && !/^C/.test(reference)) {
+      record.document = answer.document;
+      linked += 1;
+    }
+    if (answer.title && looksEnglish(answer.title)) return answer.title;
+  }
+  return null;
+}
+
+for (const date of [...days.keys()].sort().reverse()) {
+  const records = days.get(date);
+  const found = new Map();
+  const documents = new Map(records.map(function (record) { return [record, record.document || null]; }));
+
+  for (const record of records) {
+    const subject = splitLabel(record.officialTitle || record.title).title;
+    const named = englishName(record, subject, known);
+    if (named && !looksVerbStripped(named)) continue;
+    if (OFFLINE || outOfTime || Date.now() > DEADLINE) {
+      outOfTime = outOfTime || !OFFLINE;
+      if (!named) leftForNextTime += 1;
+      continue;
+    }
+    const title = await readTitle(record);
+    if (title) found.set(String(record.sourceId), title);
+    else if (!named) stillOther += 1;
+    if (looked % 25 === 0 && looked) console.log(`  ${looked} documents read (${date})`);
+  }
+
+  const renamed = new Set(nameVotes(records, { found: found, known: known }));
+  rewritten += renamed.size;
+  if (DRY) continue;
+  for (const record of records) {
+    if (!renamed.has(record) && (record.document || null) === documents.get(record)) continue;
+    await writeFile(path.join(ROOT, DIR, files.get(record)), JSON.stringify(record, null, 2) + '\n', 'utf8');
+  }
+}
+
+console.log(`${files.size} records: ${looked} documents asked for an English title, ` +
+  `${rewritten} votes renamed, ${stillOther} the Parliament publishes in no English at all. ` +
   `${linked} gained a link to the document they are named after.`);
+if (OFFLINE && leftForNextTime) {
+  console.log(`${leftForNextTime} have no English title on file; run without --offline to ask the portal.`);
+}
 if (outOfTime) {
   console.log(`Stopped on the clock after ${MINUTES} minutes with ${leftForNextTime} ` +
     'records unread. What is written here is kept; run the pass again to go on.');

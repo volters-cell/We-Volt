@@ -43,6 +43,10 @@
     "title": {
       "type": "string"
     },
+    "officialTitle": {
+      "type": "string",
+      "description": "The formal name in full, where the title is short for it. Absent where the title says as much."
+    },
     "subtitle": {
       "type": "string"
     },
