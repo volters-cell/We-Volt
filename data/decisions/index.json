@@ -64,7 +64,7 @@
       "label": "This Parliament",
       "span": "2024–2029",
       "start": "2024-07-16",
-      "votes": 952,
+      "votes": 957,
       "from": "2024-07-17",
       "until": "2026-12-17",
       "file": null
@@ -590,6 +590,156 @@
       "keywords": "2026/3002 condemns international actors, particularly russia and china, for their political, economic and military backing of the myanmar junta"
     },
     {
+      "id": "ep-2026-12-15-2025-0394-202477",
+      "sourceId": 202477,
+      "title": "Simplification of some requirements and reduction of administrative burden in waste and industrial emissions legislation (Omnibus VIII on environmental legislation)",
+      "subtitle": "A10-0329/2026 – Susana Solís Pérez – Proposal for rejection – Am 86= 112= — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Climate"
+      ],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "committee": {
+        "code": "ENVI",
+        "label": "Environment, Climate and Food Safety",
+        "short": "Environment"
+      },
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        102,
+        540,
+        3
+      ],
+      "mepCount": 645,
+      "keywords": "2025/0394",
+      "twin": true,
+      "by": "The Left and Greens/EFA"
+    },
+    {
+      "id": "ep-2026-12-15-2025-0397-202454",
+      "sourceId": 202454,
+      "title": "Simplification of some requirements and reduction of administrative burden in the areas of batteries and industrial emissions reporting (Omnibus VIII on environmental legislation)",
+      "subtitle": "A10-0327/2026 – Susana Solís Pérez – Proposal for rejection – Am 29= 34= — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Climate"
+      ],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "committee": {
+        "code": "ENVI",
+        "label": "Environment, Climate and Food Safety",
+        "short": "Environment"
+      },
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        100,
+        545,
+        5
+      ],
+      "mepCount": 650,
+      "keywords": "2025/0397",
+      "twin": true,
+      "by": "The Left and Greens/EFA"
+    },
+    {
+      "id": "ep-2026-12-15-2025-0420-202336",
+      "sourceId": 202336,
+      "title": "CO2 emission performance standards for new light duty vehicles and vehicle labelling",
+      "subtitle": "A10-0315/2026 – Massimiliano Salini – Proposal for rejection – Am 64= 178= — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Climate"
+      ],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "committee": {
+        "code": "ENVI",
+        "label": "Environment, Climate and Food Safety",
+        "short": "Environment"
+      },
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        92,
+        542,
+        13
+      ],
+      "mepCount": 647,
+      "keywords": "2025/0420",
+      "twin": true,
+      "by": "Greens/EFA and The Left"
+    },
+    {
+      "id": "ep-2026-12-15-2025-0421-202544",
+      "sourceId": 202544,
+      "title": "Clean corporate vehicles",
+      "subtitle": "A10-0316/2026 – Tiemo Wölken, François Kalfon – Proposal for rejection – Am 83= 97= 98= — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "committee": {
+        "code": "TRAN",
+        "label": "Transport and Tourism",
+        "short": "Transport"
+      },
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        195,
+        449,
+        2
+      ],
+      "mepCount": 646,
+      "keywords": "2025/0421",
+      "twin": true,
+      "by": "PfE, ESN and ECR"
+    },
+    {
+      "id": "ep-2026-12-15-2026-0211-201623",
+      "sourceId": 201623,
+      "title": "Revised heat and fuel benchmark values for 2026-2030",
+      "subtitle": "A10-0276/2026 – Adam Jarubas – Provisional agreement – Am 20 — vote in plenary",
+      "date": "2026-12-15",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Provisional agreement",
+      "committee": {
+        "code": "ENVI",
+        "label": "Environment, Climate and Food Safety",
+        "short": "Environment"
+      },
+      "rollCalls": 2,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        531,
+        94,
+        27
+      ],
+      "mepCount": 652,
+      "keywords": "2026/0211",
+      "twin": true,
+      "by": "the committee responsible"
+    },
+    {
       "id": "ep-2026-12-15-a10-0097-2025-201691",
       "sourceId": 201691,
       "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material",
@@ -659,7 +809,7 @@
         "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -669,6 +819,7 @@
       ],
       "mepCount": 650,
       "keywords": "a10-0276/2026 amending directive 2003/87/ec benchmarks period 2026 2030",
+      "twin": true,
       "by": "The Left"
     },
     {
@@ -775,7 +926,8 @@
         102
       ],
       "mepCount": 654,
-      "keywords": "a10-0315/2026 amending regulation 2019/631 repealing directive 1999/94/ec"
+      "keywords": "a10-0315/2026 amending regulation 2019/631 repealing directive 1999/94/ec",
+      "twin": true
     },
     {
       "id": "ep-2026-12-15-a10-0316-2026-202056",
@@ -801,7 +953,8 @@
         27
       ],
       "mepCount": 656,
-      "keywords": "a10-0316/2026"
+      "keywords": "a10-0316/2026",
+      "twin": true
     },
     {
       "id": "ep-2026-12-15-a10-0327-2026-201647",
@@ -829,7 +982,8 @@
         105
       ],
       "mepCount": 648,
-      "keywords": "a10-0327/2026"
+      "keywords": "a10-0327/2026",
+      "twin": true
     },
     {
       "id": "ep-2026-12-15-a10-0329-2026-201688",
@@ -857,7 +1011,8 @@
         14
       ],
       "mepCount": 643,
-      "keywords": "a10-0329/2026 amending directives 2008/98/ec 2010/75/eu 2015/2193 2024/1785"
+      "keywords": "a10-0329/2026 amending directives 2008/98/ec 2010/75/eu 2015/2193 2024/1785",
+      "twin": true
     },
     {
       "id": "ep-2026-12-15-b10-0550-2026-202903",
@@ -1253,7 +1408,7 @@
         "label": "Public Health",
         "short": "Public Health"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -2632,7 +2787,7 @@
         "label": "Internal Market and Consumer Protection",
         "short": "Single Market"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -4908,7 +5063,7 @@
         "label": "Internal Market and Consumer Protection",
         "short": "Single Market"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -4969,7 +5124,7 @@
         "label": "Security and Defence",
         "short": "Security and Defence"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -7126,7 +7281,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 3,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -7154,7 +7309,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7645,7 +7800,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7675,7 +7830,7 @@
         "label": "Internal Market and Consumer Protection",
         "short": "Single Market"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7864,7 +8019,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -7895,7 +8050,7 @@
         "label": "Internal Market and Consumer Protection",
         "short": "Single Market"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -9188,7 +9343,7 @@
         "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
-      "rollCalls": 12,
+      "rollCalls": 1,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9217,7 +9372,7 @@
         "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
-      "rollCalls": 1,
+      "rollCalls": 12,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -10319,7 +10474,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -10349,7 +10504,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -10578,7 +10733,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 17,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -10607,7 +10762,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 1,
+      "rollCalls": 17,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11467,7 +11622,7 @@
         "label": "Legal Affairs",
         "short": "Legal Affairs"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -11495,7 +11650,7 @@
         "label": "Legal Affairs",
         "short": "Legal Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11524,7 +11679,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 3,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -11581,7 +11736,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12501,7 +12656,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -12531,7 +12686,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13932,7 +14087,7 @@
         "label": "Legal Affairs",
         "short": "Legal Affairs"
       },
-      "rollCalls": 3,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -13956,7 +14111,7 @@
       "topics": [],
       "voteType": "Provisional agreement",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15008,7 +15163,7 @@
         "label": "Industry, Research and Energy",
         "short": "Industry and Energy"
       },
-      "rollCalls": 3,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -15034,7 +15189,7 @@
       ],
       "voteType": "Provisional agreement",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15778,7 +15933,7 @@
         "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
-      "rollCalls": 40,
+      "rollCalls": 1,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15803,7 +15958,7 @@
       ],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 40,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16326,7 +16481,7 @@
         "label": "Agriculture and Rural Development",
         "short": "Agriculture"
       },
-      "rollCalls": 5,
+      "rollCalls": 1,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16351,7 +16506,7 @@
       ],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18655,7 +18810,7 @@
         "label": "Industry, Research and Energy",
         "short": "Industry and Energy"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -18681,7 +18836,7 @@
       ],
       "voteType": "Provisional agreement",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18712,7 +18867,7 @@
         "label": "Economic and Monetary Affairs",
         "short": "Economy"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -18737,7 +18892,7 @@
       ],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20465,7 +20620,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 16,
+      "rollCalls": 1,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20494,7 +20649,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 16,
       "result": "adopted",
       "status": "verified",
       "tally": [
