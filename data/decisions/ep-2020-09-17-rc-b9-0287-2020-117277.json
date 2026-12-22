@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Strongly urges cross-border cooperation in the African Great Lakes region and the establishment of a regional strategy by neighbouring countries to address the violence and human rights abuses in the DRC",
+    "Calls on the member states of the UN Security Council to call for the establishment of an international criminal tribunal that would take forward the documented cases of human rights abuses dating back prior to 2002",
+    "Calls on the EU to maintain sanctions against perpetrators of violence and human rights abuses in the DRC and calls for the extension of these sanctions to the perpetrators cited in the UN report of the mapping exercise"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 654 in favour, 5 against, 26 abstained. Result derived from the totals."
@@ -2790,5 +2794,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0287/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0287_EN.html",
+    "paragraphs": [
+      18,
+      9,
+      14
+    ]
+  }
 }

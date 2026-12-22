@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0146(NLE)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 557 in favour, 47 against, 46 abstained."
@@ -2923,5 +2925,12 @@
   "countries": {},
   "topics": [
     "Energy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0008/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0008_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

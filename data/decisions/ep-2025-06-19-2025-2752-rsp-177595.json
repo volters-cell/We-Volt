@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2752(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the immediate repeal of all repressive legislation, the restoration of democracy, and full protection of media freedom and civil liberties",
+    "Calls for the EU to step up support for Georgia’s independent media and civil society following the entry into force of the FARA, and monitor ongoing trials",
+    "Demands Mzia Amaglobeli’s immediate and unconditional release and the withdrawal of all charges against her, and denounces her politically motivated arrest and prosecution"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 324 in favour, 25 against, 87 abstained."
@@ -2942,5 +2946,14 @@
     "Renew",
     "Greens/EFA",
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0282/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0282_EN.html",
+    "paragraphs": [
+      5,
+      6,
+      1
+    ]
+  }
 }

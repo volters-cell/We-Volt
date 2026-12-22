@@ -2619,11 +2619,16 @@
   "countries": {},
   "whatItMeans": [
     "Welcomes the conclusions of the Conference as endorsed by the Conference Plenary on 30 April 2022",
-    "Stresses that the conclusions of the Conference show the urgent need for the EU to play a leading role in addressing climate change, protecting biodiversity and promoting sustainability",
-    "Points out that the most recent crises call for common European solutions; believes that the Conference represented a unique opportunity to provide the EU with forward-looking proposals in this regard"
+    "Highlights the need to deliver on the Conference’s conclusions and on citizens’ expectations by working on ambitious changes in some of our most crucial policies",
+    "Stresses that the conclusions of the Conference show the urgent need for the EU to play a leading role in addressing climate change, protecting biodiversity and promoting sustainability"
   ],
   "whatItMeansFrom": {
     "reference": "B9-0228/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0228_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0228_EN.html",
+    "paragraphs": [
+      1,
+      10,
+      9
+    ]
   }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2125(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to recommend EU support for studies into the relationship between GBV, intimate partner violence and cancer",
+    "Calls for the introduction of a European Day of Work-Life Balance on 20 March each year, symbolically reflecting the spring day-night equality",
+    "Calls on the Commission to monitor and encourage a swift transposition of Directive (EU) 2024/1385 on combating violence against women and domestic violence"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 310 in favour, 222 against, 68 abstained."
@@ -2929,5 +2933,14 @@
   "countries": {},
   "topics": [
     "Gender equality"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0210/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0210_EN.html",
+    "paragraphs": [
+      15,
+      63,
+      4
+    ]
+  }
 }

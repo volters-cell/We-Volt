@@ -2850,11 +2850,17 @@
     "Public health"
   ],
   "whatItMeans": [
+    "Calls for action to improve urban air quality to minimise the risks for human health and fight environmental noise levels, which are rising in urban areas",
     "Stresses the adverse effects of the COVID-19 pandemic on education and highlights the need to ensure inclusion and access to education",
-    "Considers that a series of innovative concepts, especially the hybrid use and multi-functionality of urban spaces, land-use justice and the ’15-minutes city’, will play a crucial role in the new model for the EU’s urban areas"
+    "Highlights the importance of EU funding for implementing social inclusion locally; calls for its impact to be strengthened through a common management and reporting framework"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0352/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0352_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0352_EN.html",
+    "paragraphs": [
+      32,
+      47,
+      62
+    ]
   }
 }

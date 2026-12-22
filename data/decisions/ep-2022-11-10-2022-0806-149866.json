@@ -2502,5 +2502,15 @@
   "countries": {},
   "topics": [
     "Migration"
-  ]
+  ],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to substantially amend its draft"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0264/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0264_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Highlights the importance of international cooperation in the travel and tourism sector and encourages the EU institutions to continue to foster dialogue and cooperation with the UN World Tourism Organization (UNWTO)"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 587 in favour, 32 against, 46 abstained. Result derived from the totals."
@@ -2700,5 +2702,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0166/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0166_EN.html",
+    "paragraphs": [
+      35
+    ]
+  }
 }

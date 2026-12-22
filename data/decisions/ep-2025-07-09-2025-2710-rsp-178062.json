@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2710(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU to impose personal sanctions against Russian officials responsible for violence and torture against imprisoned and detained Ukrainians",
+    "Strongly condemns the recruitment and deployment of Cuban soldiers in addition to the involvement of North Korean troops",
+    "Strongly condemns the execution of Ukrainian POWs by Russian forces, constituting war crimes and grave breaches of the Geneva Conventions"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 507 in favour, 77 against, 45 abstained."
@@ -2952,5 +2956,14 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0304/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0304_EN.html",
+    "paragraphs": [
+      22,
+      17,
+      6
+    ]
+  }
 }

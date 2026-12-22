@@ -24,7 +24,11 @@
     "Members"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Member States’ embassies in Tehran to implement the EU Guidelines on Human Rights Defenders through systematic trial observation and prison visits",
+    "Calls on the Iranian regime to halt any use of violence against civilians and immediately halt all executions, abolish capital punishment and release all those arbitrarily detained",
+    "Condemns that over recent months the regime has intensified its campaign against women’s rights activists, journalists and human rights defenders"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 541 in favour, 11 against, 25 abstained."
@@ -2380,5 +2384,14 @@
   "topics": [
     "Iran",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0452/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0452_EN.html",
+    "paragraphs": [
+      9,
+      2,
+      5
+    ]
+  }
 }

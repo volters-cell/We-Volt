@@ -17,7 +17,10 @@
   },
   "document": "RC-B9-0271/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU, including the VP/HR, to continue raising human rights concerns with the Iranian authorities in bilateral and multilateral forums, in particular in the context of the EU-Iran high-level political dialogue",
+    "Stresses that fundamental rights such as freedom of expression and assembly must always be respected and calls on the Iranian authorities to live up to their international obligations, including under the ICCPR"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 566 in favour, 4 against, 20 abstained. Result derived from the totals."
@@ -2406,5 +2409,13 @@
   "countries": {},
   "topics": [
     "Iran"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0271/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0271_EN.html",
+    "paragraphs": [
+      7,
+      5
+    ]
+  }
 }

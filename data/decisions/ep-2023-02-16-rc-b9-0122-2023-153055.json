@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0122/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU to sanction regime members that have perpetrated human rights violations",
+    "Demands the immediate and unconditional cessation of the hounding of members of the democratic opposition and the release of political prisoners"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 518 in favour, 6 against, 19 abstained. Result derived from the totals."
@@ -2214,5 +2217,13 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0122/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0122_EN.html",
+    "paragraphs": [
+      6,
+      3
+    ]
+  }
 }

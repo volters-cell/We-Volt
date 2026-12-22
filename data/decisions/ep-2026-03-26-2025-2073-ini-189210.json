@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2073(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for a significant improvement in transparency, democratic accountability and information, robust monitoring and evaluation mechanisms, and regular reporting",
+    "Calls for the Global Gateway to engage the private sector more directly through trade and investment promotion, and to secure the commitment of European businesses to engage in partner countries on flagship projects",
+    "Recommends that the Commission, when selecting projects, prioritises those that have significant strategic importance"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 371 in favour, 146 against, 80 abstained."
@@ -2935,5 +2939,14 @@
     "code": "AFET",
     "label": "Foreign Affairs",
     "short": "Foreign Affairs"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0045/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0045_EN.html",
+    "paragraphs": [
+      70,
+      88,
+      67
+    ]
   }
 }

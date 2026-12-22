@@ -2766,5 +2766,15 @@
   "countries": {},
   "topics": [
     "Digital and tech"
-  ]
+  ],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0003/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2019-0003_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

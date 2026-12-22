@@ -2553,5 +2553,17 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Notes that the CBE Joint Undertaking’s internal control framework is based on 17 control principles and it is aligned with the control framework of the Commission and is in force since 1 January 2020",
+    "Highlights that, in the course of 2021, those controls systems operated effectively, and nothing needs to be reported which may influence the reasonable assurance to be provided by the authorising officer"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0093/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0093_EN.html",
+    "paragraphs": [
+      31,
+      40
+    ]
+  }
 }

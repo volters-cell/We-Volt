@@ -17,7 +17,11 @@
   },
   "document": "RC-B9-0014/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the relevant authorities in the US to immediately ensure that all detainees have access to basic rights, such as the rights to water, food, health and shelter",
+    "Calls for human rights, safety and access to human rights-compliant asylum processes to be guaranteed, including by adhering to the principle of non-refoulement and providing dignified reception conditions",
+    "Calls on the authorities in the US, as a matter of urgency, to find non-custodial alternatives for migrants and asylum seekers, both children and adults; demands that the children concerned be returned to their families"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 353 in favour, 226 against, 72 abstained. Result derived from the totals."
@@ -2676,5 +2680,14 @@
   "countries": {},
   "topics": [
     "Mexico"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0014/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0014_EN.html",
+    "paragraphs": [
+      10,
+      5,
+      11
+    ]
+  }
 }

@@ -2131,5 +2131,15 @@
   "topics": [
     "United States",
     "Public health"
-  ]
+  ],
+  "whatItMeans": [
+    "Condemns the fact that many women in the EU still cannot access abortion services as a result of the remaining legal, financial, social and practical restrictions in some Member States"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0365/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0365_EN.html",
+    "paragraphs": [
+      11
+    ]
+  }
 }

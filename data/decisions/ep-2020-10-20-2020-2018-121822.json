@@ -18,8 +18,8 @@
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission to define 'systemic operators' on the basis of clear indicators",
-    "Calls on the Commission to ensure that platform operators make available complaint and redress mechanisms for users and that complaints are processed without undue delay",
-    "Urges that device neutrality be addressed, as it is only by means of its interaction with network neutrality that empowered consumer decisions can be facilitated end to end"
+    "Calls on the Commission to consider a requirement for hosting service providers to report illegal content, which may constitute a serious crime to the competent law enforcement authority, upon becoming aware of it",
+    "Asks the Commission to ensure that where online market places offer professional services, a sufficient level of consumer protection is achieved through adequate safeguards and information requirements"
   ],
   "outcome": {
     "result": "adopted",
@@ -2818,7 +2818,12 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "A9-0181/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0181_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0181_EN.html",
+    "paragraphs": [
+      75,
+      59,
+      67
+    ]
   },
   "topics": [
     "Digital and tech"

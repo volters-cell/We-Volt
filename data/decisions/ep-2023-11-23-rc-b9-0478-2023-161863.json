@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0478/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Iranian authorities to allow the UN fact-finding mission in Iran full and unimpeded access to conduct independent investigations"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 516 in favour, 4 against, 27 abstained. Result derived from the totals."
@@ -2240,5 +2242,12 @@
   "topics": [
     "Iran",
     "Gender equality"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0478/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0478_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

@@ -2069,5 +2069,17 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Highlights the many cases that have recently come to light in which spyware has been used to conduct surveillance on journalists in the EU and notes that these are extremely worrying",
+    "Takes note of Article 12 of Regulation No 31 (EEC)[15], which prohibits public officials in the EU from carrying out any action or behaviour which might reflect adversely upon their position"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0095/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0095_EN.html",
+    "paragraphs": [
+      5,
+      24
+    ]
+  }
 }

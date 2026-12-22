@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Council to use the EU Magnitsky Act[6] provisions and adopt sanctions against those responsible for human rights violations in Cuba as soon as possible"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 426 in favour, 146 against, 115 abstained. Result derived from the totals."
@@ -2791,5 +2793,12 @@
   "countries": {},
   "topics": [
     "Cuba"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0436/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0436_EN.html",
+    "paragraphs": [
+      15
+    ]
+  }
 }

@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0160/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to show flexibility regarding advance payments to producers and increase the share of advance payments from 50 to 70 %",
+    "Urges the Commission to provide full clarity to the Member States as regards the force majeure clause in the CAP, as well as in further legislation",
+    "Calls on the Commission to take all necessary measures, in particular with regard to State aid, to allow broader support to the sectors most affected by the crisis"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 413 in favour, 120 against, 49 abstained. Result derived from the totals."
@@ -2440,5 +2444,14 @@
   "topics": [
     "Ukraine",
     "Food and farming"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0160/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0160_EN.html",
+    "paragraphs": [
+      41,
+      31,
+      33
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the international community to increase efforts to strengthen the distribution capacity of the COVAX initiative and to support the full funding of the COVAX Advance Market Commitment",
+    "Expresses its deep gratitude for the service of medical workers in the region under the high pressures and risks of the coronavirus threat",
+    "Takes note that according to the WHO several countries in the region have potential COVID-19 vaccine production capacities that could be scaled up subject to technology transfers"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 597 in favour, 51 against, 43 abstained. Result derived from the totals."
@@ -2807,5 +2811,14 @@
   "countries": {},
   "topics": [
     "Public health"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0239/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0239_EN.html",
+    "paragraphs": [
+      6,
+      2,
+      9
+    ]
+  }
 }

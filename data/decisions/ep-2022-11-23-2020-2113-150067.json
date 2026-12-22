@@ -16,7 +16,9 @@
   },
   "document": "A9-0256/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Highlights that any form of cooperation must be based on a human security approach and respect for international law, a rules-based world order and the shared objectives of promoting human rights and democracy"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 469 in favour, 67 against, 104 abstained. Result derived from the totals."
@@ -2612,5 +2614,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0256/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0256_EN.html",
+    "paragraphs": [
+      19
+    ]
+  }
 }

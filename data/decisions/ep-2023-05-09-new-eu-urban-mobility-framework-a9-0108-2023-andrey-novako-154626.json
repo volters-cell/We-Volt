@@ -16,7 +16,11 @@
   },
   "document": null,
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Member States to develop urban transport systems that are safe, accessible, inclusive, affordable, smart, resilient and sustainable",
+    "Calls for the development of an appropriate legal, ethical and policy framework for the use of AI in sustainable and smart mobility and transport and user-data",
+    "Calls for SUMPs to reflect the differing mobility patterns and needs of groups with special needs; highlights that the active involvement of groups with special needs in those plans is of great importance"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 485 in favour, 31 against, 113 abstained. Result derived from the totals."
@@ -2596,5 +2600,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0108/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0108_EN.html",
+    "paragraphs": [
+      4,
+      98,
+      47
+    ]
+  }
 }

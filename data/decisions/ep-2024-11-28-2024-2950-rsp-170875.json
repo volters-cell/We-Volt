@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2950(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on HK to enable journalists to report freely and urges the EEAS to strengthen press freedoms in HK",
+    "Urges the HK Government to immediately and unconditionally release all pro-democracy activists, including Lai and Chung, and to drop all charges against them",
+    "Calls for an EU legal defence fund in support of democracy activists in HK and for the EU Office in HK to intensify prison visits and trial observation, and to establish a human rights focal point"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 473 in favour, 23 against, 98 abstained."
@@ -2930,5 +2934,14 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0208/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2024-0208_EN.html",
+    "paragraphs": [
+      6,
+      2,
+      5
+    ]
+  }
 }

@@ -16,9 +16,6 @@
   },
   "document": "A10-0069/2026",
   "summary": "",
-  "whatItMeans": [
-    "Notes that a potential expansion of bilateral trade may have second-round effects on other own resources bases, such as VAT and gross national income"
-  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 185 in favour, 437 against, 16 abstained."
@@ -2621,9 +2618,5 @@
   "countries": {},
   "topics": [
     "Trade"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A10-0069/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0069_EN.html"
-  }
+  ]
 }

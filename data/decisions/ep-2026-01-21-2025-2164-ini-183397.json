@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2164(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for enhanced convergence between the EU’s and the Member States’ diplomatic services to improve synergies between national branding and EU messaging, in line with the ‘Team Europe’ approach",
+    "Encourages deeper coordination with the G7 and other democratic partners, including within the G20, to align responses to violations of global norms",
+    "Encourages annual strategic reviews of threats to the rules-based international order, coordinated by the EEAS and followed by active measures to prevent further erosion of multilateral norms"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 392 in favour, 179 against, 83 abstained."
@@ -2931,5 +2935,14 @@
     "code": "AFET",
     "label": "Foreign Affairs",
     "short": "Foreign Affairs"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0253/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0253_EN.html",
+    "paragraphs": [
+      98,
+      82,
+      31
+    ]
   }
 }

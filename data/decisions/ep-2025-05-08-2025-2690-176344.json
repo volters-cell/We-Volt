@@ -2270,5 +2270,15 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Reiterates the need for the EU to ensure that its development cooperation with Tanzania, including the Global Gateway initiative, is consistent with the promotion of human rights, freedom of expression and fair trial standards"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0260/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0260_EN.html",
+    "paragraphs": [
+      5
+    ]
+  }
 }

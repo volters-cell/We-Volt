@@ -2532,11 +2532,17 @@
     "Economy"
   ],
   "whatItMeans": [
+    "Calls for further harmonisation of the EU regulatory framework, where appropriate, promoting convergence between national authorities and using the supervisory dialogue to assess the evolution of threats to the banking sector",
     "Welcomes the new SRB Chair’s decision to undertake a comprehensive strategic review and deliver a new action plan; calls on the SRB to further improve the transparency of its decisions",
-    "Takes note of the views expressed by the EBA and the ECB regarding the deviations from the international agreement introduced in the Capital Requirements Regulation[11]"
+    "Highlights the importance of combining further integration with adequate safeguards addressing the home-host issue in a proportionate and credible manner"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0431/2023",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0431_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0431_EN.html",
+    "paragraphs": [
+      24,
+      34,
+      29
+    ]
   }
 }

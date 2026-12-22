@@ -2799,7 +2799,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "B9-0401/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0401_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0401_EN.html",
+    "paragraphs": [
+      51,
+      37
+    ]
   },
   "topics": [
     "Environment"

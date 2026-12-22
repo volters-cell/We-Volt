@@ -16,7 +16,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0097(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Notes that the application relates to 803 targeted beneficiaries, made redundant in the company Soliver"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 602 in favour, 47 against, 11 abstained."
@@ -2925,5 +2927,12 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0149/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0149_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

@@ -15,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Stresses that the plan should include, inter alia, proposals for better implementation and enforcement of existing initiatives, including a well functioning system of controls",
+    "Stresses the need for a sustained training and education effort to ensure the widest possible knowledge of alternatives and processes in laboratories and among competent authorities"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 667 in favour, 4 against, 16 abstained. Result derived from the totals."
@@ -2801,5 +2804,13 @@
   "countries": {},
   "topics": [
     "Animal welfare"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0425/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0425_EN.html",
+    "paragraphs": [
+      4,
+      9
+    ]
+  }
 }

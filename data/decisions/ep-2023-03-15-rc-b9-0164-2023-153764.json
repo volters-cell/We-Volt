@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0164/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the entire international community to reject Belarus’s bid for the non-permanent seat from the Eastern European Group on the UN Security Council for 2024-2025"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 557 in favour, 25 against, 40 abstained. Result derived from the totals."
@@ -2533,5 +2535,12 @@
   "countries": {},
   "topics": [
     "Belarus"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0164/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0164_EN.html",
+    "paragraphs": [
+      17
+    ]
+  }
 }

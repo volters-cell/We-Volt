@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0276/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expresses concern about the extra-territorial application of the NSL; calls on the authorities to stop impeding the work of all journalists; calls on the authorities to repeal the NSL",
+    "Condemns attempts by the Chinese authorities to target Hong Kong diaspora communities within the EU; reiterates its call on all EU Member States to suspend extradition treaties with the PRC and Hong Kong",
+    "Expresses its deep concern for Ms Chow Hang-tung, who was placed in solitary confinement during her 34-hour hunger strike, and for Mr Albert Ho, whose bail was revoked on arbitrary legal grounds and who has cancer"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 483 in favour, 9 against, 42 abstained. Result derived from the totals."
@@ -2187,5 +2191,14 @@
   "countries": {},
   "topics": [
     "China"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0276/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0276_EN.html",
+    "paragraphs": [
+      4,
+      6,
+      2
+    ]
+  }
 }

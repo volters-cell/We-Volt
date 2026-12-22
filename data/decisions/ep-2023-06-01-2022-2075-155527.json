@@ -2510,5 +2510,19 @@
   "countries": {},
   "topics": [
     "Disinformation"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls for a permanent body in the European Parliament to ensure a transversal approach to effectively monitor and fight foreign interference",
+    "Calls for strengthened and direct contact between specialised parliamentary committees in transatlantic relations through the Transatlantic Legislators’ Dialogue",
+    "Calls on the Council, the Commission and the EEAS to strengthen cyber-related controls on strategic communication channels (e.g. military channels in times of war and CSDP missions)"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0187/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0187_EN.html",
+    "paragraphs": [
+      16,
+      126,
+      82
+    ]
+  }
 }

@@ -18,8 +18,8 @@
   "summary": "",
   "whatItMeans": [
     "Requests the Commission make sure that the AMPR is fully reliable and not based on projections",
-    "Calls on the Commission to continue promoting a better gender balance and gender budgeting approach in the allocated funds",
-    "Urges the Commission to encourage Member States to improve both the quality and number of controls and to share best practices in combating fraud"
+    "Calls for the utilisation of Arachne to be made a pre-condition for the use of Union Funds by Member States",
+    "Calls on the Commission to continue promoting a better gender balance and gender budgeting approach in the allocated funds"
   ],
   "outcome": {
     "result": "adopted",
@@ -2784,6 +2784,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0117/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0117_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0117_EN.html",
+    "paragraphs": [
+      104,
+      31,
+      110
+    ]
   }
 }

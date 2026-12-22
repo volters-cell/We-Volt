@@ -16,7 +16,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2839(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to repeal Implementing Decision (EU) 2024/1822",
+    "Expects the Commission, as matter of urgency, to deliver on its commitment[17] to come forward with a proposal to ensure that hazardous chemicals banned in the Union are not produced for export",
+    "Considers that Implementing Decision (EU) 2024/1822 exceeds the implementing powers provided for in Regulation (EC) No 1829/2003"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 478 in favour, 166 against, 17 abstained."
@@ -2965,5 +2969,14 @@
   ],
   "tabledBy": [
     "ENVI"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0149/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2024-0149_EN.html",
+    "paragraphs": [
+      3,
+      6,
+      1
+    ]
+  }
 }

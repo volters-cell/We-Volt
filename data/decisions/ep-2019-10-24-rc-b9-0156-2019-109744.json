@@ -17,7 +17,11 @@
   },
   "document": "RC-B9-0156/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Regrets that this decision undermines the efforts made by the European Parliament in the process of enlargement and the Strategy for the Western Balkans",
+    "Commends the conclusions of the Leaders Meeting of North Macedonia on 20 October 2019, which reaffirm the country’s commitment to the European accession process and stress that there is no alternative for North Macedonia",
+    "Recalls the renewed consensus on Enlargement approved by the European Council in December 2006 and subsequently endorsed in the European Council conclusions of June 2016"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 412 in favour, 136 against, 30 abstained. Result derived from the totals."
@@ -2369,5 +2373,14 @@
   "topics": [
     "Western Balkans",
     "Enlargement"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0156/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0156_EN.html",
+    "paragraphs": [
+      11,
+      8,
+      6
+    ]
+  }
 }

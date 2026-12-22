@@ -2558,5 +2558,19 @@
   "countries": {},
   "topics": [
     "Fisheries"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Commission and the Member States to promote, within the rules of the EMFAF, a commitment to co-management models for fisheries, with adequate funding to cover their operating expenditure",
+    "Notes that there is a continuum of possible co-management arrangements, covering various partnership arrangements and degrees of power-sharing",
+    "Notes that the development of a Union framework for co-management is possible under the current CFP, but that no such framework has yet been developed"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0119/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0119_EN.html",
+    "paragraphs": [
+      25,
+      6,
+      27
+    ]
+  }
 }

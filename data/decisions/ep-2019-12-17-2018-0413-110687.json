@@ -2829,5 +2829,15 @@
   "countries": {},
   "topics": [
     "Tax"
-  ]
+  ],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to substantially amend the Commission proposal"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0047/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2019-0047_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

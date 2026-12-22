@@ -24,7 +24,11 @@
     "The Left"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to increase support for Azerbaijani civil society and independent media, including those in exile",
+    "Regrets the Milli Majlis’s decision to suspend cooperation with Parliament and calls for its resumption",
+    "Condemns transnational repression against Azerbaijani critics abroad; calls on Member States to subject extradition requests concerning government critics to rigorous scrutiny"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 492 in favour, 23 against, 60 abstained."
@@ -2354,5 +2358,14 @@
   "topics": [
     "Armenia and Azerbaijan",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0438/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0438_EN.html",
+    "paragraphs": [
+      5,
+      6,
+      7
+    ]
+  }
 }

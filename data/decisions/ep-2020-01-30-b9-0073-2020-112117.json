@@ -2687,5 +2687,15 @@
   "countries": {},
   "topics": [
     "Gender equality"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Commission and the Member States to encourage dialogue with the relevant stakeholders, including social partners, businesses, national equality bodies and organisations working in this field"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0069/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0069_EN.html",
+    "paragraphs": [
+      6
+    ]
+  }
 }

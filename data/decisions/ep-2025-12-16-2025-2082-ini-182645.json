@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2082(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the alignment and cooperation between Saudi Arabia and the EU in the field of foreign and security policy",
+    "Welcomes Saudi Arabia’s ambitious Vision 2030 plans, outlining meaningful socio-economic reform to modernise the country and its institutions, and to diversify the economy",
+    "Notes Saudi Arabia’s USD 600 billion commitment to invest in the United States, including a defence agreement and strategic cooperation on emerging technologies"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 417 in favour, 131 against, 108 abstained."
@@ -2934,5 +2938,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0230/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0230_EN.html",
+    "paragraphs": [
+      2,
+      26,
+      21
+    ]
+  }
 }

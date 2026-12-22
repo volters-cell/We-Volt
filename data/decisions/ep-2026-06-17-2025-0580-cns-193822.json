@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0580(CNS)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to amend the Commission proposal substantially"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 181 in favour, 439 against, 38 abstained."
@@ -3043,5 +3045,12 @@
     "code": "ECON",
     "label": "Economic and Monetary Affairs",
     "short": "Economy"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0161/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0161_EN.html",
+    "paragraphs": [
+      4
+    ]
   }
 }

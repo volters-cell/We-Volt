@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Requests that the above prerequisites also apply to all new MPAs",
     "Calls on the Commission to count MPAs in international targets only once they are appropriately managed",
-    "Calls on the Commission and the Member States to request an IPCC special report on biodiversity and climate change"
+    "Calls on the Commission and the Member States to request an IPCC special report on biodiversity and climate change",
+    "Calls on the Member States to safeguard the genetic diversity of wild species through adequate conservation measures"
   ],
   "outcome": {
     "result": "adopted",
@@ -2820,6 +2820,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0179/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0179_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0179_EN.html",
+    "paragraphs": [
+      83,
+      147,
+      24
+    ]
   }
 }

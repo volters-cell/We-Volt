@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the EU’s past support for reconciliation efforts and underscores the EU’s readiness to support Sri Lanka in this field"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 159 in favour, 520 against, 6 abstained. Result derived from the totals."
@@ -2789,5 +2791,12 @@
   "countries": {},
   "topics": [
     "Justice and policing"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0355/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0355_EN.html",
+    "paragraphs": [
+      17
+    ]
+  }
 }

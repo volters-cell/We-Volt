@@ -16,7 +16,9 @@
   },
   "document": "A9-0321/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Invites the Member States to work with the Commission to identify objectives and benchmarks for regional contexts in order to guide the future implementation of the triple nexus until the end of this MFF"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 432 in favour, 33 against, 98 abstained. Result derived from the totals."
@@ -2308,5 +2310,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0321/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0321_EN.html",
+    "paragraphs": [
+      18
+    ]
+  }
 }

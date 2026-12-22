@@ -2542,5 +2542,17 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Welcomes the fact that the Joint Undertaking met all of its key policy and operational objectives in 2021 as outlined in the Single Programming Document for 2021 to 2023 (2021–2023 SPD)",
+    "Notes that the Joint Undertaking signed ninety amendments to its contracts, specific contracts, memoranda of understanding and service-level agreements (SLA), mainly as a consequence of the transition towards SESAR 3"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0118/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0118_EN.html",
+    "paragraphs": [
+      17,
+      22
+    ]
+  }
 }

@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0067/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expresses concern that the closure of Stand News and Citizen News will lead to increased pressure from the Chinese authorities on the remaining local news publications",
+    "Reiterates its serious concerns about the various human rights abuses in China and recalls that full respect for universal values is essential"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 585 in favour, 46 against, 41 abstained. Result derived from the totals."
@@ -2733,5 +2736,13 @@
   "countries": {},
   "topics": [
     "China"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0067/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0067_EN.html",
+    "paragraphs": [
+      15,
+      12
+    ]
+  }
 }

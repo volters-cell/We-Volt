@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0066/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Condemns the recent attacks by Iranian officials against the newspaper Charlie Hebdo and welcomes the launch of the investigation into the cyberattack on the newspaper following the publication of satirical cartoons"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 95 in favour, 413 against, 37 abstained. Result derived from the totals."
@@ -2225,5 +2227,12 @@
   "countries": {},
   "topics": [
     "Iran"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0066/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0066_EN.html",
+    "paragraphs": [
+      26
+    ]
+  }
 }

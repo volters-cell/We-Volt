@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2254(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on North Macedonia to enhance its efforts to combat money laundering",
+    "Calls on North Macedonia to align with the EU acquis on the screening of foreign direct investments",
+    "Calls on the competent authorities to ensure adequate follow-up on cases of potential hate crime, including those concerning ethnic groups and communities"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 411 in favour, 120 against, 120 abstained."
@@ -2923,5 +2927,14 @@
   "countries": {},
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0162/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0162_EN.html",
+    "paragraphs": [
+      47,
+      60,
+      42
+    ]
+  }
 }

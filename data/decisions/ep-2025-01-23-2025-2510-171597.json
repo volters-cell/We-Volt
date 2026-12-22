@@ -19,7 +19,11 @@
     "The Left"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the DRC Government to immediately overturn the death sentences, reinstate a moratorium on executions and take steps towards the full abolition of the death penalty",
+    "Calls for systemic reforms to be implemented in the DRC to rebuild the judiciary into an independent, fair and efficient institution that guarantees due process and the protection of fundamental rights",
+    "Strongly condemns the sentencing to death of Wondo and others and the grave violations of their right to a fair trial"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 150 in favour, 448 against, 12 abstained."
@@ -2491,5 +2495,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0069/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0069_EN.html",
+    "paragraphs": [
+      2,
+      7,
+      1
+    ]
+  }
 }

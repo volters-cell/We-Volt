@@ -17,9 +17,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Emphasises that, in its 2018 annual report, the Court of Auditors made no observations concerning the CJEU, as has been the case each year since 2010",
     "Points out that the European Judicial Network, which includes the Member States’ constitutional and supreme courts, has been set up and is being coordinated by the CJEU",
-    "Notes the very high utilisation rate (99.18%) for final appropriations in the implementation of the budget for the financial year 2018, even higher than the rate in 2017 (98.69%)"
+    "Notes that the CJEU had 2 217 posts in 2018 composed of 1 413 officials (or 64 %), 650 temporary agents (or 29 %) and 154 contract agents (or 7 %) (compared to 2 180 posts in 2017)",
+    "Notes that, in 2018, the CJEU's budget amounted to EUR 410 025 089, compared to EUR 399 344 000 in 2017, corresponding to an increase of 2,67 %; notes an overall rate of implementation of 99,18 % (compared to 98,69 % in 2017)"
   ],
   "outcome": {
     "result": "adopted",
@@ -2821,6 +2821,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0027/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0027_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0027_EN.html",
+    "paragraphs": [
+      43,
+      16,
+      5
+    ]
   }
 }

@@ -5,8 +5,7 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Deteriorating situation of human rights in Algeria, in particular the case of journalist Khaled Drareni",
-  "officialTitle": "JOINT MOTION FOR A RESOLUTION on the deteriorating situation of human rights in Algeria, in particular the case of journalist Khaled Drareni",
+  "title": "Détérioriation de la situation des droits de l'homme en Algérie, en particulier le cas du journaliste Khaled Drareni",
   "subtitle": "RC-B9-0375/2020 - Resolution — vote in plenary",
   "date": "2020-11-26",
   "voteRule": "simple-majority",
@@ -16,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Algerian authorities to allow international human rights organisations and UN Special Procedures access to the country",
+    "Notes that, since Parliament adopted its resolution of 28 November 2019, some political activists have been provisionally released, such as the opposition figure Karim Tabbou, Mustapha Bendjema, and Khaled Tazaghart"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 669 in favour, 3 against, 22 abstained. Result derived from the totals."
@@ -2821,5 +2823,12 @@
   "topics": [
     "Human rights"
   ],
-  "document": "RC-B9-0375/2020"
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0375/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0375_EN.html",
+    "paragraphs": [
+      15,
+      6
+    ]
+  }
 }

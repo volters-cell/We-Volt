@@ -2149,5 +2149,19 @@
   "countries": {},
   "topics": [
     "Iran"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls for a new and bold EU strategy on Iran, including countering its hostage diplomacy",
+    "Calls on the Member States to initiate criminal investigations into officials responsible for serious human rights violations, including under universal jurisdiction",
+    "Calls for the unconditional and immediate release of everyone arbitrarily on death row and all prisoners of conscience, including EU nationals, notably Ahmadreza Djalali and Johan Floderus"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0102/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0102_EN.html",
+    "paragraphs": [
+      3,
+      8,
+      2
+    ]
+  }
 }

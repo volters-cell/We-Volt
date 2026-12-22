@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2053(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to ensure fair prices or due compensation for breeders, given the increasing cost of fertilisers",
+    "Calls for simpler animal welfare rules that focus on helping farmers through education and support rather than enforcement-focused methods",
+    "Calls on the Commission to invest in innovation and infrastructure that enable the broader use of manure-derived fertilisers and biogas from livestock farming, in line with the EU’s climate and energy objectives"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 426 in favour, 119 against, 40 abstained."
@@ -2946,5 +2950,14 @@
   },
   "topics": [
     "Food and farming"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0088/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0088_EN.html",
+    "paragraphs": [
+      53,
+      38,
+      54
+    ]
+  }
 }

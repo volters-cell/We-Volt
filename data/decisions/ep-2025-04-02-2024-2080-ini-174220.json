@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2080(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Council and the VP/HR to add Hezbollah in its entirety to the EU list of terrorist organisations",
+    "Welcomes the conclusion of the agreement with Mercosur; underlines that Parliament will examine whether the provisions on sustainability meet the highest levels of ambition",
+    "Welcomes the signing of the EU-Chile Advanced Framework Agreement and calls for its swift and full ratification; calls for progress to be made towards the signing and ratification of the EU-Mexico Global Agreement"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 378 in favour, 188 against, 105 abstained."
@@ -2942,5 +2946,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0010/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0010_EN.html",
+    "paragraphs": [
+      34,
+      76,
+      75
+    ]
+  }
 }

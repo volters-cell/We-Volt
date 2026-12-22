@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
+    "Calls for the operationalisation of the enhanced transparency framework, which enshrines principles of transparency, accuracy, consistency, comparability and completeness",
     "Supports the Commission’s endeavours to advocate the creation of a legally binding framework at international level for methane emission reduction under the UN",
-    "Welcomes the revision of energy legislation under the Fit for 55 package to align it with the Union’s increased target of reducing emissions by at least 55 % by 2030 in order to reach climate neutrality by 2050 at the latest",
-    "Stresses the need for synergies between the EU Biodiversity Strategy for 2030 and climate action for both mitigation and adaptation"
+    "Welcomes the revision of energy legislation under the Fit for 55 package to align it with the Union’s increased target of reducing emissions by at least 55 % by 2030 in order to reach climate neutrality by 2050 at the latest"
   ],
   "outcome": {
     "result": "rejected",
@@ -2828,6 +2828,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "B9-0521/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2021-0521_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2021-0521_EN.html",
+    "paragraphs": [
+      22,
+      90,
+      100
+    ]
   }
 }

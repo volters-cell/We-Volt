@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Kazakh authorities to stop using the criminal code against activists, bloggers, journalists and others for exercising their right to freedom of expression",
+    "Calls on the Commission and the VP/HR to carry out a comprehensive review of the EPCA in the light of the recent developments and the outcome of the trade policy review",
+    "Deplores the worrying state of media freedom in the country and calls on the Government of Kazakhstan to provide a free and safe environment for independent journalists"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 598 in favour, 43 against, 52 abstained. Result derived from the totals."
@@ -2822,5 +2826,14 @@
   "topics": [
     "Kazakhstan",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0144/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0144_EN.html",
+    "paragraphs": [
+      7,
+      25,
+      10
+    ]
+  }
 }

@@ -24,7 +24,9 @@
     "The Left"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission and the European External Action Service to urgently and systematically address the issue of FGM with the Gambian authorities in coordination with international partners"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 535 in favour, 1 against, 1 abstained."
@@ -2201,5 +2203,12 @@
   "countries": {},
   "topics": [
     "Gender equality"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0228/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0228_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

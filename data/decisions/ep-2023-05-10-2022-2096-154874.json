@@ -2602,5 +2602,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Recalls that the Agency is to ensure full transparency and full respect of fundamental rights in all its activities, including those with third countries",
+    "Notes with appreciation that the Agency has implemented various modules of SYSPER and plans to continue to do so, increasing the use of more basic and optional modules",
+    "Notes that, in 2021, the Agency started the implementation of the four multi-annual international projects assisting third countries in building their capacities in relevant law enforcement policy areas"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0102/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0102_EN.html",
+    "paragraphs": [
+      37,
+      18,
+      10
+    ]
+  }
 }

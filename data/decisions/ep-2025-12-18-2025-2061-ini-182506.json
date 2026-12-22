@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2061(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Commission to agree on a secure communication channel to ensure that the relevant bodies of Parliament can access such information, while safeguarding confidentiality",
+    "Calls for quarterly structured dialogues between the Commissioners responsible and Parliament’s committees responsible, to guarantee real-time information flows and reinforce democratic oversight",
+    "Insists that the Commission should justify its decisions not to propose measures under the Conditionality Regulation where country-specific recommendations with links to the EU budget remain unaddressed for a long time"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 386 in favour, 184 against, 15 abstained."
@@ -2933,5 +2937,14 @@
   "countries": {},
   "topics": [
     "Rule of law"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0240/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0240_EN.html",
+    "paragraphs": [
+      36,
+      60,
+      57
+    ]
+  }
 }

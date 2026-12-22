@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2251(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on all mining entities operating in BiH to fully comply with national legislation and to prioritise environmental protection and public health",
+    "Calls on BiH’s authorities to strengthen the legal and institutional protection of human rights defenders and to ensure a safe and enabling environment for their work",
+    "Urges BiH to effectively implement the revised national war crimes strategy and further strengthen regional judicial cooperation, including on the extradition of suspects"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 478 in favour, 116 against, 54 abstained."
@@ -2928,5 +2932,14 @@
   },
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0165/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0165_EN.html",
+    "paragraphs": [
+      75,
+      45,
+      60
+    ]
+  }
 }

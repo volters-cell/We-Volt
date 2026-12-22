@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0198/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the Republic of Moldova’s accession to the EU4Health programme and calls on the Commission to offer additional support to Moldova for the programme’s launch and implementation"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 555 in favour, 49 against, 26 abstained. Result derived from the totals."
@@ -2583,5 +2585,12 @@
   "countries": {},
   "topics": [
     "Moldova"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0198/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0198_EN.html",
+    "paragraphs": [
+      26
+    ]
+  }
 }

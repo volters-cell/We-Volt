@@ -16,7 +16,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0101R(NLE)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the meaningful involvement of the Consultative Association Committee of economic and social partners in monitoring the Association Agreement’s implementation",
+    "Welcomes the fact that a Parliamentary Association Committee (PAC) is established as a pillar of the political dialogue with Andorra and San Marino",
+    "Welcomes Andorra and San Marino’s participation in meetings of the European Political Community and insists that they be systematically invited to future meetings"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 552 in favour, 24 against, 75 abstained."
@@ -2936,5 +2940,14 @@
     "code": "AFET",
     "label": "Foreign Affairs",
     "short": "Foreign Affairs"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0003/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0003_EN.html",
+    "paragraphs": [
+      37,
+      35,
+      6
+    ]
   }
 }

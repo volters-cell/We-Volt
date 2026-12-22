@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2798(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Council to maintain and impose more targeted sanctions on actors responsible for religious freedom violations in Syria",
+    "Strongly condemns all attacks targeting religious and ethnic communities and acknowledges heightened fears among them, seven months into the political transition; expresses solidarity with all victims",
+    "Highlights the vulnerability of Christian communities in Syria"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 625 in favour, 7 against, 10 abstained."
@@ -2942,5 +2946,14 @@
     "Renew",
     "Greens/EFA",
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0335/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0335_EN.html",
+    "paragraphs": [
+      6,
+      2,
+      5
+    ]
+  }
 }

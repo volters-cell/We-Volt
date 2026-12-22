@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Vice-President of the Commission / High Representative of the Union for Foreign Affairs and Security Policy to closely monitor the situation in the Philippines, and to regularly report to the European Parliament"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 626 in favour, 7 against, 52 abstained. Result derived from the totals."
@@ -2790,5 +2792,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0290/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0290_EN.html",
+    "paragraphs": [
+      22
+    ]
+  }
 }

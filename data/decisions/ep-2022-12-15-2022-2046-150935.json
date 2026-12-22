@@ -2244,5 +2244,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls for spending under Heading 7 to be set at a level that guarantees that the EU has an effective and efficient administration",
+    "Requests that both the annual cap in commitment and in payment appropriations for recourse to the Single Margin Instrument (SMI) be scrapped",
+    "Calls for the ceiling of Heading 4 to be increased to reflect current reality and the real financing needs of the Union’s migration and border management policies and programmes"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0281/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0281_EN.html",
+    "paragraphs": [
+      48,
+      64,
+      37
+    ]
+  }
 }

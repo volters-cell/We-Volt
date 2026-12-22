@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2083(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for a mandatory forensic verification process for all digital evidence submitted in financial fraud cases, ensuring the authenticity of documents and audio and video material used in investigations",
+    "Encourages the Commission to propose enforceable initiatives to clarify the relationship and consider establishing a link between the adoption of NAFS by the Member States and the level of financial support they receive",
+    "Welcomes the 2023 PIF Report and its analyses on the relevant findings, and endorses its recommendations"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 473 in favour, 59 against, 114 abstained."
@@ -2920,5 +2924,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0049/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0049_EN.html",
+    "paragraphs": [
+      66,
+      104,
+      1
+    ]
+  }
 }

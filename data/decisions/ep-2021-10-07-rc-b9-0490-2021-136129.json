@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU Special Representative for Human Rights to denounce this violation of women’s sexual and reproductive rights in his exchanges with US officials",
+    "Calls on the United States Government to put an end to any bounty-based system of state or individual enforcement of abortion bans that creates a climate of fear and intimidation",
+    "Calls on the Government of the State of Texas to swiftly repeal SB8, to ensure safe, legal, free and good quality abortion services in the State and to make these services easily accessible to all women and girls"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 381 in favour, 253 against, 36 abstained. Result derived from the totals."
@@ -2720,5 +2724,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0490/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0490_EN.html",
+    "paragraphs": [
+      27,
+      16,
+      2
+    ]
+  }
 }

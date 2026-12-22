@@ -15,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Strongly supports Ukraine’s efforts to bring Russian mercenaries who committed war crimes to justice and urges the EU and its Member States to increase their cooperation to that end",
+    "Stresses the importance of the OSCE Special Monitoring Mission to Ukraine and of it being able to continue its work beyond March 2022, when its mandate is currently expected to end, and without restrictions"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 548 in favour, 69 against, 54 abstained. Result derived from the totals."
@@ -2733,5 +2736,13 @@
   "countries": {},
   "topics": [
     "Ukraine"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0594/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0594_EN.html",
+    "paragraphs": [
+      20,
+      19
+    ]
+  }
 }

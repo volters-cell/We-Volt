@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2596(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU and Member States’ embassies in Azerbaijan to observe the trials and regularly visit all Armenian hostages; calls on the VP/HR and the EU Special Representative for Human Rights to visit them",
+    "Condemns the unjust detention of the Armenian hostages; demands their immediate and unconditional release"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 523 in favour, 3 against, 84 abstained."
@@ -2945,5 +2948,13 @@
     "Renew",
     "Greens/EFA",
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0177/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0177_EN.html",
+    "paragraphs": [
+      4,
+      1
+    ]
+  }
 }

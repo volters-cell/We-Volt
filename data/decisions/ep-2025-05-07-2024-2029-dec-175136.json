@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2029(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes that the EPPO signed Working Arrangement with Parliament in November 2024, establishing clear modalities of cooperation for the purpose of protecting the Union’s financial interests",
+    "Welcomes the positive opinion of the Court on the reliability of the EPPO’s accounts for the year ended 31 December 2023 and on the legality and regularity of the underlying revenue and payments",
+    "Commends the close cooperation in 2023 between the EPPO and the Court of Auditors, resulting in the timely transmission of information on suspicions of criminal offences falling within the EPPO’s competences"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 452 in favour, 176 against, 30 abstained."
@@ -2933,5 +2937,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0051/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0051_EN.html",
+    "paragraphs": [
+      91,
+      1,
+      87
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2037(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to enhance international cooperation with other like-minded countries to exchange best practices, identify common challenges and risks and develop joint actions on e-commerce",
+    "Urges the Commission and CPC authorities to initiate a structured enforcement dialogue with consumer representatives, traders and other stakeholders to identify systemic infringements requiring stronger enforcement",
+    "Stresses the need to implement the existing compliance framework and evaluate these measures when considering new legislation, including new obligations for online marketplaces"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 619 in favour, 26 against, 46 abstained."
@@ -2929,5 +2933,14 @@
   "countries": {},
   "topics": [
     "Trade"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0133/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0133_EN.html",
+    "paragraphs": [
+      64,
+      21,
+      9
+    ]
+  }
 }

@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Welcomes the progress made regarding the Court’s observations and Parliament's ensuing recommendations from previous years",
     "Welcomes the Agency’s active online presence in 2019; encourages the Agency to continue promoting its work, research and activities to increase its public visibility",
-    "Welcomes the progress made regarding the Court’s recommendations from previous years and that, since the beginning of 2019, the Agency publishes vacancy notices on the European Personnel Selection Office website"
+    "Welcomes the progress made regarding the Court’s recommendations from previous years and that, since the beginning of 2019, the Agency publishes vacancy notices on the European Personnel Selection Office website",
+    "Notes the efforts made to increase the Agency’s cybersecurity and data protection"
   ],
   "outcome": {
     "result": "adopted",
@@ -2847,6 +2847,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0098/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0098_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0098_EN.html",
+    "paragraphs": [
+      31,
+      10,
+      29
+    ]
   }
 }

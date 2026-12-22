@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2238(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Stresses that Ukraine’s recovery and reconstruction needs are considerable and must be urgently addressed to achieve a lasting peace",
+    "Underlines that enhanced digitalisation could significantly simplify controls, reduce bureaucracy for beneficiaries and ensure that taxpayers’ money is used more efficiently",
+    "Emphasises that independent media and investigative journalism could play a role in the fight against fraud, corruption, conflicts of interest, and other forms of misuse of public funds"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 231 in favour, 389 against, 33 abstained."
@@ -2943,5 +2947,14 @@
     "code": "CONT",
     "label": "Budgetary Control",
     "short": "Budget Control"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0080/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0080_EN.html",
+    "paragraphs": [
+      73,
+      4,
+      25
+    ]
   }
 }

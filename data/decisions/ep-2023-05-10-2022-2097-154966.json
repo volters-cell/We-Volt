@@ -2590,5 +2590,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on providing sufficient funding and incentives for further research and development of SAF to make them more efficient and affordable and to enhance and open their market",
+    "Encourages the agency to get involved, employing both its expertise and adequate resources, into the Pilot Project on a \"European body for jet fuel standards and safety certification\" under the 2023 Union budget",
+    "Stresses that financial regulation and high management standards have to be respected by all the EU’s institutions"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0098/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0098_EN.html",
+    "paragraphs": [
+      6,
+      9,
+      35
+    ]
+  }
 }

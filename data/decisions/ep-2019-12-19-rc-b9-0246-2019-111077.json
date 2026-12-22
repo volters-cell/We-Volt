@@ -17,7 +17,9 @@
   },
   "document": "RC-B9-0246/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Chinese Government to immediately publish a list of all those in detention and all those who have been released, and to release the full details of persons disappeared in Xinjiang to their families"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 584 in favour, 7 against, 31 abstained. Result derived from the totals."
@@ -2534,5 +2536,12 @@
   "countries": {},
   "topics": [
     "China"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0246/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0246_EN.html",
+    "paragraphs": [
+      7
+    ]
+  }
 }

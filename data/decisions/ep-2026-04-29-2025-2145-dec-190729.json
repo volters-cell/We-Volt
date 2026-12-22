@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2145(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Invites the Court to provide an estimate of the error rate for MFF heading 5",
+    "Invites the European Court of Auditors to provide an estimate of the error rate for MFF heading 4",
+    "Stresses that the Commission's follow-up actions cannot lead to an extension of its competences beyond the scope provided for in the Treaties"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 418 in favour, 207 against, 14 abstained."
@@ -2942,5 +2946,14 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0085/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0085_EN.html",
+    "paragraphs": [
+      189,
+      176,
+      11
+    ]
+  }
 }

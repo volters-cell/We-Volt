@@ -2559,5 +2559,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls, furthermore, for the BoG to work on an ambitious and regularly updated ESS mobility plan at all levels to make school transportation more efficient, more affordable, more accessible and greener",
+    "Calls for additional middle management posts focused on high-quality teaching methodologies and curricula to be introduced at schools, and for all national secondment procedures to be more transparent and open",
+    "Calls for clear responsibilities, transparent decision-making, biennial performance appraisals, and training and development plans for all management staff, including structured induction, at central and school levels"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0205/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0205_EN.html",
+    "paragraphs": [
+      22,
+      19,
+      10
+    ]
+  }
 }

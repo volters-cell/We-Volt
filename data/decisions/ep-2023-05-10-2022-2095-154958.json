@@ -2596,5 +2596,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Takes note of the fact that 23 procurement procedures were processed in 2021",
+    "Notes the Centre’s existing measures and ongoing efforts to secure transparency, prevention and management of conflicts of interest and whistle-blower protection",
+    "Acknowledges that a mistake found by the Court in a 2020 procurement contract was mitigated by the Centre by the cancellation of its irregular contract with effect from 26 February 2021"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0125/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0125_EN.html",
+    "paragraphs": [
+      13,
+      16,
+      15
+    ]
+  }
 }

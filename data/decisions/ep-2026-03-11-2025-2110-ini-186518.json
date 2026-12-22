@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2110(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU delegations on the ground to consistently apply a credible and merit-based approach grounded in respect for the rule of law and protection of human rights",
+    "Calls for greater focus on investment in human capital to foster competitiveness and innovation in the candidate countries and find tangible solutions to youth unemployment",
+    "Considers that the process of preparing for enlargement should proceed in parallel within both the EU and enlargement countries to safeguard the effective functioning of an enlarged Union"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 385 in favour, 147 against, 98 abstained."
@@ -2934,5 +2938,14 @@
   },
   "topics": [
     "Enlargement"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0016/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0016_EN.html",
+    "paragraphs": [
+      29,
+      54,
+      30
+    ]
+  }
 }

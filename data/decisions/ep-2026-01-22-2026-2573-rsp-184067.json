@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2573(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU Delegation to intensify diplomatic engagement and monitoring regarding Lai’s situation and related cases",
+    "Urges the Council to review its 2020 conclusions on Hong Kong and adopt sanctions under the EU Global Human Rights Sanctions Regime against Chief Executive John Lee and all officials responsible for the crackdown on freedoms",
+    "Considers that imprisoning Lai for life would be unacceptable, bringing severe consequences for EU-China relations"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 503 in favour, 9 against, 100 abstained."
@@ -2936,5 +2940,14 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0068/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0068_EN.html",
+    "paragraphs": [
+      7,
+      6,
+      5
+    ]
+  }
 }

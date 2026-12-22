@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2149(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the openness by the Court to the establishment of an annual interinstitutional dialogue between the Court, Parliament, the Council and the Commission, as requested by Parliament in its discharge resolutions",
+    "Welcomes the fact that in order to increase public engagement, the Court has, since 2024, provided citizens with an opportunity to contribute to its work programme by making audit suggestions via the Court’s website",
+    "Notes that, in 2024, neither the European Anti-Fraud Office (OLAF) nor the Ombudsman initiated any investigations involving the Court"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 343 in favour, 160 against, 150 abstained."
@@ -2946,5 +2950,14 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0052/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0052_EN.html",
+    "paragraphs": [
+      69,
+      78,
+      44
+    ]
+  }
 }

@@ -2558,10 +2558,17 @@
     "Energy"
   ],
   "whatItMeans": [
-    "Urges the EU and its Member States to ensure policy coherence for sustainable development across the EU external energy agenda, which should be tailored to local specificities and needs"
+    "Urges the EU and its Member States to ensure policy coherence for sustainable development across the EU external energy agenda, which should be tailored to local specificities and needs",
+    "Calls, more broadly, for a long-term debt-for-climate swap mechanism to be made operational within the framework of the G20 Debt Service Suspension Initiative and for IMF Special Drawing Rights to be rechannelled",
+    "Calls, furthermore, for the EU to pay particular attention to infrastructure and utilities, including construction of and access to sewage systems, and household or community access to wells or water purification systems"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0441/2023",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0441_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0441_EN.html",
+    "paragraphs": [
+      17,
+      52,
+      12
+    ]
   }
 }

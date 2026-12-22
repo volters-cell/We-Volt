@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0226(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Recalls that the Belgian authorities shall ensure that equality between men and women and the integration of the gender perspective are an integral part of and are promoted throughout the implementation period"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 601 in favour, 47 against, 17 abstained."
@@ -2923,5 +2925,12 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0009/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2024-0009_EN.html",
+    "paragraphs": [
+      8
+    ]
+  }
 }

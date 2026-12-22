@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2079(INL)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Requests that the Commission submit, by the first quarter of 2026 on the basis of Articles 50 and 114 TFEU, a proposal for a directive following the recommendations set out in the Annex hereto",
+    "Welcomes the Commission’s commitment to submit a legislative proposal on a 28th legal regime for companies",
+    "Reiterates that companies which voluntarily opt in to the 28th regime should be bound by its rules"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 492 in favour, 144 against, 28 abstained."
@@ -2931,5 +2935,14 @@
     "code": "JURI",
     "label": "Legal Affairs",
     "short": "Legal Affairs"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0269/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0269_EN.html",
+    "paragraphs": [
+      40,
+      1,
+      8
+    ]
   }
 }

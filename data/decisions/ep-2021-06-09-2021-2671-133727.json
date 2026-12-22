@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Strongly emphasises that Members of the European Parliament must be able to conduct their work free from threats and that national governments are responsible for ensuring their protection in their home countries"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 505 in favour, 30 against, 155 abstained. Result derived from the totals."
@@ -2806,5 +2808,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B9-0303/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2021-0303_EN.html",
+    "paragraphs": [
+      42
+    ]
+  }
 }

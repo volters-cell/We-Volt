@@ -16,7 +16,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0004(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes an initiative of the group of European entrepreneurs aiming to revive the brand in Germany, France, Belgium, Italy, and Poland",
+    "Notes that the application relates to 267 targeted beneficiaries made redundant in Tupperware",
+    "Reiterates that assistance from the EGF must not replace actions that are the responsibility of companies, by virtue of national law or collective agreements"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 562 in favour, 53 against, 19 abstained."
@@ -2935,5 +2939,14 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0030/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0030_EN.html",
+    "paragraphs": [
+      6,
+      3,
+      15
+    ]
+  }
 }

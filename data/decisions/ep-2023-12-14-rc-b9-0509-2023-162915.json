@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0509/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Reiterates its call to prosecute and sanction all those responsible for human rights violations and war crimes under the Lukashenka regime"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 489 in favour, 7 against, 42 abstained. Result derived from the totals."
@@ -2203,5 +2205,12 @@
   "countries": {},
   "topics": [
     "Belarus"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0509/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0509_EN.html",
+    "paragraphs": [
+      7
+    ]
+  }
 }

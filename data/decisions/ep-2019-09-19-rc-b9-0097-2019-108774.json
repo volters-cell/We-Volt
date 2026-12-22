@@ -17,7 +17,11 @@
   },
   "document": "RC-B9-0097/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on all Member States of the EU to make a clear and principled assessment of the crimes and acts of aggression perpetrated by the totalitarian communist regimes and the Nazi regime",
+    "Urges the Member States to ensure compliance with the provisions of the Council Framework Decision, to counter organisations that spread hate speech and violence in public spaces and online",
+    "Condemns all manifestations and propagation of totalitarian ideologies, such as Nazism and Stalinism, in the EU"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 535 in favour, 66 against, 52 abstained. Result derived from the totals."
@@ -2713,5 +2717,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0097/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0097_EN.html",
+    "paragraphs": [
+      5,
+      20,
+      6
+    ]
+  }
 }

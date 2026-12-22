@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0141/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU, its Member States and the international community to urgently meet their financial obligations under the 2021 UN Myanmar Humanitarian Response Plan",
+    "Strongly condemns the Myanmar junta’s support for the illegal war Russia is waging in Ukraine"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 646 in favour, 1 against, 20 abstained. Result derived from the totals."
@@ -2713,5 +2716,13 @@
   "countries": {},
   "topics": [
     "Myanmar"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0141/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0141_EN.html",
+    "paragraphs": [
+      17,
+      13
+    ]
+  }
 }

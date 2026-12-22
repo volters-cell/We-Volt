@@ -2618,5 +2618,19 @@
   "countries": {},
   "topics": [
     "Gender equality"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Member States to ensure the full implementation and enforcement of the relevant legislation already in force",
+    "Requests that the Commission add combating gender-based violence as a priority in the next European Gender Strategy by including appropriate policy and legislative and non-legislative measures therein",
+    "Strongly condemns the attempts in some Member States to revoke measures already taken in implementing the Istanbul Convention and in combating violence against women"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0225/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2019-0225_EN.html",
+    "paragraphs": [
+      13,
+      18,
+      3
+    ]
+  }
 }

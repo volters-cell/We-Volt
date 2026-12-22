@@ -15,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Stresses that freedom of religion or belief, freedom of speech and expression, and minority rights are human rights enshrined in Pakistan’s constitution",
+    "Considers the violent demonstrations and attacks against France unacceptable; is deeply concerned by the anti-French sentiment in Pakistan, which has led French nationals and companies to have to leave the country temporarily"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 681 in favour, 3 against, 6 abstained. Result derived from the totals."
@@ -2806,5 +2809,13 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0254/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0254_EN.html",
+    "paragraphs": [
+      6,
+      17
+    ]
+  }
 }

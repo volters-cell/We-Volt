@@ -2287,5 +2287,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the Commission to establish an EU-level database of data on AMR and AMC in human health, animal health and the environment",
+    "Calls on the Commission to put in place exchanges of best practice between the Member States on effective antimicrobial stewardship programmes",
+    "Calls on the Member States to report data on AMR and on antimicrobial consumption to the Global Antimicrobial Resistance and Use Surveillance System (GLASS)[34]"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0258/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2023-0258_EN.html",
+    "paragraphs": [
+      7,
+      16,
+      43
+    ]
+  }
 }

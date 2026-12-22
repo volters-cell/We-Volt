@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2917(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Serbian authorities to immediately restore financing to universities; calls on the competent institutions to ensure the unhindered participation of the academic and research community in projects funded by the EU",
+    "Takes note of the resignation of Prime Minister Vučević, which was confirmed by the National Assembly on 19 March 2025, and of the subsequent appointment of the new government led by Đuro Macut on 16 April 2025"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 457 in favour, 103 against, 72 abstained."
@@ -2931,5 +2934,13 @@
     "Renew",
     "Greens/EFA",
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0459/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0459_EN.html",
+    "paragraphs": [
+      11,
+      8
+    ]
+  }
 }

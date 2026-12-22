@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Calls on the Commission to support pricing models which take account of real production costs",
     "Calls on the Commission to promote the development of research in the field of pain therapy drugs",
-    "Calls on the Commission to develop clear guidance on the role of procurement policy in promoting greener pharmaceuticals"
+    "Calls on the Commission to develop clear guidance on the role of procurement policy in promoting greener pharmaceuticals",
+    "Insists that the pharmaceutical strategy for Europe should consider the objectives of the Zero Pollution Action Plan for water, air and soil"
   ],
   "outcome": {
     "result": "adopted",
@@ -2811,6 +2811,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0317/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0317_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0317_EN.html",
+    "paragraphs": [
+      28,
+      153,
+      156
+    ]
   }
 }

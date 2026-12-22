@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Stresses that EU assistance to civil society organisations should be maintained and strengthened to alleviate the impact of COVID-19"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 609 in favour, 21 against, 64 abstained. Result derived from the totals."
@@ -2819,5 +2821,12 @@
   "countries": {},
   "topics": [
     "Nicaragua"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0317/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0317_EN.html",
+    "paragraphs": [
+      12
+    ]
+  }
 }

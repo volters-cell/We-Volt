@@ -17,7 +17,9 @@
   },
   "document": "RC-B9-0138/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Egyptian authorities to stop blocking the websites of local and international news organisations and human rights organisations and to release all media workers detained for doing their journalistic work"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 118 in favour, 448 against, 70 abstained. Result derived from the totals."
@@ -2600,5 +2602,12 @@
   "countries": {},
   "topics": [
     "Egypt"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0138/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0138_EN.html",
+    "paragraphs": [
+      6
+    ]
+  }
 }

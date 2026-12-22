@@ -2719,5 +2719,15 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Acknowledges that the mandate of the representatives elected in the United Kingdom will automatically cease if and on the day on which the withdrawal of the United Kingdom from the European Union becomes legally effective"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0015/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0015_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

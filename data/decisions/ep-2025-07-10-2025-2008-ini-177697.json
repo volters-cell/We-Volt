@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2008(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Commission to ensure coherence and consistency across all initiatives and legislative measures that may affect biotechnology and biomanufacturing innovations and companies, especially start-ups and scale-ups",
+    "Reiterates the call to double the EU’s research budget and to reach the target of 3 % of EU gross domestic product being devoted to R & D by 2030"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 494 in favour, 83 against, 71 abstained."
@@ -2938,5 +2941,13 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0123/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0123_EN.html",
+    "paragraphs": [
+      4,
+      38
+    ]
+  }
 }

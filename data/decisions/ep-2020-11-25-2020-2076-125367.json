@@ -17,8 +17,8 @@
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission to develop a European export and import strategy for renewable and resource- and energy-efficient technologies",
-    "Calls on the Commission to formalise a process through which low-carbon technologies are made available and affordable for developing countries",
-    "Calls on the Commission to develop, together with Member States, potential tax incentives to boost R&D investments, which have decreased heavily due to the COVID‑19 crisis"
+    "Calls on the Commission to develop, together with Member States, potential tax incentives to boost R&D investments, which have decreased heavily due to the COVID‑19 crisis",
+    "Calls on the Commission to implement as soon as possible the European Unitary Patent, as provided for by the agreement on a unified patent jurisdiction of 19 February 2013"
   ],
   "outcome": {
     "result": "adopted",
@@ -2845,6 +2845,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "A9-0197/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0197_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0197_EN.html",
+    "paragraphs": [
+      60,
+      81,
+      84
+    ]
   }
 }

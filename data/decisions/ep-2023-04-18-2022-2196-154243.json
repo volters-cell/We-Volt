@@ -2605,5 +2605,17 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Expresses concerns about the political and security developments in Libya; urges the Libyan authorities to facilitate the work of EUBAM Libya in the implementation of its mandate and in its entire functional scope",
+    "Stresses that EU civilian crisis management makes important contributions to international peace and security, and plays a key role in implementing the EU’s Integrated Approach to External Conflicts and Crises"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0091/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0091_EN.html",
+    "paragraphs": [
+      41,
+      1
+    ]
+  }
 }

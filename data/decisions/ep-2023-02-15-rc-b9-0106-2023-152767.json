@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0106/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the European Council and the Commission to become more actively involved in securing the release of former President Mikheil Saakashvili and enabling him to receive proper medical treatment abroad",
+    "Emphasises that the case of Mikheil Saakashvili further highlights the importance of implementing genuine reform of the justice system"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 577 in favour, 33 against, 26 abstained. Result derived from the totals."
@@ -2603,5 +2606,13 @@
   "countries": {},
   "topics": [
     "Georgia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0106/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0106_EN.html",
+    "paragraphs": [
+      4,
+      7
+    ]
+  }
 }

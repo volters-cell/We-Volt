@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2020(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the effective implementation of strategies to uphold the rights of persons with disabilities across all sectors and policies",
+    "Calls on the Montenegrin authorities to adopt the Law on Government that should enable an improved governance framework and the optimisation of public administration",
+    "Welcomes the Montenegrin Parliament’s renewed engagement in the Stabilisation and Association Parliamentary Committee"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 470 in favour, 102 against, 77 abstained."
@@ -2929,5 +2933,14 @@
   "countries": {},
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0093/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0093_EN.html",
+    "paragraphs": [
+      33,
+      16,
+      10
+    ]
+  }
 }

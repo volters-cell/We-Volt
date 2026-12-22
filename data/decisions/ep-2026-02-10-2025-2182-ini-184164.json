@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2182(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the ECB to intensify the monitoring of crypto-assets, such as stablecoins",
+    "Calls on the ECB to foster open and constructive internal dialogue; calls for the further enhancement of staff representation frameworks and the ECB’s internal whistleblowing framework",
+    "Invites the ESCB to continue and strengthen its dialogues with national parliaments, which it believes would strengthen the legitimacy and policies of the ESCB"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 443 in favour, 71 against, 117 abstained."
@@ -2942,5 +2946,14 @@
   },
   "topics": [
     "Economy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0002/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0002_EN.html",
+    "paragraphs": [
+      26,
+      34,
+      36
+    ]
+  }
 }

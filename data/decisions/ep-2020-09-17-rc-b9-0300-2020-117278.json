@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Stresses the need to prioritise education and foster rural development to tackle radicalisation, in particular among young people in rural areas",
+    "Underlines that the current security problems further aggravate an already extremely fragile humanitarian situation deriving from high levels of underdevelopment, climate shocks and conflicts",
+    "Believes that the upcoming EU Africa Summit is as an excellent opportunity to better address the issue of this humanitarian tragedy and for the EU to scale up its support to regional and continental organisations"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 616 in favour, 13 against, 57 abstained. Result derived from the totals."
@@ -2794,5 +2798,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0300/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0300_EN.html",
+    "paragraphs": [
+      23,
+      2,
+      18
+    ]
+  }
 }

@@ -2555,5 +2555,17 @@
   "topics": [
     "Poland",
     "Rule of law"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Commission to present a proposal to establish an EU tech lab to monitor the possible use of spyware in the run-up to or during parliamentary elections",
+    "Reiterates its call on the Commission to make full use of all the tools available to address the existing and potential breaches of the values enshrined in Article 2 TEU"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0319/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2023-0319_EN.html",
+    "paragraphs": [
+      10,
+      7
+    ]
+  }
 }

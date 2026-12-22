@@ -17,10 +17,6 @@
   },
   "document": "A9-0045/2019",
   "summary": "",
-  "whatItMeans": [
-    "Requests the Commission to report comprehensively to Parliament on the evolution of the loan disbursements and the corresponding needs for the provisioning of the Guarantee fund for external actions of the EU",
-    "Recalls that MFA loans are just one of the tools available to support Jordan and the option of providing MFA grants under macro-financial assistance could have also been considered"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 654 in favour, 28 against, 11 abstained. Result derived from the totals."
@@ -2836,9 +2832,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "whatItMeansFrom": {
-    "reference": "A9-0045/2019",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2019-0045_EN.html"
-  }
+  "countries": {}
 }

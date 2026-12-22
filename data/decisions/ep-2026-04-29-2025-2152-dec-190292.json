@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2152(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Notes that the Committee did not participate in the Roma Week event in 2024"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 567 in favour, 70 against, 13 abstained."
@@ -2934,5 +2936,12 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0056/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0056_EN.html",
+    "paragraphs": [
+      69
+    ]
+  }
 }

@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0225/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the EU and the UK to coordinate efforts to secure Vladimir Kara-Murza’s release",
+    "Urges the Member States to provide humanitarian visas and other support to Russian dissidents at risk of political prosecution",
+    "Reiterates its call for the diplomatic representations of the EU and its Member States to continue to closely monitor court proceedings against political opponents and their prison conditions"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 508 in favour, 14 against, 31 abstained. Result derived from the totals."
@@ -2263,5 +2267,14 @@
   "countries": {},
   "topics": [
     "Russia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0225/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0225_EN.html",
+    "paragraphs": [
+      6,
+      8,
+      7
+    ]
+  }
 }

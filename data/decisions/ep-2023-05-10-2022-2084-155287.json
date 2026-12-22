@@ -2602,5 +2602,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls for an end to the use of external companies that, according to Yale University's ranking[7], continue to operate in Russia",
+    "Welcomes the progress made, in 2021, in developing the integrated case management system (SIGA) and the possibilities that offers for greater optimisation and automation of the various stages in the processing of cases",
+    "Notes with satisfaction that in the Annual Report for the financial year 2021, the Court of Auditors did not identify any specific issues concerning the CJEU"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0073/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0073_EN.html",
+    "paragraphs": [
+      37,
+      39,
+      4
+    ]
+  }
 }

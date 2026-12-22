@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU Foreign Affairs Council to act swiftly, resolutely and in a united manner to adopt the measures necessary to effectively address the seriousness and urgency of the situation on the ground in Tigray",
+    "Calls on the Member States to halt exports of arms and surveillance technology to Ethiopia that are being used to facilitate attacks on civilians and perpetrate human rights violations until the current crisis is fully solved",
+    "Expresses its support for regional mediation efforts such as those of the African Union mediator President Obasanjo; welcomes, furthermore, the recent appointment of a new EU Special Representative for the Horn of Africa"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 618 in favour, 4 against, 58 abstained. Result derived from the totals."
@@ -2760,5 +2764,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0484/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0484_EN.html",
+    "paragraphs": [
+      20,
+      24,
+      17
+    ]
+  }
 }

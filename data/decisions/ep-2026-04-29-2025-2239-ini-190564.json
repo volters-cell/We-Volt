@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2239(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Member States to strengthen the independence of national oversight bodies",
+    "Urges the Member States to fully implement all Council of Europe GRECO recommendations",
+    "Calls on all Member States to introduce legal recognition of same-sex partnerships, in line with the case-law of the European Court of Human Rights"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 387 in favour, 191 against, 46 abstained."
@@ -2978,5 +2982,14 @@
   },
   "topics": [
     "Rule of law"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0091/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0091_EN.html",
+    "paragraphs": [
+      25,
+      41,
+      101
+    ]
+  }
 }

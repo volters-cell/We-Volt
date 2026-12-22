@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2214(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Member States to pursue prudent fiscal policies with a view to safeguarding the sustainability of public debt",
+    "Notes that 12 Member States are set to have deficits exceeding 3 % of GDP in 2027 and that 10 Member States are under excessive deficit procedures",
+    "Notes the Commission’s recommendation that the overall fiscal stance of the Member States remain broadly neutral in 2026, despite significant disparities across the Member States"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 392 in favour, 219 against, 18 abstained."
@@ -2942,5 +2946,14 @@
   },
   "topics": [
     "Economy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0036/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0036_EN.html",
+    "paragraphs": [
+      7,
+      5,
+      21
+    ]
+  }
 }

@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0571R(APP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Highlights the importance of maintaining the interinstitutional regular dialogue on own resources and calls for a higher frequency of meetings",
+    "Notes with concern the decreased official development assistance (ODA) target from 93 % to 90 % in the Commission proposal; stresses that the Commission should not be able to change this target via delegated acts"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 370 in favour, 201 against, 84 abstained."
@@ -2942,5 +2945,13 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0105/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0105_EN.html",
+    "paragraphs": [
+      113,
+      66
+    ]
+  }
 }

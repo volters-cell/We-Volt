@@ -16,7 +16,9 @@
   },
   "document": "A10-0325/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 524 in favour, 112 against, 6 abstained."
@@ -2614,5 +2616,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0325/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0325_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

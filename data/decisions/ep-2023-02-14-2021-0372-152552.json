@@ -2653,5 +2653,15 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to amend the Commission proposal substantially"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0297/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0297_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

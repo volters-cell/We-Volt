@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0197/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an EU solidarity mechanism to deal with the economic and social consequences of Russia’s war against Ukraine and of the imposed sanctions",
+    "Calls on the Council to impose further sanctions on public figures who are spreading aggressive propaganda in Russia in support of the Russian aggression against Ukraine",
+    "Calls for the EU and its Member States to establish a global anti-corruption sanctions mechanism and to swiftly adopt targeted sanctions against individuals responsible for high-level corruption in Russia and Belarus"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 513 in favour, 22 against, 19 abstained. Result derived from the totals."
@@ -2271,5 +2275,14 @@
   "countries": {},
   "topics": [
     "Ukraine"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0197/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0197_EN.html",
+    "paragraphs": [
+      21,
+      13,
+      24
+    ]
+  }
 }

@@ -2574,5 +2574,17 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Notes that the Centre held its third joint strategy meeting with its key stakeholders in 2021, and that the themes for discussion were chosen based on the third external evaluation amongst others",
+    "Notes that, in 2021, the Centre finalised the implementation of the recommendations from ‘The external strategic and performance review of the ECDC response to COVID-19’ carried out by the Centre in 2020"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0146/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0146_EN.html",
+    "paragraphs": [
+      7,
+      30
+    ]
+  }
 }

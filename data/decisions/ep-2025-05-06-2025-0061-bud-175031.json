@@ -16,7 +16,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0061(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Reiterates that assistance from the EGF must not replace actions which are the responsibility of companies, by virtue of national law or collective agreements",
+    "Notes that the application relates to 2411 workers made redundant in the company Van Hool; notes further that 2397 workers will be targeted beneficiaries in total",
+    "Recalls that the Belgian authorities shall ensure that equality between men and women and the integration of the gender perspective are an integral part of and are promoted throughout the implementation period"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 598 in favour, 48 against, 5 abstained."
@@ -2924,5 +2928,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0080/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0080_EN.html",
+    "paragraphs": [
+      11,
+      3,
+      10
+    ]
+  }
 }

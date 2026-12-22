@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2237(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EIB to establish enhanced stress-testing and risk concentration limits for large strategic projects, and to report to Parliament on aggregate exposure to high-risk single borrowers",
+    "Calls on the EIB and the EIF to support investments in cybersecurity, surveillance and digital technologies, to make Europe more resilient while bolstering existing cooperation mechanisms and protecting essential services",
+    "Welcomes the close and structured cooperation established with the NATO Innovation Fund to ensure synergies and avoid the duplication of efforts, particularly in scaling up technologies where private capital is insufficient"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 377 in favour, 254 against, 31 abstained."
@@ -2939,5 +2943,14 @@
     "code": "CONT",
     "label": "Budgetary Control",
     "short": "Budget Control"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0086/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0086_EN.html",
+    "paragraphs": [
+      42,
+      29,
+      16
+    ]
   }
 }

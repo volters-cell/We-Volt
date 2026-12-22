@@ -2184,5 +2184,15 @@
   "topics": [
     "Cyprus",
     "Migration"
-  ]
+  ],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0082/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0082_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

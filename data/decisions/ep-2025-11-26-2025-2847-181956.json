@@ -17,7 +17,9 @@
   },
   "document": "B10-0501/2025",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to submit a new delegated act that provides legal certainty while protecting the integrity of the EU sustainable finance framework, in line with the concerns raised in this resolution"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 269 in favour, 337 against, 55 abstained."
@@ -2700,5 +2702,12 @@
   "countries": {},
   "topics": [
     "Defence and security"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0501/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0501_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

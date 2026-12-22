@@ -2552,5 +2552,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Urges that completion of the core TEN-T rail network shall be a key priority; calls for a new European Investment Bank (EIB) support for investment in rail, and measures to prepare the ground for the renaissance of rail",
+    "Notes that the budget outturn in 2021 was EUR 69 638, down from EUR 114 225 in 2020",
+    "Stresses that financial regulation and high management standards have to be respected by all the EU’s institutions"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0100/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0100_EN.html",
+    "paragraphs": [
+      14,
+      2,
+      37
+    ]
+  }
 }

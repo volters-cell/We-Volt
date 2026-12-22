@@ -16,7 +16,9 @@
   },
   "document": "A9-0161/2024",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to substantially amend the Commission proposal"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 525 in favour, 32 against, 21 abstained."
@@ -2361,5 +2363,12 @@
   "countries": {},
   "topics": [
     "Digital and tech"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0161/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2024-0161_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

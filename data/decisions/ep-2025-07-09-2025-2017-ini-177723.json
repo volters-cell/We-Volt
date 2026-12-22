@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2017(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for urgent steps to ensure judicial independence and institutional integrity",
+    "Welcomes the progress made by Albania in improving data transmission to Eurostat",
+    "Welcomes the ratification by Albania of bilateral agreements on the coordination of social security systems with Croatia, Montenegro and Bulgaria"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 502 in favour, 120 against, 64 abstained."
@@ -2929,5 +2933,14 @@
   "countries": {},
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0106/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0106_EN.html",
+    "paragraphs": [
+      31,
+      19,
+      59
+    ]
+  }
 }

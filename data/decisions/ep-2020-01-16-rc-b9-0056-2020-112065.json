@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0056/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Condemns in particular the recent increase in violence against ethnic and religious communities, including the targeting of religious institutions and worshippers",
+    "Condemns all attacks on humanitarian aid personnel or facilities, and urges measures to ensure the safety of aid workers and a secure environment for humanitarian organisations to carry out their essential work",
+    "Supports the objectives of the Peace and Security Architecture Operations project led by the EU and ECOWAS; encourages strong Member State support to contribute to capacity building and conflict resolution in West Africa"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 629 in favour, 39 against, 6 abstained. Result derived from the totals."
@@ -2742,5 +2746,14 @@
   "topics": [
     "Nigeria",
     "Justice and policing"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0056/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0056_EN.html",
+    "paragraphs": [
+      2,
+      20,
+      12
+    ]
+  }
 }

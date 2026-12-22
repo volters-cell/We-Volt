@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0331/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the Commission’s formal recommendation to grant EU candidate status to Ukraine and the Republic of Moldova and a European perspective for Georgia",
+    "Reiterates its call on the EU institutions to speed up the necessary steps to make EU decision-making more efficient"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 529 in favour, 45 against, 14 abstained. Result derived from the totals."
@@ -2397,5 +2400,13 @@
   "countries": {},
   "topics": [
     "Ukraine"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0331/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0331_EN.html",
+    "paragraphs": [
+      2,
+      14
+    ]
+  }
 }

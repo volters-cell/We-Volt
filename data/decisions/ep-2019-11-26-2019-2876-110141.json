@@ -2731,5 +2731,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the Member States to guarantee children’s right to education on the basis of equal opportunity",
+    "Calls for the EU and its Member States to invest in public services for children, including childcare, education and health",
+    "Calls on the Member States to fully implement the EU Anti-Trafficking Directive [12] with a special focus on preventive measures in line with its Article 18"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0178/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2019-0178_EN.html",
+    "paragraphs": [
+      24,
+      17,
+      33
+    ]
+  }
 }

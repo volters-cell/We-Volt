@@ -17,8 +17,8 @@
   "summary": "",
   "whatItMeans": [
     "Insists on the need for an EU-wide strategy against LAWS and a ban on so-called ‘killer robots’",
-    "Calls on the Commission to support the research, development, deployment and use of AI for preserving peace and preventing conflicts",
-    "Calls on the Commission to facilitate research into and discourse on opportunities of using AI in disaster relief, crisis prevention, and upholding peace"
+    "Calls for the anthropomorphisation of LAWS to be prohibited in order to rule out any possibility of confusing humans with robots",
+    "Calls on the Commission to support the research, development, deployment and use of AI for preserving peace and preventing conflicts"
   ],
   "outcome": {
     "result": "adopted",
@@ -2853,6 +2853,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0001/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0001_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0001_EN.html",
+    "paragraphs": [
+      29,
+      40,
+      42
+    ]
   }
 }

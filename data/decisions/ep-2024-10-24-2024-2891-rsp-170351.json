@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2891(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expresses its gratitude for Taiwan’s help and assistance during the COVID-19 pandemic",
+    "Underlines that UN Resolution 2758 takes no position on Taiwan; strongly rejects and refutes the PRC’s attempts to distort history and international rules",
+    "Underlines that in Taiwan it is up to the people to democratically decide how they want to live and that the status quo in the Taiwan Strait must not be unilaterally changed by the use or threat of force"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 432 in favour, 60 against, 71 abstained."
@@ -2931,5 +2935,14 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0134/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2024-0134_EN.html",
+    "paragraphs": [
+      16,
+      5,
+      7
+    ]
+  }
 }

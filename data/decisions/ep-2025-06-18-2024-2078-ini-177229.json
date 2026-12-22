@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2078(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to enhance transparency and accountability in all of its communications, visits and meetings, especially with high-level national actors",
+    "Calls for the introduction of specific aggravating circumstances in criminal law for offences committed against journalists when such acts are motivated by or connected to their professional activities",
+    "Calls on the Member States to ensure that the national coordinators established under the DSA are fully empowered to perform their role in facilitating information exchange and cooperation at the European level"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 405 in favour, 210 against, 36 abstained."
@@ -2945,5 +2949,14 @@
   "countries": {},
   "topics": [
     "Rule of law"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0100/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0100_EN.html",
+    "paragraphs": [
+      28,
+      35,
+      42
+    ]
+  }
 }

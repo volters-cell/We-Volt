@@ -2099,5 +2099,17 @@
   "countries": {},
   "topics": [
     "Israel and Palestine"
-  ]
+  ],
+  "whatItMeans": [
+    "Condemns the spike in antisemitism, anti-Muslim hatred and racism across Europe",
+    "Reiterates that respect for human rights and democratic principles constitutes an essential component of the EU-Israel Association Agreement"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0068/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0068_EN.html",
+    "paragraphs": [
+      22,
+      13
+    ]
+  }
 }

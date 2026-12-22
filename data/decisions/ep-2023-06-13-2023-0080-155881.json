@@ -2540,5 +2540,19 @@
   "countries": {},
   "topics": [
     "Climate"
-  ]
+  ],
+  "whatItMeans": [
+    "Takes note of Draft amending budget No 1/2023 as submitted by the Commission",
+    "Stresses the importance of ensuring the correct and consistent application of the GDPR and welcomes therefore the proposal to increase appropriations for the EDPS",
+    "Recalls that the Commission should provide detailed information on the various changes proposed, such as the legislative financial statements, in order to allow the budgetary authority to properly assess the budgetary changes"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0209/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0209_EN.html",
+    "paragraphs": [
+      1,
+      6,
+      3
+    ]
+  }
 }

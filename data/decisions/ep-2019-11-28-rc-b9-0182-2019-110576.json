@@ -17,7 +17,11 @@
   },
   "document": "RC-B9-0182/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the authorities of the Russian Federation and Belarus to comply with the Republic of Lithuania’s requests for mutual legal assistance in the 13 January case",
+    "Calls on the Russian authorities to cease the irresponsible disinformation and propaganda statements made by Russian Federation officials regarding the 13 January case",
+    "Calls on all Member States to refrain from transferring any personal data to Russia that could be used in criminal proceedings against Lithuanian judges, prosecutors and investigators"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 493 in favour, 43 against, 86 abstained. Result derived from the totals."
@@ -2560,5 +2564,14 @@
   "countries": {},
   "topics": [
     "Russia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0182/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0182_EN.html",
+    "paragraphs": [
+      10,
+      11,
+      14
+    ]
+  }
 }

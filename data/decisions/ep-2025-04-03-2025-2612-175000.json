@@ -2174,5 +2174,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the Commission and the Member States to increase humanitarian aid to address the urgent needs of displaced persons and vulnerable communities in the DRC, ensuring safe access to food, medical care and shelter",
+    "Deplores the fact that Rwanda announced the termination of its diplomatic relations with Belgium, and expresses its solidarity with Belgium",
+    "Underlines the role of communities, including religious communities and faith-based organisations in the DRC, in promoting peace, social cohesion and the well-being of local communities"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0211/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0211_EN.html",
+    "paragraphs": [
+      15,
+      21,
+      13
+    ]
+  }
 }

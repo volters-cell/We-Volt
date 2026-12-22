@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Russian authorities to withdraw all mercenaries from eastern Ukraine and Crimea",
+    "Calls on the EU Member States and their allies to step up the sharing of intelligence on the Wagner Group and its affiliates",
+    "Calls for the matter of the activities of the Wagner Group and other private military companies in Africa to be thoroughly discussed during the upcoming EU-Africa Summit"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 585 in favour, 40 against, 43 abstained. Result derived from the totals."
@@ -2715,5 +2719,14 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0560/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0560_EN.html",
+    "paragraphs": [
+      15,
+      10,
+      13
+    ]
+  }
 }

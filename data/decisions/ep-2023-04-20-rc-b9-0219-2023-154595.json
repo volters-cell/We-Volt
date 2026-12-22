@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0219/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the universal abolishment of the death penalty",
+    "Calls for the universal decriminalisation of homosexuality and transgender identity",
+    "Expresses its support and admiration for the Ugandan parliamentarians and civil society representatives who had the courage to stand up and publicly speak out against the Bill"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 416 in favour, 62 against, 36 abstained. Result derived from the totals."
@@ -2104,5 +2108,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0219/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0219_EN.html",
+    "paragraphs": [
+      25,
+      24,
+      4
+    ]
+  }
 }

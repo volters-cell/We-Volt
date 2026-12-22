@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Commission to raise with Madagascar the issue of Malagasy mining companies using child labour so as to ascertain that no part of their production is directly or indirectly imported into the EU",
+    "Calls for the EU as main player for human rights in the world to take the lead in the eradication of child labour and in taking immediate and effective measures to end child labour by 2025 in all its forms",
+    "Recommends that the European External Action Service (EEAS) prioritise the protection and promotion of children’s rights and the eradication of child labour in the next EU Action Plan for Democracy and Human Rights"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 298 in favour, 297 against, 32 abstained. Result derived from the totals."
@@ -2557,5 +2561,14 @@
   "countries": {},
   "topics": [
     "Jobs and workers"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0102/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0102_EN.html",
+    "paragraphs": [
+      11,
+      16,
+      17
+    ]
+  }
 }

@@ -2756,11 +2756,17 @@
     "Ukraine"
   ],
   "whatItMeans": [
+    "Calls for the EU institutions to assess the environmental impact of the war on the region",
     "Insists that all future sanctions must continue to be closely coordinated with transatlantic allies and like-minded international partners in order to maximise their effectiveness",
-    "Condemns in the strongest possible terms the Russian Federation’s illegal, unprovoked and unjustified military aggression against and invasion of Ukraine, as well as the involvement of Belarus in this aggression"
+    "Calls for the EU and the Member States to terminate the software licences for military and civilian equipment in Russia and Belarus, especially those used for communication and satellite navigation"
   ],
   "whatItMeansFrom": {
     "reference": "B9-0123/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0123_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0123_EN.html",
+    "paragraphs": [
+      45,
+      18,
+      29
+    ]
   }
 }

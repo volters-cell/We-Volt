@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Urges that the measures taken must not hamper EU competitiveness",
     "Calls on the Commission to include methane in the zero-pollution monitoring framework",
-    "Calls on the Commission to continue a close dialogue with regulators, as outlined in the Commission’s methane strategy"
+    "Calls on the Commission to estimate the contribution of imported agri-food products to EU anthropogenic methane emissions through the EDGAR-FOOD database",
+    "Urges the Commission to support Member States in the collection of data regarding the carbon sequestration potential of grassland in order to allow for a more targeted approach to climate policy"
   ],
   "outcome": {
     "result": "adopted",
@@ -2839,6 +2839,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0277/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0277_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0277_EN.html",
+    "paragraphs": [
+      12,
+      34,
+      41
+    ]
   }
 }

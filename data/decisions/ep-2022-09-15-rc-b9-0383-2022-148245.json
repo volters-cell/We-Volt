@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0383/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Nicaragua to initiate an inclusive national dialogue to ensure a peaceful and democratic solution to the political, social and human rights crisis",
+    "Asks its Conference of Presidents to authorise the dispatching of a fact-finding mission to monitor the situation in Nicaragua",
+    "Reiterates its call for the immediate extradition of Alessio Casimirri to Italy"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 538 in favour, 16 against, 28 abstained. Result derived from the totals."
@@ -2387,5 +2391,14 @@
   "countries": {},
   "topics": [
     "Nicaragua"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0383/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0383_EN.html",
+    "paragraphs": [
+      11,
+      17,
+      16
+    ]
+  }
 }

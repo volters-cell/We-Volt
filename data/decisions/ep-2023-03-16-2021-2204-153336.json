@@ -2170,5 +2170,19 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Member States to facilitate the issuance of short-term, multiple-entry visas for HRDs seeking to travel to Europe for advocacy or professional training purposes",
+    "Calls for the Guidelines to be translated into the local languages of third countries and made publicly available, in an easily accessible manner, on the website of each EU delegation",
+    "Insists that the Commission abide by the interinstitutional agreement and systematically provide a written response to all resolutions by the Committee on Foreign Affairs / DROI, including this one"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0034/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0034_EN.html",
+    "paragraphs": [
+      45,
+      67,
+      54
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0176(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an establishment of the Single Seat of the European Parliament",
+    "Calls for consistent and sustainable budgeting for all gender-related activities in the EU Defence and Security sector, in line with the EU Action Plan on Women, Peace and Security",
+    "Demands an increase of the support to the Turkish-Cypriot line by EUR 1 million above DB in order to finance the Committee on Missing Persons in Cyprus and support the bi-communal Technical Committee on Cultural Heritage"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 233 in favour, 360 against, 59 abstained."
@@ -2993,5 +2997,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0008/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2024-0008_EN.html",
+    "paragraphs": [
+      88,
+      81,
+      46
+    ]
+  }
 }

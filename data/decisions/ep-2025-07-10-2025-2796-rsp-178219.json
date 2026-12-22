@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2796(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Demands that he be granted an enforceable right to compensation and other reparations, in accordance with international law",
+    "Condemns Ryan Cornelius’s arbitrary and prolonged detention and calls for him and all other arbitrarily detained persons to be released immediately and unconditionally"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 511 in favour, 50 against, 75 abstained."
@@ -2949,5 +2952,13 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0328/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0328_EN.html",
+    "paragraphs": [
+      2,
+      1
+    ]
+  }
 }

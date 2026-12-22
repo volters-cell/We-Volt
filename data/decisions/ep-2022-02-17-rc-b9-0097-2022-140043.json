@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0097/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Philippines to amend or repeal legislation which continues to discriminate against women and to promote and protect women’s rights",
+    "Calls on the Member States to refrain from all exports of arms, surveillance technology and other equipment that can be used for internal repression by the Philippine authorities",
+    "Calls on the government to amend the Anti-Terrorism Act and its implementing rules and regulations in order to bring them into line with international standards on counter-terrorism"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 627 in favour, 26 against, 31 abstained. Result derived from the totals."
@@ -2781,5 +2785,14 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0097/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0097_EN.html",
+    "paragraphs": [
+      12,
+      23,
+      15
+    ]
+  }
 }

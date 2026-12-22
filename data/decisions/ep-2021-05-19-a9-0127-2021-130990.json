@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Calls on the Commission and the Member States to support the use of AI in the area of digitalised cultural heritage",
-    "Calls on the Commission to take more effective steps to protect the personal data of pupils and teachers in the education sphere",
-    "Calls on the Commission to launch an EU-level education plan on digital and AI literacy, in coordination with the Member States, with a particular focus on school students and youth"
+    "Calls on the Commission to lay down rules designed to guarantee effective data interoperability in order to make content purchased on a platform accessible via any digital tool irrespective of brand",
+    "Calls on the Commission to put forward a comprehensive set of provisions designed to regulate AI applications on a horizontal basis and to supplement them with sector-specific rules, for example for audiovisual media services",
+    "Believes that AI is becoming increasingly useful for the CCSI in creation and production activities"
   ],
   "outcome": {
     "result": "adopted",
@@ -2839,6 +2839,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0127/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0127_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0127_EN.html",
+    "paragraphs": [
+      76,
+      23,
+      69
+    ]
   }
 }

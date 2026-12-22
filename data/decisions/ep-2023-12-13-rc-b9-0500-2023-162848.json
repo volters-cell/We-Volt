@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0500/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to take into account the ongoing reflections on the long-term reform perspectives of EU policies in the enlargement process",
+    "Calls on the next College of Commissioners to nominate a Commissioner for Enlargement, as well as to restore the Directorate-General for Enlargement",
+    "Calls for consideration to be given to appointing an EU chief negotiator, who would be accountable to the European Parliament, to carry out negotiations under a broad mandate for each country"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 468 in favour, 99 against, 58 abstained. Result derived from the totals."
@@ -2551,5 +2555,14 @@
   "countries": {},
   "topics": [
     "Enlargement"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0500/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0500_EN.html",
+    "paragraphs": [
+      20,
+      23,
+      15
+    ]
+  }
 }

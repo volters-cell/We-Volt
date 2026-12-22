@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0281/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU institutions, in particular the Commission, to seek political support from like-minded international partners and organisations, in particular the UN General Assembly, for the establishment of this tribunal",
+    "Calls on the Russian authorities to end immediately the forced displacement of Ukrainian citizens and to permit the Ukrainian citizens forcibly displaced to the territory of the Russian Federation to return safely to Ukraine",
+    "Regrets that Interpol’s constitution does not provide for the possibility to suspend membership and calls on Interpol to at least suspend the access of Russia’s National Central Bureau to Interpol’s databases"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 61 in favour, 452 against, 52 abstained. Result derived from the totals."
@@ -2305,5 +2309,14 @@
   "countries": {},
   "topics": [
     "Ukraine"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0281/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0281_EN.html",
+    "paragraphs": [
+      13,
+      9,
+      23
+    ]
+  }
 }

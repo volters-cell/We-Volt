@@ -2832,6 +2832,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "B9-0123/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0123_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0123_EN.html",
+    "paragraphs": [
+      35,
+      60,
+      61
+    ]
   }
 }

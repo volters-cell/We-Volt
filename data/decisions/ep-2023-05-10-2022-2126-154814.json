@@ -2553,5 +2553,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Regrets that there was no call launched in 2021 for proposals",
+    "Welcomes the introduction of the digital signature; encourages the Undertaking to work towards further digitalisation",
+    "Deplores that, in the year 2021, OLAF issued the conclusions and its reports regarding two cases pertaining to grants of Clean Sky 1 and Clean Sky 2 and that the alleged fraud was confirmed in both cases"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0078/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0078_EN.html",
+    "paragraphs": [
+      11,
+      22,
+      29
+    ]
+  }
 }

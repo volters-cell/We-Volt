@@ -17,7 +17,10 @@
   },
   "document": "RC-B9-0251/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Insists on the return of confiscated property and the restoration of suspended licences to news outlets, and insists that these outlets be allowed to carry out their work without any obstacles or retaliation",
+    "Asks for the Amnesty Law and the Law on Comprehensive Care for Victims to be reviewed in order to guarantee victims’ right to truth, justice and adequate reparation"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 560 in favour, 12 against, 43 abstained. Result derived from the totals."
@@ -2513,5 +2516,13 @@
   "topics": [
     "Nicaragua",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0251/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0251_EN.html",
+    "paragraphs": [
+      6,
+      5
+    ]
+  }
 }

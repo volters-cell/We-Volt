@@ -18,7 +18,9 @@
   },
   "document": "A10-0317/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for Article 25(6) and Article 42(1) of Regulation (EU) 2017/1939 to be amended so that decisions of the authority designated under Article 25(6) of that Regulation are subject to review before a court"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 427 in favour, 108 against, 45 abstained."
@@ -2373,5 +2375,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0317/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0317_EN.html",
+    "paragraphs": [
+      33
+    ]
+  }
 }

@@ -15,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expects that the opening of negotiations on cluster 4 on the green agenda and sustainable connectivity, (chapters 14, 15, 21 and 27) will be accomplished by a renewed drive to fully implement EU standards",
+    "Expresses deep concerns over the alleged forced labour, violation of human rights and human trafficking of around 500 Vietnamese people at the Chinese Linglong Tire factory construction site in Serbia"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 586 in favour, 53 against, 44 abstained. Result derived from the totals."
@@ -2776,5 +2779,13 @@
   "topics": [
     "Western Balkans",
     "Environment"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0600/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0600_EN.html",
+    "paragraphs": [
+      13,
+      1
+    ]
+  }
 }

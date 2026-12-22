@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/3025(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on European businesses, particularly hauliers, to reassess the security risks associated with operating in Belarus and to take appropriate protective measures",
+    "Calls for deeper EU–Ukraine cooperation on drone technologies, counter-UAV systems, cyber protection and hybrid-threat resilience, recognising Ukraine’s expertise as strategically valuable for EU security",
+    "Expresses its full solidarity with Lithuania and other Member States targeted by Belarusian hybrid attacks; reiterates that threats to one Member State’s security affect the EU as a whole and require a united response"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 438 in favour, 37 against, 48 abstained."
@@ -2936,5 +2940,14 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0571/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0571_EN.html",
+    "paragraphs": [
+      17,
+      12,
+      3
+    ]
+  }
 }

@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2246(BUI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for increased and targeted funding to promote cooperation with central Asian countries, given their strategic relevance for the EU",
+    "Emphasises the need for additional funding for the European Solidarity Corps programme, which has a proven track record of strengthening social cohesion, intercultural understanding and community engagement"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 389 in favour, 191 against, 75 abstained."
@@ -2938,5 +2941,13 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0044/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0044_EN.html",
+    "paragraphs": [
+      49,
+      21
+    ]
+  }
 }

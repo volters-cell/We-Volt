@@ -17,9 +17,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Requests the Commission to consider recent national case law setting 30 minutes as the time span for service providers to take down infringing content and to clarify the notion of “expeditious” with regard to live content",
-    "Notes the rise of “smart contracts” such as those based on distributed ledger technologies without a clear legal framework",
-    "Stresses that content hosting platforms must be transparent in the processing of algorithms and of the data used to train them"
+    "Stresses that content hosting platforms must be transparent in the processing of algorithms and of the data used to train them",
+    "Notes the rise of so-called smart contracts such as those based on distributed ledger technologies without a clear legal framework",
+    "Emphasises the importance of ensuring that the use of digital services in the Union is fully governed by Union law under the jurisdiction of Union courts"
   ],
   "outcome": {
     "result": "adopted",
@@ -2815,6 +2815,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0177/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0177_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0177_EN.html",
+    "paragraphs": [
+      13,
+      32,
+      39
+    ]
   }
 }

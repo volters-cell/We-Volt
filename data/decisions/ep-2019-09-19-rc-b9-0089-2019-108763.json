@@ -17,7 +17,11 @@
   },
   "document": "RC-B9-0089/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EEAS to report back on the actions taken regarding Parliament’s previous resolutions on Iran",
+    "Calls on the Iranian authorities to ensure that women are allowed access to all stadiums, without discrimination or risk of persecution",
+    "Calls on Iran to cooperate with the UN Special Rapporteur on the situation of human rights in Iran, including by allowing him to enter the country"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 608 in favour, 7 against, 46 abstained. Result derived from the totals."
@@ -2705,5 +2709,14 @@
   "topics": [
     "Iran",
     "Gender equality"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0089/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0089_EN.html",
+    "paragraphs": [
+      18,
+      8,
+      15
+    ]
+  }
 }

@@ -2572,5 +2572,19 @@
   "countries": {},
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on BiH to fully align with the EU’s visa policy to ensure a well-managed migration and security environment",
+    "Urges BiH to align its legislation and take action on anti-money laundering and countering the financing of terrorism",
+    "Calls on political and religious leaders in BiH to work towards promoting unity, inclusivity, reconciliation and peace; condemns all inflammatory rhetoric and warmongering that fuel tensions and divisions in BiH society"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0229/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0229_EN.html",
+    "paragraphs": [
+      78,
+      44,
+      47
+    ]
+  }
 }

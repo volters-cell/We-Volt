@@ -2548,5 +2548,19 @@
   "countries": {},
   "topics": [
     "Environment"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Commission to tackle disparities in levels of development, including shortfalls in institutional and administrative capacities, infrastructure interconnections and trade relations",
+    "Invites the European Council to submit to the Commission a detailed macro-regional strategy for the Mediterranean with a view to its approval under the Spanish Presidency of the Union in the second half of 2023",
+    "Deplores the continuous degradation of the environment in the Mediterranean basin, the loss of biodiversity and the increasing air and marine pollution"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0094/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0094_EN.html",
+    "paragraphs": [
+      22,
+      30,
+      2
+    ]
+  }
 }

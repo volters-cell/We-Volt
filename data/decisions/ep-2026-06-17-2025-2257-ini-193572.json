@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2257(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for targeted restrictive measures against those responsible for human rights violations in the occupied territories building on precedents such as the 2018 ‘Otkhozoria–Tatunashvili List’",
+    "Expresses concern about pressure placed on and legal proceedings brought against the independent media; emphasises that media pluralism and the safety of journalists are essential prerequisites for a democratic society",
+    "Notes with concern the aggressive rhetoric against the United States, the United Kingdom and other allies"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 436 in favour, 145 against, 47 abstained."
@@ -2929,5 +2933,14 @@
   "countries": {},
   "topics": [
     "Georgia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0140/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0140_EN.html",
+    "paragraphs": [
+      53,
+      36,
+      9
+    ]
+  }
 }

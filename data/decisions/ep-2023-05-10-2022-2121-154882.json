@@ -2576,5 +2576,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Welcomes the signature of a memorandum of understanding with the Fundamental Rights Agency which would contribute to ensure the Agency’s compliance with fundamental rights",
+    "Commends that, according to the Court’s report, in the area of procurement and contract management, all follow-up actions regarding the Court’s observations from previous years have been completed",
+    "Welcomes the establishment of the Europol Data Protection Experts Network, which is used as a channel to present projects, best practices and events linked to data protection in a law enforcement context"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0138/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0138_EN.html",
+    "paragraphs": [
+      13,
+      24,
+      10
+    ]
+  }
 }

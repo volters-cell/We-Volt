@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0107/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Commission to ensure that these partnerships support the transition to green industry in the EU and in partner countries",
+    "Insists on the importance of predictability, certainty and long-term signals to investors and other economic agents for facilitating and boosting the vital changes across the economy",
+    "Calls on the Commission to carry out a clear assessment of the costs and investment gaps, also taking into account the IRA and its impact on the Union as a whole and in individual Member States"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 310 in favour, 155 against, 100 abstained. Result derived from the totals."
@@ -2315,5 +2319,14 @@
   "countries": {},
   "topics": [
     "Trade"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0107/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0107_EN.html",
+    "paragraphs": [
+      48,
+      13,
+      18
+    ]
+  }
 }

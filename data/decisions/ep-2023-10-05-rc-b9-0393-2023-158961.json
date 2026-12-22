@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0393/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Condemns the inaction of Russian ‘peacekeepers’ and the overall role played by Russia, which for decades has fuelled the conflict and used it for its own political gains"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 491 in favour, 9 against, 36 abstained. Result derived from the totals."
@@ -2195,5 +2197,12 @@
   "countries": {},
   "topics": [
     "Armenia and Azerbaijan"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0393/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0393_EN.html",
+    "paragraphs": [
+      13
+    ]
+  }
 }

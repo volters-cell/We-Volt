@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0252(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Takes note of Draft amending budget 5/2024 as submitted by the Commission",
+    "Notes that the increased payment needs are almost entirely covered through revenue from fines and penalties, in particular the EUR 2,4 billion competition fine imposed on Google for antitrust infringements"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 525 in favour, 75 against, 81 abstained."
@@ -2933,5 +2936,13 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0017/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2024-0017_EN.html",
+    "paragraphs": [
+      1,
+      4
+    ]
+  }
 }

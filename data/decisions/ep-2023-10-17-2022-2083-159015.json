@@ -16,7 +16,9 @@
   },
   "document": "A9-0274/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Strongly regrets that once again for the financial year 2021, the Council was the only Union institution that refused to cooperate with Parliament in the discharge procedure, compelling Parliament to refuse discharge"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 577 in favour, 25 against, 24 abstained. Result derived from the totals."
@@ -2563,5 +2565,12 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0274/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0274_EN.html",
+    "paragraphs": [
+      1
+    ]
+  }
 }

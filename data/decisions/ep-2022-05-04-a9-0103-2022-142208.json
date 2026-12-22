@@ -2621,12 +2621,17 @@
     "The EU budget"
   ],
   "whatItMeans": [
-    "Welcomes the fact that the Court has stated that it has obtained reasonable assurance that the EMA’s annual accounts for 2020 are reliable and that the underlying transactions are legal and regular",
-    "Welcomes the level of assistance that EMA has provided to companies developing vaccines and medicines against COVID-19; lauds its consistently scientific approach, which places the health of Union citizens above all else",
-    "Notes that EMA's final budget for the financial year 2020 was EUR 369 749 000, representing an increase of 6,63% compared to 2019"
+    "Notes that the Court found a weakness in the Agency's process for appointing selection panels for recruitment; welcomes the measures the Agency has taken to address this issue",
+    "Highlights the fact that, in 2020, the Agency recommended 97 new human medicines for marketing authorisation, including 39 new active substances, and 20 new veterinary medicines, including 13 new active substances",
+    "Notes that the Agency developed and implemented a communication plan for 2020 that aimed to broaden the reach of its communication activities, especially those related to the unprecedented situation of the COVID-19 pandemic"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0103/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0103_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0103_EN.html",
+    "paragraphs": [
+      21,
+      7,
+      44
+    ]
   }
 }

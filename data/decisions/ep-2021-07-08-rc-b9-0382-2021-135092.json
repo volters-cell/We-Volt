@@ -15,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Iran to allow visits by and fully cooperate with all special procedures of the UN Human Rights Council, including the UN Special Rapporteur on the situation of human rights in the Islamic Republic of Iran",
+    "Deplores Iran’s established policy of arbitrary detention of EU, UK and other nationals to extract political confessions"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 666 in favour, 5 against, 16 abstained. Result derived from the totals."
@@ -2791,5 +2794,13 @@
   "countries": {},
   "topics": [
     "Iran"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0382/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0382_EN.html",
+    "paragraphs": [
+      10,
+      2
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2057(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to swiftly present the announced European Care Deal, recognising long-term care as a social responsibility rather than a private one",
+    "Calls on the EU institutions to develop programmes under their internal staff policies for traineeship and apprenticeship opportunities for persons with disabilities",
+    "Calls on the Commission to include clear and measurable targets and indicators in the updated strategy in order to reinforce the monitoring of its implementation by the Member States"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 490 in favour, 9 against, 109 abstained."
@@ -2920,5 +2924,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0211/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0211_EN.html",
+    "paragraphs": [
+      110,
+      121,
+      13
+    ]
+  }
 }

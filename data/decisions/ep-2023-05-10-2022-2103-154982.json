@@ -2552,5 +2552,15 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Highlights the role of the Agency in offering capacity-building and training to third countries and the Agency’s crucial role in securing a level playing field with all coastal states"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0112/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0112_EN.html",
+    "paragraphs": [
+      11
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on all parties to the conflict to guarantee the safe and free movement of civilians and to ensure that the right of freedom of assembly is upheld",
+    "Calls on Ethiopia’s central government and the TPLF to take immediate action to de-escalate the conflict; insists that all actors strictly follow a human-centred security approach",
+    "Calls for the urgent mobilisation, as well as the structured and concerted deployment, of additional resources by the EU and its Member States to address all-encompassing needs triggered by the conflict"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 643 in favour, 5 against, 46 abstained. Result derived from the totals."
@@ -2819,5 +2823,14 @@
   "countries": {},
   "topics": [
     "Ethiopia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0383/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0383_EN.html",
+    "paragraphs": [
+      13,
+      3,
+      18
+    ]
+  }
 }

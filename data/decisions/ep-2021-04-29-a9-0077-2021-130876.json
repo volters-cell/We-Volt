@@ -18,9 +18,9 @@
   },
   "summary": "",
   "whatItMeans": [
+    "Calls upon the Agency to aim its focus on disseminating the results of its research to the general public",
     "Welcomes the efforts made by the Centre to create an environment-friendly working frame",
-    "Regrets that the Management Board has did not manage in 2019 to decide on a language arrangement for the Agency",
-    "Regrets that the Management Board has still not managed in 2019 to decide on a language arrangement for the Agency"
+    "Regrets that the Management Board has did not manage in 2019 to decide on a language arrangement for the Agency"
   ],
   "outcome": {
     "result": "adopted",
@@ -2821,6 +2821,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0077/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0077_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0077_EN.html",
+    "paragraphs": [
+      9,
+      29,
+      16
+    ]
   }
 }

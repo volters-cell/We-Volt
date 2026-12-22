@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0147/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Reiterates its full support for the proposals it put forward to strengthen transparency, integrity and accountability, as set out in its resolution of 15 December 2022"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 401 in favour, 3 against, 133 abstained. Result derived from the totals."
@@ -2232,5 +2234,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0147/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0147_EN.html",
+    "paragraphs": [
+      5
+    ]
+  }
 }

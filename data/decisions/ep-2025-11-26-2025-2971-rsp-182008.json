@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2971(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the immediate suspension across the EU of the marketplaces of the platforms concerned until such clarification has been achieved",
+    "Condemns Shein’s refusal to appear before a fact-finding mission of a national parliament",
+    "Commends the work of the Consumer Protection Cooperation Network; calls on the Commission to review the Consumer Protection Cooperation Regulation[6] to strengthen the cross-border enforcement of EU consumer law"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 49 in favour, 600 against, 16 abstained."
@@ -2936,5 +2940,14 @@
   ],
   "tabledBy": [
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0496/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0496_EN.html",
+    "paragraphs": [
+      7,
+      2,
+      5
+    ]
+  }
 }

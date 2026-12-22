@@ -16,7 +16,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2519(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to withdraw its draft implementing decision",
+    "Considers that draft Commission implementing decision exceeds the implementing powers provided for in Regulation (EC) No 1829/2003"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 463 in favour, 164 against, 21 abstained."
@@ -2950,5 +2953,13 @@
   ],
   "tabledBy": [
     "ENVI"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0109/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0109_EN.html",
+    "paragraphs": [
+      3,
+      1
+    ]
+  }
 }

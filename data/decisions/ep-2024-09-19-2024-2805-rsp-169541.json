@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2805(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Cuban regime to immediately and unconditionally release José Daniel Ferrer and all persons politically and arbitrarily detained for exercising their rights to freedom of expression and peaceful assembly",
+    "Reiterates its call on the Council to apply the EU Global Human Rights Sanctions Regime (the EU Magnitsky Act) and adopt sanctions against those responsible for the persistent human rights violations in Cuba",
+    "Reiterates its previous positions regarding the possibility of activating the PDCA’s suspension clause, given that the core human rights clauses of the agreement have been continuously breached by the Cuban regime"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 380 in favour, 182 against, 51 abstained."
@@ -2938,5 +2942,14 @@
     "EPP",
     "ECR",
     "Renew"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0022/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2024-0022_EN.html",
+    "paragraphs": [
+      1,
+      5,
+      6
+    ]
+  }
 }

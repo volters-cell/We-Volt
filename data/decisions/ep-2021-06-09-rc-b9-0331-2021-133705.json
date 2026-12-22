@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Commission to insist that Member States implement reform and investment measures, especially in areas which increase the administrative and institutional resilience and crisis preparedness",
+    "Calls on the Commission to ensure balance between reforms and investments and consistency of the national plans, including new reforms, with existing achievements and challenges identified in the relevant CSR",
+    "Calls on the Commission to take into account the possible future need to amend national plans to ensure compliance with the requirements of the RRF Regulation in preparation for the draft Council implementing decision"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 194 in favour, 494 against, 4 abstained. Result derived from the totals."
@@ -2808,5 +2812,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0331/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0331_EN.html",
+    "paragraphs": [
+      43,
+      29,
+      11
+    ]
+  }
 }

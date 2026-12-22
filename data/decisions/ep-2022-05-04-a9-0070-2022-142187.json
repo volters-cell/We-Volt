@@ -2620,11 +2620,16 @@
   ],
   "whatItMeans": [
     "Welcomes the fact that the Joint Undertaking used the eProcurement solution for its open procurement procedures in 2020",
-    "Welcomes the Undertaking's implementation of the Commission’s internal control framework (ICF) based on 17 internal control principles in 2020",
-    "Welcomes the fact that the Undertaking attained a rate of implementation of 97.4 % for the commitment appropriations and 88.1 % for the payment appropriations"
+    "Welcomes the corrective action taken by the Undertaking to address the systemic errors related to declared personnel costs observed by the European Court of Auditors in the previous year",
+    "Notes that there are different procedures across the Joint Undertakings regarding the calculation for the in-kind contributions and calls for their harmonisation"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0070/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0070_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0070_EN.html",
+    "paragraphs": [
+      24,
+      30,
+      8
+    ]
   }
 }

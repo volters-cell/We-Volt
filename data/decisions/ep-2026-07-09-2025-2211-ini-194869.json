@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2211(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Recalls that tax rates must remain within Member States’ competence; notes, however, that they could be filed through a single filing interface",
+    "Highlights its adoption of a resolution with recommendations to the Commission on the 28th regime: a new legal framework for innovative companies",
+    "Stresses that double taxation must be effectively prevented through, for instance, the uniform definition and classification of capital gains, intra-regime payments or the automatic mutual recognition of tax status"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 366 in favour, 192 against, 39 abstained."
@@ -2942,5 +2946,14 @@
   },
   "topics": [
     "Tax"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0167/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0167_EN.html",
+    "paragraphs": [
+      30,
+      2,
+      31
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2042(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to always carefully consider whether increased coordination with national authorities would be a better solution in particular areas than the creation of new transnational agencies",
+    "Calls for a survey of national parliaments in order to assess what factors influence their use of the yellow card procedure and how they perceive respect for the subsidiarity principle in EU decision-making",
+    "Recommends that the Commission, in its consultations with the Member States, makes sure that governments provide evidence of taking into account the positions of national and regional parliaments with legislative powers"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 337 in favour, 245 against, 12 abstained."
@@ -2938,5 +2942,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0224/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0224_EN.html",
+    "paragraphs": [
+      17,
+      40,
+      33
+    ]
+  }
 }

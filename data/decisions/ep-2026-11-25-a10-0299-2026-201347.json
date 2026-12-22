@@ -17,9 +17,6 @@
   },
   "document": "A10-0299/2026",
   "summary": "",
-  "whatItMeans": [
-    "Underlines that the implementation and development of the programme should be transparent while respecting European values and respect for human rights and international law, backed by democratic institutions"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 458 in favour, 190 against, 14 abstained."
@@ -2708,9 +2705,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "whatItMeansFrom": {
-    "reference": "A10-0299/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0299_EN.html"
-  }
+  "countries": {}
 }

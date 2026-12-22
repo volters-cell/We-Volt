@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2026(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Notes with regret from the Court’s report its opinion regarding a transaction made by the Committee in 2023, whereby the 10-year duration of a building maintenance contract was not sufficiently justified"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 549 in favour, 97 against, 18 abstained."
@@ -2923,5 +2925,12 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0046/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0046_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

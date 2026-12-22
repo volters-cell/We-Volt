@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2253(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Montenegro to fully implement the Law on Registered Partnerships",
+    "Calls on Montenegro to implement a de-institutionalisation strategy for persons with disabilities, as well as a strong child protection system grounded in community-based care",
+    "Welcomes Montenegro’s inclusion in the Commission’s 2025 Rule of Law Report"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 486 in favour, 101 against, 75 abstained."
@@ -2934,5 +2938,14 @@
   },
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0143/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0143_EN.html",
+    "paragraphs": [
+      31,
+      32,
+      19
+    ]
+  }
 }

@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0429/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for immediate, full, safe and sustained humanitarian access to all those affected by the conflict in the region",
+    "Reiterates its urgent call for an immediate cessation of hostilities and ceasefire in Tigray and the neighbouring regions without preconditions",
+    "Reiterates its call for the EU and its Member States to adopt measures to protect human rights and to adopt sanctions against perpetrators of human rights violations through the Global Human Rights Sanctions Regime"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 557 in favour, 5 against, 9 abstained. Result derived from the totals."
@@ -2330,5 +2334,14 @@
   "topics": [
     "Ethiopia",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0429/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0429_EN.html",
+    "paragraphs": [
+      2,
+      1,
+      24
+    ]
+  }
 }

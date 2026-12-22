@@ -17,7 +17,9 @@
   },
   "document": "RC-B9-0123/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Recognises the fact that Turkey has legitimate security concerns, but insists that they be addressed by political and diplomatic means, and not military action, in accordance with international law, including humanitarian law"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 562 in favour, 29 against, 43 abstained. Result derived from the totals."
@@ -2597,5 +2599,12 @@
   "topics": [
     "Syria",
     "Defence and security"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0123/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0123_EN.html",
+    "paragraphs": [
+      20
+    ]
+  }
 }

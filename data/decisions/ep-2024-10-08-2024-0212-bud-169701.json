@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0212(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the decision as a tangible and visible form of the Union’s solidarity with its citizens and the regions in the affected areas in Italy, Slovenia, Austria, Greece and France",
+    "Stresses the urgent need to release immediate financial assistance through the EUSF to ensure that support can reach the affected regions in a timely manner",
+    "Reiterates the importance of communicating to the public the tangible benefits brought about by the European Union Solidarity Fund (EUSF), also to further increase citizens’ awareness of Union tools and programmes"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 632 in favour, 7 against, 3 abstained."
@@ -2933,5 +2937,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0002/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2024-0002_EN.html",
+    "paragraphs": [
+      2,
+      8,
+      3
+    ]
+  }
 }

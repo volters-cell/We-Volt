@@ -16,7 +16,9 @@
   },
   "document": "B10-0143/2025",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU to adopt trade policies that promote and protect quality jobs; stresses that future trade agreements must include labour clauses in line with ILO standards to ensure that global trade protects workers and SMEs"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 284 in favour, 273 against, 57 abstained."
@@ -2515,5 +2517,12 @@
   "countries": {},
   "topics": [
     "Jobs and workers"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0143/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0143_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

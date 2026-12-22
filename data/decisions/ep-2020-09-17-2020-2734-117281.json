@@ -18,8 +18,8 @@
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission to withdraw the draft regulation and submit a new one to the committee",
-    "Considers that free trade rules should never lead to a lowering of the Union’s protective standards",
-    "Notes that under the draft regulation, the MRL for haloxyfop-P would increase from 0,01 to 0,05 mg/kg for linseeds"
+    "Opposes adoption of the draft Commission regulation",
+    "Considers that free trade rules should never lead to a lowering of the Union’s protective standards"
   ],
   "outcome": {
     "result": "adopted",
@@ -2810,6 +2810,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "B9-0245/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0245_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0245_EN.html",
+    "paragraphs": [
+      12,
+      1,
+      4
+    ]
   }
 }

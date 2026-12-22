@@ -16,7 +16,11 @@
   },
   "document": "A10-0318/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to regularly assess the impact of SAF-related regulatory requirements on both uptake and the industry",
+    "Considers that the data reported by aircraft operators under ReFuelEU Aviation and the Renewable Energy Directive should constitute the basis for SAF tickets",
+    "Reiterates that the mechanism is only to apply to SAF physically supplied to and uplifted at EU airports, while the purchaser need not uplift that SAF at the same airport"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 542 in favour, 49 against, 53 abstained."
@@ -2639,5 +2643,14 @@
   "countries": {},
   "topics": [
     "Transport"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0318/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0318_EN.html",
+    "paragraphs": [
+      6,
+      3,
+      9
+    ]
+  }
 }

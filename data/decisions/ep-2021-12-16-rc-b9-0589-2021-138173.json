@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for credible guarantees of the right to a fair trial and of the independence of the judiciary, and calls for assurances that persons deprived of their liberty have access to an independent lawyer",
+    "Condemns the arbitrary revocation of EFE’s press credentials and all arbitrary restrictions on the work of international and Cuban press correspondents",
+    "Reiterates its call on the Council to adopt sanctions against those responsible for the persistent human rights violations in Cuba"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 393 in favour, 150 against, 119 abstained. Result derived from the totals."
@@ -2691,5 +2695,14 @@
   "countries": {},
   "topics": [
     "Cuba"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0589/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0589_EN.html",
+    "paragraphs": [
+      4,
+      11,
+      16
+    ]
+  }
 }

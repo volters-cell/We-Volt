@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2014(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU to ban conversion centres in the Member States and to do anything possible to prevent this practice everywhere",
+    "Calls for further measures to eradicate forced labour and human trafficking, and to put an end to any form of child labour, including the recruitment and use of child soldiers",
+    "Calls for enhanced global action to tackle ocean acidification and ocean heat levels in order to safeguard the role of the ocean as the most important carbon sink on the planet and to protect marine life and food web"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 422 in favour, 219 against, 31 abstained."
@@ -2926,5 +2930,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0125/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0125_EN.html",
+    "paragraphs": [
+      48,
+      59,
+      65
+    ]
+  }
 }

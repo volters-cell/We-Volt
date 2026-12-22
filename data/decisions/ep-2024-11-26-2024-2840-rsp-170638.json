@@ -16,7 +16,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2840(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to repeal Implementing Decision (EU) 2024/1828",
+    "Considers that Implementing Decision (EU) 2024/1828 exceeds the implementing powers provided for in Regulation (EC) No 1829/2003"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 464 in favour, 163 against, 27 abstained."
@@ -2957,5 +2960,13 @@
   ],
   "tabledBy": [
     "ENVI"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0146/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2024-0146_EN.html",
+    "paragraphs": [
+      3,
+      1
+    ]
+  }
 }

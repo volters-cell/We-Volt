@@ -2585,5 +2585,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the Commission and the Member States to improve the coordination of European and inter-Member State diabetes research",
+    "Calls on the Commission and the Member States to map out and address barriers to both human and analogue insulin, and to ensure affordability for both users and national health systems",
+    "Calls on the Commission to review the relevant occupational health and safety legal framework and road safety legislation to avoid further discrimination against people living with diabetes"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0492/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0492_EN.html",
+    "paragraphs": [
+      27,
+      24,
+      34
+    ]
+  }
 }

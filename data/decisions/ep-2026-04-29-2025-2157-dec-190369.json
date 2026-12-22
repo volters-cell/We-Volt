@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2157(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the fact that none of the findings of the Court for the year 2024 required a notification of suspected fraud to the European Anti-Fraud Office (OLAF) or the European Public Prosecutor’s Office (EPPO)",
+    "Notes that the risk to the legality and regularity of revenue was deemed to be low for all Joint Undertakings"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 525 in favour, 104 against, 16 abstained."
@@ -2946,5 +2949,13 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0046/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0046_EN.html",
+    "paragraphs": [
+      41,
+      19
+    ]
+  }
 }

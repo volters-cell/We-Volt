@@ -2607,12 +2607,17 @@
     "The EU budget"
   ],
   "whatItMeans": [
-    "Welcomes the EEA’s decision to strengthen its commitment to move from climate-friendly to climate-neutral operations in line with the Union’s increased climate targets",
     "Welcomes the Agency’s decision to strengthen its commitment to move from climate-friendly to climate-neutral operations in line with the Union’s increased climate targets",
-    "Welcomes that the Court of Auditors has stated that it has obtained reasonable assurances that the EEA's annual accounts for 2020 are reliable and that the underlying transactions are legal and regular"
+    "Acknowledges the Agency’s existing measures and ongoing efforts to secure transparency to prevent and manage conflicts of interests, and to provide whistleblower protection",
+    "Notes, with regard to the follow-up observations on accessibility, that the Agency has yet to arrange its online platforms to make them accessible to persons with disabilities"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0113/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0113_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0113_EN.html",
+    "paragraphs": [
+      24,
+      19,
+      27
+    ]
   }
 }

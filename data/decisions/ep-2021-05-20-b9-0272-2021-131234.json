@@ -16,7 +16,8 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Calls on the Commission to amend the two draft implementing decisions with a view to making them fully consistent with EU law and case law"
+    "Calls on the Commission to amend the two draft implementing decisions with a view to making them fully consistent with EU law and case law",
+    "Highlights that the UK is the first country for which the Commission has suggested adopting an adequacy decision under Directive (EU) 2016/680"
   ],
   "outcome": {
     "result": "adopted",
@@ -2821,6 +2822,10 @@
   ],
   "whatItMeansFrom": {
     "reference": "B9-0272/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2021-0272_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2021-0272_EN.html",
+    "paragraphs": [
+      35,
+      24
+    ]
   }
 }

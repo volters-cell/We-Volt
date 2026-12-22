@@ -2524,10 +2524,17 @@
     "Economy"
   ],
   "whatItMeans": [
-    "Calls on the ECB to bring its internal whistleblowing framework into line with the EU Whistleblower Directive"
+    "Calls on the ECB to bring its internal whistleblowing framework into line with the EU Whistleblower Directive",
+    "Invites the ECB to pursue the analysis of the supply/demand prorogation of inflation",
+    "Invites the ECB to engage in a dialogue with national parliaments, while strictly respecting its political independence; believes that this would strengthen the legitimacy and policies of the ECB"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0412/2023",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0412_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0412_EN.html",
+    "paragraphs": [
+      45,
+      16,
+      44
+    ]
   }
 }

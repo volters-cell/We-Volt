@@ -17,7 +17,10 @@
   },
   "document": null,
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes that the co-ordinated package of personalised services was drawn up by Spain in consultation with social partners",
+    "Notes that the application relates to 303 workers made redundant in the company Alu Ibérica"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 585 in favour, 30 against, 11 abstained. Result derived from the totals."
@@ -2564,5 +2567,13 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0154/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0154_EN.html",
+    "paragraphs": [
+      12,
+      3
+    ]
+  }
 }

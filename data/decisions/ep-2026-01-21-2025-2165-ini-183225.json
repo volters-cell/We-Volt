@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2165(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Underlines that forward-looking defence innovation is critical for tactical purposes, including the development of clean technology with defence applications, such as advanced materials, green energy, fuels and batteries"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 395 in favour, 197 against, 70 abstained."
@@ -2942,5 +2944,12 @@
   },
   "topics": [
     "Defence and security"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0265/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0265_EN.html",
+    "paragraphs": [
+      48
+    ]
+  }
 }

@@ -2545,5 +2545,17 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Acknowledges the Agency’s existing measures and ongoing efforts to secure transparency, prevention and management of conflicts of interest",
+    "Notes that the Agency had one whistleblowing case during 2021 and that the investigation was still ongoing at the end of the year; calls on the Agency to report any developments in that regard to the discharge authority"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0116/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0116_EN.html",
+    "paragraphs": [
+      14,
+      16
+    ]
+  }
 }

@@ -17,7 +17,9 @@
   },
   "document": "RC-B9-0200/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Denounces the Cuban Government’s interventionist attitude and requests that it cease all interference activities in various Latin American countries"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 382 in favour, 243 against, 42 abstained. Result derived from the totals."
@@ -2720,5 +2722,12 @@
   "countries": {},
   "topics": [
     "Cuba"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0200/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0200_EN.html",
+    "paragraphs": [
+      15
+    ]
+  }
 }

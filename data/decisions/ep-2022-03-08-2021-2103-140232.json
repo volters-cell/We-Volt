@@ -2827,12 +2827,17 @@
   ],
   "countries": {},
   "whatItMeans": [
-    "Urges the Commission, in particular, to create a European civic space index for monitoring civic space in the Member States",
-    "Calls on the Member States to identify tools to promote and encourage civil society action, especially in the context of the COVID-19 pandemic",
-    "Urges the Commission to ensure that EU funds are only awarded to organisations that are strictly independent from any government and fully adhere to EU values"
+    "Urges the Commission to ensure that EU funds are only awarded to organisations that are strictly independent from any government and fully adhere to EU values",
+    "Welcomes the European Year of Youth as an opportunity to further promote civic participation and dialogue in a democratic society",
+    "Expresses deep concern about the increased violence and hatred targeting organisations and activists working with religious minorities or on anti-racism, feminism and LGBTIQ+ rights"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0032/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0032_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0032_EN.html",
+    "paragraphs": [
+      46,
+      61,
+      25
+    ]
   }
 }

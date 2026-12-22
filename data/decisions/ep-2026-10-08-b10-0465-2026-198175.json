@@ -21,7 +21,9 @@
     "ENVI"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Opposes adoption of the draft Commission regulation"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 282 in favour, 259 against, 23 abstained."
@@ -2357,5 +2359,12 @@
   "countries": {},
   "topics": [
     "How Parliament works"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0465/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0465_EN.html",
+    "paragraphs": [
+      1
+    ]
+  }
 }

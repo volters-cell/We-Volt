@@ -2554,11 +2554,16 @@
   "countries": {},
   "whatItMeans": [
     "Calls on the Commission to make 2024 the European Year of Islands",
-    "Calls on the Commission to take into consideration the allocation of the budget based on GDP per capita in order to cover all the disparities between islands",
-    "Calls on the Commission to study the options available for earmarking POSEI funding and EAFRD aid for agricultural and livestock farmers affected by natural disasters in the outermost regions"
+    "Calls for actions aimed at bridging the economic gap between inland areas and coastal regions which very often persists in insular territories",
+    "Calls for priority to be given to greater investment into basic infrastructure to improve access of all households to drinking water and sanitary services"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0144/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0144_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0144_EN.html",
+    "paragraphs": [
+      45,
+      47,
+      69
+    ]
   }
 }

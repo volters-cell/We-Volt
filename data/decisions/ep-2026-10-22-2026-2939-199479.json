@@ -2340,5 +2340,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the VP/HR, the Council and the Member States to commit to a diplomatic initiative to establish a negotiated maritime safety arrangement for the Red Sea",
+    "Condemns the systematic violations of women’s rights in Yemen, including restrictions on freedom of movement and gender-based violence",
+    "Regrets the delay in the presentation of a comprehensive EU Middle East strategy and calls on the Commission and the VP/HR to present it urgently, with the full involvement of Parliament"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0482/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0482_EN.html",
+    "paragraphs": [
+      21,
+      26,
+      31
+    ]
+  }
 }

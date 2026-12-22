@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2011(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission and the Member States to ensure that shifts in ecosystems caused by climate change are consistently reflected in environmental assessments and fisheries management",
+    "Calls on the Commission to support the General Fisheries Commission for the Mediterranean in its scientific monitoring initiatives and pilot projects to address the challenges of invasive marine species",
+    "Calls on the Commission to integrate into future projects of European research and innovation programmes funding for research on IAS and on environmentally friendly solutions for their sustainable management and control"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 528 in favour, 21 against, 62 abstained."
@@ -2934,5 +2938,14 @@
   },
   "topics": [
     "Fisheries"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0018/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0018_EN.html",
+    "paragraphs": [
+      5,
+      33,
+      40
+    ]
+  }
 }

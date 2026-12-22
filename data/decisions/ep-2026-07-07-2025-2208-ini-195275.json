@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2208(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the ongoing discussions on the DLT pilot regime as part of the market integration and supervision package",
+    "Supports the long-term aim of a system-wide, activity-based and technologically neutral approach for the EU regulatory framework for financial services",
+    "Regrets the EU’s dependence on non-EU service providers for DLT infrastructure; emphasises that the US administration’s treatment of digital assets should be monitored with prudence"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 390 in favour, 86 against, 134 abstained."
@@ -2954,5 +2958,14 @@
   },
   "topics": [
     "Digital and tech"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0186/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0186_EN.html",
+    "paragraphs": [
+      17,
+      1,
+      25
+    ]
+  }
 }

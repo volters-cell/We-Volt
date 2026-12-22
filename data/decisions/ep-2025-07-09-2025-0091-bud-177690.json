@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0091(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the fact that the 2024 surplus is driven primarily by an increase in the variation in Title 4 (Financial revenue, default interest and fines), while the surplus of expenditure remains very modest at EUR 273 million",
+    "Takes note of Draft amending budget 1/2025 as submitted by the Commission, which is to budget the 2024 surplus, for an amount of EUR 1 345 million, in accordance with Article 18(3) of the Financial Regulation"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 534 in favour, 102 against, 56 abstained."
@@ -2937,5 +2940,13 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0116/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0116_EN.html",
+    "paragraphs": [
+      2,
+      1
+    ]
+  }
 }

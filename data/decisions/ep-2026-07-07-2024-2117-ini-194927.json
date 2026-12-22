@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2117(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to follow through on its commitment to propose innovative solutions for taxing the sector that reduce fragmentation, support further integration at EU level and help complete the SIU",
+    "Calls on the Commission, as part of a possible reform of the VAT exemption, to assess the feasibility of replacing national insurance premium taxes by means of fully integrating insurance services into the VAT system",
+    "Recalls, in this regard, the 2020 agreement between Parliament, the Council and the Commission on a roadmap for introducing new own resources, including an FTT based on the results of an impact assessment"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 418 in favour, 152 against, 85 abstained."
@@ -2942,5 +2946,14 @@
   },
   "topics": [
     "Tax"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0169/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0169_EN.html",
+    "paragraphs": [
+      14,
+      30,
+      32
+    ]
+  }
 }

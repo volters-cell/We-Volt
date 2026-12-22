@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2721(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to propose long-term financial assistance for the reconstruction of Ukraine, building on the experience of the newly established Ukraine Facility"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 495 in favour, 137 against, 47 abstained."
@@ -2944,5 +2946,12 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0007/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2024-0007_EN.html",
+    "paragraphs": [
+      8
+    ]
+  }
 }

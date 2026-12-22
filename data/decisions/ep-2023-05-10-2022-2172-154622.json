@@ -2542,5 +2542,15 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Recalls that the own resources arrangements should be guided by the overall objectives of simplicity, transparency and equity; reiterates its position that rebates and other correction mechanisms should be abolished"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0155/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0155_EN.html",
+    "paragraphs": [
+      40
+    ]
+  }
 }

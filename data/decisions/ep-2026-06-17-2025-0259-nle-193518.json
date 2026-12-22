@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0259(NLE)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to ensure coherence between the EU’s trade and sustainability frameworks when engaging with Liberia",
+    "Underlines that the Global Gateway strategy should support Liberia in promoting sustainable, inclusive and green development throughout its territory"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 542 in favour, 52 against, 70 abstained."
@@ -3038,5 +3041,13 @@
   },
   "topics": [
     "Environment"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0146/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0146_EN.html",
+    "paragraphs": [
+      16,
+      3
+    ]
+  }
 }

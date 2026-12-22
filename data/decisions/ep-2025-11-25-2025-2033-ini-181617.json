@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2033(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to ensure that a legally binding minimum share of the EU budget is dedicated to gender equality as a principal objective (corresponding to score 2 in the current methodology)",
+    "Calls on all relevant actors, including the Council, the Commission, civil society organisations and other relevant partners, to strive to make gender budgeting a reality in the next programming period",
+    "Calls on the Commission to ensure that EU-funded programmes protect and promote women’s rights, with particular attention to access to public healthcare, childcare and sexual and reproductive health and rights"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 389 in favour, 213 against, 36 abstained."
@@ -2941,5 +2945,14 @@
   "countries": {},
   "topics": [
     "Gender equality"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0212/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0212_EN.html",
+    "paragraphs": [
+      32,
+      36,
+      39
+    ]
+  }
 }

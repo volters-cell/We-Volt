@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Insists that Belarusian workers should be able to exercise their right to strike peacefully without risk of dismissal, arrest or other reprisals",
+    "Calls on all businesses operating in Belarus to exercise particular diligence and uphold their responsibility to respect human rights, in accordance with the UN Guiding Principles on Business and Human Rights",
+    "Insists on the need to ensure citizens’ rights to freedom of assembly, association, expression and opinion, as well as media freedom, and thus lift all restrictions in law and practice that impede these freedoms"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 613 in favour, 41 against, 35 abstained. Result derived from the totals."
@@ -2810,5 +2814,14 @@
   "topics": [
     "Belarus",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0389/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0389_EN.html",
+    "paragraphs": [
+      24,
+      9,
+      10
+    ]
+  }
 }

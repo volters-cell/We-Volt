@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0057/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Strongly condemns the misuse of allegations of sexual assault to deter journalists from performing their duties; believes that this misuse endangers women’s rights"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 356 in favour, 32 against, 42 abstained. Result derived from the totals."
@@ -1772,5 +1774,12 @@
   "topics": [
     "Morocco",
     "Education and culture"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0057/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0057_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

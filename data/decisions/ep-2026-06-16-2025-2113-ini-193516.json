@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2113(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Member States to ratify the outstanding free trade agreements",
+    "Calls for a targeted EU plan to reduce high-risk dependencies in the nuclear fuel cycle, including coordinated protocols on diversification and emergency procurement",
+    "Calls for the risk-based protection of health data infrastructure and cloud services supporting healthcare systems, including continuity requirements and safeguards against hostile access or disruption"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 415 in favour, 105 against, 142 abstained."
@@ -2941,5 +2945,14 @@
   "countries": {},
   "topics": [
     "Trade"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0148/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0148_EN.html",
+    "paragraphs": [
+      24,
+      85,
+      97
+    ]
+  }
 }

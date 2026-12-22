@@ -22,7 +22,8 @@
   ],
   "summary": "",
   "whatItMeans": [
-    "Calls on the Commission to withdraw the draft regulation and submit a new one to the committee"
+    "Calls on the Commission to withdraw the draft regulation and submit a new one to the committee",
+    "Opposes adoption of the draft Commission regulation"
   ],
   "outcome": {
     "result": "rejected",
@@ -2395,7 +2396,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "B10-0466/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0466_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0466_EN.html",
+    "paragraphs": [
+      5,
+      1
+    ]
   },
   "topics": [
     "How Parliament works"

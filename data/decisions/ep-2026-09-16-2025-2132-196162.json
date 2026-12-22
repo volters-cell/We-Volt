@@ -17,9 +17,9 @@
   "document": "A10-0221/2026",
   "summary": "",
   "whatItMeans": [
-    "Calls on the Commission to include data on cardiovascular health, its determinants and public attitudes in Eurobarometer surveys and statistics",
-    "Calls on the Commission and the Member States to support research, innovation, production and marketing of nutritious foods, in order to improve dietary quality and reduce the burden of CVD",
-    "Insists that publicly funded research must deliver clear public benefit, including open access to results, affordable resulting innovations and equitable access for patients across all Member States"
+    "Calls for the effective regulation of alcohol advertising and sponsorship in contexts where it could reach minors",
+    "Calls for the strengthening of the cross-border European transplant information system, especially for rare and congenital CVDs",
+    "Calls on the Commission to include data on cardiovascular health, its determinants and public attitudes in Eurobarometer surveys and statistics"
   ],
   "outcome": {
     "result": "adopted",
@@ -2731,6 +2731,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "A10-0221/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0221_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0221_EN.html",
+    "paragraphs": [
+      33,
+      76,
+      154
+    ]
   }
 }

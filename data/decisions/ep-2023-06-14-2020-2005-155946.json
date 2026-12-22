@@ -2507,5 +2507,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the Commission to update and strengthen the 2014 Council Recommendation and to turn it into a stronger legislative instrument",
+    "Calls on the Commission to provide assistance to the Member States on legal enquiries related to implementation of a Quality Traineeship Framework",
+    "Calls for better and more comparative data collection on traineeships at a national and Union level; asks for comparative data on traineeships to be included in the social scoreboard"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0186/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0186_EN.html",
+    "paragraphs": [
+      8,
+      17,
+      22
+    ]
+  }
 }

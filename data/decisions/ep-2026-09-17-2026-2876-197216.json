@@ -24,7 +24,11 @@
     "Greens/EFA"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Zambian authorities to uphold freedom of expression, press, media, peaceful assembly and association, and refrain from abuses of national security laws and criminal justice",
+    "Encourages all stakeholders to exercise restraint, reject violence and intimidation, and contribute to national reconciliation",
+    "Condemns the killing of Mutotwe Kafwaya and the increase in political repression since the elections"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 562 in favour, 1 against, 33 abstained."
@@ -2434,5 +2438,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0404/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0404_EN.html",
+    "paragraphs": [
+      4,
+      5,
+      1
+    ]
+  }
 }

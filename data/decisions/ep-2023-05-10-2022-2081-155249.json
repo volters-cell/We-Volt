@@ -2378,5 +2378,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Court to qualify the impact of corrective measures on the overall level of error",
+    "Calls on the Court to consider reflecting the different MFF headings in its Annual Report by dedicating a specific chapter to each heading",
+    "Calls on the Commission to ensure that Member States apply a zero-tolerance approach to corruption, including embezzlement without any exception"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0101/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0101_EN.html",
+    "paragraphs": [
+      45,
+      127,
+      171
+    ]
+  }
 }

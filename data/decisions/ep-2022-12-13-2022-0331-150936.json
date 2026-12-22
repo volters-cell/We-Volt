@@ -2565,5 +2565,15 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0276/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0276_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

@@ -2558,5 +2558,15 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Notes that the Agency continues to actively pursue joint procurement procedures with the Commission by means of framework contracts, as well as to use a variety of Commission systems and services"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0143/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0143_EN.html",
+    "paragraphs": [
+      14
+    ]
+  }
 }

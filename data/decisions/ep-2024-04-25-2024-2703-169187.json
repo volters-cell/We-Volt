@@ -23,7 +23,11 @@
     "ECR"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Invites the Commission to submit an interim assessment of Georgia’s progress related to the implementation of the nine steps indicated in the Commission recommendation of 8 November 2023",
+    "Stresses that EU accession negotiations should not be opened as long as this law is part of Georgia’s legal order",
+    "Emphasises that the rights to freedom of expression and assembly and to peaceful protest are fundamental freedoms and must be respected under all circumstances, particularly in a country aspiring to join the EU"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 425 in favour, 25 against, 30 abstained."
@@ -1972,5 +1976,14 @@
   "countries": {},
   "topics": [
     "Georgia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0244/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0244_EN.html",
+    "paragraphs": [
+      12,
+      3,
+      6
+    ]
+  }
 }

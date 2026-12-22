@@ -2248,5 +2248,19 @@
   "countries": {},
   "topics": [
     "Digital and tech"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls for the swift implementation and transposition of the revised Victims’ Rights Directive",
+    "Calls on the Commission and the Member States to ensure that platforms are held accountable to prevent and counter cyberbullying",
+    "Calls on the Commission to follow up on its announced guidelines for trusted flaggers on cyberbullying, in order to clarify their role in tackling illegal content"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0206/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0206_EN.html",
+    "paragraphs": [
+      10,
+      11,
+      15
+    ]
+  }
 }

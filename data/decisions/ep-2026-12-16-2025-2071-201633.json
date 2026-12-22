@@ -16,7 +16,9 @@
   },
   "document": "A10-0306/2026",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission and the Member States to simplify implementation rules for beneficiaries, particularly smaller beneficiaries, while not compromising high standards of accountability and transparency"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 436 in favour, 123 against, 85 abstained."
@@ -2651,5 +2653,12 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0306/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0306_EN.html",
+    "paragraphs": [
+      22
+    ]
+  }
 }

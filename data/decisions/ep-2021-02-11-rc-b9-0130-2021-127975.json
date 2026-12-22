@@ -15,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Government of Rwanda to respect and fully support the right to protest, the right to freedom of expression, and the right to assembly, and not seek to restrict those rights",
+    "Condemns the enforced disappearance, illegal rendition and incommunicado detention of Paul Rusesabagina"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 659 in favour, 1 against, 35 abstained. Result derived from the totals."
@@ -2826,5 +2829,13 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0130/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0130_EN.html",
+    "paragraphs": [
+      10,
+      1
+    ]
+  }
 }

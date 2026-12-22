@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0558/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Bahrain to restore Bahraini citizenship to the almost 300 individuals who have been stripped of it",
+    "Calls on the EU and Member States to increase their protection and support for human rights defenders and prisoners of conscience in Bahrain, including through emergency grants",
+    "Calls on the EU Delegation in Riyadh and all Member State diplomatic missions covering Bahrain to attend future hearings concerning Abdulhadi Al-Khawaja and monitor developments in these hearings"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 316 in favour, 6 against, 38 abstained. Result derived from the totals."
@@ -1485,5 +1489,14 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0558/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0558_EN.html",
+    "paragraphs": [
+      4,
+      12,
+      11
+    ]
+  }
 }

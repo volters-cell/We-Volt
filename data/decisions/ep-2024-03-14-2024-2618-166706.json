@@ -2240,5 +2240,19 @@
   "topics": [
     "Venezuela",
     "Human rights"
-  ]
+  ],
+  "whatItMeans": [
+    "Urges the Chilean authorities to fully investigate the murder of Ronald Ojeda, a former political prisoner who escaped the Maduro regime",
+    "Urges the Venezuelan authorities to reinstate the OHCHR and guarantee its access to prisons, as well as guarantee unhindered access to the UN special procedure mandate-holders",
+    "Urges the International Criminal Court to include ongoing human rights violations and arbitrary detentions in its investigation into the Maduro regime’s alleged crimes against humanity"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0179/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0179_EN.html",
+    "paragraphs": [
+      4,
+      8,
+      6
+    ]
+  }
 }

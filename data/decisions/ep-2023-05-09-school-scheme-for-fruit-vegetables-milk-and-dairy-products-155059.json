@@ -16,7 +16,9 @@
   },
   "document": null,
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to periodically assess the possibility of gradually increasing the scheme’s budget, given its benefits to society as a whole"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 589 in favour, 20 against, 7 abstained. Result derived from the totals."
@@ -2512,5 +2514,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0096/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0096_EN.html",
+    "paragraphs": [
+      8
+    ]
+  }
 }

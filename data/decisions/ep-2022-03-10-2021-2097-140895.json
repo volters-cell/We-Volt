@@ -2812,5 +2812,17 @@
   "countries": {},
   "topics": [
     "Tax"
-  ]
+  ],
+  "whatItMeans": [
+    "Invites the Commission to assess the development of EU guidelines for the negotiation of tax treaties between Member States and developing countries in the light of the ‘Subject to Tax Rule’ included in Pillar 2",
+    "Highlights the Commission’s efforts and Parliament’s initiatives to strengthen tax cooperation between Member States, one such example being the Fiscalis programme"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0011/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0011_EN.html",
+    "paragraphs": [
+      17,
+      23
+    ]
+  }
 }

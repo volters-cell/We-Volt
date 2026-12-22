@@ -2615,10 +2615,15 @@
     "The EU budget"
   ],
   "whatItMeans": [
+    "Expresses concern about the long and non-transparent procedure for appointing the Agency’s new executive director",
     "Notes that with the proclamation of the European Pillar of Social Rights, the Agency is given an important role in implementing its principles"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0106/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0106_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0106_EN.html",
+    "paragraphs": [
+      14,
+      26
+    ]
   }
 }

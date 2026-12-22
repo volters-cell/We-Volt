@@ -2224,5 +2224,19 @@
   "countries": {},
   "topics": [
     "Israel and Palestine"
-  ]
+  ],
+  "whatItMeans": [
+    "Demands the immediate restoration of vital infrastructure to prevent the catastrophic starvation and food insecurity from worsening; reiterates that every effort must be made to prevent further loss of innocent civilian lives",
+    "Condemns the killing of 161 UN aid workers, 340 health workers and 7 humanitarian staff",
+    "Reiterates its calls for an immediate and permanent ceasefire to address the looming risk of mass starvation in Gaza, and to immediately and unconditionally release all hostages"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0187/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0187_EN.html",
+    "paragraphs": [
+      7,
+      3,
+      4
+    ]
+  }
 }

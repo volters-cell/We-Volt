@@ -23,7 +23,9 @@
     "Members"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the new Israeli Government to immediately lift all restrictions on religious freedom and ensure Christmas celebrations proceed peacefully, and protect all citizens"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 462 in favour, 24 against, 84 abstained."
@@ -2354,5 +2356,12 @@
   "countries": {},
   "topics": [
     "Israel and Palestine"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0579/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0579_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

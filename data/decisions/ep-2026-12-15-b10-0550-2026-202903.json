@@ -2649,6 +2649,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "B10-0550/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0550_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0550_EN.html",
+    "paragraphs": [
+      4,
+      7,
+      5
+    ]
   }
 }

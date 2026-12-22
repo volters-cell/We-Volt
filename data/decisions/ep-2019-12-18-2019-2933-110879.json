@@ -2827,6 +2827,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "B9-0234/2019",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2019-0234_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2019-0234_EN.html",
+    "paragraphs": [
+      6,
+      10,
+      24
+    ]
   }
 }

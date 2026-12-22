@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2016(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Supports the further digitalisation of justice tools, especially in cross-border procedures, such as the e-Evidence and e-CODEX systems, with the aim of accelerating judicial decision-making in a trustworthy way",
+    "Highlights that, in certain Member States that have federal or regional systems, transposition might involve multiple legislative processes and levels of government",
+    "Notes with concern persistent shortcomings in the transposition and implementation of key legal instruments relating to asylum, migration, data protection, judicial cooperation and law enforcement"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 416 in favour, 190 against, 15 abstained."
@@ -2925,5 +2929,14 @@
     "code": "JURI",
     "label": "Legal Affairs",
     "short": "Legal Affairs"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0037/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0037_EN.html",
+    "paragraphs": [
+      35,
+      33,
+      54
+    ]
   }
 }

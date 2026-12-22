@@ -2622,5 +2622,17 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Recalls its long-standing position that fines and fees should be used as extra revenue for the Union budget and should not lead to a corresponding decrease in GNI contributions",
+    "Takes note of Draft amending budget No 2/2023 as submitted by the Commission, which is designed to budget the 2022 surplus, for an amount of EUR 2 519 million, in accordance with Article 18(3) of the Financial Regulation"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0225/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0225_EN.html",
+    "paragraphs": [
+      3,
+      1
+    ]
+  }
 }

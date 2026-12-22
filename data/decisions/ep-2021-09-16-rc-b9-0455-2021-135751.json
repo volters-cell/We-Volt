@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to reflect this resolution in the programming of the NDICI-Global Europe instrument and the preparation of the relevant multiannual indicative programmes",
+    "Calls on the EEAS and the Member States to ensure the adoption of a UN Security Council resolution for the renewal of the UN mission to Afghanistan (UNAMA), which expires on 17 September 2021",
+    "Urges the Commission to swiftly launch an investigation pursuant to Article 19(1)(a) of the GSP Regulation[2] with a view to suspending the trade preferences that Afghanistan has under the Everything But Arms scheme"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 536 in favour, 96 against, 50 abstained. Result derived from the totals."
@@ -2781,5 +2785,14 @@
   "countries": {},
   "topics": [
     "Afghanistan"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0455/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0455_EN.html",
+    "paragraphs": [
+      42,
+      10,
+      21
+    ]
+  }
 }

@@ -16,7 +16,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0429(COD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to withdraw its proposal"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 172 in favour, 435 against, 14 abstained."
@@ -2959,5 +2961,12 @@
   },
   "tabledBy": [
     "committee"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0040/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0040_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

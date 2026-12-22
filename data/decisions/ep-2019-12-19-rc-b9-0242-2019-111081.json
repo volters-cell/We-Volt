@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0242/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges greater scrutiny and monitoring of EU financial assistance to Afghanistan in order to ensure that budget support provided actually promotes an environment conducive to the protection and promotion of human rights"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 617 in favour, 1 against, 3 abstained. Result derived from the totals."
@@ -2529,5 +2531,12 @@
   "countries": {},
   "topics": [
     "Afghanistan"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0242/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0242_EN.html",
+    "paragraphs": [
+      10
+    ]
+  }
 }

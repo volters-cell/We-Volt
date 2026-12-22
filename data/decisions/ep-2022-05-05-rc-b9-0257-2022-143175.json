@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0257/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Condemns disinformation about the EU and its common security and defence policy missions; calls for the EU to equip itself with all the necessary means for more effective strategic communication",
+    "Stresses that a comprehensive response to the challenges West Africa and the Sahel are facing requires coordination between security, climate, development and trade policies",
+    "Underlines that unity is the best way to tackle the numerous challenges the region is faced with; therefore supports the actions announced by the AU and the actions taken by ECOWAS in defence of democracy and the rule of law"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 525 in favour, 50 against, 30 abstained. Result derived from the totals."
@@ -2462,5 +2466,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0257/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0257_EN.html",
+    "paragraphs": [
+      27,
+      2,
+      7
+    ]
+  }
 }

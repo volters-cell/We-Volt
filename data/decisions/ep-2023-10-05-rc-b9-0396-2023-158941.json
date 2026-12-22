@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0396/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for effective implementation of the Dual-Use Regulation[1] to protect opposition voices",
+    "Urges EU Member States to raise Egypt’s human rights violations in the upcoming EU-Egypt Association Council and to support a monitoring and reporting mechanism at the UN Human Rights Council",
+    "Calls on the Egyptian authorities to immediately and unconditionally release Hisham Kassem and drop all politically motivated charges against him; calls for the EU Delegation and Member States to visit him in prison"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 379 in favour, 30 against, 31 abstained. Result derived from the totals."
@@ -1811,5 +1815,14 @@
   "countries": {},
   "topics": [
     "Egypt"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0396/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0396_EN.html",
+    "paragraphs": [
+      5,
+      4,
+      1
+    ]
+  }
 }

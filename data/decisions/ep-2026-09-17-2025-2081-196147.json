@@ -17,9 +17,9 @@
   "document": "A10-0220/2026",
   "summary": "",
   "whatItMeans": [
-    "Supports the introduction for online platforms of a ‘youth mode’, disabling targeted advertising and limiting addictive design features for minors",
-    "Regrets the fact that several mechanisms used by online platforms to control access to their services, such as self-declaration, are easily bypassed, and that minors still have widespread access to age-inappropriate content",
-    "Stresses that social media can cause addiction and thus serious mental health harms, particularly for minors, with links to anxiety, depression, low self-esteem and body image issues"
+    "Calls for accessible and child-appropriate support services, including counselling, reporting mechanisms and legal assistance, for minors affected by AI-generated sexualised images and deepfakes",
+    "Asks the Commission to evaluate existing gaps in the prohibition of targeted advertising, and to consider a comprehensive ban, in order to eliminate a major driver of manipulative design and behavioural profiling",
+    "Supports the introduction for online platforms of a ‘youth mode’, disabling targeted advertising and limiting addictive design features for minors"
   ],
   "outcome": {
     "result": "adopted",
@@ -2506,6 +2506,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A10-0220/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0220_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0220_EN.html",
+    "paragraphs": [
+      54,
+      17,
+      94
+    ]
   }
 }

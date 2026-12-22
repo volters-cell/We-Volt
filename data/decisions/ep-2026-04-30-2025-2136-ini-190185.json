@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2136(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Highlights adverse macroeconomic conditions and geopolitical headwinds, which might lead to a deterioration in asset quality",
+    "Recalls that the zero weight policy for public debt might pose a problem that needs to be addressed in line with international standards",
+    "Takes note of an ECB publication[16] suggesting that high capital requirements do not hamper banks’ competitiveness, but rather ensure banks’ resilience and ability to finance the economy throughout the cycle"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 376 in favour, 187 against, 17 abstained."
@@ -2928,5 +2932,14 @@
   },
   "topics": [
     "Economy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0079/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0079_EN.html",
+    "paragraphs": [
+      15,
+      29,
+      18
+    ]
+  }
 }

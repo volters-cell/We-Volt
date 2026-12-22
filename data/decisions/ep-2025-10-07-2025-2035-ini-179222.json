@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2035(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the sports governing bodies to prevent domestic competition matches from being played abroad",
+    "Urges the Council to break the deadlock on the signing and ratification of the Council of Europe Convention on the Manipulation of Sports Competitions",
+    "Calls on the Commission to provide clear guidelines on the application of EU law, including competition law, to the sports sector, also in light of the recent judgments of the CJEU"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 552 in favour, 52 against, 35 abstained."
@@ -2937,5 +2941,14 @@
   "countries": {},
   "topics": [
     "Education and culture"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0157/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0157_EN.html",
+    "paragraphs": [
+      44,
+      26,
+      54
+    ]
+  }
 }

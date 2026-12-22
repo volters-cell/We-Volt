@@ -2639,5 +2639,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls for the strengthening of institutional cooperation between the EU and the CoE on gender equality and women’s rights, tackling discrimination against LGBTI+ people and gender-based violence",
+    "Encourages cooperation between the EU and the CoE on matters linked to war accountability, justice and reconstruction following the unjustified, unprovoked and illegal Russian war of aggression against Ukraine",
+    "Welcomes the success of the Common European Framework of Reference for Languages, which has become an essential tool for assessing language proficiency"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0056/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0056_EN.html",
+    "paragraphs": [
+      34,
+      47,
+      39
+    ]
+  }
 }

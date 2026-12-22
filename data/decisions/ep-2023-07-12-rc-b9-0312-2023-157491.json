@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0312/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for more ambition in structuring the secretariat of the ethics body by devoting sufficient resources to it, therefore enabling the body to fulfil all its tasks",
+    "Regrets the Commission’s long delay in presenting the proposal despite the commitment made by the President of the Commission in her political guidelines when she was first elected",
+    "Believes that negotiations on transparency and ethics must themselves be conducted with exemplary transparency"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 365 in favour, 270 against, 20 abstained. Result derived from the totals."
@@ -2668,5 +2672,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0312/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0312_EN.html",
+    "paragraphs": [
+      11,
+      2,
+      14
+    ]
+  }
 }

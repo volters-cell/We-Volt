@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0505/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Reiterates its call to all EU Member States and the EU delegation to attend the trials of Egyptian and foreign human rights defenders, journalists and trade unionists and to visit them in detention"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 326 in favour, 46 against, 186 abstained. Result derived from the totals."
@@ -2278,5 +2280,12 @@
   "topics": [
     "Egypt",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0505/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0505_EN.html",
+    "paragraphs": [
+      15
+    ]
+  }
 }

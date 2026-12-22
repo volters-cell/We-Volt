@@ -2116,10 +2116,17 @@
     "Trade"
   ],
   "whatItMeans": [
+    "Calls for a public list of sanctioned entities, regions and products to be created and maintained",
+    "Calls for the use of public and private investment to develop additional forced labour-free production capacity in affected supply-chains",
     "Believes that the coordination system should be created at EU level to support the customs authorities of the Member States and ensure the transparency of all procedures launched"
   ],
   "whatItMeansFrom": {
     "reference": "B9-0291/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0291_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0291_EN.html",
+    "paragraphs": [
+      11,
+      15,
+      9
+    ]
   }
 }

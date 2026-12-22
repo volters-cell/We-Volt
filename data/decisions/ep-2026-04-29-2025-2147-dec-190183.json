@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2147(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Notes that, further to an external audit performed in 2024, the certification of the Secretariat under the EcoManagement and Audit Scheme (EMAS) was maintained",
+    "Notes that key projects were executed in 2024 such as the renovation of Council’s meeting rooms, including new furniture, office corridors and the Justus Lipsius accreditation desk",
+    "Notes that the average time for payments of invoices increased from 13 to 15 days from 2023 to 2025, well below the maximum time limit of 30 days, thus avoiding interest on late payments"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 432 in favour, 160 against, 65 abstained."
@@ -2938,5 +2942,14 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0051/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0051_EN.html",
+    "paragraphs": [
+      77,
+      72,
+      37
+    ]
+  }
 }

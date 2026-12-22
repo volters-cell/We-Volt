@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2054(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Insists that the ECB respect the market neutrality approach in its monetary operations",
+    "Calls for the further enhancement of the ECB’s internal whistleblowing framework to bring it into line with the EU Whistleblower Directive",
+    "Invites the ESCB to continue and strengthen its dialogues with national parliaments, which it believes would strengthen the legitimacy and policies of the ESCB"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 378 in favour, 233 against, 26 abstained."
@@ -2923,5 +2927,14 @@
   "countries": {},
   "topics": [
     "Economy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0003/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0003_EN.html",
+    "paragraphs": [
+      36,
+      52,
+      53
+    ]
+  }
 }

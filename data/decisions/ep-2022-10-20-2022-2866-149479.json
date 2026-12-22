@@ -2409,5 +2409,19 @@
   "topics": [
     "Malta",
     "Rule of law"
-  ]
+  ],
+  "whatItMeans": [
+    "Regrets the deterioration of the efficiency of the Maltese justice system and calls for solutions to be found to reduce the length of proceedings",
+    "Welcomes the amendment of Malta’s Protection of the Whistleblower Act in 2021, and its commitment to create a database for collecting information on whistle-blowing by the end of 2024",
+    "Acknowledges that the current prime minister of Malta publicly apologised for the state’s shortcomings that could have contributed to the murder of Daphne Caruana Galizia"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0470/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0470_EN.html",
+    "paragraphs": [
+      8,
+      19,
+      3
+    ]
+  }
 }

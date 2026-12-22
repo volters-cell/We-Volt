@@ -19,7 +19,10 @@
     "ID"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges all humanitarian actors to ensure that sufficient resources are allocated to addressing the crisis",
+    "Calls on the Nigerian authorities to conduct a thorough, independent investigation of the Christmas attacks and ensure that those responsible are held to account"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 78 in favour, 453 against, 7 abstained."
@@ -2200,5 +2203,13 @@
   "countries": {},
   "topics": [
     "Nigeria"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0105/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0105_EN.html",
+    "paragraphs": [
+      4,
+      3
+    ]
+  }
 }

@@ -2597,5 +2597,17 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the Ombudsman to notify Parliament if she intends to depart from the text approved by Parliament",
+    "Asks the Ombudsman to consult Parliament again if she intends to substantially amend her draft"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0010/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0010_EN.html",
+    "paragraphs": [
+      2,
+      3
+    ]
+  }
 }

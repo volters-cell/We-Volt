@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2148(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "welcomes, at the same time, the reduction of the average time taken to dispose of cases under the urgent procedure before the Court of Justice, which fell from 4, 3 months in 2023 to 3, 3 months in 2024",
+    "Notes that, in 2024, all members of the CJEU were resident of Luxembourg in accordance with Article 14 of the Statute",
+    "Notes that in 2024 the CJEU launched a study on expanding its social media presence, which led to the decision to open accounts on Instagram, Bluesky, Threads and WhatsApp in 2025"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 526 in favour, 79 against, 47 abstained."
@@ -2938,5 +2942,14 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0055/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0055_EN.html",
+    "paragraphs": [
+      15,
+      37,
+      65
+    ]
+  }
 }

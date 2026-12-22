@@ -15,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU Delegation to Nicaragua and the Member States, where appropriate, to facilitate the issuance of emergency visas and provide temporary refuge for political reasons in the Member States",
+    "Requests that its Conference of Presidents dispatch a fact-finding mission to Nicaragua involving its Delegation for relations with the countries of Central America in order to assess the human rights and political situation"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 629 in favour, 19 against, 40 abstained. Result derived from the totals."
@@ -2795,5 +2798,13 @@
   "countries": {},
   "topics": [
     "Nicaragua"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0400/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0400_EN.html",
+    "paragraphs": [
+      13,
+      14
+    ]
+  }
 }

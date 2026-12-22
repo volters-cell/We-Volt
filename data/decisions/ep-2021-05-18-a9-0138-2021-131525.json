@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A9-0138/2021"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 685 in favour, 5 against, 5 abstained. Result derived from the totals."
@@ -2825,5 +2827,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0138/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0138_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

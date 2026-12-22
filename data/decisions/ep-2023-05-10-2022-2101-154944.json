@@ -2570,5 +2570,15 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Encourages the Agency to establish a taskforce focused on reducing and replacing animal testing"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0133/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0133_EN.html",
+    "paragraphs": [
+      30
+    ]
+  }
 }

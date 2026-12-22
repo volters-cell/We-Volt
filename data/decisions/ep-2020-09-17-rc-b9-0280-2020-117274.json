@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Member States to coordinate their positions vis-à-vis Russia and to speak with one unified voice in bilateral and multilateral forums with Russian authorities",
+    "Urges the Russian Federation to address the questions raised by the international community urgently and to provide immediate, full and complete disclosure of its Novichok programme to the OPCW",
+    "Strongly condemns the attempted assassination of Alexei Navalny and expresses its utmost concern about the repeated use of chemical nerve agents against Russian citizens"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 532 in favour, 84 against, 72 abstained. Result derived from the totals."
@@ -2805,5 +2809,14 @@
   "countries": {},
   "topics": [
     "Russia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0280/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0280_EN.html",
+    "paragraphs": [
+      14,
+      11,
+      1
+    ]
+  }
 }

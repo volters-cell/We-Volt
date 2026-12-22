@@ -2094,5 +2094,19 @@
   "countries": {},
   "topics": [
     "Russia"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Secretariat of the EU Transparency Register to ban any entities with direct or indirect relations with the Government of Russia, pursuant to the Council decision of 3 June 2022 concerning restrictive measures[10]",
+    "Strongly condemns the large-scale disinformation campaign exposed by the German Ministry of Foreign Affairs, purportedly orchestrated by Russia on the platform X, with the intention of manipulating public opinion in Germany",
+    "Notes with concern that X has ceased to follow the voluntary Code of Practice on Disinformation; is concerned about the widespread disinformation and illegal content on the platform"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0124/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0124_EN.html",
+    "paragraphs": [
+      20,
+      13,
+      14
+    ]
+  }
 }

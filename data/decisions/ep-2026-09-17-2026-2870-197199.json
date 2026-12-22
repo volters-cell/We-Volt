@@ -2378,5 +2378,17 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the Spanish Government to urgently deploy all necessary measures to restore normality in Ceuta, including adequate security and economic support for affected businesses, workers and residents",
+    "Regrets the loss of life that occurred during the illegal crossing; recalls that these deaths could have been prevented had the necessary measures been taken on both sides to stop the illegal crossing before it took place"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0406/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0406_EN.html",
+    "paragraphs": [
+      5,
+      4
+    ]
+  }
 }

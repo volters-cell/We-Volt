@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Condemns the role of European-based banks in aiding the Chinese authorities’ use of the NSL by freezing the assets and bank accounts belonging to former pro-democracy lawmakers and religious leaders"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 597 in favour, 17 against, 61 abstained. Result derived from the totals."
@@ -2743,5 +2745,12 @@
   "countries": {},
   "topics": [
     "China"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0068/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0068_EN.html",
+    "paragraphs": [
+      13
+    ]
+  }
 }

@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0146/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU and the Member States to continue supporting the provision of urgent humanitarian assistance",
+    "Calls for the EU and the Member States to support civil society organisations in Armenia and Azerbaijan that genuinely contribute to reconciliation",
+    "Calls on the Commission to use all available levers to prevent acts of vandalism, destruction or alteration of cultural heritage in Nagorno-Karabakh"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 183 in favour, 460 against, 44 abstained. Result derived from the totals."
@@ -2804,5 +2808,14 @@
   "topics": [
     "Armenia and Azerbaijan",
     "Education and culture"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0146/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0146_EN.html",
+    "paragraphs": [
+      17,
+      18,
+      20
+    ]
+  }
 }

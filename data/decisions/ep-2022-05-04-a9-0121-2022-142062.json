@@ -2331,11 +2331,17 @@
     "The EU budget"
   ],
   "whatItMeans": [
+    "Encourages, regarding follow-up observations from previous years, the Agency to pursue the digitalisation of its services",
     "Notes that the Agency reported a gender ratio for all staff of 56 % women and 44 % men and that the Agency has an equal opportunities policy in place",
     "Notes that on 31 December 2020, the establishment plan was 94,12 % implemented, with 16 Commission officials appointed out of 17 posts authorised under the Union budget (17 authorised posts in 2019)"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0121/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0121_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0121_EN.html",
+    "paragraphs": [
+      3,
+      5,
+      4
+    ]
   }
 }

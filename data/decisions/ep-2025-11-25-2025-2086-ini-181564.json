@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2086(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the Commission to regularly monitor the market uptake, availability and affordability of biological control solutions",
+    "Calls, furthermore, on the Commission to consider establishing an approval mechanism for specific low-risk biocontrol categories at EU level",
+    "Calls on the Commission to urgently adopt updated guidance documents specific to biological control products to promote their uptake and enhance consistency across the Member States"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 590 in favour, 28 against, 32 abstained."
@@ -2926,5 +2930,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0234/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0234_EN.html",
+    "paragraphs": [
+      42,
+      13,
+      23
+    ]
+  }
 }

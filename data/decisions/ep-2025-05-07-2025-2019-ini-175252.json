@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2019(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Kosovo to provide equal and non-discriminatory state education in minority languages",
+    "Welcomes the recent agreements in the framework of the Berlin Process",
+    "Regrets the politicisation of institutions such as the Central Election Commission and the IMC"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 353 in favour, 145 against, 78 abstained."
@@ -2949,5 +2953,14 @@
   "countries": {},
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0075/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0075_EN.html",
+    "paragraphs": [
+      57,
+      47,
+      7
+    ]
+  }
 }

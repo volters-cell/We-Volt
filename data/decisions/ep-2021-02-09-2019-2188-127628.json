@@ -18,7 +18,7 @@
   "whatItMeans": [
     "Calls on the Commission to present an EU framework on minimum income",
     "Calls on the Member States to swiftly transpose and fully implement the Work-Life Balance Directive[77]",
-    "Calls on the Commission to set out an EU-level response to extend support to women-led SMEs during and after the crisis"
+    "Calls for measures to be taken to avoid a renewed increase in involuntary part-time employment as a result of COVID-19"
   ],
   "outcome": {
     "result": "adopted",
@@ -2821,6 +2821,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "A9-0006/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0006_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0006_EN.html",
+    "paragraphs": [
+      34,
+      53,
+      97
+    ]
   }
 }

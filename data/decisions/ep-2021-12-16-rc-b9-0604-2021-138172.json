@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Encourages EU and Member State ambassadors to Russia to carry out a joint, publicised solidarity visit to the office of International Memorial and Memorial Human Rights Centre following the outcome of the court hearings"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 569 in favour, 46 against, 49 abstained. Result derived from the totals."
@@ -2700,5 +2702,12 @@
   "topics": [
     "Russia",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0604/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0604_EN.html",
+    "paragraphs": [
+      13
+    ]
+  }
 }

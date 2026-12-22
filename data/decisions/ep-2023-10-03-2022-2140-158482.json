@@ -2475,11 +2475,16 @@
   ],
   "whatItMeans": [
     "Calls on the Member States to investigate how different budget solutions benefit different groups and to introduce gender budgeting",
-    "Calls on the Commission and the Member States to share best practices on how to ensure safety for women using transportation and to facilitate this dialogue for transportation companies",
-    "Calls on the Member States to use sufficient data when making decisions on land use; emphasises that urban and rural areas have to be designed to take account of the transport habits of all genders"
+    "Calls on the Member States to use sufficient data when making decisions on land use; emphasises that urban and rural areas have to be designed to take account of the transport habits of all genders",
+    "Calls on the Member States to combat gender-based occupational segregation that is underpinned and reinforced by the myth that women are unable or physically unsuited to performing certain duties, tasks or roles"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0239/2023",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0239_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0239_EN.html",
+    "paragraphs": [
+      27,
+      15,
+      51
+    ]
   }
 }

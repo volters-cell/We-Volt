@@ -2452,10 +2452,15 @@
     "The EU budget"
   ],
   "whatItMeans": [
-    "Notes that according to the Court the internal control weakness affecting recruitment procedures reported in 2021 have been corrected as the Authority modified its procedures accordingly"
+    "Notes that according to the Court the internal control weakness affecting recruitment procedures reported in 2021 have been corrected as the Authority modified its procedures accordingly",
+    "Highlights that the guidelines on whistleblowing, encompassing anti-corruption guidelines, have been incorporated into the course material of the Authority’s training programmes focusing on ethics and integrity"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0111/2024",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2024-0111_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2024-0111_EN.html",
+    "paragraphs": [
+      25,
+      15
+    ]
   }
 }

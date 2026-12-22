@@ -15,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Requests that a fact-finding mission be dispatched to the country in order to assess the situation",
+    "Calls on the EU and other international actors to mobilise a response from the international community that contributes to the urgent restoration of democracy and the rule of law in Venezuela"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 487 in favour, 119 against, 79 abstained. Result derived from the totals."
@@ -2784,5 +2787,13 @@
   "topics": [
     "Venezuela",
     "Migration"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0211/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0211_EN.html",
+    "paragraphs": [
+      18,
+      10
+    ]
+  }
 }

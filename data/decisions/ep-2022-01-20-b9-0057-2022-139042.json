@@ -2830,11 +2830,16 @@
   ],
   "whatItMeans": [
     "Calls on all Member States to adopt stricter national measures to improve animal welfare during transport",
-    "Calls on the Member States to ensure that there are no gaps between the floor or vehicle wall and the partitions in transport vehicles",
-    "Calls on the Member States, moreover, to cooperate better in planning livestock transport in order to prevent excessive build-ups at border controls"
+    "Calls for mandatory provisions on conducting inspections after the loading of a vessel in order to prevent accidents",
+    "Calls on the Member States to ensure that there are no gaps between the floor or vehicle wall and the partitions in transport vehicles"
   ],
   "whatItMeansFrom": {
     "reference": "B9-0057/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0057_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0057_EN.html",
+    "paragraphs": [
+      32,
+      124,
+      61
+    ]
   }
 }

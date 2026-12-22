@@ -16,7 +16,11 @@
   },
   "document": "A9-0353/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Encourages the ICES, in its evaluation of the EMPs, to also assess their contribution to the overarching objectives of the common fisheries policy",
+    "Encourages the Member States to put in place more transboundary EMPs, where appropriate; highlights that it is important for the Commission to support and facilitate such work by the Member States",
+    "Encourages the Member States to continue with trap and transfer and assisted migration projects as a temporary solution for silver eel escapement, in case structural solutions are not possible in the short term"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 487 in favour, 19 against, 89 abstained. Result derived from the totals."
@@ -2444,5 +2448,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0353/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0353_EN.html",
+    "paragraphs": [
+      28,
+      31,
+      18
+    ]
+  }
 }

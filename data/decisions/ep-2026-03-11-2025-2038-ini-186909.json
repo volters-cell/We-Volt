@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2038(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the development of gender-responsive strategies and policies in the digital sector and for targeted efforts to integrate women more effectively into the labour market",
+    "Calls on the EU and its Member States to apply gender equality to programming, public services and, in particular, the provision of sexual and reproductive healthcare, including access to free, safe and legal abortion",
+    "Notes that women-led firms often operate in lower-paying sectors and face additional obstacles such as limited access to finance, gender bias and regulatory hurdles"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 458 in favour, 72 against, 98 abstained."
@@ -2930,5 +2934,14 @@
   },
   "topics": [
     "Gender equality"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0021/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0021_EN.html",
+    "paragraphs": [
+      11,
+      10,
+      24
+    ]
+  }
 }

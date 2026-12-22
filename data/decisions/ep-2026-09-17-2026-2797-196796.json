@@ -24,7 +24,11 @@
     "The Left"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for strengthened and internationally coordinated maritime capabilities, operations and presence of European assets in key Atlantic trafficking zones",
+    "Encourages cooperation with law-enforcement authorities, judicial bodies and relevant stakeholders to ensure that interdictions of vessels suspected of drug trafficking are carried out safely and proportionately",
+    "Highlights the role of the EUDA, in cooperation with Europol, Eurojust and national authorities, in strengthening EU-wide information-sharing and rapid alerts on emerging precursor substances and synthetic drugs"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 601 in favour, 4 against, 5 abstained."
@@ -2499,5 +2503,14 @@
   "countries": {},
   "topics": [
     "Justice and policing"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0390/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0390_EN.html",
+    "paragraphs": [
+      6,
+      13,
+      18
+    ]
+  }
 }

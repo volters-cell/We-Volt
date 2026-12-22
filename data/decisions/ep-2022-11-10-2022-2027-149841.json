@@ -2491,5 +2491,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Asks the Commission to study the possibility of creating coherent and comprehensive guidelines regarding the status of professional esports players",
+    "Stresses that the timely and full implementation of all EU legislation relating to the CCIs is of the utmost importance",
+    "Underlines that national incentives and support for local video game development, including SMEs, should be encouraged and facilitated through EU State aid rules such as the General Block Exemption Regulation"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0244/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0244_EN.html",
+    "paragraphs": [
+      31,
+      27,
+      4
+    ]
+  }
 }

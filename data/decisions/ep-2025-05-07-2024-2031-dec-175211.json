@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2031(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the joint undertakings to establish the cooperation with universities in order to reach out to young European graduates to strengthen their future recruitment processes",
+    "Calls for a fair and equitable geographical distribution of funding from the joint undertakings, ensuring that regions with lower innovation capacity and SMEs receive adequate support",
+    "Calls on joint undertakings to continue to ensure a sufficient level of participation of private firms, especially of small and medium-sized enterprises, which constitute the strongest asset of the European economy"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 513 in favour, 101 against, 39 abstained."
@@ -2929,5 +2933,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0056/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0056_EN.html",
+    "paragraphs": [
+      58,
+      28,
+      60
+    ]
+  }
 }

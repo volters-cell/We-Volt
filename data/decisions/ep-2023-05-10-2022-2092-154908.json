@@ -2574,5 +2574,17 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Notes that the Agency’s Administrative Board adopted a new anti-fraud strategy in December 2021, based on the findings of the implementation report of the anti-fraud strategy 2019-2021",
+    "Notes that the Agency uses a number of IT tools to improve efficiency and use of resources, including shared services provided by the Commission, such as ARES (document management) and Sysper (human resources management)"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0111/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0111_EN.html",
+    "paragraphs": [
+      19,
+      23
+    ]
+  }
 }

@@ -16,7 +16,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2015(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes and encourages the broader use of regulatory sandboxes in future-oriented sectors to support innovation, reduce compliance costs and offer legal certainty for SMEs",
+    "Welcomes the idea proposed by the Draghi report to develop a single, clear methodology to quantify the cost of new legislation and takes the view that the Commission should develop such a methodology",
+    "Recalls that evaluations, impact assessments and stakeholder consultations are key pillars of an efficient, responsible and democratic regulatory process"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 493 in favour, 92 against, 44 abstained."
@@ -2928,5 +2932,14 @@
     "code": "JURI",
     "label": "Legal Affairs",
     "short": "Legal Affairs"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0020/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0020_EN.html",
+    "paragraphs": [
+      41,
+      33,
+      4
+    ]
   }
 }

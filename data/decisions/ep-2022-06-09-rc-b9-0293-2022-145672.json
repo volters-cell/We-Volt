@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0293/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Strongly condemns the death of Mr Hugo Torres in detention",
+    "Condemns the arrest of Father Manuel Salvador García on 1 June 2022, who remains in pre-trial detention, and calls for his immediate release",
+    "Expresses its deep concern over the repression of free and independent media in the country, which has forced more than 100 journalists into exile"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 524 in favour, 17 against, 29 abstained. Result derived from the totals."
@@ -2340,5 +2344,14 @@
   "topics": [
     "Nicaragua",
     "Justice and policing"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0293/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0293_EN.html",
+    "paragraphs": [
+      2,
+      3,
+      14
+    ]
+  }
 }

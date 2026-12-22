@@ -17,9 +17,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Insists that this agreement should be adapted to Cape Verde’s needs and priorities, notably those outlined in Cape Verde’s Blue Economy Plan",
     "Calls on the Commission and the Cape Verdean authorities to improve data collection on and the monitoring of stocks in the context of overfishing, with a particular focus on sharks",
-    "Calls on the Commission to better integrate the recommendations made in the EU-Cape Verde SFPA and to take them into account, for instance, in the procedures for the renewal of the Protocol"
+    "Calls on the Commission to better integrate the recommendations made in the EU-Cape Verde SFPA and to take them into account, for instance, in the procedures for the renewal of the Protocol",
+    "Expresses its concern about the potentially detrimental impact of fishing activities on the shark population in the Cape Verde EEZ"
   ],
   "outcome": {
     "result": "adopted",
@@ -2806,7 +2806,12 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "A9-0023/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0023_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0023_EN.html",
+    "paragraphs": [
+      12,
+      21,
+      8
+    ]
   },
   "topics": [
     "Fisheries"

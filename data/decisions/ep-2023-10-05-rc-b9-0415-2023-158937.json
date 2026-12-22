@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0415/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Chechen authorities to immediately and unconditionally release Ms Musaeva, to provide her with proper medical care and to put an immediate end to all harassment of civil society and the opposition",
+    "Strongly condemns the kidnapping and politically motivated detention of Zarema Musaeva and regards these as acts of retaliation for her sons’ legitimate human rights work and political views"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 502 in favour, 13 against, 28 abstained. Result derived from the totals."
@@ -2220,5 +2223,13 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0415/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0415_EN.html",
+    "paragraphs": [
+      2,
+      1
+    ]
+  }
 }

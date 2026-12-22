@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
+    "Calls upon the Agency to focus on disseminating the results of its research to the general public",
     "Notes that the Agency has planned to adopt a new sensitive posts policy in 2020",
-    "Notes the Agency has produced 55 reports and has been active in raising awareness regarding cybersecurity issues",
-    "Notes with concern that the Agency has not yet developed a formal and comprehensive environmental management policy to ensure an environmentally friendly working place; calls on the Agency to act upon this"
+    "Notes the Agency has produced 55 reports and has been active in raising awareness regarding cybersecurity issues"
   ],
   "outcome": {
     "result": "adopted",
@@ -2847,6 +2847,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0085/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0085_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0085_EN.html",
+    "paragraphs": [
+      17,
+      12,
+      16
+    ]
   }
 }

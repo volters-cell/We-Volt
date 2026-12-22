@@ -17,8 +17,8 @@
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission and the Member States to ensure that healthcare workers are authorised to cross internal borders if they work in a neighbouring country",
-    "Calls on the Commission and the Member States to ensure that health care workers are authorised to cross internal borders if they work in a neighbouring country",
-    "Calls on the Commission to place the issue of the shortage of cancer medicines at the centre of the treatment part of the forthcoming Europe’s Beating Cancer Plan"
+    "Calls on the Commission to place the issue of the shortage of cancer medicines at the centre of the treatment part of the forthcoming Europe’s Beating Cancer Plan",
+    "Calls on the Commission to carefully evaluate the positive contribution that artificial intelligence could make to the fast and reliable delivery of medical supplies"
   ],
   "outcome": {
     "result": "adopted",
@@ -2821,6 +2821,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0142/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0142_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0142_EN.html",
+    "paragraphs": [
+      102,
+      55,
+      31
+    ]
   }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2024(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Invites the EEAS to maintain its important network of Delegations around the world with sufficient staff in order to improve its ability to reach out to third countries",
+    "Welcomes the appointment of the first EU Special Representative for the Gulf region",
+    "Welcomes the steadfast support provided to Ukraine, including through the civilian EU Advisory Mission (EUAM Ukraine) and the training of Ukrainian soldiers under the EU Military Assistance Mission (EUMAM)"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 475 in favour, 136 against, 53 abstained."
@@ -2929,5 +2933,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0069/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0069_EN.html",
+    "paragraphs": [
+      68,
+      27,
+      29
+    ]
+  }
 }

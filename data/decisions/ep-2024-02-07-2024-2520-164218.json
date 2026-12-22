@@ -24,7 +24,9 @@
     "The Left"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expresses its concerns about the Storting’s decision of 9 January 2024 to open areas for deep-seabed activities"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 523 in favour, 34 against, 59 abstained."
@@ -2536,5 +2538,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B9-0095/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2024-0095_EN.html",
+    "paragraphs": [
+      1
+    ]
+  }
 }

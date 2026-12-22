@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2594(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Demands that amnesty be granted to all MPs and activists prosecuted or imprisoned under lese-majesty provisions and other repressive laws",
+    "Calls on Thailand to ratify the 1951 Refugee Convention and the 1967 Protocol thereto and to implement a transparent, fair and humane asylum system",
+    "Urges the Thai Government to grant the UNHCR unrestricted access to all detained Uyghur asylum seekers and provide transparent information on their status"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 482 in favour, 57 against, 68 abstained."
@@ -2948,5 +2952,14 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0174/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0174_EN.html",
+    "paragraphs": [
+      6,
+      4,
+      2
+    ]
+  }
 }

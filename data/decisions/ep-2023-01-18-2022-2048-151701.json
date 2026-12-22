@@ -2619,5 +2619,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on all competent EU institutions to urgently draw up a scenario-based strategy for tackling security challenges in Taiwan",
+    "Calls for the EU and its Member States to cooperate with international partners in helping sustain democracy in Taiwan, free from foreign threats",
+    "Calls on the Commission and the VP/HR to reinforce and preserve the partnership with Morocco given its strategic character for the EU and its interests in the region"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0292/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0292_EN.html",
+    "paragraphs": [
+      73,
+      75,
+      81
+    ]
+  }
 }

@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0105/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Iranian authorities to immediately drop all charges against Dr Ahmadreza Djalali, and to release and compensate him and stop threatening his family in Iran and Sweden",
+    "Calls on Iran to allow visits by and fully cooperate with all special procedures of the UN Human Rights Council, including the UN Special Rapporteur on the situation of human rights in the Islamic Republic of Iran",
+    "Urges the Iranian authorities to cooperate without further ado with the embassies of the Member States in Tehran in establishing a comprehensive list of EU-Iranian dual nationals currently being detained in Iranian prisons"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 617 in favour, 8 against, 59 abstained. Result derived from the totals."
@@ -2792,5 +2796,14 @@
   "topics": [
     "Iran",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0105/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0105_EN.html",
+    "paragraphs": [
+      5,
+      15,
+      7
+    ]
+  }
 }

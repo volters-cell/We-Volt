@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0075/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for a UN or OSCE fact-finding mission to the Lachin corridor to assess the humanitarian situation on the ground",
+    "Calls for the urgent resumption, without preconditions, of negotiations based on the principles of the Helsinki Final Act",
+    "Urges Azerbaijan to refrain from undermining the functioning of transport, energy and communication connections between Armenia and Nagorno-Karabakh in future"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 79 in favour, 306 against, 25 abstained. Result derived from the totals."
@@ -1685,5 +1689,14 @@
   "countries": {},
   "topics": [
     "Armenia and Azerbaijan"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0075/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0075_EN.html",
+    "paragraphs": [
+      8,
+      9,
+      4
+    ]
+  }
 }

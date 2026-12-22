@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to take its Treaty-based responsibility to heart and take bold initiatives",
+    "Calls on the Commission to coordinate Member-State action to crack down on internet-fraudsters and cybercriminals exploiting people’s fears by selling overpriced or counterfeited medical material",
+    "Urges the Member States to put aside their differences and to act in the general interest and in the spirit of solidarity; calls on them to make an immediate use of the dedicated Treaty provisions to act accordingly"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 395 in favour, 171 against, 128 abstained. Result derived from the totals."
@@ -2837,5 +2841,14 @@
   "countries": {},
   "topics": [
     "How Parliament works"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0143/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0143_EN.html",
+    "paragraphs": [
+      54,
+      35,
+      53
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2250(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU to provide additional financial and technical assistance to Albania, to support sustainable rural development and reduce the urban-rural divide, in line with EU cohesion policies",
+    "Welcomes Albania’s continuous improvement in its transmission of data to Eurostat; calls on the Albanian authorities to further increase its production and distribution of high-quality data",
+    "Commends the Albanian Government for adopting the new laws on trademarks and patents; calls on the Albanian authorities to fully align Albania’s intellectual property law with the EU acquis and to continue to strengthen it"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 483 in favour, 103 against, 70 abstained."
@@ -2934,5 +2938,14 @@
   },
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0141/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0141_EN.html",
+    "paragraphs": [
+      53,
+      31,
+      32
+    ]
+  }
 }

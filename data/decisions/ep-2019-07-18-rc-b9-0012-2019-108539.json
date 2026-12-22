@@ -17,7 +17,10 @@
   },
   "document": "RC-B9-0012/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Russia to publish a full list of prisoners held in occupied Ukrainian territories in Donbas and Luhansk and to facilitate their contact with families and lawyers",
+    "Calls on the European Union’s Special Representative for Human Rights to pay continuous attention to the human rights situation on the Crimean peninsula and in the non-government controlled areas of Eastern Ukraine"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 352 in favour, 228 against, 68 abstained. Result derived from the totals."
@@ -2677,5 +2680,13 @@
   "topics": [
     "Ukraine",
     "Environment"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0012/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0012_EN.html",
+    "paragraphs": [
+      4,
+      20
+    ]
+  }
 }

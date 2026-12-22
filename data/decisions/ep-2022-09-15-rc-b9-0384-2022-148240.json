@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0384/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the reinforcement of the seasonal pre-positioning of firefighters in wildfire hot spots, based on the success of the pilot programme operationalised this summer in Greece",
+    "Calls for increased investments in education and awareness-raising for European citizens on natural disasters; calls for the International Day for Natural Disaster Reduction be promoted with visible EU initiatives",
+    "Invites the EU and its Member States to invest in research and innovation to facilitate the introduction of varieties and practices that are more resistant to drought and climate change"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 469 in favour, 34 against, 44 abstained. Result derived from the totals."
@@ -2233,5 +2237,14 @@
   "countries": {},
   "topics": [
     "Climate"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0384/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0384_EN.html",
+    "paragraphs": [
+      18,
+      62,
+      25
+    ]
+  }
 }

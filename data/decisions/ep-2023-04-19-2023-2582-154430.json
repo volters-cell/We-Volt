@@ -2593,5 +2593,15 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Recalls that the EU Treaties and the Charter enshrine the EU’s mandate and responsibility to combat discrimination and to promote equal treatment for everyone"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0201/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2023-0201_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

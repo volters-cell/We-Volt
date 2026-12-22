@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0144/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Insists that a clear distinction between criminal acts, breaches of institutional rules, and unethical behaviour needs to be made",
+    "Instructs its President to send this resolution to the Council, the Commission and the governments and parliaments of the Member States",
+    "Recommends the adoption of harmonised and adequate cooling-off periods by all EU institutions and the strengthening of their enforcement"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 388 in favour, 72 against, 76 abstained. Result derived from the totals."
@@ -2192,5 +2196,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0144/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0144_EN.html",
+    "paragraphs": [
+      4,
+      13,
+      10
+    ]
+  }
 }

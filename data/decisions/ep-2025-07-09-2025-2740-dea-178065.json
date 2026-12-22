@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2740(DEA)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to submit a new delegated act which takes account of the concerns set out above"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 218 in favour, 431 against, 35 abstained."
@@ -2943,5 +2945,12 @@
   "tabledBy": [
     "Greens/EFA",
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0315/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0315_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

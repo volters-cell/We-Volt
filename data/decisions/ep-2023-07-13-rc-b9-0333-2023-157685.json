@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0333/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Kyrgyz Government to refrain from circumventing the sanctions that the EU has imposed on Russia for its war of aggression against Ukraine",
+    "Calls on the Commission to reassess the Generalised Scheme of Preferences Plus benefits to the country, given Kyrgyzstan’s commitments under international conventions",
+    "Calls on the Kyrgyz authorities to respect and uphold fundamental freedoms, in particular media freedom and freedom of expression, in line with the EU-Kyrgyzstan Enhanced Partnership and Cooperation Agreement"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 391 in favour, 41 against, 30 abstained. Result derived from the totals."
@@ -1907,5 +1911,14 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0333/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0333_EN.html",
+    "paragraphs": [
+      8,
+      7,
+      1
+    ]
+  }
 }

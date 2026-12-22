@@ -2076,5 +2076,19 @@
   "countries": {},
   "topics": [
     "Economy"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the ECB to better report on positions taken by the ECB in the Basel Committee on Banking Supervision, including in writing",
+    "Calls on the ECB, as an independent institution, to keep refraining from politically motivated decisions in the pursuit of its mandate",
+    "Calls for the further enhancement of the ECB’s internal whistleblowing framework, bringing it in line with the EU Whistleblower Directive"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0022/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0022_EN.html",
+    "paragraphs": [
+      48,
+      35,
+      62
+    ]
+  }
 }

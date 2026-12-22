@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0331/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an independent nomination procedure for CNE appointments",
+    "Calls for the EU to support a return to democracy in Venezuela and to press the Venezuelan regime to release all political prisoners",
+    "Deplores the fact that the recommendations of the EU EOM are being ignored and encourages all efforts towards their full implementation"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 495 in favour, 25 against, 43 abstained. Result derived from the totals."
@@ -2303,5 +2307,14 @@
   "countries": {},
   "topics": [
     "Venezuela"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0331/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0331_EN.html",
+    "paragraphs": [
+      2,
+      4,
+      5
+    ]
+  }
 }

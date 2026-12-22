@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the adoption of an EU vaccination card",
+    "Calls for an EU Action Plan on rare and neglected diseases",
+    "Calls for an EU Action Plan on healthy ageing to enhance the quality of life of older people"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 403 in favour, 265 against, 26 abstained. Result derived from the totals."
@@ -2819,5 +2823,14 @@
   "countries": {},
   "topics": [
     "Public health"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0216/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0216_EN.html",
+    "paragraphs": [
+      32,
+      46,
+      45
+    ]
+  }
 }

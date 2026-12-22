@@ -21,7 +21,9 @@
     "The Left"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Strongly condemns the abduction, forced conversion to Islam, child marriage and ruling in the case of Maria Shahbaz, and similar abuses of underage girls from religious minorities in Pakistan"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 480 in favour, 77 against, 32 abstained."
@@ -2403,5 +2405,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0346/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0346_EN.html",
+    "paragraphs": [
+      1
+    ]
+  }
 }

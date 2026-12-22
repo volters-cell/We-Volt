@@ -15,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Reiterates the need for continuous EU support to assist Afghanistan in fighting the COVID-19 pandemic, to provide the Afghans with vaccines, and to help organise vaccination efforts",
+    "Stresses the need to use European funds to invest in improving the regional connectivity to facilitate trade and transit, which would give Afghanistan the means to grow economically"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 610 in favour, 34 against, 39 abstained. Result derived from the totals."
@@ -2775,5 +2778,13 @@
   "countries": {},
   "topics": [
     "Afghanistan"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0324/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0324_EN.html",
+    "paragraphs": [
+      19,
+      23
+    ]
+  }
 }

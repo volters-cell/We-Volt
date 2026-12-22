@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2252(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Encourages Kosovo to continue concluding agreements on social security coordination with EU Member States",
+    "Welcomes the fact that Kosovo’s Commercial Court handles intellectual property rights cases effectively; calls on the Commercial Court to further cooperate with the European Union Intellectual Property Office",
+    "Takes note of the closure of dozens of Serbia-supported institutions in an uncoordinated manner in the north of Kosovo"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 412 in favour, 174 against, 58 abstained."
@@ -2946,5 +2950,14 @@
   },
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0166/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0166_EN.html",
+    "paragraphs": [
+      59,
+      54,
+      45
+    ]
+  }
 }

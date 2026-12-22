@@ -15,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the release of Nabeel Rajab under the alternative sanctions law, but urges the Bahraini authorities to lift his travel ban",
+    "Stresses that the EU Delegation’s Chaillot Prize for the Promotion of Human Rights in the Gulf Cooperation Council Region should not be awarded to those justifying human rights violations"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 633 in favour, 11 against, 45 abstained. Result derived from the totals."
@@ -2799,5 +2802,13 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0190/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0190_EN.html",
+    "paragraphs": [
+      6,
+      19
+    ]
+  }
 }

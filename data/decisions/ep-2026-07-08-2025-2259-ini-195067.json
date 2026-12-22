@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2259(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Ukraine to proceed with the adoption of the stalled legislation on personal data protection",
+    "Calls on the Commission to systematically include civil society and other relevant societal organisations and institutions in Ukraine in the design and monitoring of EU financial support and reforms",
+    "Calls for sustained efforts to liberalise capital movements, including through alignment with the Single Euro Payments Area Regulation[1], and to strengthen the fight against money laundering and terrorist financing"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 460 in favour, 136 against, 59 abstained."
@@ -2954,5 +2958,14 @@
   },
   "topics": [
     "Ukraine"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0172/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0172_EN.html",
+    "paragraphs": [
+      64,
+      69,
+      94
+    ]
+  }
 }

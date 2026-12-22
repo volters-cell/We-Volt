@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2138(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expresses its appreciation for the constructive cooperation between the Ombudsman and Parliament, in particular its Committee on Petitions, as well as the other EU institutions",
+    "Notes the Ombudsman’s suggestions for improving the RSB; calls on the Commission to ensure that the composition of the RSB fully reflects the diversity of expertise set out in its related communication"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 233 in favour, 250 against, 76 abstained."
@@ -2951,5 +2954,13 @@
     "code": "PETI",
     "label": "Petitions",
     "short": "Petitions"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0015/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0015_EN.html",
+    "paragraphs": [
+      3,
+      9
+    ]
   }
 }

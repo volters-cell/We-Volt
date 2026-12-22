@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2565(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Insists on the importance of using the upcoming ‘Preparedness Union Strategy’ to put the EU on track for comprehensive preparedness",
+    "Insists that Europe must take on greater responsibilities within NATO, especially when it comes to ensuring security on the European continent",
+    "Urges the Commission and the Member States to make full use of the lessons learnt from Ukraine’s advanced modern warfare capabilities, including drones and electronic warfare"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 419 in favour, 204 against, 46 abstained."
@@ -2960,5 +2964,14 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0146/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0146_EN.html",
+    "paragraphs": [
+      24,
+      5,
+      22
+    ]
+  }
 }

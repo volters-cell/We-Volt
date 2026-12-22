@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2738(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the authorities to conduct a swift, thorough, transparent and independent investigation into both attacks and to try all human rights violators, including instigators, in civilian courts to end impunity"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 469 in favour, 38 against, 62 abstained."
@@ -2922,5 +2924,12 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0248/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0248_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

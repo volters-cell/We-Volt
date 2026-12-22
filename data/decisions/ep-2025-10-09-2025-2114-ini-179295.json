@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2114(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the adoption of Parliament’s resolution of 10 April 2024 on the handling of heavy goods vehicles at border crossing points based on Petition 0146/2023[5]",
+    "Considers that more active cooperation between the Member States and the Committee on Petitions could be useful in unblocking petitions requiring prompt responses and reactions from the national authorities"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 535 in favour, 24 against, 55 abstained."
@@ -2950,5 +2953,13 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0170/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0170_EN.html",
+    "paragraphs": [
+      22,
+      9
+    ]
+  }
 }

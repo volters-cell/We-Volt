@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2051(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to uphold a high level of ambition in implementing the FSB recommendations on leverage in the EU",
+    "Calls on the Commission to prioritise a CMU agenda that supports EU competitiveness while not hampering financial stability",
+    "Calls for tools to better capture the scale and speed of liquidity outflows resulting from margin calls during systemic events, especially for energy utilities and NBFIs"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 491 in favour, 83 against, 84 abstained."
@@ -2934,5 +2938,14 @@
   },
   "topics": [
     "Economy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0232/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0232_EN.html",
+    "paragraphs": [
+      43,
+      2,
+      29
+    ]
+  }
 }

@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0120(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the decision as a tangible and visible form of the Union’s solidarity with the citizens and regions affected by the floods and wildfires in Romania, Cyprus and Spain"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 642 in favour, 13 against, 1 abstained."
@@ -2929,5 +2931,12 @@
   "topics": [
     "Cyprus",
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0178/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0178_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

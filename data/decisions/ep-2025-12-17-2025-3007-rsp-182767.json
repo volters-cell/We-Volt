@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/3007(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Recalls, in this regard, that the Commission considers that the proposed financial support mechanism does not affect the definition or organisation of Member States’ health policies",
+    "Recalls that the lack of full access to abortion in many parts of Europe not only puts women at risk of physical harm, but also causes undue economic and mental stress for women and families",
+    "Reiterates its call to the Commission to make full use of its competence in health policy and to provide support to Member States in guaranteeing universal access to SRHR under the EU4Health Programme for 2021-2027"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 358 in favour, 202 against, 79 abstained."
@@ -2953,5 +2957,14 @@
   "countries": {},
   "tabledBy": [
     "FEMM"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0558/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0558_EN.html",
+    "paragraphs": [
+      12,
+      8,
+      6
+    ]
+  }
 }

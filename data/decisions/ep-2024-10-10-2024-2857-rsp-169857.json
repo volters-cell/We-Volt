@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2857(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Condemns the extraterritorial repression against Chinese dissidents or the Uyghur community abroad; calls on the Member States to suspend extradition treaties with the PRC"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 540 in favour, 23 against, 47 abstained."
@@ -2931,5 +2933,12 @@
     "Renew",
     "Greens/EFA",
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0101/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2024-0101_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

@@ -21,7 +21,9 @@
     "The Left"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Invites the special committee to present, at the end of its extended term of office, its conclusions regarding the implementation of Parliament’s resolution of 10 March 2026"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 128 in favour, 481 against, 43 abstained."
@@ -2658,5 +2660,12 @@
   "countries": {},
   "topics": [
     "Housing"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0343/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0343_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

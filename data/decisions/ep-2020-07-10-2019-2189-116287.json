@@ -2799,7 +2799,12 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "A9-0130/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0130_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0130_EN.html",
+    "paragraphs": [
+      1,
+      13,
+      46
+    ]
   },
   "topics": [
     "Energy"

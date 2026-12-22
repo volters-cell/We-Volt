@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0205/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Afghanistan’s de facto authorities to fully respect the rights and fundamental freedoms of women and girls and restore their full, equal and meaningful participation in public life",
+    "Calls on the Commission and the Member States to support the work of the UN Special Rapporteur on the situation of human rights in Afghanistan and commit to renewing and strengthening his mandate",
+    "Urges Afghanistan’s de facto authorities to fulfil their own pledge and restore girls’ and women’s equal access to education; highlights the need to provide education to all Afghans in line with international standards"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 529 in favour, 2 against, 11 abstained. Result derived from the totals."
@@ -2228,5 +2232,14 @@
   "topics": [
     "Afghanistan",
     "Education and culture"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0205/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0205_EN.html",
+    "paragraphs": [
+      4,
+      8,
+      5
+    ]
+  }
 }

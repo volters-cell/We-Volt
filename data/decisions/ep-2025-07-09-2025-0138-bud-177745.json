@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0138(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the decision as a tangible and visible form of the Union’s solidarity with its citizens and the regions in the affected areas, including with those in partner countries",
+    "Stresses the urgent need to release immediate financial assistance through the EUSF to ensure that support can reach the affected regions in a timely manner"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 643 in favour, 13 against, 35 abstained."
@@ -2930,5 +2933,13 @@
   "topics": [
     "Moldova",
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0114/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0114_EN.html",
+    "paragraphs": [
+      2,
+      9
+    ]
+  }
 }

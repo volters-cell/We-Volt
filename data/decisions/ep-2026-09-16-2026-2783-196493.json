@@ -2639,7 +2639,12 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "B10-0380/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0380_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0380_EN.html",
+    "paragraphs": [
+      3,
+      4,
+      1
+    ]
   },
   "topics": [
     "Food and farming"

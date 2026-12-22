@@ -16,7 +16,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/3010(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to withdraw its draft implementing decision and to submit a new draft to the committee",
+    "Calls on the Commission not to authorise the GM maize due to the increased risks to biodiversity, food safety and workers’ health in line with the One Health approach",
+    "Calls on the Commission to ensure convergence of standards between the Union and its partners in free trade agreement negotiations, in order to meet Union safety standards"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 477 in favour, 152 against, 20 abstained."
@@ -2937,5 +2941,14 @@
   ],
   "tabledBy": [
     "ENVI"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0061/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0061_EN.html",
+    "paragraphs": [
+      3,
+      5,
+      4
+    ]
+  }
 }

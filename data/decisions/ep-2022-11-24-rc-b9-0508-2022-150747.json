@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0508/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Denounces the decision by Belarus to withdraw from the Aarhus Convention and condemns the Belarusian regime’s brutal persecution of environmental and human rights defenders and NGOs raising nuclear safety concerns"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 513 in favour, 11 against, 42 abstained. Result derived from the totals."
@@ -2309,5 +2311,12 @@
   "countries": {},
   "topics": [
     "Belarus"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0508/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0508_EN.html",
+    "paragraphs": [
+      19
+    ]
+  }
 }

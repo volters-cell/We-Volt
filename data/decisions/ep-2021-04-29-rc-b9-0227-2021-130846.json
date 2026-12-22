@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission and the European Council to redouble political and financial support to Colombia within the framework of the new cooperation instruments during the new budget period",
+    "Highlights the progress in the clearance of 129 municipalities of anti-personnel mines and the extension of the deadline for their elimination until 2025",
+    "Underlines the fundamental and historic role of the Development Plans with a Territorial Approach (PDET), formulated by the communities in the 170 municipalities most affected by abandonment, poverty and violence"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 553 in favour, 77 against, 60 abstained. Result derived from the totals."
@@ -2806,5 +2810,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0227/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0227_EN.html",
+    "paragraphs": [
+      15,
+      13,
+      4
+    ]
+  }
 }

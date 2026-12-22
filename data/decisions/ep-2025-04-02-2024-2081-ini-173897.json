@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2081(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Insists on the need for the EU to take clear steps to recognise the close link between corruption and human rights violations in order to target economic and financial enablers of human rights abusers"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 390 in favour, 116 against, 126 abstained."
@@ -2953,5 +2955,12 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0012/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0012_EN.html",
+    "paragraphs": [
+      22
+    ]
+  }
 }

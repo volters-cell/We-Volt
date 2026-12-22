@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0245M(NLE)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Underlines that the Global Gateway strategy should support Cameroon in promoting sustainable, inclusive and green development throughout its territory",
+    "Highlights that the environmental damage caused by deforestation will have hugely negative social and economic consequences for communities engaged in forestry",
+    "Recalls Team Europe’s efforts in promoting political stability and economic development through sustainable and resilient territorial development in response to climate change"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 557 in favour, 75 against, 37 abstained."
@@ -2929,5 +2933,14 @@
   "countries": {},
   "topics": [
     "Environment"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0094/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0094_EN.html",
+    "paragraphs": [
+      7,
+      2,
+      6
+    ]
+  }
 }

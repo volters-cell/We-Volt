@@ -2621,10 +2621,15 @@
     "The EU budget"
   ],
   "whatItMeans": [
-    "Welcomes the Centre’s cooperation with other agencies and its contribution to the JHA agencies’ network"
+    "Welcomes the Centre’s cooperation with other agencies and its contribution to the JHA agencies’ network",
+    "Highlights the contribution of the Centre, by means of its annual reports, to the development of the EU Agenda and Action Plan on Drugs 2021-2025, and the role the Centre is going to play in its implementation"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0118/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0118_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0118_EN.html",
+    "paragraphs": [
+      9,
+      5
+    ]
   }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2733(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission and Member States to close gaps in sanctions enforcement",
+    "Urges Member States to close Iranian diplomatic missions associated with transnational repression",
+    "Calls for sanctions on assets of the IRGC and loyal family members and for them entry into the EU to be denied"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 516 in favour, 14 against, 39 abstained."
@@ -2929,5 +2933,14 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0260/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0260_EN.html",
+    "paragraphs": [
+      8,
+      7,
+      6
+    ]
+  }
 }

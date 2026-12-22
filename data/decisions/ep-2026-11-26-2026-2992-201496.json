@@ -24,7 +24,9 @@
     "Members"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for independent investigations into allegations of excessive use of force, intimidation and mistreatment of protesters, and for those responsible to be held accountable under the law"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 441 in favour, 47 against, 86 abstained."
@@ -2363,5 +2365,12 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0518/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0518_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

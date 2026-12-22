@@ -2510,5 +2510,19 @@
   "countries": {},
   "topics": [
     "Transport"
-  ]
+  ],
+  "whatItMeans": [
+    "Insists on the need for more efficient cross-border track allocation",
+    "Calls for further initiatives to encourage women into professions in the rail sector",
+    "Calls on the Commission to continue monitoring compliance with the new Rail Passengers’ Rights Regulation"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0242/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0242_EN.html",
+    "paragraphs": [
+      50,
+      43,
+      60
+    ]
+  }
 }

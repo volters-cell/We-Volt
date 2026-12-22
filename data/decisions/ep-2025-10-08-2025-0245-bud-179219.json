@@ -16,7 +16,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0245(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for thorough final evaluations of the measures implemented, incorporating data on the number of workers successfully reintegrated into employment as well as those who have completed training and upskilling measures",
+    "Reiterates that assistance from the EGF must not replace actions that are the responsibility of companies, by virtue of national law or collective agreements"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 577 in favour, 47 against, 15 abstained."
@@ -2938,5 +2941,13 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0168/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0168_EN.html",
+    "paragraphs": [
+      8,
+      14
+    ]
+  }
 }

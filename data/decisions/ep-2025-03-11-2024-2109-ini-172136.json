@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2109(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Recommends the introduction of research actions in order to foster and encourage more lower Technology Readiness Level research and basic research",
+    "Recommends that the GEPs as eligibility criteria for funding should be maintained in FP10 in their current form as a permanent and integral element of EU research funding requirements",
+    "Regrets that, although some efforts have already been made, synergies between the EIC, the EIT and the ERC are not sufficiently developed"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 472 in favour, 75 against, 92 abstained."
@@ -2930,5 +2934,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0021/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0021_EN.html",
+    "paragraphs": [
+      76,
+      60,
+      45
+    ]
+  }
 }

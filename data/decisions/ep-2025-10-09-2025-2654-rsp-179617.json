@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2654(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Recalls Parliament’s call for a binding EU framework for adequate minimum income schemes"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 360 in favour, 210 against, 37 abstained."
@@ -2929,5 +2931,12 @@
   "countries": {},
   "tabledBy": [
     "EMPL"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0408/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0408_EN.html",
+    "paragraphs": [
+      17
+    ]
+  }
 }

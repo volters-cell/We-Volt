@@ -2607,5 +2607,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the European Council to activate the general passerelle clauses to allow certain social policy and anti-discrimination measures to be approved by OLP and QMV",
+    "Calls on the European Council, in light of the ongoing energy crisis, to activate the general passerelle clauses to allow measures on energy policy that are primarily fiscal (Article 194(3) TFEU) to be approved by QMV and OLP",
+    "Invites the Council and the Commission to engage in discussions with Parliament in line with the timeline above"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0208/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0208_EN.html",
+    "paragraphs": [
+      35,
+      27,
+      37
+    ]
+  }
 }

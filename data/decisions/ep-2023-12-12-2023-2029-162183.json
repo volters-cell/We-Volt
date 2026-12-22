@@ -16,7 +16,9 @@
   },
   "document": "A9-0374/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expects Parliament to be fully involved in the programming exercise for the second half of the MFF and for MIPs for 2025-2027"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 449 in favour, 81 against, 91 abstained. Result derived from the totals."
@@ -2536,5 +2538,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0374/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0374_EN.html",
+    "paragraphs": [
+      32
+    ]
+  }
 }

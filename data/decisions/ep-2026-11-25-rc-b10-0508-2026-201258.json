@@ -23,7 +23,11 @@
     "The Left"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Czech legislators to ensure that national legislation fully aligns with the provisions of the EMFA and Article 2 TEU",
+    "Calls on the Czech Prime Minister to fully, verifiably and durably resolve his conflict of interest in line with Article 61 of the Financial Regulation",
+    "Calls on the Czech authorities to ensure that conflicts of interest affecting the management of EU funds are effectively prevented and addressed in accordance with Article 61 of the Financial Regulation"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 442 in favour, 158 against, 47 abstained."
@@ -2670,5 +2674,14 @@
   "countries": {},
   "topics": [
     "Rule of law"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0508/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0508_EN.html",
+    "paragraphs": [
+      1,
+      16,
+      5
+    ]
+  }
 }

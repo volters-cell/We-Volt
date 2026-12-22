@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Considers that other trade and investment agreements with regional partners, including Taiwan, should not be held hostage to the suspension of the CAI ratification"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 599 in favour, 30 against, 58 abstained. Result derived from the totals."
@@ -2791,5 +2793,12 @@
   "countries": {},
   "topics": [
     "China"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0269/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0269_EN.html",
+    "paragraphs": [
+      17
+    ]
+  }
 }

@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2023(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Notes that 21 (30 %) of the 70 transactions contained errors but that the Court, based on the 5 errors which were quantified, estimates the level of error to be below the materiality threshold",
+    "Notes that the financial statements of the Court are audited by an independent external auditor in order to ensure the same principles of transparency, accountability and independence as the Court applies to its auditees"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 630 in favour, 16 against, 16 abstained."
@@ -2933,5 +2936,13 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0047/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0047_EN.html",
+    "paragraphs": [
+      4,
+      5
+    ]
+  }
 }

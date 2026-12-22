@@ -15,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to ensure that cultural and creative SMEs will benefit from increased support in terms of debt financing via the future guarantee facility instruments under the 2021-2027 InvestEU Programme",
+    "Considers that the cultural dimension needs to form part of the dialogue with citizens, in particular during the upcoming Conference on the Future of Europe"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 598 in favour, 42 against, 46 abstained. Result derived from the totals."
@@ -2801,5 +2804,13 @@
   "countries": {},
   "topics": [
     "Education and culture"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0246/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0246_EN.html",
+    "paragraphs": [
+      20,
+      34
+    ]
+  }
 }

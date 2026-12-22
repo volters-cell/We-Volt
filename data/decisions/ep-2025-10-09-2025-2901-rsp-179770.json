@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2901(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to fully engage with the representatives of UAV manufacturers in the Member States, including with manufacturers of dual-use UAVs and satellites",
+    "Calls on the Commission to swiftly process any requests from Member States regarding voluntary adaptation of their national recovery and resilience plans to meet the funding requirements of UAV capability development"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 469 in favour, 97 against, 38 abstained."
@@ -2936,5 +2939,13 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0419/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0419_EN.html",
+    "paragraphs": [
+      18,
+      16
+    ]
+  }
 }

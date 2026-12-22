@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Reiterates its call for the immediate extradition of Alessio Casimirri to Italy"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 619 in favour, 25 against, 41 abstained. Result derived from the totals."
@@ -2783,5 +2785,12 @@
   "countries": {},
   "topics": [
     "Nicaragua"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0581/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0581_EN.html",
+    "paragraphs": [
+      14
+    ]
+  }
 }

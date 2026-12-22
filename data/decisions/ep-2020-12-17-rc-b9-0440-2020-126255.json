@@ -15,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU and its Member States to address the particular vulnerability of women human rights defenders through adequate protection measures that shield them from the specific and gendered risks they are exposed to",
+    "Considers that further targeted sanctions will be necessary if the Iranian authorities do not free Dr Djalali, as the EU and its Member States are requesting"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 614 in favour, 12 against, 63 abstained. Result derived from the totals."
@@ -2799,5 +2802,13 @@
   "countries": {},
   "topics": [
     "Iran"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0440/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0440_EN.html",
+    "paragraphs": [
+      19,
+      15
+    ]
+  }
 }

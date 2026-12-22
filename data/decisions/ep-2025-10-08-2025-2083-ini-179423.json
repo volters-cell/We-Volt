@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2083(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for stronger commitments to uphold the rights of indigenous peoples in all dimensions of EU and CELAC cooperation",
+    "Calls for a stronger commitment to cooperation on education, particularly by expanding exchange programmes under Erasmus+",
+    "Calls for progress on the conclusion of visa liberalisation agreements with the countries with which discussions are most advanced"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 354 in favour, 195 against, 77 abstained."
@@ -2966,5 +2970,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0171/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0171_EN.html",
+    "paragraphs": [
+      93,
+      97,
+      33
+    ]
+  }
 }

@@ -2634,5 +2634,19 @@
   "countries": {},
   "topics": [
     "Environment"
-  ]
+  ],
+  "whatItMeans": [
+    "Welcomes the recent adoption of the joint implementation framework and calls on the Government of Guyana to follow a concrete, time-bound and measurable approach",
+    "Stresses the importance of developing partnerships and cooperation mechanisms to jointly address all aspects of forest governance, including as regards sharing information",
+    "Stresses the need to address the regional dimension of illegal logging and the transport, processing and trade of illegal timber throughout the supply chain; calls for this to be included in the VPA evaluation process"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0018/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0018_EN.html",
+    "paragraphs": [
+      5,
+      6,
+      12
+    ]
+  }
 }

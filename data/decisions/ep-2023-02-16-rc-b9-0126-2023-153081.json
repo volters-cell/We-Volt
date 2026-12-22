@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0126/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expresses its solidarity and support for the courageous people in Russia and Belarus protesting Russia’s war of aggression against Ukraine",
+    "Expresses its gratitude to the countries that have shown unprecedented unity, solidarity and support for Ukraine since the first hours of the war and continue to do so",
+    "Reiterates its unwavering solidarity with the people and leadership of Ukraine and its support for the independence, sovereignty and territorial integrity of Ukraine, within its internationally recognised borders"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 444 in favour, 26 against, 37 abstained. Result derived from the totals."
@@ -2083,5 +2087,14 @@
   "countries": {},
   "topics": [
     "Ukraine"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0126/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0126_EN.html",
+    "paragraphs": [
+      29,
+      28,
+      1
+    ]
+  }
 }

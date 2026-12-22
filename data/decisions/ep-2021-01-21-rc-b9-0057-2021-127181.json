@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expresses its deepest solidarity and sympathies with all the individuals affected by the earthquakes, with their families, and with Croatia’s national, regional and local authorities involved in relief efforts"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 677 in favour, 5 against, 1 abstained. Result derived from the totals."
@@ -2778,5 +2780,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0057/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0057_EN.html",
+    "paragraphs": [
+      1
+    ]
+  }
 }

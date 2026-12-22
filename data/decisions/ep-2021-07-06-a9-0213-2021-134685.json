@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Welcomes the establishment of an ethics body as an independent authority to foster transparency in the EU institutions",
-    "Welcomes the proposal from the Presidents of the EESC and the CoR to set up an interinstitutional working group on citizens’ participation in EU decision-making processes",
-    "Welcomes the Conference on the Future of Europe and believes that it is a great opportunity to engage directly with citizens in a meaningful dialogue on the future of Europe and to provide responses to their demands"
+    "Calls for fact checking and moderation with regard to disinformation in the functioning of online platforms that are used to engage with citizens",
+    "Encourages the setting up of an independent civil society, academic and social partners forum in order to monitor the process and its follow-up by the EU institutions",
+    "Welcomes the establishment of an ethics body as an independent authority to foster transparency in the EU institutions"
   ],
   "outcome": {
     "result": "adopted",
@@ -2816,6 +2816,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "A9-0213/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0213_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0213_EN.html",
+    "paragraphs": [
+      45,
+      51,
+      13
+    ]
   }
 }

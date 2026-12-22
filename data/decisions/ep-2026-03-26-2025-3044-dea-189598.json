@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/3044(DEA)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to resubmit, in the third quarter of 2026, a new delegated regulation strictly limited in scope and leaving Member States genuine control over the key parameters of the calculation"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 208 in favour, 414 against, 10 abstained."
@@ -2938,5 +2940,12 @@
   "topics": [],
   "tabledBy": [
     "PfE"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0178/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0178_EN.html",
+    "paragraphs": [
+      6
+    ]
+  }
 }

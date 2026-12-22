@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2994(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for EU sanctions under its global human rights sanctions regime to be imposed on Azerbaijani officials responsible for serious human rights violations, including Fuad Alasgarov, Vilayat Eyvazov and Ali Naghiyev",
+    "Strongly condemns the Azerbaijani regime’s reported ongoing violations of human rights, including freedoms of expression, association and peaceful assembly, and its politically motivated abuse of the criminal justice system"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 434 in favour, 30 against, 89 abstained."
@@ -2945,5 +2948,13 @@
     "Renew",
     "Greens/EFA",
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0218/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2024-0218_EN.html",
+    "paragraphs": [
+      5,
+      1
+    ]
+  }
 }

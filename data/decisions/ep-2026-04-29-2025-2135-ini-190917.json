@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2135(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission and the Member States to ensure sustainable, flexible and accessible funding for CSOs and access to justice",
+    "Calls on the Commission to address serious violations in prisons, in line with the EU’s obligation to uphold the values enshrined in Article 2 TEU",
+    "Urges the Member States to implement Commission Recommendation (EU) 2022/758 on protecting journalists and human rights defenders who engage in public participation[53]"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 328 in favour, 199 against, 98 abstained."
@@ -2931,5 +2935,14 @@
     "code": "LIBE",
     "label": "Civil Liberties, Justice and Home Affairs",
     "short": "Civil Liberties"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0042/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0042_EN.html",
+    "paragraphs": [
+      81,
+      79,
+      90
+    ]
   }
 }

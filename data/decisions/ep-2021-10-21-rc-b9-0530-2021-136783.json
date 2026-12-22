@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Europol to step up its cooperation with Member States’ law-enforcement authorities in the context of investigations into tax crimes",
+    "Calls on the Commission to extend DAC6 reporting requirements to cross-border arrangements for the management of assets of clients who are natural persons",
+    "Calls on the Commission, the EBA and the European Central Bank to address the issues raised and the ECA’s recommendations within the timeframe set by the ECA"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 578 in favour, 28 against, 79 abstained. Result derived from the totals."
@@ -2783,5 +2787,14 @@
   "countries": {},
   "topics": [
     "Justice and policing"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0530/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0530_EN.html",
+    "paragraphs": [
+      41,
+      71,
+      46
+    ]
+  }
 }

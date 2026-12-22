@@ -2539,5 +2539,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the EU Member States which have not yet signed and ratified the Optional Protocol to the CRPD to do so",
+    "Calls on the Commission to develop and promote a European legal framework for inclusive enterprises with the aim of creating permanent employment for people with disabilities",
+    "Calls on the Commission to revise the Cross-Border Health Care Directive to bring it into line with the CRPD and guarantee effective access to quality cross-border healthcare for persons with disabilities"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0284/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0284_EN.html",
+    "paragraphs": [
+      12,
+      90,
+      67
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the legitimate National Assembly and its president Juan Guaidó to ensure full transparency in their management of funds in order to guarantee full accountability",
+    "Requests the unconditional and immediate release of the more than 350 political prisoners held in Venezuela, a figure certified by Foro Penal Venezolano and the Organization of American States",
+    "Condemns the most recent crackdown on freedom of expression perpetrated by the regime and the closure of newspapers and media outlets that are not politically aligned with the Maduro regime"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 391 in favour, 114 against, 177 abstained. Result derived from the totals."
@@ -2771,5 +2775,14 @@
   "countries": {},
   "topics": [
     "Venezuela"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0056/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0056_EN.html",
+    "paragraphs": [
+      10,
+      5,
+      7
+    ]
+  }
 }

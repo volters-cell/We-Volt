@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0559/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Instructs the responsible services of the European Parliament to immediately translate this resolution into Russian and Ukrainian",
+    "Calls on all countries, in particular the Russian Federation and the other countries which emerged following the break-up of the Soviet Union, to open up their archives on the artificial famine of 1932-1933 in Ukraine"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 507 in favour, 12 against, 17 abstained. Result derived from the totals."
@@ -2196,5 +2199,13 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0559/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0559_EN.html",
+    "paragraphs": [
+      10,
+      4
+    ]
+  }
 }

@@ -2391,5 +2391,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls for specific actions to be taken to ensure respect for the right to education and training for all, by guaranteeing high-quality training and paid educational leave for all workers",
+    "Calls for the stronger integration of the EPSR action plan with related strategies, including the EU Roma strategic framework, the gender equality strategy, the strategy on combating homelessness and the anti-racism strategy",
+    "Believes that periods of caregiving in which the carer shifts to part-time working arrangements or gives up paid employment should count towards their pension contributions[14]"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0235/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2023-0235_EN.html",
+    "paragraphs": [
+      11,
+      25,
+      14
+    ]
+  }
 }

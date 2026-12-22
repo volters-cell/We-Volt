@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0434/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Iranian Government to allow for an impartial and effective investigation of Mahsa Jina Amini’s tragic death and allegations of torture and ill-treatment by an independent competent authority",
+    "Expresses concern at the continuous lobbying of European institutions by reactionary Islamist associations, which may amount to foreign interference in our democracies",
+    "Deeply regrets the lack of progress made in the cases regarding EU-Iranian dual nationals detained in Iran, including Ahmadreza Djalali, who has been sentenced to death on spurious espionage charges"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 521 in favour, 46 against, 16 abstained. Result derived from the totals."
@@ -2384,5 +2388,14 @@
   "topics": [
     "Iran",
     "Gender equality"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0434/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0434_EN.html",
+    "paragraphs": [
+      2,
+      22,
+      13
+    ]
+  }
 }

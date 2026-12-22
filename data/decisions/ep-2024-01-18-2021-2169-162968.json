@@ -2277,11 +2277,16 @@
   ],
   "whatItMeans": [
     "Calls on the Commission to strengthen the EFCA's role to fight IUU fishing",
-    "Calls on the Commission to design tools and sufficient funding for the sectors affected by climate change",
-    "Calls on the Commission and Member States to make it easier for industry professionals to access EMFAF funds"
+    "Calls for all free trade agreements with third countries to include a section on tackling IUU fishing",
+    "Calls on the Commission to design tools and sufficient funding for the sectors affected by climate change"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0357/2023",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0357_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0357_EN.html",
+    "paragraphs": [
+      127,
+      128,
+      147
+    ]
   }
 }

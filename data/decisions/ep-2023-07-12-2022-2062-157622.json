@@ -2515,5 +2515,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the EIB to finance viable projects that align with the EU taxonomy and projects that aim to reduce the carbon footprint of the maritime sector, such as Green Corridor projects",
+    "Calls for the EIB’s senior positions to be filled by people selected on the basis of merit, ability and experience and for its core areas of activity to be likewise staffed by such people",
+    "Urges the EIB to increase support directed at scaling up European start-ups, including by taking greater risks in disbursing venture capital to ensure that European start-ups can scale up in the EU rather than outside it"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0210/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0210_EN.html",
+    "paragraphs": [
+      44,
+      59,
+      32
+    ]
+  }
 }

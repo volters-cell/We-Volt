@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2039(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to present a directive on the right to disconnect to protect all workers, particularly parents and caregivers",
+    "Urges the application of gender budgeting to ensure that spending on care services directly reduces inequalities faced by women and girls",
+    "Welcomes the Commission’s announcement of a comprehensive European Care Deal to be published in 2027, thereby renewing the European care strategy as a more ambitious and coherent framework"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 263 in favour, 83 against, 154 abstained."
@@ -2921,5 +2925,14 @@
   "countries": {},
   "topics": [
     "Gender equality"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0083/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0083_EN.html",
+    "paragraphs": [
+      64,
+      53,
+      81
+    ]
+  }
 }

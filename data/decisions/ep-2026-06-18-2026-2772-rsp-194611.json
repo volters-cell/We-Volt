@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2772(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Condemns any deliberate violation of the Member States’ airspace and reaffirms that such actions constitute a breach of international law and a potential threat to European security",
+    "Opposes the instrumentalisation of such incidents to argue for massive rearmament or unlimited increases in defence spending, at the expense of social, environmental and humanitarian priorities",
+    "Recalls that effective mediation requires direct engagement with all parties to a conflict, including those whose conduct has been condemned"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 412 in favour, 63 against, 53 abstained."
@@ -2937,5 +2941,14 @@
     "Renew",
     "Greens/EFA",
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0295/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0295_EN.html",
+    "paragraphs": [
+      3,
+      5,
+      17
+    ]
+  }
 }

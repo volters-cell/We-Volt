@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0388/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges Russia to abandon its passportisation policy and allow Ukrainians to keep their original identification documents",
+    "Strongly condemns the Russian Presidential decrees of 25 May and 30 May 2022"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 210 in favour, 331 against, 28 abstained. Result derived from the totals."
@@ -2328,5 +2331,13 @@
   "topics": [
     "Ukraine",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0388/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0388_EN.html",
+    "paragraphs": [
+      15,
+      14
+    ]
+  }
 }

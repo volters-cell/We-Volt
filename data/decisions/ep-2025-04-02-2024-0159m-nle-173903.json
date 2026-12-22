@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0159M(NLE)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to make publicly available information provided under the transparency clause of the protocol",
+    "Calls for updated reports to be published on the actions that have been given backing under sectoral support arrangements, to ensure the necessary transparency",
+    "Calls on the Commission to better incorporate Parliament’s recommendations into the EU-Guinea-Bissau SFPA and to take them into account in the procedures for renewal of the protocol"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 605 in favour, 68 against, 10 abstained."
@@ -2937,5 +2941,14 @@
   "countries": {},
   "topics": [
     "Fisheries"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0040/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0040_EN.html",
+    "paragraphs": [
+      41,
+      35,
+      50
+    ]
+  }
 }

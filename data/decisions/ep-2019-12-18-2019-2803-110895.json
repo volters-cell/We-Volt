@@ -17,9 +17,9 @@
   "document": "B9-0233/2019",
   "summary": "",
   "whatItMeans": [
+    "Calls for the promotion and development of pollinator habitats in urban areas",
     "Calls on the Commission to propose measures to help tackle pressure on pollinators that may stem from farmland abandonment",
-    "Calls on the Commission to request from EFSA a pesticide guidance document setting out pre-approval tests to provide protection for butterflies, moths and hoverflies",
-    "Insists, in particular, with regard to honeybees (Apis mellifera), on the role of research into the causes of the reduction in the life expectancy of queen bees, which is a worrying phenomenon"
+    "Calls on the Commission to request from EFSA a pesticide guidance document setting out pre-approval tests to provide protection for butterflies, moths and hoverflies"
   ],
   "outcome": {
     "result": "adopted",
@@ -2831,6 +2831,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "B9-0233/2019",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2019-0233_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2019-0233_EN.html",
+    "paragraphs": [
+      37,
+      33,
+      25
+    ]
   }
 }

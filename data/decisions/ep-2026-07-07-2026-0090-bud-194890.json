@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0090(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Takes note of Draft amending budget No 1/2026 as submitted by the Commission, which is to budget the 2025 surplus, for an amount of EUR 2 095 million, in accordance with Article 18(3) of the Financial Regulation"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 492 in favour, 101 against, 60 abstained."
@@ -2938,5 +2940,12 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0180/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0180_EN.html",
+    "paragraphs": [
+      1
+    ]
+  }
 }

@@ -16,7 +16,9 @@
   },
   "document": "B9-0394/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Asks the Commission to monitor and evaluate the progress made, facilitate an exchange of best practices and provide expertise, coordination and technical support to the Member States concerned"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 152 in favour, 468 against, 9 abstained. Result derived from the totals."
@@ -2575,5 +2577,12 @@
   "countries": {},
   "topics": [
     "Education and culture"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0394/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2023-0394_EN.html",
+    "paragraphs": [
+      20
+    ]
+  }
 }

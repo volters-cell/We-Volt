@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU to proactively work towards an independent UN inquiry on China with a view to ensuring accountability for the crimes committed",
+    "Requests China to allow a mission from the European Parliament to Xinjiang on the condition that it is given free and unrestricted access, while guaranteeing confidentiality and safety for the local population",
+    "Welcomes the recent agreement reached by the co-legislators on the reform of the EU Dual Use Regulation on the grounds of national security and human rights considerations"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 604 in favour, 20 against, 57 abstained. Result derived from the totals."
@@ -2768,5 +2772,14 @@
   "topics": [
     "China",
     "Jobs and workers"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0432/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0432_EN.html",
+    "paragraphs": [
+      11,
+      6,
+      18
+    ]
+  }
 }

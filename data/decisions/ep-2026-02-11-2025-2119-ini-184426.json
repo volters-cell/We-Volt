@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2119(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EEAS to have the necessary human and financial resources to implement existing SDPs, ensuring that they deliver tangible results",
+    "Commends the conclusion on 21 May 2024 of the EU-Moldova SDP with a focus on combating hybrid threats",
+    "Points out that the EU’s approach to the protection of critical underwater infrastructure also reflects growing awareness of non-traditional security challenges"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 440 in favour, 119 against, 85 abstained."
@@ -2934,5 +2938,14 @@
   },
   "topics": [
     "Defence and security"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0005/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0005_EN.html",
+    "paragraphs": [
+      36,
+      20,
+      43
+    ]
+  }
 }

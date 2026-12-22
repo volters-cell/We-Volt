@@ -22,6 +22,7 @@
   ],
   "summary": "",
   "whatItMeans": [
+    "Opposes adoption of the draft Commission regulation",
     "Considers that the draft Commission regulation is not compatible with the requirements laid down in Article 68(1) of Regulation (EC) No 1907/2006"
   ],
   "outcome": {
@@ -2322,6 +2323,10 @@
   ],
   "whatItMeansFrom": {
     "reference": "B10-0432/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0432_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0432_EN.html",
+    "paragraphs": [
+      1,
+      3
+    ]
   }
 }

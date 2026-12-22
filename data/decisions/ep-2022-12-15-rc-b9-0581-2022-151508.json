@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0581/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Demands that a dedicated vice-president be put in charge of integrity and fighting corruption and foreign interference in Parliament",
+    "Urges the Commission to put forward a proposal to set up the ethics body as soon as possible, in line with Parliament’s resolution of 16 September 2021",
+    "Urgently calls for the access badges of representatives of Qatari interests to be suspended, in line with Rule 123 of its Rules of Procedure, until the judicial investigations provide relevant information and clarification"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 541 in favour, 2 against, 3 abstained. Result derived from the totals."
@@ -2229,5 +2233,14 @@
   "countries": {},
   "topics": [
     "Rule of law"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0581/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0581_EN.html",
+    "paragraphs": [
+      7,
+      8,
+      9
+    ]
+  }
 }

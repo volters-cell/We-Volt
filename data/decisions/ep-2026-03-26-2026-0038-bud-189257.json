@@ -16,7 +16,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0038(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Notes that the application relates to workers whose activity ceased in two enterprises of Casa and that they will all be targeted beneficiaries"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 575 in favour, 48 against, 10 abstained."
@@ -2931,5 +2933,12 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0061/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0061_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

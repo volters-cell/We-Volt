@@ -17,7 +17,11 @@
   },
   "document": "RC-B9-0006/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Supports the initiative to establish a Commission of Inquiry with the UNHRC for the determination of individual responsibilities in the systematic violations of human rights in Venezuela",
+    "Reiterates its deep concern at the severe state of emergency in Venezuela, which is seriously endangering the lives of its citizens",
+    "Stresses the need to cease, publicly condemn, punish and prevent all acts of persecution and selective repression for political reasons; calls for the release of all persons arbitrarily deprived of their freedom"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 455 in favour, 85 against, 105 abstained. Result derived from the totals."
@@ -2644,5 +2648,14 @@
   "countries": {},
   "topics": [
     "Venezuela"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0006/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0006_EN.html",
+    "paragraphs": [
+      15,
+      1,
+      7
+    ]
+  }
 }

@@ -23,7 +23,11 @@
     "Greens/EFA"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the EU Delegation to intensify diplomatic engagement and monitoring regarding the situation of Wong, Lee, Chow, Ho, Lai and related cases",
+    "Urges all Member States to suspend extradition treaties with China and to protect persecuted individuals in the EU from the risks of transnational repression",
+    "Condemns in the strongest terms the arrest of Leticia Wong, and the sentencing of Lee Cheuk-yan, Chow Hang-tung, Albert Ho and all other political prisoners"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 459 in favour, 12 against, 86 abstained."
@@ -2287,5 +2291,14 @@
   "topics": [
     "China",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0398/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0398_EN.html",
+    "paragraphs": [
+      5,
+      8,
+      2
+    ]
+  }
 }

@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0063/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the active use of EU public diplomacy and strategic communication in support of the creation of the special tribunal",
+    "Condemns the Russian practice of blocking any action at UN level aimed at holding it accountable for the war of aggression against Ukraine"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 472 in favour, 19 against, 33 abstained. Result derived from the totals."
@@ -2155,5 +2158,13 @@
   "countries": {},
   "topics": [
     "Ukraine"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0063/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0063_EN.html",
+    "paragraphs": [
+      6,
+      10
+    ]
+  }
 }

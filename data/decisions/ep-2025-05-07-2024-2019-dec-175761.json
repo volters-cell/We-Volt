@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2019(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to grant full access to the Court to the new reporting tool on the Recovery and Resilience Facility (RRF), FENIX as soon as possible",
+    "Calls on the Court to look for ways, together with the Commission, to align their methodologies for the general budget, as in the case of procurement for the decentralised agencies, while respecting the different roles",
+    "Welcomes the increased competitiveness achieved through market measures in the wine sector and encourages the Commission and Member States to persevere in their efforts to replicate this success in other sectors"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 412 in favour, 245 against, 5 abstained."
@@ -2933,5 +2937,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0074/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0074_EN.html",
+    "paragraphs": [
+      251,
+      48,
+      113
+    ]
+  }
 }

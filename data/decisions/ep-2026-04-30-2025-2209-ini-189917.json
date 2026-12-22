@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2209(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to include entrepreneurship in the scope of the Financial Literacy Strategy and in a toolkit for Member States to enhance coordination in this respect",
+    "Calls on the Member States to incorporate financial literacy indicators into their financial inclusion strategies, and to promote saving and private investment via innovative legal and administrative instruments",
+    "Encourages the Member States to allow and promote micro-credential systems for adult-learning facilitators (community leaders, social workers, union representatives)"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 502 in favour, 46 against, 42 abstained."
@@ -2943,5 +2947,14 @@
     "code": "ECON",
     "label": "Economic and Monetary Affairs",
     "short": "Economy"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0082/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0082_EN.html",
+    "paragraphs": [
+      39,
+      32,
+      18
+    ]
   }
 }

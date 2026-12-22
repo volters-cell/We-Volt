@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0510/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the US decision imposing restrictions on visas to Chinese officials tied to the boarding school system in Tibet; urges the Member States and the Council to adopt similar targeted sanctions",
+    "Recalls the importance of the EU raising the issue of human rights violations in China, particularly the situation in Tibet, at all political and human rights dialogues with the Chinese authorities"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 477 in favour, 14 against, 45 abstained. Result derived from the totals."
@@ -2199,5 +2202,13 @@
   "countries": {},
   "topics": [
     "China"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0510/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0510_EN.html",
+    "paragraphs": [
+      3,
+      5
+    ]
+  }
 }

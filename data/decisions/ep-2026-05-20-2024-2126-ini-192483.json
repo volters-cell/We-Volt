@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2126(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Member States to take into account the impact of offshore renewable energy on the marine ecosystem and fisheries when determining their energy mix",
+    "Calls on the Commission to fully integrate MSP into the development of its Vision 2040 for fisheries and aquaculture and to link these initiatives to the outcome of the evaluation of the common fisheries policy",
+    "Welcomes the fact that some Member States are well advanced in implementing the MSP Directive, with integrated national strategies, dedicated bodies and sea-basin action plans"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 518 in favour, 31 against, 102 abstained."
@@ -2938,5 +2942,14 @@
   },
   "topics": [
     "Fisheries"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0120/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0120_EN.html",
+    "paragraphs": [
+      26,
+      73,
+      2
+    ]
+  }
 }

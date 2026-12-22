@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0395/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the de facto authorities to reverse the severe restrictions on the rights of women and girls, in line with Afghanistan’s international obligations",
+    "Insists on maintaining a strict conditional engagement with the Taliban in accordance with the five Council benchmarks for engagement with the de facto authorities",
+    "Calls on Afghanistan’s de facto authorities to fully enforce their publicly announced commitment to the general amnesty of former government officials and ANDSF members"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 519 in favour, 15 against, 18 abstained. Result derived from the totals."
@@ -2268,5 +2272,14 @@
   "topics": [
     "Afghanistan",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0395/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0395_EN.html",
+    "paragraphs": [
+      4,
+      6,
+      2
+    ]
+  }
 }

@@ -2569,10 +2569,16 @@
   ],
   "whatItMeans": [
     "Calls on the Commission to further improve the Creative Europe programme, in particular through comprehensive action on music",
+    "Asks all stakeholders in the music streaming sector to work together to assess and reduce the carbon footprint of digital music",
     "Supports promoting the sharing of information about artists’ live performances on platforms, especially for local artists, to facilitate new discoveries and further visibility"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0388/2023",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0388_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0388_EN.html",
+    "paragraphs": [
+      29,
+      16,
+      15
+    ]
   }
 }

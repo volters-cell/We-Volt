@@ -23,7 +23,9 @@
     "Greens/EFA"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Strongly condemns the politically motivated conviction and harsh sentence imposed on Au and calls for his conviction to be overturned and for his immediate and unconditional release, and that of Joshua Wong"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 469 in favour, 9 against, 87 abstained."
@@ -2323,5 +2325,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0521/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0521_EN.html",
+    "paragraphs": [
+      1
+    ]
+  }
 }

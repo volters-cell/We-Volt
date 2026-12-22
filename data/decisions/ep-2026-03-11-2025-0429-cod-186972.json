@@ -16,7 +16,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0429(COD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to withdraw its proposal"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 458 in favour, 103 against, 63 abstained."
@@ -2960,5 +2962,12 @@
     "code": "LIBE",
     "label": "Civil Liberties, Justice and Home Affairs",
     "short": "Civil Liberties"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0040/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0040_EN.html",
+    "paragraphs": [
+      2
+    ]
   }
 }

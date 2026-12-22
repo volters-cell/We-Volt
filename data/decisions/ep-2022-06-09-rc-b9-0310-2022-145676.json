@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0310/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU and the Member States to suspend their extradition treaties with China and Hong Kong",
+    "Calls on the Chinese authorities to allow all Uyghurs wishing to leave the People’s Republic of China to do so",
+    "Calls on the Council to address the human rights violations in Xinjiang at the next European Council and to urge the G7 and G20 member states likewise to address the topic"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 43 in favour, 491 against, 25 abstained. Result derived from the totals."
@@ -2282,5 +2286,14 @@
   "topics": [
     "China",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0310/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0310_EN.html",
+    "paragraphs": [
+      16,
+      17,
+      12
+    ]
+  }
 }

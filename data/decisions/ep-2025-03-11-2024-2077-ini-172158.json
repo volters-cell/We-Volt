@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2077(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission and the Member States to strengthen synergies at all levels between projects supported by the ESF+ and by other EU funds",
+    "Underlines the need for the ESF+ to be based on a social investment strategy and life-long approach by supporting measures that can provide medium- to long-term solutions for people"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 432 in favour, 155 against, 82 abstained."
@@ -2937,5 +2940,13 @@
   "countries": {},
   "topics": [
     "Jobs and workers"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0014/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0014_EN.html",
+    "paragraphs": [
+      48,
+      5
+    ]
+  }
 }

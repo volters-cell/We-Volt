@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
+    "Calls for Parliament to play a more active role in sports diplomacy",
     "Calls on the Commission to present a communication on the future of sport linked to the EU’s strategic goals",
-    "Calls on the Member States and sports federations to provide first aid training for young people and athletes",
-    "Urges the Commission and the Member States to regularly update and present data on the economic impact of sport"
+    "Calls on the Member States and sports federations to provide first aid training for young people and athletes"
   ],
   "outcome": {
     "result": "adopted",
@@ -2799,6 +2799,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "A9-0318/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0318_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0318_EN.html",
+    "paragraphs": [
+      10,
+      4,
+      54
+    ]
   }
 }

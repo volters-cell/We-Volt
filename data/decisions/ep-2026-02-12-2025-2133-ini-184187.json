@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2133(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Stresses the importance of including gender-sensitive provisions in any new framework",
+    "Recalls that linking public spending to the respect of workers’ rights and decent working conditions is one of the means available for tackling abusive subcontracting and work-related crime"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 332 in favour, 209 against, 33 abstained."
@@ -2941,5 +2944,13 @@
   "countries": {},
   "topics": [
     "Jobs and workers"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0256/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0256_EN.html",
+    "paragraphs": [
+      12,
+      31
+    ]
+  }
 }

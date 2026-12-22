@@ -2446,12 +2446,17 @@
     "The EU budget"
   ],
   "whatItMeans": [
-    "Welcomes that the Railway Package Steering Group successfully continued its activities evaluating the Agency’s preparedness for the 4th Railway Package",
-    "Notes that the budget outturn in 2022 was EUR 81 821, up from EUR 69 638 in 2021",
-    "Notes that the OLAF investigation has been closed in December 2022 with no findings or further recommendations"
+    "Notes that the OLAF investigation has been closed in December 2022 with no findings or further recommendations",
+    "Notes from the Agency’s replies to Parliament’s written questions that Green Public Procurement implementation is underway and is one of the initiatives/actions of the Agency’s environment management strategy",
+    "Notes that the Agency carried out 2 open calls for tenders, 3 negotiated procedures and one reopening of competition in 2022 and 2 open calls for tenders and 3 negotiated procedures financed by administrative appropriations"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0092/2024",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2024-0092_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2024-0092_EN.html",
+    "paragraphs": [
+      36,
+      25,
+      24
+    ]
   }
 }

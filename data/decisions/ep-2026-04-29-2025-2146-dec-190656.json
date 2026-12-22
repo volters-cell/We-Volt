@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2146(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Court to specifically examine media funding",
+    "Calls for adequate monitoring of expenditure of the EPLOs and Europa Experience Centres",
+    "Calls on the Secretary-General to launch a reflection on the external audit system in place for budget item 400"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 441 in favour, 131 against, 81 abstained."
@@ -2928,5 +2932,14 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0081/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0081_EN.html",
+    "paragraphs": [
+      123,
+      56,
+      23
+    ]
+  }
 }

@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2082(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Stresses the importance of the EU-Africa relationship for European security; considers it essential to significantly step up the EU’s partnerships with African countries"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 399 in favour, 198 against, 71 abstained."
@@ -2929,5 +2931,12 @@
   "countries": {},
   "topics": [
     "Defence and security"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0011/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0011_EN.html",
+    "paragraphs": [
+      156
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2984(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the warring parties to cease targeted attacks and harassment of Sudanese activists, human rights defenders, journalists and civil society representatives",
+    "Calls for prompt, effective, thorough, independent, impartial and transparent investigations to hold perpetrators accountable, including those in the chain of command",
+    "Urges the Council and the Commission to maintain and increase the EU’s humanitarian commitment of EUR 273 million for Sudan and the region, ensuring that funds reach those most in need"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 503 in favour, 32 against, 52 abstained."
@@ -2935,5 +2939,14 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0533/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0533_EN.html",
+    "paragraphs": [
+      17,
+      24,
+      21
+    ]
+  }
 }

@@ -2592,5 +2592,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls for an end to the use of external companies that, according to Yale University's ranking[7], continue to operate in Russia",
+    "Encourages the Ombudsman to work in close cooperation with the European union Agency for Cybersecurity; suggests to offer regularly updated cybersecurity-related training programmes for all staff within the Ombudsman",
+    "Welcomes that the new building facilities have allowed for a reduction in the environmental footprint through the use of modern technologies"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0067/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0067_EN.html",
+    "paragraphs": [
+      28,
+      31,
+      36
+    ]
+  }
 }

@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Welcomes the Institute’s continuous work on the Gender Equality Index",
-    "Welcomes the EIGE 2021-2023 Single Programming Document and its key objectives and priorities",
-    "Welcomes the Institute’s 2021-2023 Single Programming Document and its key objectives and priorities"
+    "Welcomes the Institute’s 2021-2023 Single Programming Document and its key objectives and priorities",
+    "Welcomes the efforts made by the Institute to appoint a green officer in order to develop an environmentally friendly working environment",
+    "Welcomes the work of the Institute in 2019, in particular its analysis on gender equality in parliaments across the Union and in Parliament"
   ],
   "outcome": {
     "result": "adopted",
@@ -2847,6 +2847,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0072/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0072_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0072_EN.html",
+    "paragraphs": [
+      14,
+      34,
+      12
+    ]
   }
 }

@@ -16,7 +16,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2834(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to withdraw its draft implementing decision and to submit a new draft to the committee",
+    "Calls on the Commission not to authorise herbicide-tolerant GM crops, due to the associated increased use of complementary herbicides and therefore the increased risks to biodiversity, food safety and workers’ health",
+    "Expects the Commission, as matter of urgency, to deliver on its commitment to come forward with a proposal to ensure that hazardous chemicals banned in the Union are not produced for export"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 476 in favour, 169 against, 14 abstained."
@@ -2957,5 +2961,14 @@
   ],
   "tabledBy": [
     "ENVI"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0147/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2024-0147_EN.html",
+    "paragraphs": [
+      3,
+      4,
+      6
+    ]
+  }
 }

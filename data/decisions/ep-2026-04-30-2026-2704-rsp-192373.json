@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2704(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Recalls that, under all circumstances, international law, including the UN Charter, must be upheld"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 507 in favour, 31 against, 35 abstained."
@@ -2928,5 +2930,12 @@
     "EPP",
     "ECR",
     "Renew"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0217/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0217_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

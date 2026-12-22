@@ -1777,5 +1777,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on Member States to put in place comprehensive tools, such as mapping, for the effective implementation of SDGs",
+    "Once again calls for an audit by the European Commission to ensure consistency between its internal and external policies",
+    "Calls on the Member States to enhance their data collection as well as to adopt SDG indicators and monitor their implementation in the NRRPs"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0213/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0213_EN.html",
+    "paragraphs": [
+      70,
+      23,
+      60
+    ]
+  }
 }

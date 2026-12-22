@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0049/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EEAS and the Commission to provide Parliament with a comprehensive debrief on the topics discussed during the EU-Turkey political dialogue of 13 September 2019",
+    "Expresses serious concern over the monitoring of social media platforms and the closedown of social media accounts by the Turkish authorities",
+    "Condemns the threats of the Turkish authorities to dismiss other elected officials and calls on Turkey to refrain from further intimidation measures"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 128 in favour, 502 against, 11 abstained. Result derived from the totals."
@@ -2619,5 +2623,14 @@
   "countries": {},
   "topics": [
     "Türkiye"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0049/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0049_EN.html",
+    "paragraphs": [
+      13,
+      12,
+      4
+    ]
+  }
 }

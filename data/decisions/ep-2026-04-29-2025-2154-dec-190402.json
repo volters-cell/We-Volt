@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2154(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the EDPS to reflect on its KPIs and to ensure that they cover complaint handling as well as setting targets for handling complaints and inquiries, which would be similar to the practice of the European Ombudsman",
+    "Notes that the budget for public communication and promotional activities in 2023 amounted to EUR 425 000, which represented an increase of approximately 9,20 % compared to 2023",
+    "Acknowledges the leading role of the EDPS in enhancing the cybersecurity preparedness of the EUIBAs, while working closely with bodies such as ENISA and cybersecurity hubs such as CERT-EU"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 528 in favour, 59 against, 62 abstained."
@@ -2946,5 +2950,14 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0057/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0057_EN.html",
+    "paragraphs": [
+      16,
+      60,
+      47
+    ]
+  }
 }

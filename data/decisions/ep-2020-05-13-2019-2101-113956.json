@@ -17,9 +17,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Welcomes the finding of the Court of Auditors that the transactions underlying the accounts of the Clean Sky 2 Joint Undertaking ('the Undertaking') for the financial year 2018 are legal and regular in all material respects",
     "Points out that global use of the technologies created and promoted by the Joint Undertaking could eliminate the equivalent of total CO2 emissions by the Netherlands",
-    "Notes that in 2018 the Joint Undertaking launched two calls for proposals, received 417 eligible proposals (out of the total of 420) and selected 131 proposals to be funded"
+    "Notes that in 2018 the Joint Undertaking launched two calls for proposals, received 417 eligible proposals (out of the total of 420) and selected 131 proposals to be funded",
+    "Notes that the Court, in its report on the Clean Sky 2 (the “Court's report”), indicated the transactions underlying the annual accounts as legal and regular in all material aspects"
   ],
   "outcome": {
     "result": "adopted",
@@ -2821,6 +2821,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0032/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0032_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0032_EN.html",
+    "paragraphs": [
+      28,
+      9,
+      2
+    ]
   }
 }

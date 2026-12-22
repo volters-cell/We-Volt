@@ -18,8 +18,7 @@
   "summary": "",
   "whatItMeans": [
     "Notes that all the procedural requirements were met",
-    "Reiterates that assistance from the EGF must not replace actions which are the responsibility of companies, by virtue of national law or collective agreements",
-    "Recalls that assistance from the EGF and other Union funds must not replace actions, which are the responsibility of the employers, be it by virtue of national law or collective agreements"
+    "Reiterates that assistance from the EGF must not replace actions which are the responsibility of companies, by virtue of national law or collective agreements"
   ],
   "outcome": {
     "result": "adopted",
@@ -2840,6 +2839,10 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0189/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0189_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0189_EN.html",
+    "paragraphs": [
+      3,
+      13
+    ]
   }
 }

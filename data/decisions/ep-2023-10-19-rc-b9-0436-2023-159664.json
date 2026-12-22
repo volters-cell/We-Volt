@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0436/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission and the Council to promptly initiate de-escalation measures aimed at averting the potential escalation of current tensions along the Israeli-Lebanese border into a full-scale conflict",
+    "Expresses its deepest sorrow and full solidarity with the innocent victims on both sides, their families and loved ones",
+    "Underlines the importance of differentiating between the Palestinian people and their legitimate aspirations on the one hand, and the Hamas terrorist organisation and its acts of terror on the other hand"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 500 in favour, 21 against, 24 abstained. Result derived from the totals."
@@ -2240,5 +2244,14 @@
   "topics": [
     "Israel and Palestine",
     "Justice and policing"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0436/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0436_EN.html",
+    "paragraphs": [
+      11,
+      3,
+      6
+    ]
+  }
 }

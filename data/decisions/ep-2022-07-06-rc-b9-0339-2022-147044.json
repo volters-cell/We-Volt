@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0339/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Commission and the Council not to engage in political bargaining with Member States who abuse their national vetoes",
+    "Highlights its recently adopted position on the Pillar II Directive, which calls for rapid implementation by January 2023",
+    "Reiterates its call on the Council to swiftly adopt the Pillar II Directive to ensure the agreement is effective by January 2023"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 450 in favour, 132 against, 55 abstained. Result derived from the totals."
@@ -2593,5 +2597,14 @@
   "countries": {},
   "topics": [
     "Tax"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0339/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0339_EN.html",
+    "paragraphs": [
+      13,
+      4,
+      11
+    ]
+  }
 }

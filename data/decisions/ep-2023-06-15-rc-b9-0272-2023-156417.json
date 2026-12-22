@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0272/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Asks its Conference of Presidents to authorise a fact-finding mission to monitor the situation in Nicaragua",
+    "Reiterates its call for the immediate extradition of Alessio Casimirri to Italy"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 112 in favour, 370 against, 31 abstained. Result derived from the totals."
@@ -2103,5 +2106,13 @@
   "countries": {},
   "topics": [
     "Nicaragua"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0272/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0272_EN.html",
+    "paragraphs": [
+      19,
+      18
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EEAS to suspend negotiations on the EU-Belarus Partnership Priorities until free and fair presidential elections have taken place",
+    "Calls on the Commission, the VP/HR and the Council to provide assistance to Belarus’ democratic opposition, including the Coordination Council led by Sviatlana Tsikhanouskaya",
+    "Welcomes the Coordination Council as an interim representation of the people demanding democratic change in Belarus that is open to all political and social stakeholders"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 574 in favour, 37 against, 82 abstained. Result derived from the totals."
@@ -2821,5 +2825,14 @@
   "countries": {},
   "topics": [
     "Belarus"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0271/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0271_EN.html",
+    "paragraphs": [
+      17,
+      7,
+      4
+    ]
+  }
 }

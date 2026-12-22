@@ -1801,5 +1801,19 @@
   "countries": {},
   "topics": [
     "Iran"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on all parties to avoid any further escalation and calls for maximum restraint and de-escalation",
+    "Calls for the EU and the Member States to provide cybersecurity support and free and accessible virtual private networks (VPNs) or other circumvention tools to civil society and the opposition in Iran",
+    "Condemns the sanctions imposed by the Iranian authorities against MEPs; reaffirms that as long as these sanctions on European parliamentarians persist, interparliamentary dialogue must remain suspended"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0235/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0235_EN.html",
+    "paragraphs": [
+      3,
+      17,
+      15
+    ]
+  }
 }

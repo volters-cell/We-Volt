@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the European Council to adopt a formal position on the human rights situation and deterioration of democracy in Cambodia",
+    "Calls on the Cambodian authorities to respect the rights of all citizens to a fair trial, freedom of expression and freedom of association and peaceful assembly",
+    "Calls on the Cambodian authorities to immediately cease other forms of harassment, including judicial harassment and intimidation of opposition members in the country"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 610 in favour, 43 against, 37 abstained. Result derived from the totals."
@@ -2800,5 +2804,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0183/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0183_EN.html",
+    "paragraphs": [
+      24,
+      7,
+      8
+    ]
+  }
 }

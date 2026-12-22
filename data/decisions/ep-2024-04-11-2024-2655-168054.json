@@ -2210,5 +2210,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Urges Member State governments to make abortion methods and procedures an obligatory part of the curriculum for doctors and medical students, in particular gynaecology students",
+    "Calls on Member States and local governments to increase their spending on programmes and their direct subsidies to structures, including healthcare and family planning services and other organisations active in this field",
+    "Recalls, once again, that SRHR are fundamental human rights which must be protected and enhanced and cannot in any way be watered down or withdrawn"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0205/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2024-0205_EN.html",
+    "paragraphs": [
+      11,
+      10,
+      1
+    ]
+  }
 }

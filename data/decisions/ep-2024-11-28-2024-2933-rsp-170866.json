@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2933(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU to severely limit formal EU-level contacts with the Georgian Government and Parliament",
+    "Expresses deep concern at the significant decline in female political representation in Georgia, compounded by the abolition of gender quotas, and calls for legislative changes to encourage gender equality in politics"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 444 in favour, 72 against, 82 abstained."
@@ -2931,5 +2934,13 @@
     "Renew",
     "Greens/EFA",
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0179/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2024-0179_EN.html",
+    "paragraphs": [
+      13,
+      10
+    ]
+  }
 }

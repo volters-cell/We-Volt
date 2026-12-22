@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0416/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for increased transparency and regulatory oversight of market-based and over‑the‑counter gas trading and on acquisition prices",
+    "Calls on the relevant competent authority to investigate, report and address possible cases of market abuse or market manipulation in commodity markets in general and in the gas market in particular",
+    "Calls for the ongoing legislative procedure on the Energy Efficiency Directive to be accelerated, as its provisions will help users to reduce their energy consumption and thus reduce their energy expenditure"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 235 in favour, 362 against, 35 abstained. Result derived from the totals."
@@ -2579,5 +2583,14 @@
   "countries": {},
   "topics": [
     "Energy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0416/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0416_EN.html",
+    "paragraphs": [
+      37,
+      40,
+      22
+    ]
+  }
 }

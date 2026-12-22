@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2613(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the VP/HR and the Commission to raise these concerns systematically in political dialogue with Türkiye and to consider targeted measures should these abuses persist",
+    "Urges Türkiye to immediately cease the use of administrative security codes N-82 and G-87, to provide individual reasoned decisions subject to independent judicial review, and to allow those expelled arbitrarily to return",
+    "Expresses its solidarity with Turkish journalists who continue to report independently despite the numerous abuses; calls on the Commission to increase support for independent media"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 502 in favour, 2 against, 59 abstained."
@@ -2938,5 +2942,14 @@
     "Renew",
     "Greens/EFA",
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0120/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0120_EN.html",
+    "paragraphs": [
+      7,
+      6,
+      5
+    ]
+  }
 }

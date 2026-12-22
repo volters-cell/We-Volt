@@ -2560,5 +2560,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Notes with appreciation that the Authority adopted on 25 May 2021, by analogy, the Commission’s guidelines on whistleblowing",
+    "Notes that the Authority adopted and implemented its 2021–2023 anti-fraud strategy, and that the implementation of the strategy is monitored via a dedicated action plan",
+    "Notes with appreciation that the Authority’s headquarter in Slovakia (the building Landererova 12 or L12) has received the Leadership in Energy and Environmental Design Gold certificate"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0117/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0117_EN.html",
+    "paragraphs": [
+      22,
+      28,
+      33
+    ]
+  }
 }

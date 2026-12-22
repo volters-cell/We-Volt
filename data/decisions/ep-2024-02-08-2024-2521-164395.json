@@ -2306,5 +2306,17 @@
   "countries": {},
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeans": [
+    "Urges the Serbian authorities to investigate, prosecute and bring to justice those responsible for any criminal offences during the elections, and any attacks on students",
+    "Urges the REC to take the necessary steps to address concerns about the transparency and efficiency of its functioning, including the timely publication of monitoring results during the campaign period"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0106/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0106_EN.html",
+    "paragraphs": [
+      8,
+      17
+    ]
+  }
 }

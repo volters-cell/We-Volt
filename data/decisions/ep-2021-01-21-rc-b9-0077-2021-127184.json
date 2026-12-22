@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Government of Vietnam to remove all restrictions on freedom of religion and to put an end to the harassment of religious communities",
+    "Calls on the Vietnamese authorities to support the implementation of the UNGPs, and calls on companies based in or operating within the EU to comply with the UNGPs and both international and human rights law",
+    "Underscores that respect for human rights constitutes a key foundation of the bilateral relations between Vietnam and the EU and is an essential element of the EU-Vietnam PCA and the EVFTA"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 592 in favour, 32 against, 58 abstained. Result derived from the totals."
@@ -2778,5 +2782,14 @@
   "topics": [
     "Vietnam",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0077/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0077_EN.html",
+    "paragraphs": [
+      7,
+      10,
+      12
+    ]
+  }
 }

@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0251/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Reiterates its demand to establish accountability for all perpetrators of the systematic human rights violations under the Lukashenka regime",
+    "Reiterates its solidarity with the people of Belarus in their struggle for a free, sovereign and democratic Belarus; condemns Belarus’s involvement in the Russian war of aggression against Ukraine"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 533 in favour, 9 against, 27 abstained. Result derived from the totals."
@@ -2321,5 +2324,13 @@
   "countries": {},
   "topics": [
     "Belarus"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0251/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0251_EN.html",
+    "paragraphs": [
+      7,
+      4
+    ]
+  }
 }

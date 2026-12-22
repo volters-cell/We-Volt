@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for a cross-cutting, comprehensive review of Union law and policy to ensure their full compliance with the UNCRPD",
+    "Calls on the Commission and the Member States to guarantee that EU funds are not spent on segregated employment schemes for PwD with no prospect of finding non-sheltered employment",
+    "Calls on the Commission and the Member States to guarantee that inclusion policies pursued at sectoral and company level are established in consultation with workers’ representatives"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 137 in favour, 554 against, 4 abstained. Result derived from the totals."
@@ -2823,5 +2827,14 @@
   "countries": {},
   "topics": [
     "Gender equality"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0014/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0014_EN.html",
+    "paragraphs": [
+      41,
+      17,
+      22
+    ]
+  }
 }

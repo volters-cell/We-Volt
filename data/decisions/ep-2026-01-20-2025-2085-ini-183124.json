@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2085(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to strengthen actions to prevent IHL violations and to address gaps in monitoring IHL violations through data collection and more effective, evidence-based advocacy"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 444 in favour, 153 against, 55 abstained."
@@ -2925,5 +2927,12 @@
     "code": "DEVE",
     "label": "Development",
     "short": "Development"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0257/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0257_EN.html",
+    "paragraphs": [
+      14
+    ]
   }
 }

@@ -2430,12 +2430,17 @@
   ],
   "countries": {},
   "whatItMeans": [
-    "Calls on the Commission to use the social component of the RRF to promote entrepreneurship and talent, focusing especially on young people, as a means of developing the single market",
     "Urges Member States to launch public procurement for the implementation of measures in a timely fashion in order to ensure their completion in line with the calendar of milestones and targets",
-    "Calls on the Commission to present complementary indicators included in the thematic analysis of the scoreboard to track Member States’ performance on biodiversity and cohesion and competitiveness"
+    "Calls on the Commission to present complementary indicators included in the thematic analysis of the scoreboard to track Member States’ performance on biodiversity and cohesion and competitiveness",
+    "Calls upon the Commission to assess whether there has been unnecessary duplication of investments in the NRRPs of neighbouring Member States and to assist Member States in avoiding unnecessary overlap"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0171/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0171_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0171_EN.html",
+    "paragraphs": [
+      71,
+      96,
+      13
+    ]
   }
 }

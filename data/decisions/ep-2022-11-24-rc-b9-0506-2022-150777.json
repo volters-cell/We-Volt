@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0506/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the establishment of a representative and elected government that involves women and minorities in the decision-making process at all levels",
+    "Calls on the EU to seek the expansion of the list of targeted measures against the Taliban leadership responsible for the continued deterioration of the human rights situation"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 532 in favour, 8 against, 25 abstained. Result derived from the totals."
@@ -2312,5 +2315,13 @@
   "topics": [
     "Afghanistan",
     "Gender equality"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0506/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0506_EN.html",
+    "paragraphs": [
+      16,
+      13
+    ]
+  }
 }

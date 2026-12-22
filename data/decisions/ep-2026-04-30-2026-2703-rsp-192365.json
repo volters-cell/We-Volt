@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2703(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the UN High Commissioner for Human Rights to issue an updated situational report on China, specifically addressing the 2026 law",
+    "Calls on the Council to activate the EU Global Human Rights Sanctions Regime against officials and entities responsible for conceiving and implementing this law",
+    "Urges China to repeal this law, thereby upholding its obligations under international law regarding non-discrimination, and the protection and promotion of ethnic and religious minorities"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 439 in favour, 52 against, 71 abstained."
@@ -3017,5 +3021,14 @@
     "Renew",
     "Greens/EFA",
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0216/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0216_EN.html",
+    "paragraphs": [
+      8,
+      4,
+      3
+    ]
+  }
 }

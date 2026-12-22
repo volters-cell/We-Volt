@@ -2562,5 +2562,17 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Regrets that the Office has not updated its policy for the management and prevention of conflicts of interest, as was recommended by the Court in 2020",
+    "Notes that the Office launched 83 procedures in 2021, compared to 65 in 2020, 42,17 % of which were negotiated procedures with one candidate and 31,33 % of which were open calls"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0123/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0123_EN.html",
+    "paragraphs": [
+      21,
+      16
+    ]
+  }
 }

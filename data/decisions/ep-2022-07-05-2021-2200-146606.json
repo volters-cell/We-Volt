@@ -2600,12 +2600,17 @@
     "Trade"
   ],
   "whatItMeans": [
-    "Calls on the Ocean Mission to support actors in the Indo-Pacific region",
-    "Calls on the Commission to help structure an effective and lasting system of fisheries management by enhancing control measures, data exchange and capacity building",
-    "Calls on the Commission to continue to thoroughly monitor the direct economic effects of the RCEP on the EU’s economy and to evaluate its long-term strategic and geopolitical implications"
+    "Calls on the Commission to continue to thoroughly monitor the direct economic effects of the RCEP on the EU’s economy and to evaluate its long-term strategic and geopolitical implications",
+    "Calls on the Commission to closely monitor the situation in Myanmar after the 2021 coup and assess whether an investigation should be launched with a view to its possible withdrawal of the EBA trade preferences",
+    "Recalls the importance of parliamentary diplomacy in accelerating FTA negotiations between the EU and ASEAN Member States"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0170/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0170_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0170_EN.html",
+    "paragraphs": [
+      28,
+      22,
+      11
+    ]
   }
 }

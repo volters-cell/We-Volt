@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2951(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for strengthened governance of the ERA, and for existing policy and monitoring instruments to be rationalised",
+    "Urges the Commission and Member States to advance gender equality and equal opportunities in R&I, especially in under-represented sectors, while decreasing the gender pay gap",
+    "Recommends that the ERA Act use planning, measurable metrics and monitoring, reporting and evaluation tools, and that it strive to ensure a balance between research fields and basic and applied research"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 399 in favour, 78 against, 69 abstained."
@@ -2930,5 +2934,14 @@
   },
   "tabledBy": [
     "ITRE"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0156/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0156_EN.html",
+    "paragraphs": [
+      9,
+      13,
+      8
+    ]
+  }
 }

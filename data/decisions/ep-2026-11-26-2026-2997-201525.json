@@ -2366,5 +2366,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls for an extraordinary interinstitutional summit on AI governance to be convened at EU-level in which Parliament is involved from the outset",
+    "Strongly supports the ongoing processes under the UN Global Digital Compact, including the work of the UN Independent International Scientific Panel on Artificial Intelligence and the Global Dialogue on AI Governance",
+    "Reiterates the need for the EU to play an increasingly influential role in the global governance of AI"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0520/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0520_EN.html",
+    "paragraphs": [
+      6,
+      2,
+      1
+    ]
+  }
 }

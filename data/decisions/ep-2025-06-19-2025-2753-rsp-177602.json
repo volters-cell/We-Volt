@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2753(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Demands that Iran grant full access to UN human rights mechanisms, including the Special Rapporteur, and the EU’s full support and increase support for civil society organisations",
+    "Calls on Iran to immediately release Dr Djalali along with all political prisoners currently being detained; calls on Iran to put a moratorium on executions and to abolish the death penalty",
+    "Asks the VP/HR to raise Djalali’s case publicly and in all engagements with her Iranian counterparts"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 486 in favour, 8 against, 29 abstained."
@@ -2945,5 +2949,14 @@
     "Renew",
     "Greens/EFA",
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0284/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0284_EN.html",
+    "paragraphs": [
+      6,
+      1,
+      8
+    ]
+  }
 }

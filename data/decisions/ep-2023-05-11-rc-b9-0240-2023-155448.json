@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0240/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU and its Member States to substantially increase humanitarian aid to the people and refugees of Myanmar, including Rohingya",
+    "Calls on the Commission to demonstrate that the Everything But Arms scheme does not benefit the junta or otherwise to temporarily withdraw the mechanism",
+    "Condemns Russia and China for their political, economic and military backing of Myanmar’s junta"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 454 in favour, 5 against, 39 abstained. Result derived from the totals."
@@ -2047,5 +2051,14 @@
   "countries": {},
   "topics": [
     "Myanmar"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0240/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0240_EN.html",
+    "paragraphs": [
+      4,
+      8,
+      10
+    ]
+  }
 }

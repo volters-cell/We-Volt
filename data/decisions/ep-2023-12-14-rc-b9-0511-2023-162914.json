@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0511/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Tanzanian Government to allow UN and EU institutions observation visits",
+    "Calls on the authorities to work with affected communities to design a permanent and acceptable solution for the Maasai in the Ngorongoro District that respects their rights",
+    "Calls on the European External Action Service and the Commission in their political dialogue with the Tanzanian Government to insist on the importance of upholding human rights"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 493 in favour, 29 against, 17 abstained. Result derived from the totals."
@@ -2204,5 +2208,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0511/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0511_EN.html",
+    "paragraphs": [
+      6,
+      4,
+      5
+    ]
+  }
 }

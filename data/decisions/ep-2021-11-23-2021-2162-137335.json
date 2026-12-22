@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Considers it necessary to amend Article 2(67) of the Financial Regulation to include the European Public Prosecutors Office as a ’Union institution’",
     "Believes that the obligation under Article 93 of the Financial Regulation as regards an act or omission of a member of staff is too generic and should rather focus on gross negligence",
-    "Believes that, as a matter of principle, the same level of protection should be guaranteed for the whole EU budget, regardless of whether it is under direct, indirect or shared management"
+    "Believes that, as a matter of principle, the same level of protection should be guaranteed for the whole EU budget, regardless of whether it is under direct, indirect or shared management",
+    "Believes that the Financial Regulation should reflect the implementation of the ‘do no significant harm’ principle, in line with the guidance published under the Recovery and Resilience Facility"
   ],
   "outcome": {
     "result": "rejected",
@@ -2794,6 +2794,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0295/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0295_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0295_EN.html",
+    "paragraphs": [
+      51,
+      5,
+      29
+    ]
   }
 }

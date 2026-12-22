@@ -16,7 +16,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2067(REG)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Points out that the amendment will enter into force on the first day of the next part-session"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 653 in favour, 0 against, 15 abstained."
@@ -2924,5 +2926,12 @@
   "countries": {},
   "topics": [
     "How Parliament works"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0086/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0086_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2156(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on all agencies to continue to ensure compliance with fundamental rights and data protection in their respective operations",
+    "Takes note of the EUDA’s response, acknowledging both procedural shortcomings and the necessity for follow-up actions to ensure compliance",
+    "Notes that, as in previous years, the Court considers the risk to sound financial management to be medium and primarily associated with public procurement procedures"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 475 in favour, 107 against, 71 abstained."
@@ -2928,5 +2932,14 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0087/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0087_EN.html",
+    "paragraphs": [
+      7,
+      113,
+      51
+    ]
+  }
 }

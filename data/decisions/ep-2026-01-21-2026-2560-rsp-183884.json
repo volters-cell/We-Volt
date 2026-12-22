@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2560(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Instructs its President to quickly take the necessary measures to obtain such an opinion from the Court of Justice and to forward this resolution, for information, to the Council and the Commission"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 334 in favour, 324 against, 11 abstained."
@@ -2932,5 +2934,12 @@
   ],
   "tabledBy": [
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0060/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0060_EN.html",
+    "paragraphs": [
+      5
+    ]
+  }
 }

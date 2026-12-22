@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2085(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an evaluation of how this framework could enable targeted investments in EU defence supply chains, strategic stockpiles and defence innovation, ensuring alignment with broader European security objectives",
+    "Welcomes the enhanced use of financial instruments made possible by the option to channel RRF funds towards the Member States’ compartment of InvestEU",
+    "Considers that the role of Parliament in the monitoring of the RRF should be further enhanced"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 421 in favour, 180 against, 55 abstained."
@@ -2926,5 +2930,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0098/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0098_EN.html",
+    "paragraphs": [
+      43,
+      66,
+      78
+    ]
+  }
 }

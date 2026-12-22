@@ -16,9 +16,6 @@
   },
   "document": "A9-0253/2021",
   "summary": "",
-  "whatItMeans": [
-    "Requests for a scientific opinion referred to in paragraph 1 shall clearly explain the scientific issue to be addressed and the Union interest and be accompanied by sufficient background information regarding that issue"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 542 in favour, 43 against, 9 abstained. Result derived from the totals."
@@ -2430,9 +2427,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "whatItMeansFrom": {
-    "reference": "A9-0253/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0253_EN.html"
-  }
+  "countries": {}
 }

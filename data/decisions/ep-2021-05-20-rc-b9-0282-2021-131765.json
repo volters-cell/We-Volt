@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an independent investigation into the massacre case of La Saline and similar outrages; demands that all authors of these crimes be brought to justice and given a fair trial",
+    "Calls on the Haitian authorities to clear up the suspicions of fraud and mismanagement of the international funds received following the earthquake of 2010 and to punish the perpetrators",
+    "Calls on the Haitian Government to ensure the well-being of its citizens in all essential ways; stresses that failing to do so could result in an irreversible brain-drain and render Haiti incapable of functioning"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 639 in favour, 23 against, 31 abstained. Result derived from the totals."
@@ -2812,5 +2816,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0282/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0282_EN.html",
+    "paragraphs": [
+      5,
+      9,
+      15
+    ]
+  }
 }

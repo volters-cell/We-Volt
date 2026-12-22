@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2900(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges Belarus to commute all death sentences, impose a moratorium on capital punishment and move towards its permanent abolition",
+    "Expresses deep concern over the growing repression of the LGBTQ+ community, as Belarus follows the example of Russia and Georgia to suppress any visibility of the LGBTQ+ community in society"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 458 in favour, 18 against, 84 abstained."
@@ -2930,5 +2933,13 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0451/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0451_EN.html",
+    "paragraphs": [
+      14,
+      20
+    ]
+  }
 }

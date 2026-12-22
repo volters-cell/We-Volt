@@ -17,7 +17,11 @@
   },
   "document": "RC-B9-0145/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Indonesian Government to fulfil all its obligations and to respect, protect and uphold the rights and freedoms enshrined in the ICCPR",
+    "Calls on Indonesia to extend a standing invitation to all Special Procedures of the UN Human Rights Council, which should include unfettered access to the whole country",
+    "Welcomes the continued annual EU-Indonesia Human Rights Dialogue and looks forward to the upcoming dialogue in November"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 435 in favour, 105 against, 86 abstained. Result derived from the totals."
@@ -2569,5 +2573,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0145/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0145_EN.html",
+    "paragraphs": [
+      14,
+      13,
+      16
+    ]
+  }
 }

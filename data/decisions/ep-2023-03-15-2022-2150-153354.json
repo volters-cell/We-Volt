@@ -2590,5 +2590,17 @@
   "countries": {},
   "topics": [
     "Economy"
-  ]
+  ],
+  "whatItMeans": [
+    "Stresses that further action to counter tax avoidance and evasion in the EU and in global forums is a necessary complement to the reform of the EU economic governance framework",
+    "Believes that greater European energy self-sufficiency, the diversification of energy sources and enhanced intra-European energy connections would strengthen the EU economy and achieve the targets of the European Green Deal"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0044/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0044_EN.html",
+    "paragraphs": [
+      24,
+      8
+    ]
+  }
 }

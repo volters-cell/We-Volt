@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0317/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Recalls that the Commission, as the guardian of the Treaties, should use all tools at its disposal to ensure compliance with the values enshrined in Article 2 TEU and the primacy of EU law"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 411 in favour, 129 against, 31 abstained. Result derived from the totals."
@@ -2330,5 +2332,12 @@
   "topics": [
     "Poland",
     "Rule of law"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0317/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0317_EN.html",
+    "paragraphs": [
+      12
+    ]
+  }
 }

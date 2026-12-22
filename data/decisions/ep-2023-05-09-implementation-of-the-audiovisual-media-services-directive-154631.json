@@ -16,7 +16,11 @@
   },
   "document": null,
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to carry out a study to measure and benchmark media accessibility between Member States",
+    "Calls on the Commission to promptly take the necessary measures to address the shortcomings and prevent any abuse of rights in the application of Article 2(4) of the AVMSD",
+    "Calls on the Commission to request European standards for access services, including icons, that respect existing practices, but that can also be used by countries lacking quality guidance"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 543 in favour, 40 against, 40 abstained. Result derived from the totals."
@@ -2540,5 +2544,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0139/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0139_EN.html",
+    "paragraphs": [
+      21,
+      5,
+      19
+    ]
+  }
 }

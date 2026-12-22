@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0482/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Denounces the Russian occupation of the Zaporizhzhia power plant aimed at terrorising the Ukrainian population and condemns Russia for making power plants military targets"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 494 in favour, 58 against, 44 abstained. Result derived from the totals."
@@ -2460,5 +2462,12 @@
   "topics": [
     "Russia",
     "Justice and policing"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0482/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0482_EN.html",
+    "paragraphs": [
+      14
+    ]
+  }
 }

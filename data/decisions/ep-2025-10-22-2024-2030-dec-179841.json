@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2030(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Agency and OLAF to make an anonymised summary of the OLAF report publicly available, to the extent legally possible, in the interest of transparency and public trust",
+    "Welcomes that the practice of appointing managers ad interim has been discontinued as from January 2023",
+    "Welcomes that starting in 2025, heads of unit will conduct staff evaluations as foreseen in the applicable rules"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 476 in favour, 99 against, 72 abstained."
@@ -2941,5 +2945,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0169/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0169_EN.html",
+    "paragraphs": [
+      7,
+      18,
+      13
+    ]
+  }
 }

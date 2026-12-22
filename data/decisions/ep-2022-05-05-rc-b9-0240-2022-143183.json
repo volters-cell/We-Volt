@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0240/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for a clear and firm political signal to be made at the European Council meeting in June regarding the Republic of Moldova’s European path",
+    "Reiterates its firm and unwavering support for the independence, sovereignty and territorial integrity of the Republic of Moldova within its internationally recognised borders",
+    "Stresses the important role played by the Republic of Moldova so far in the safety and stability of the EU’s eastern border in the context of the humanitarian crisis caused by the Russian war of aggression against Ukraine"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 496 in favour, 41 against, 65 abstained. Result derived from the totals."
@@ -2459,5 +2463,14 @@
   "countries": {},
   "topics": [
     "Moldova"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0240/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0240_EN.html",
+    "paragraphs": [
+      13,
+      22,
+      9
+    ]
+  }
 }

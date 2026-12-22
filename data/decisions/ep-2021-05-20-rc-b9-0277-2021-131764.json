@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the VP/HR, together with the Member States, to also address security, stability and regional cooperation in the South Caucasus at the upcoming Eastern Partnership summit in autumn 2021",
+    "Demands that the Government of Azerbaijan respect legal safeguards, allow access for lawyers, doctors and human rights defenders to the Armenian prisoners and facilitate their communications with relatives",
+    "Recalls that there is currently no publically available credible information about Azerbaijani POWs and detainees in Armenian captivity"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 607 in favour, 27 against, 54 abstained. Result derived from the totals."
@@ -2805,5 +2809,14 @@
   "countries": {},
   "topics": [
     "Armenia and Azerbaijan"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0277/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0277_EN.html",
+    "paragraphs": [
+      22,
+      5,
+      8
+    ]
+  }
 }

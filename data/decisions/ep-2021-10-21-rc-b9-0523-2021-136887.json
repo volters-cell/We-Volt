@@ -15,7 +15,10 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Highlights the urgent need to overcome the socio-economic crisis the country is facing with structural reforms and policies",
+    "Notes the appointment of Najla Bouden Ramadhan as Prime Minister on 29 September and the designation of the Cabinet of Ministers on 11 October; notes the appointment of 10 women as Ministers"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 534 in favour, 45 against, 106 abstained. Result derived from the totals."
@@ -2793,5 +2796,13 @@
   "countries": {},
   "topics": [
     "Tunisia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0523/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0523_EN.html",
+    "paragraphs": [
+      11,
+      5
+    ]
+  }
 }

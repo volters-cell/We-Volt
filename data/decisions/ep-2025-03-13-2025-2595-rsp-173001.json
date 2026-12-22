@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2595(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on all parties to immediately cease hostilities, seek a negotiated solution and fulfil their Jeddah Declaration commitments",
+    "Urges Sudanese authorities and all warring factions to respect international humanitarian law and cease recruiting and using child soldiers",
+    "Urges the Council and the Commission to take action against all actors violating the UN arms embargo on Darfur, and to support its expansion to cover all of Sudan"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 575 in favour, 7 against, 35 abstained."
@@ -2942,5 +2946,14 @@
     "Renew",
     "Greens/EFA",
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0175/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0175_EN.html",
+    "paragraphs": [
+      1,
+      4,
+      6
+    ]
+  }
 }

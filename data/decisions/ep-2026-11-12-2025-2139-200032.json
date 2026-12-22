@@ -18,8 +18,8 @@
   "summary": "",
   "whatItMeans": [
     "Emphasises the need for Member States to invest in their national health systems’ capacity to improve the quality and timeliness of cancer care pathways",
-    "Notes with concern the increasing availability and appeal of new nicotine products, including devices designed to resemble toys, flavoured products, and oral nicotine pouches, which disproportionately attract young users",
-    "Stresses that cancer inequalities between and within Member States have deeper structural causes, and underlines the need to address social and environmental determinants, as well as territorial inequalities, in healthcare"
+    "Acknowledges the unprecedented EUR 4 billion allocated to the Plan, with 49.4 % allocated to prevention, 24.9 % to screening, 13.9 % to treatment, 6.8 % to quality of life and 4.6 % to inequalities",
+    "Highlights the importance of public awareness of cancer symptoms in achieving earlier diagnosis, and calls for targeted awareness initiatives addressing cancers with non-specific symptoms to support timely referral"
   ],
   "outcome": {
     "result": "adopted",
@@ -2478,6 +2478,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A10-0261/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0261_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0261_EN.html",
+    "paragraphs": [
+      5,
+      6,
+      103
+    ]
   }
 }

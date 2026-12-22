@@ -16,7 +16,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2896(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to withdraw its draft implementing decision",
+    "Calls on the Commission not to renew the authorisation of the GM soybean due to the risks associated with dicamba use, environmental impacts and insufficient long-term evidence, in line with the One Health approach",
+    "Considers that the draft Commission implementing decision exceeds the implementing powers provided for in Regulation (EC) No 1829/2003"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 453 in favour, 179 against, 14 abstained."
@@ -2927,5 +2931,14 @@
   ],
   "tabledBy": [
     "ENVI"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0493/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0493_EN.html",
+    "paragraphs": [
+      3,
+      4,
+      1
+    ]
+  }
 }

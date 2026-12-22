@@ -18,8 +18,8 @@
   "summary": "",
   "whatItMeans": [
     "Calls on the Commission to withdraw the draft regulation and submit a new one to the committee without delay",
-    "Considers that the draft Commission regulation fails to respect the principle of proportionality",
-    "Considers that the draft Commission regulation exceeds the implementing powers provided for in the REACH Regulation"
+    "Opposes adoption of the draft Commission regulation",
+    "Considers that the draft Commission regulation fails to respect the principle of proportionality"
   ],
   "outcome": {
     "result": "rejected",
@@ -2826,6 +2826,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "B9-0365/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0365_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0365_EN.html",
+    "paragraphs": [
+      4,
+      1,
+      3
+    ]
   }
 }

@@ -23,7 +23,9 @@
     "The Left"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Condemns international actors, particularly Russia and China, for their political, economic and military backing of the Myanmar junta"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 464 in favour, 42 against, 84 abstained."
@@ -2423,5 +2425,12 @@
   "topics": [
     "Myanmar",
     "Justice and policing"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0553/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0553_EN.html",
+    "paragraphs": [
+      17
+    ]
+  }
 }

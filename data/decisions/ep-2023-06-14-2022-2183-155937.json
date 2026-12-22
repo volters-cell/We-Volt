@@ -2558,5 +2558,19 @@
   "countries": {},
   "topics": [
     "Food and farming"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls for account to be taken of the link between public health and biodiversity, in line with the ‘One Health’ approach",
+    "Calls for the EU and its Member States not to grant patents on biological material; calls for them to safeguard the freedom to operate and breeders’ exemption for varieties",
+    "Calls on the Commission to pinpoint the sectors worst affected by the crisis and to take all necessary steps to allow urgent and more substantial support to be provided to them"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0185/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0185_EN.html",
+    "paragraphs": [
+      23,
+      42,
+      4
+    ]
+  }
 }

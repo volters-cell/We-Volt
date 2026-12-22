@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2877(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the strengthening of parliamentary scrutiny mechanisms to prevent future abuses and to ensure the democratic legitimacy of the Commission",
+    "Regrets the fact that von der Leyen’s Commission does not live up to the standards of gender balance",
+    "Regrets the lack of ambitious climate policy put forward by the Commission to tackle the climate crisis"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 53 in favour, 608 against, 24 abstained."
@@ -2941,5 +2945,14 @@
   "countries": {},
   "tabledBy": [
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0194/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2024-0194_EN.html",
+    "paragraphs": [
+      11,
+      15,
+      18
+    ]
+  }
 }

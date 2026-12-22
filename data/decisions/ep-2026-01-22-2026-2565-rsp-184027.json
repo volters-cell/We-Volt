@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2565(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the immediate release of all imprisoned demonstrators and political prisoners; is appalled by the horrifically high death toll and the large number of protesters unlawfully detained"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 562 in favour, 9 against, 57 abstained."
@@ -2949,5 +2951,12 @@
     "Renew",
     "Greens/EFA",
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0071/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0071_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

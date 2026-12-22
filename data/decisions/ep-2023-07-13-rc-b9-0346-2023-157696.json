@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0346/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the uptake of artificial intelligence (AI) to be facilitated by promoting the creation of SME alliances for AI in strategic value chains",
+    "Calls on the Commission to make sure that the specific demands of SMEs are met, by keeping BEFIT always optional for SMEs, especially those not doing cross-border business",
+    "Calls for work on a European strategy on export credits for SMEs to be accelerated in order to provide a consistent and effective supply of export credit guarantees across the EU"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 364 in favour, 151 against, 47 abstained. Result derived from the totals."
@@ -2296,5 +2300,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0346/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0346_EN.html",
+    "paragraphs": [
+      20,
+      10,
+      15
+    ]
+  }
 }

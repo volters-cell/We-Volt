@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A9-0159/2020"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 680 in favour, 5 against, 4 abstained. Result derived from the totals."
@@ -2801,5 +2803,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0159/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0159_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

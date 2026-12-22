@@ -17,7 +17,10 @@
   },
   "document": "RC-B9-0070/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Believes that the Commission should consider legislative initiatives to increase the volume of cables and chargers collected and recycled in the Member States",
+    "Emphasises the need for a standard for a common charger for mobile radio equipment to be adopted as a matter of urgency in order to avoid further internal market fragmentation"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 582 in favour, 40 against, 37 abstained. Result derived from the totals."
@@ -2679,5 +2682,13 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0070/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0070_EN.html",
+    "paragraphs": [
+      8,
+      3
+    ]
+  }
 }

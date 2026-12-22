@@ -2592,5 +2592,15 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Welcomes the publication by the Agency of its Annual Overview of Marine Casualties and Incidents 2021 which presents statistical data on marine casualties and incidents for the 2014-2020 period"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0113/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0113_EN.html",
+    "paragraphs": [
+      35
+    ]
+  }
 }

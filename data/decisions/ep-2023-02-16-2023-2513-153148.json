@@ -2334,5 +2334,19 @@
   "countries": {},
   "topics": [
     "Trade"
-  ]
+  ],
+  "whatItMeans": [
+    "Welcomes the European Year of Skills, as it highlights the skills challenge that European industry faces",
+    "Underlines the importance of implementing foreign investment screening more quickly to create resilience and strengthen strategic supply chains",
+    "Stresses the need for an urgent reform of the World Trade Organization to ensure its effectiveness and preserve the rules-based global trade system"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0104/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2023-0104_EN.html",
+    "paragraphs": [
+      20,
+      48,
+      46
+    ]
+  }
 }

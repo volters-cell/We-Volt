@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2846(DEA)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Considers that the delegated act exceeds the Commission’s implementing powers by altering investment guidelines of InvestEU, enabling the funding of non-EU-controlled entities"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 124 in favour, 401 against, 41 abstained."
@@ -2944,5 +2946,12 @@
   ],
   "tabledBy": [
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0456/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0456_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

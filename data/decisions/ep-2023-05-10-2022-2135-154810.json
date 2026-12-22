@@ -2530,5 +2530,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Commission to further improve controls in order to reduce transactional errors and implement in full the recommendations of the Court",
+    "Calls on the Commission to assess whether an online platform where all EDF and NDICI-Global Europe projects would be publicised could be established, to increase transparency and access to data",
+    "Commends the Commission’s priority to go beyond the set target of 10% and attain 13% for education of DG INTPA’s total portfolio"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0114/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0114_EN.html",
+    "paragraphs": [
+      44,
+      68,
+      59
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2095(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the inclusion of qualitative indicators in the EU anti-poverty strategy to better reflect multidimensional aspects of poverty",
+    "Calls on the Commission and the Member States to consider the hidden phenomena of poverty, to combat the stigmatisation of people living in poverty, and the non-take-up of available social benefits",
+    "Calls on the Members States to develop policies and access to returnship support for workers, especially women who have been out of the workforce for a number of years due to family responsibilities"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 385 in favour, 141 against, 53 abstained."
@@ -2931,5 +2935,14 @@
     "code": "EMPL",
     "label": "Employment and Social Affairs",
     "short": "Employment"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0260/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0260_EN.html",
+    "paragraphs": [
+      20,
+      35,
+      29
+    ]
   }
 }

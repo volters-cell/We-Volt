@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2111(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission and the Member States to promote cooperation with partner countries on migration",
+    "Calls on the Commission to further explore EU talent partnerships with more third countries, especially those with high levels of emigration",
+    "Calls on the Commission to further support countries of origin and neighbouring host countries in dealing with increased intercontinental migration flows"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 344 in favour, 237 against, 66 abstained."
@@ -2931,5 +2935,14 @@
     "code": "DEVE",
     "label": "Development",
     "short": "Development"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0147/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0147_EN.html",
+    "paragraphs": [
+      16,
+      25,
+      18
+    ]
   }
 }

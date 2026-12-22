@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2195(INL)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Believes that this reform will allow Members, in the periods immediately before and after becoming mothers, to fully exercise their mandates, improving institutional fairness and inclusion in the European Parliament"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 605 in favour, 30 against, 5 abstained."
@@ -2938,5 +2940,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0214/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0214_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

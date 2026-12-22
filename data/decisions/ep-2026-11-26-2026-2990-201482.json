@@ -24,7 +24,11 @@
     "The Left"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Council to consider targeted sanctions against individuals responsible for serious human rights violations in Eritrea",
+    "Calls for an independent investigation into allegations of torture and other ill-treatment, and insists that those responsible be held accountable",
+    "Strongly condemns Dawit Isaak’s 25-year arbitrary detention as a prisoner of conscience, expresses grave concern for his life and safety and demands his immediate, unconditional release, enabling his safe return to Sweden"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 529 in favour, 2 against, 25 abstained."
@@ -2287,5 +2291,14 @@
   "countries": {},
   "topics": [
     "Education and culture"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0515/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0515_EN.html",
+    "paragraphs": [
+      8,
+      3,
+      1
+    ]
+  }
 }

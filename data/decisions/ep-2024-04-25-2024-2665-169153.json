@@ -2139,5 +2139,17 @@
   "countries": {},
   "topics": [
     "Russia"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Russian authorities to grant consular officials access to prisoners with dual citizenship",
+    "Deplores the fact that the Prime Minister of Hungary, Viktor Orbán, chose to break ranks with the EU and congratulate Vladimir Putin on his sham re-election"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0253/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0253_EN.html",
+    "paragraphs": [
+      10,
+      17
+    ]
+  }
 }

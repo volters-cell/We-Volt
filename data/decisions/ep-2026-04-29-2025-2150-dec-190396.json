@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2150(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EEAS to maintain, especially considering the current geopolitical situation, its engagement with Georgia in support of democratic reforms and the country’s European perspective",
+    "Calls on the Vice-President/High Representative to reinforce Union CSDP missions and operations with adequate personnel, resources and flexible mandates to respond effectively to security challenges",
+    "Calls on the EEAS to further improve the security of Union delegations, including cybersecurity, physical security and crisis evacuation capabilities, and to systematically report on progress and remaining vulnerabilities"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 429 in favour, 145 against, 76 abstained."
@@ -2942,5 +2946,14 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0053/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0053_EN.html",
+    "paragraphs": [
+      25,
+      23,
+      54
+    ]
+  }
 }

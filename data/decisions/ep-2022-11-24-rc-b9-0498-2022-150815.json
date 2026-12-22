@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0498/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to expressly support including within the UNCITRAL process and outputs a mechanism by which states can efficiently withdraw consent for ISDS from their treaties, or terminate their treaties",
+    "Regrets the fact that, under the modernised ECT, most contracting parties have decided to maintain the protection of fossil fuel investors indefinitely"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 303 in favour, 209 against, 63 abstained. Result derived from the totals."
@@ -2351,5 +2354,13 @@
   "countries": {},
   "topics": [
     "Energy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0498/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0498_EN.html",
+    "paragraphs": [
+      13,
+      8
+    ]
+  }
 }

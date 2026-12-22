@@ -17,7 +17,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2714(RPS)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Opposes adoption of the draft Commission regulation",
+    "Considers that the draft Commission regulation fails to respect the principle of proportionality",
+    "Underlines that SEAC was unable to conclude whether certain restrictions were justified on socio-economic grounds"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 197 in favour, 455 against, 7 abstained."
@@ -2942,5 +2946,14 @@
   ],
   "tabledBy": [
     "PfE"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0344/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0344_EN.html",
+    "paragraphs": [
+      1,
+      2,
+      4
+    ]
+  }
 }

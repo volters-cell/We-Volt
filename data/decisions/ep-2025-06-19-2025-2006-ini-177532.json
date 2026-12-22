@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2006(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Emphasises the need for regulatory frameworks to attract private investment and ensure cost-reflective tariffs, in addition to public funding mechanisms",
+    "Takes note of the report of April 2025 by ENTSO-E on potential alternative bidding zone configurations based on location marginal pricing simulations provided by TSOs",
+    "Points out that the completion of the EU’s energy market integration will save up to EUR 40 billion annually, and that a 50 % increase in cross-border electricity trade could increase the EU’s annual GDP by 0.1 %[17]"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 418 in favour, 112 against, 45 abstained."
@@ -2923,5 +2927,14 @@
   "countries": {},
   "topics": [
     "Energy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0091/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0091_EN.html",
+    "paragraphs": [
+      40,
+      49,
+      3
+    ]
+  }
 }

@@ -17,7 +17,11 @@
   },
   "document": "RC-B9-0197/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Supports the Commission in its efforts and urges it to continue trying to find negotiated solutions to dilute the current trade tensions between the two parties",
+    "Stresses the need for a coordinated and unified EU response, especially since the tariffs have been designed to unequally affect different Member States in an attempt to divide the Union’s position",
+    "Stresses its support for the preservation of a rules-based trading system and for the WTO as an institution, while recognising the need for comprehensive reform, in particular with regard to the WTO Appellate Body"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 97 in favour, 522 against, 6 abstained. Result derived from the totals."
@@ -2546,5 +2550,14 @@
   "countries": {},
   "topics": [
     "Food and farming"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0197/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0197_EN.html",
+    "paragraphs": [
+      3,
+      4,
+      17
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0210(BUD)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Demands an increase of the support to the Turkish-Cypriot line by EUR 1 million above DB in order to finance the Committee on Missing Persons in Cyprus and support the bi-communal Technical Committee on Cultural Heritage",
+    "Highlights that the largest parts of the institutions’ budgets are fixed by statutory or contractual obligations and impacted by inflation",
+    "Underlines the need to provide a sufficient level of payment appropriations in the 2026 budget and decides, as a general rule, to reinforce payment appropriations on those lines which are amended in commitment appropriations"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 384 in favour, 202 against, 58 abstained."
@@ -2933,5 +2937,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0192/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0192_EN.html",
+    "paragraphs": [
+      39,
+      85,
+      76
+    ]
+  }
 }

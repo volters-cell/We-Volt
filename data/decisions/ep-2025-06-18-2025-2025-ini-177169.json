@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2025(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for special emphasis on Moldova’s participation in EU social, educational, and cultural programmes in order to promote social convergence, innovation and technological advancement",
+    "Commends Moldova’s efforts to improve the rights of the LGBTIQ+ community in recent years",
+    "Welcomes the adoption by Moldova in 2023 of a new national strategy for preventing and combating human trafficking, aligned with the EU acquis, and the cooperation of Moldova with Europol in combating drug trafficking"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 456 in favour, 118 against, 51 abstained."
@@ -2929,5 +2933,14 @@
   "countries": {},
   "topics": [
     "Moldova"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0096/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0096_EN.html",
+    "paragraphs": [
+      12,
+      20,
+      29
+    ]
+  }
 }

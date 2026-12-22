@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2022(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Invites the Court to simplify the process of finding specific rulings on e-curia; welcomes efforts to make the interface more client-friendly and intuitive",
+    "Welcomes the CJEU’s engagement to enhance transparency, access to justice and public openness, thus contributing to foster public trust in the Union institutions",
+    "Welcomes the ongoing awareness-raising, information and training campaigns aiming at promoting inclusion, mutual respect, cooperation and support for people with disabilities and their helpers"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 541 in favour, 97 against, 26 abstained."
@@ -2929,5 +2933,14 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0050/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0050_EN.html",
+    "paragraphs": [
+      49,
+      44,
+      31
+    ]
+  }
 }

@@ -2606,5 +2606,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Highlights the fact that, in 2021, the Authority finalised 704 questions through scientific opinions, technical reports and supporting publications, 81 fewer than the planned 785",
+    "Notes that the work plan of the Authority for 2021 was executed under the Strategy 2020, which the management board decided to extend for an additional year due to the SARS-CoV-2 pandemic",
+    "Notes that the Authority has a policy on protecting the dignity of the person and preventing psychological and sexual harassment, which includes confidential counsellors being available to all staff"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0131/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0131_EN.html",
+    "paragraphs": [
+      6,
+      2,
+      11
+    ]
+  }
 }

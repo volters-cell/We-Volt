@@ -2565,11 +2565,17 @@
     "Fisheries"
   ],
   "whatItMeans": [
+    "Calls for a permanent solution to the issue of fishing in the Granville Bay following the termination of the Granville Bay Treaty",
     "Calls on the Commission to facilitate the development of additional economic opportunities for coastal communities, especially those most affected by Brexit",
-    "Points out that the increased expansion of offshore wind farms in the Channel, North Sea, Irish Sea and Atlantic Ocean will make it even more difficult for fishers to access fishing areas"
+    "Expresses concern at recent cases of overzealous enforcement of fisheries control rules in the Celtic Sea; urges all Member States to avoid practices that may amount to unwarranted ‘fisheries nationalism’"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0042/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0042_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0042_EN.html",
+    "paragraphs": [
+      12,
+      18,
+      41
+    ]
   }
 }

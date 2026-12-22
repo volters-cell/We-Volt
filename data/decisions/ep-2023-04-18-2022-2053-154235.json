@@ -2634,5 +2634,17 @@
   "countries": {},
   "topics": [
     "Climate"
-  ]
+  ],
+  "whatItMeans": [
+    "Considers that the aspirational target of a 20 % share of sustainable non-fossil carbon sources in chemical and plastic products should also apply to imports",
+    "Stresses that measures to increase carbon removals, whether via natural carbon sinks or through technologies, can be financed by public and/or private funds; believes that financing from the value chain could be explored"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0066/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0066_EN.html",
+    "paragraphs": [
+      16,
+      38
+    ]
+  }
 }

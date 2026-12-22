@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to assess the Regional Comprehensive Economic Partnership (RCEP) agreement and China’s role therein",
+    "Believes that the people-to-people dimension is also essential for basing competitiveness on the EU’s values and for effective European economic diplomacy",
+    "Notes that the EU should strengthen its links with the host countries and present them with a credible and sustainable alternative offer for connectivity financing"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 526 in favour, 43 against, 119 abstained. Result derived from the totals."
@@ -2798,5 +2802,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0269/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0269_EN.html",
+    "paragraphs": [
+      60,
+      43,
+      42
+    ]
+  }
 }

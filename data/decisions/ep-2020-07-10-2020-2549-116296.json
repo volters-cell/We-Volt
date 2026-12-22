@@ -2798,7 +2798,10 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "B9-0122/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0122_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0122_EN.html",
+    "paragraphs": [
+      1
+    ]
   },
   "topics": [
     "Energy"

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2247(BUI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Notes that the increase for non-statutory expenditure between 2026 and 2027 is 2 %",
+    "Notes that Parliament does not request any additional posts for 2027, the fourth year in a row",
+    "Highlights that requests voted by the Plenary should be implemented as a matter of high priority"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 401 in favour, 116 against, 68 abstained."
@@ -2931,5 +2935,14 @@
     "code": "BUDG",
     "label": "Budgets",
     "short": "Budgets"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0124/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0124_EN.html",
+    "paragraphs": [
+      7,
+      6,
+      33
+    ]
   }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2617(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Member States to ensure that survivors of rape have full access to medical services, such as clinical management of rape and the provision of high-quality health services",
+    "Calls on Türkiye to withdraw its troops from Cyprus and refrain from any unilateral action that would entrench the permanent occupation of the island and from action altering the demographic balance",
+    "Calls on the UN Secretary-General, who consistently prepares annual reports on sexual violence in conflict zones, to investigate the relevant UN archives and other sources to document the atrocities committed in Cyprus"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 575 in favour, 33 against, 43 abstained."
@@ -2945,5 +2949,14 @@
   ],
   "tabledBy": [
     "FEMM"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0333/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0333_EN.html",
+    "paragraphs": [
+      9,
+      5,
+      13
+    ]
+  }
 }

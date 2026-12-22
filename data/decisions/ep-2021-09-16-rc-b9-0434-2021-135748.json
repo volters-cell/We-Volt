@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the translation of this resolution into Arabic",
+    "Calls for the establishment of more stringent transparency rules regarding the lobbying activities of foreign organisations towards EU institutions",
+    "Calls for the EU to include a discussion on human rights, particularly the situation of human rights defenders, as a permanent item on the agenda of the annual summit between the EU and the Gulf Cooperation Council"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 383 in favour, 47 against, 259 abstained. Result derived from the totals."
@@ -2809,5 +2813,14 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0434/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0434_EN.html",
+    "paragraphs": [
+      20,
+      19,
+      10
+    ]
+  }
 }

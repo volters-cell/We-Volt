@@ -2496,5 +2496,15 @@
   "countries": {},
   "topics": [
     "Fisheries"
-  ]
+  ],
+  "whatItMeans": [
+    "Notes that the context in which the CFP is implemented has fundamentally changed since 2013 and, in the light of the evaluation, considers that this requires an ambitious, targeted and timely revision"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0386/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0386_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

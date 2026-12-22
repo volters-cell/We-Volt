@@ -19,7 +19,11 @@
     "The Left"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the current Honduran authorities to guarantee an orderly and peaceful transfer of power, respecting the results proclaimed by the CNE",
+    "Considers the decree ordering a recount unconstitutional and an attack on Honduran democracy",
+    "Stresses that the will of the Honduran people must be respected; recognises Nasry Asfura as president-elect"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 215 in favour, 362 against, 39 abstained."
@@ -2509,5 +2513,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0064/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0064_EN.html",
+    "paragraphs": [
+      6,
+      3,
+      1
+    ]
+  }
 }

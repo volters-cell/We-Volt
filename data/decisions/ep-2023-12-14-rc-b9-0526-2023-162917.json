@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0526/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Supports President-elect Bernardo Arévalo and calls for an orderly transition leading to his inauguration as the 52nd President of Guatemala on 14 January 2024"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 432 in favour, 9 against, 39 abstained. Result derived from the totals."
@@ -1962,5 +1964,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0526/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0526_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

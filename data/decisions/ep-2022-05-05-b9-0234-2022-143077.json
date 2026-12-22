@@ -16,7 +16,10 @@
   },
   "document": "B9-0230/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges Cambodian authorities to immediately drop the charges against Kem Sokha",
+    "Calls on the Cambodian authorities to initiate a process of national reconciliation through genuine and inclusive dialogue"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 526 in favour, 5 against, 63 abstained. Result derived from the totals."
@@ -2423,5 +2426,13 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B9-0230/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0230_EN.html",
+    "paragraphs": [
+      4,
+      2
+    ]
+  }
 }

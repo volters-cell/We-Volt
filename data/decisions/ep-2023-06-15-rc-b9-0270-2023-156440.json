@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0270/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Reiterates its unwavering solidarity with and pays tribute to the brave people and leaders of Ukraine, who are courageously defending their country’s sovereignty, independence and territorial integrity"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 425 in favour, 38 against, 42 abstained. Result derived from the totals."
@@ -2080,5 +2082,12 @@
   "topics": [
     "Ukraine",
     "Economy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0270/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0270_EN.html",
+    "paragraphs": [
+      1
+    ]
+  }
 }

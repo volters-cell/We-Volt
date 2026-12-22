@@ -2589,10 +2589,16 @@
   "countries": {},
   "whatItMeans": [
     "Calls on the European Council to support the protection and promotion of the freedom of scientific research, and to ensure that this fundamental right is duly respected in all Member States",
-    "Calls on the Commission and Member States to promote public awareness of the importance of freedom of scientific research through education, public outreach, and support for science journalism"
+    "Calls on the Commission and Member States to promote public awareness of the importance of freedom of scientific research through education, public outreach, and support for science journalism",
+    "Calls for the recognition of the need to mobilise additional public funds in order to finance independent scientific research, avoiding undue interference that could drive its ends or influence its methods or results"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0393/2023",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0393_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0393_EN.html",
+    "paragraphs": [
+      21,
+      23,
+      22
+    ]
   }
 }

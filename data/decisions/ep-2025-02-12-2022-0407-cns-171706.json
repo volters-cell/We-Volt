@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2022/0407(CNS)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to amend its draft substantially"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 589 in favour, 42 against, 10 abstained."
@@ -2923,5 +2925,12 @@
   "countries": {},
   "topics": [
     "Digital and tech"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0001/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0001_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

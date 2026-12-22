@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2155(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the positive opinion of the Court on the reliability of the EPPO’s accounts for the year ended 31 December 2024 and on the legality and regularity of the underlying revenue and payments",
+    "Recalls the several attempts by the Hungarian government to carry out systematic espionage against European Commission and OLAF staff",
+    "Notes that the overall final budget allocated to the EPPO for 2024 was EUR 76 382 368, which was a substantial increase from the EUR 65,9 million allocated in 2023 and the EUR 51,2 million allocated in 2022"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 454 in favour, 161 against, 29 abstained."
@@ -2958,5 +2962,14 @@
   },
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0050/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0050_EN.html",
+    "paragraphs": [
+      1,
+      106,
+      4
+    ]
+  }
 }

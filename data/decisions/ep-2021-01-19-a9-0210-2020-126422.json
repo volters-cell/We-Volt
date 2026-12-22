@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
+    "Calls for the cultural dimension of European integration, including heritage, to be included in the strategic topics for discussion in the forthcoming Conference on the Future of Europe",
     "Emphasises that interoperability is key to ensuring that digital content is usable and reusable in the long term; highlights in this regard the role of standards and frameworks",
-    "Underlines the need also to promote the existence and value of digitised archives, as well as to improve the digital skills of the public so that the uptake of digital content is increased",
-    "Notes that nearly three quarters of Europeans surveyed think public authorities should allocate more resources to cultural heritage; highlights the need to increase EU funding for activities related to cultural heritage"
+    "Acknowledges the European Framework for Action on Cultural Heritage; stresses that the actions encompassed within the Framework need to be fulfilled and matched with adequate resources"
   ],
   "outcome": {
     "result": "rejected",
@@ -2833,6 +2833,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0210/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0210_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0210_EN.html",
+    "paragraphs": [
+      45,
+      19,
+      35
+    ]
   }
 }

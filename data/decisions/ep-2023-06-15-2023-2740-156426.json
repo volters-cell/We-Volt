@@ -16,7 +16,10 @@
   },
   "document": "B9-0296/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the creation of a ‘EU day for the victims of the global climate crisis’ and for the EU to observe this day every year on 15 July, beginning in 2023",
+    "Invites the Council and the Commission to back this initiative with a view to its joint adoption by all the three institutions"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 395 in favour, 109 against, 31 abstained. Result derived from the totals."
@@ -2185,5 +2188,13 @@
   "countries": {},
   "topics": [
     "Climate"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0296/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2023-0296_EN.html",
+    "paragraphs": [
+      1,
+      2
+    ]
+  }
 }

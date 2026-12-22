@@ -16,7 +16,10 @@
   },
   "document": "A9-0424/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an assessment of the effectiveness of the ‘quiet’ or ‘silent diplomacy’ strategy and calls for the EU to be more vocal when defending human rights",
+    "Encourages the EU and the Member States to promote the recognition of ecocide as an international crime under the Rome Statute of the ICC"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 377 in favour, 90 against, 68 abstained."
@@ -2195,5 +2198,13 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0424/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0424_EN.html",
+    "paragraphs": [
+      10,
+      65
+    ]
+  }
 }

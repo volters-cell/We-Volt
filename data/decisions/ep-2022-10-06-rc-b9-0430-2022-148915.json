@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0430/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expresses appreciation for the Russian citizens who condemn the war; condemns the arrest by the Russian authorities of thousands of peaceful protesters and calls for their immediate release"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 504 in favour, 26 against, 36 abstained. Result derived from the totals."
@@ -2319,5 +2321,12 @@
   "countries": {},
   "topics": [
     "Ukraine"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0430/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0430_EN.html",
+    "paragraphs": [
+      19
+    ]
+  }
 }

@@ -19,8 +19,8 @@
   "summary": "",
   "whatItMeans": [
     "Requests that the Agency report back on the measures taken to address this situation",
-    "Calls on the management board to pay more careful attention to the social aspects of the staff policy, taking serious steps to reduce the social unrest in the Agency, and establish a serious and productive social dialogue",
-    "Welcomes the preparation of the EASA to all eventualities with regard to Brexit, in particular the establishment of a contingency plan in coordination with the Commission"
+    "Calls upon the Agency to aim its focus on disseminating the results of its research to the general public",
+    "Calls on the management board to pay more careful attention to the social aspects of the staff policy, taking serious steps to reduce the social unrest in the Agency, and establish a serious and productive social dialogue"
   ],
   "outcome": {
     "result": "adopted",
@@ -2821,6 +2821,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0070/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0070_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0070_EN.html",
+    "paragraphs": [
+      25,
+      9,
+      24
+    ]
   }
 }

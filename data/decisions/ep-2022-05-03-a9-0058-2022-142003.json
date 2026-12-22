@@ -2589,12 +2589,17 @@
     "Education and culture"
   ],
   "whatItMeans": [
+    "Calls for the EU to foster investment in vocational training and lifelong learning and the strengthening of educational structures, in cooperation with the private sector, to harness human capital",
     "Recalls that the global community is committed to improving the quality of education by 2030 (SDG 4)",
-    "Underlines that young people are the most valuable assets for boosting developing countries’ economic development",
-    "Underlines that the right to education is closely linked to the rights to health and nutrition, given the fact that school nutrition programmes contribute to feeding millions of children"
+    "Acknowledges that education is a cross-cutting issue relevant to all dimensions of sustainable development"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0058/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0058_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0058_EN.html",
+    "paragraphs": [
+      36,
+      31,
+      2
+    ]
   }
 }

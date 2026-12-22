@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0181/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the UN Human Rights Council to investigate in full and as a matter of urgency the abuses of the right to information and freedom of expression perpetrated by the Russian regime",
+    "Denounces the continuous and increasing censorship by Russian authorities, including of the internet, and urges them to immediately put an end to their control and censorship"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 249 in favour, 269 against, 8 abstained. Result derived from the totals."
@@ -2149,5 +2152,13 @@
   "countries": {},
   "topics": [
     "Russia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0181/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0181_EN.html",
+    "paragraphs": [
+      9,
+      4
+    ]
+  }
 }

@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0065/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Kazakhstan’s neighbours to refrain from all interference which could have a negative impact on Kazakh internal affairs",
+    "Calls on the EEAS and the Member States to use multilateral forums to monitor the human rights situation in Kazakhstan, including the UN Human Rights Council or the OSCE",
+    "Calls on the Kazakh authorities to stop the political persecution of human rights groups such as Bostandyq Kz, Qaharman, Femina Virtute, Veritas, 405, Elimay and Article 14"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 589 in favour, 35 against, 47 abstained. Result derived from the totals."
@@ -2735,5 +2739,14 @@
   "countries": {},
   "topics": [
     "Kazakhstan"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0065/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0065_EN.html",
+    "paragraphs": [
+      25,
+      10,
+      8
+    ]
+  }
 }

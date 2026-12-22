@@ -17,7 +17,6 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Calls on the Commission to update the existing liability framework, and in particular Council Directive 85/374/EEC[25] (the Product Liability Directive - ‘PLD’), to adapt it to the digital world",
     "Requests the Commission to evaluate the need for legal provisions at Union level on contracts to prevent contractual non-liability clauses, including in Business-to-Business and Business-to-Administration relationships",
     "Considers that the requested proposal will not have financial implications"
   ],
@@ -2825,6 +2824,10 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0178/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0178_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0178_EN.html",
+    "paragraphs": [
+      22,
+      27
+    ]
   }
 }

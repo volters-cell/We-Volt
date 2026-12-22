@@ -2465,5 +2465,17 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Requests that the Commission submit, by 31January 2024, on the basis of Article 153(1)(e) TFEU, a proposal for a revision of Directive 2009/38/EC , following the recommendations set out in the Annex hereto",
+    "Stresses the importance of ensuring that undertakings or groups of undertakings can take decisions effectively"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0295/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0295_EN.html",
+    "paragraphs": [
+      24,
+      12
+    ]
+  }
 }

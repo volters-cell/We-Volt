@@ -17,7 +17,10 @@
   },
   "document": "RC-B9-0048/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Requests that a fact-finding mission be dispatched to the country in order to assess the situation",
+    "Recalls that respecting democratic institutions and principles and upholding the rule of law are essential conditions for finding a peaceful and sustainable solution to the crisis in Venezuela for the benefit of its people"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 471 in favour, 101 against, 103 abstained. Result derived from the totals."
@@ -2752,5 +2755,13 @@
   "countries": {},
   "topics": [
     "Venezuela"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0048/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0048_EN.html",
+    "paragraphs": [
+      9,
+      6
+    ]
+  }
 }

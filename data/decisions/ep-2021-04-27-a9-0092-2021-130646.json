@@ -17,8 +17,8 @@
   },
   "summary": "",
   "whatItMeans": [
+    "Encourages the Agency to pursue the digitalisation of its services, as a way to reduce bureaucracy",
     "Takes note of the policy of the Agency to promote equal treatment of staff and the objective of gender balance in terms of number, grade and level of responsibility",
-    "Notes that, on 31 December 2019, the establishment plan was 100 % filled, with 61 temporary agents appointed out of 61 temporary agents authorised under the Union budget",
     "Notes that the Agency has carried out an analysis of the likely impact of the United Kingdom’s decision to withdraw from the Union and identified the necessary mitigating steps"
   ],
   "outcome": {
@@ -2848,6 +2848,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0092/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0092_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0092_EN.html",
+    "paragraphs": [
+      7,
+      14,
+      26
+    ]
   }
 }

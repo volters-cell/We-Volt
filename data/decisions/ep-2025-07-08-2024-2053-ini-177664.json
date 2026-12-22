@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2053(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EIB to support the technological transformation of European companies, as well as the development of digital skills among employees and entrepreneurs",
+    "Welcomes the 2024 framework for the recognition of trade unions at the European Investment Bank",
+    "Recalls that EU budgetary guarantees are underpinned by taxpayer funds and that defaults on EIB-backed projects could directly impact the EU budget"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 417 in favour, 188 against, 75 abstained."
@@ -2938,5 +2942,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0112/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0112_EN.html",
+    "paragraphs": [
+      50,
+      66,
+      17
+    ]
+  }
 }

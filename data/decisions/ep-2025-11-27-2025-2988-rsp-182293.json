@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2988(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the full repeal of Decree-Law 54, which has led to prosecutions for expressions of opinion, and of all abusive legislation used to limit freedoms",
+    "Calls for the EU institutions to express deep concern regarding the deterioration of human rights in Tunisia and to pursue coordinated diplomatic action aimed at facilitating the release of political detainees",
+    "Encourages Tunisia to tackle the multiple challenges across the region by assuming a role in upholding human rights and democracy"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 464 in favour, 58 against, 75 abstained."
@@ -2942,5 +2946,14 @@
     "Renew",
     "Greens/EFA",
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0518/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0518_EN.html",
+    "paragraphs": [
+      5,
+      6,
+      9
+    ]
+  }
 }

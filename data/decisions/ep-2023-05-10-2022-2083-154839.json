@@ -2610,5 +2610,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Council to follow up on the European Parliament resolution of 9 June 2022 on the call for a Convention for the revision of the Treaties[9]",
+    "Welcomes that the number of videoconference meetings and hybrid meetings increased by 107 % from 1 380 in 2020 to 2 859 in 2021",
+    "Regrets the Council position on the Transparency Register, refusing to consider any strengthening of the measures and rejecting any recommendation for improvement"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0085/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0085_EN.html",
+    "paragraphs": [
+      57,
+      50,
+      24
+    ]
+  }
 }

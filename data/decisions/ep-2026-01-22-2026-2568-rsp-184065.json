@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2568(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expresses full solidarity with Lithuanian journalists, LRT and civil society actors defending media freedom, including the institutional and editorial independence of LRT",
+    "Condemns all attempts to undermine the independence of LRT, including legislative and administrative measures and political pressure aimed at acquiring political control over LRT",
+    "Considers that the freezing and reduction of LRT’s funding, in the absence of objective economic necessity, constitute political pressure incompatible with constitutional guarantees and Article 5(3) EMFA"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 385 in favour, 165 against, 35 abstained."
@@ -2933,5 +2937,14 @@
     "Renew",
     "Greens/EFA",
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0070/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0070_EN.html",
+    "paragraphs": [
+      4,
+      5,
+      6
+    ]
+  }
 }

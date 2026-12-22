@@ -2265,5 +2265,15 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Recalls its call on the Commission to assess, by 30 November 2023, the fulfilment of the specific conditions for Cyprus, Greece, Hungary, Poland and Spain set out in the recommendation"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0464/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2023-0464_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

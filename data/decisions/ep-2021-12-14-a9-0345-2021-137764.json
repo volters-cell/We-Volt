@@ -18,8 +18,8 @@
   "summary": "",
   "whatItMeans": [
     "Welcomes that training will focus on the green economy, blue economy, personal services, health and social services, promotion of cultural heritage and cultural activities",
-    "Welcomes the fact that the social partners were consulted in the drawing up of the co-ordinated package of personalised services and calls for social partners’ involvement in its implementation and evaluation",
-    "Notes that all the procedural requirements were met"
+    "Notes that all the procedural requirements were met",
+    "Stresses that because of the pandemic, the number of Sardinian households without labour income increased up to 16,5 % in 2020 (+3,5 pp from 2019)"
   ],
   "outcome": {
     "result": "adopted",
@@ -2844,6 +2844,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0345/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0345_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0345_EN.html",
+    "paragraphs": [
+      10,
+      15,
+      5
+    ]
   }
 }

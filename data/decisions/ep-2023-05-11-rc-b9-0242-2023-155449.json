@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0242/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU delegation and Member State embassies in Algeria to request access to imprisoned journalists and observe their trials",
+    "Calls on Algeria’s authorities to immediately and unconditionally release Ihsane El-Kadi and all those arbitrarily detained and charged for exercising their right to freedom of expression",
+    "Recalls, as jointly agreed in the EU-Algeria Partnership Priorities, the importance of a pluralist press to consolidate the rule of law and fundamental freedoms, including media freedom and freedom of expression"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 536 in favour, 4 against, 18 abstained. Result derived from the totals."
@@ -2283,5 +2287,14 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0242/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0242_EN.html",
+    "paragraphs": [
+      6,
+      1,
+      4
+    ]
+  }
 }

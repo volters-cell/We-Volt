@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2112(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Encourages the Member States to align the technical definition of their national operational indicator to the European primary net expenditure indicator",
+    "Recalls that any EU funding must be accompanied by robust controls ensuring transparency, accountability and the efficient use of funds, so as to avoid unjustified increases in public spending",
+    "Notes that the Commission has not been able to present the Annual Sustainable Growth Survey, the Alert Mechanism Report, the draft euro area recommendation and the draft joint employment report at the same time"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 469 in favour, 162 against, 54 abstained."
@@ -2945,5 +2949,14 @@
   "countries": {},
   "topics": [
     "Economy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0022/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0022_EN.html",
+    "paragraphs": [
+      24,
+      36,
+      17
+    ]
+  }
 }

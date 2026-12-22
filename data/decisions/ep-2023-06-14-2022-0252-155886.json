@@ -2511,5 +2511,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Urges the Commission once again to include canned fish and seafood as ‘sensitive products’ for the purposes of possible trade negotiations with Thailand",
+    "Encourages Thailand to ratify the Rome Statute of the International Criminal Court in line with Article 5 of the PCA and the joint declaration regarding that article",
+    "Welcomes the inclusion in the PCA of provisions on cooperation on sustainable food systems; stresses that the agriculture sector has important sensitivities for both Thailand and the EU"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0193/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0193_EN.html",
+    "paragraphs": [
+      20,
+      33,
+      17
+    ]
+  }
 }

@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the UN mission in Cyprus to step up efforts to monitor developments in Varosha"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 675 in favour, 14 against, 6 abstained. Result derived from the totals."
@@ -2823,5 +2825,12 @@
   "countries": {},
   "topics": [
     "Türkiye"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0355/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0355_EN.html",
+    "paragraphs": [
+      12
+    ]
+  }
 }

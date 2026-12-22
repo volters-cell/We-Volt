@@ -2523,5 +2523,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Notes that on 31 December 2021, the Clean H2 Joint Undertaking had 23 temporary agents, two contract agents and two seconded national experts",
+    "Notes, from the annual activity report, that the internal audit is carried out in accordance with Article 20 of the Clean H2 Joint Undertaking’s financial regulation",
+    "Notes that, in 2021, joint IT sessions were organised together with the other joint undertakings with the main purpose of preparing for the switch to Office 365, SharePoint and OneDrive"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0083/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0083_EN.html",
+    "paragraphs": [
+      15,
+      22,
+      19
+    ]
+  }
 }

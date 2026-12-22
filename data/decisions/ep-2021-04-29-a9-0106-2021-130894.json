@@ -18,8 +18,8 @@
   },
   "summary": "",
   "whatItMeans": [
+    "Calls for a comprehensive programme that includes all steps towards the finalisation of the development phase of the next generation of air traffic management system",
     "Notes the increasing importance of the Joint Undertaking’s work in light of emerging technologies enabling autonomous and unmanned aircraft",
-    "Notes that according to the Undertaking’s Annual Activity Report for the year 2019, the Undertaking met all its key policy and operational objectives",
     "Notes the results of the 2019 Human Resources benchmarking exercise: 59.29 % operational posts, 30 % administrative and 10.71 % of finances and control posts"
   ],
   "outcome": {
@@ -2821,6 +2821,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0106/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0106_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0106_EN.html",
+    "paragraphs": [
+      6,
+      5,
+      23
+    ]
   }
 }

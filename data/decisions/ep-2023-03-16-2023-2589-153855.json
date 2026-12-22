@@ -2213,5 +2213,17 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls for the immediate and unconditional release of Kem Sokha and all opposition officials and activists convicted or detained on politically motivated charges",
+    "Urges the Commission to define human rights benchmarks for its ongoing enhanced engagement with the Cambodian authorities, and to provide assistance to Cambodia’s civil society and HRDs"
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0169/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0169_EN.html",
+    "paragraphs": [
+      1,
+      5
+    ]
+  }
 }

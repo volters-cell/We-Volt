@@ -2811,11 +2811,17 @@
     "Defence and security"
   ],
   "whatItMeans": [
-    "Welcomes the launch of EU-Ukraine dialogue on cybersecurity and encourages similar engagement with other interested Eastern Partnership countries",
-    "Stresses the need to develop ever closer cooperation with national parliaments on CSDP matters in order to reinforce accountability and scrutiny and to strengthen defence diplomacy"
+    "Calls for EU Member States to aim to ensure that their national defence budgets amount to at least 2 % of their GDP",
+    "Calls for cooperation on training and military capacity building with partner countries weakened by conflicts or regional threats or targeted by malicious foreign interference",
+    "Welcomes the launch of EU-Ukraine dialogue on cybersecurity and encourages similar engagement with other interested Eastern Partnership countries"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0358/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0358_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0358_EN.html",
+    "paragraphs": [
+      62,
+      88,
+      86
+    ]
   }
 }

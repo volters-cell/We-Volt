@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Bolivian Public Prosecutor’s Office to reopen the investigation into the alleged channelling by the Morales government of USD 1.6 million of public funds through irregular payments to the Neurona consulting firm"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 396 in favour, 267 against, 28 abstained. Result derived from the totals."
@@ -2818,5 +2820,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0244/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0244_EN.html",
+    "paragraphs": [
+      6
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2804(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Demands that the Belarusian authorities immediately and unconditionally release all political prisoners and arbitrarily detained persons",
+    "Calls for the EU and its Member States to broaden and strengthen sanctions against the individuals and entities responsible for the repression in Belarus",
+    "Calls for the EU and its Member States to work towards holding the Lukashenka regime accountable for its crimes and to apply the principle of universal jurisdiction"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 549 in favour, 21 against, 37 abstained."
@@ -2950,5 +2954,14 @@
     "Renew",
     "Greens/EFA",
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0026/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2024-0026_EN.html",
+    "paragraphs": [
+      1,
+      6,
+      8
+    ]
+  }
 }

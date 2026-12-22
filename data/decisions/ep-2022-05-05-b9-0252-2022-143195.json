@@ -16,7 +16,11 @@
   },
   "document": "B9-0250/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Chinese Government to guarantee the extermination of the practice of organ harvesting",
+    "Calls for the EU and its Member States to raise pertinent concerns in bilateral dialogues with China",
+    "Urges the Chinese Government to constructively engage with UN authorities and to accept strengthening the dialogue, including on the issue of organ harvesting"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 241 in favour, 320 against, 31 abstained. Result derived from the totals."
@@ -2444,5 +2448,14 @@
   "countries": {},
   "topics": [
     "China"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0250/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0250_EN.html",
+    "paragraphs": [
+      4,
+      9,
+      8
+    ]
+  }
 }

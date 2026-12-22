@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2890(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU to end its reliance on gas exports from Azerbaijan; calls on the Commission to suspend the 2022 memorandum of understanding on the strategic partnership in the field of energy and to act accordingly",
+    "Condemns the arbitrary arrests of EU citizens based on spurious accusations of espionage and their disproportionate sentencing"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 453 in favour, 31 against, 89 abstained."
@@ -2965,5 +2968,13 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0133/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2024-0133_EN.html",
+    "paragraphs": [
+      10,
+      20
+    ]
+  }
 }

@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0198/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Taliban to uphold their commitment to ensuring the right to education for all Afghan citizens, including women and girls",
+    "Calls on the de facto authorities to guarantee all women and girls full rights and access to reproductive healthcare across Afghanistan",
+    "Condemns the growing number of reports of killings, harassment and intimidation of ethnic and religious minorities"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 70 in favour, 385 against, 31 abstained. Result derived from the totals."
@@ -2000,5 +2004,14 @@
   "topics": [
     "Afghanistan",
     "Gender equality"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0198/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0198_EN.html",
+    "paragraphs": [
+      5,
+      7,
+      16
+    ]
+  }
 }

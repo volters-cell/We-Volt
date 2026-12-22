@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/3029(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the provision of alternative learning arrangements to ensure continuity of education for affected students",
+    "Demands the immediate and unconditional release of all remaining abductees and calls on the Nigerian Government to ensure their safe return and to conduct thorough and transparent investigations",
+    "Expresses concern over school closures caused by insecurity, and urges authorities to limit disruptions and safeguard children’s access to education"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 519 in favour, 2 against, 50 abstained."
@@ -2936,5 +2940,14 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0577/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0577_EN.html",
+    "paragraphs": [
+      5,
+      2,
+      4
+    ]
+  }
 }

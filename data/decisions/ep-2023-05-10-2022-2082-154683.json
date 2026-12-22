@@ -2606,5 +2606,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls for an end to the use of external companies that are, according to Yale University’s ranking[10], continuing to operate in Russia",
+    "Calls on the Bureau to revise the Code of Conduct by including restrictions on Members hiring not only direct, but also indirect family members",
+    "Welcomes the fact that independent external auditors for the political groups issued only unqualified opinions for the financial year 2021"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0086/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0086_EN.html",
+    "paragraphs": [
+      139,
+      86,
+      162
+    ]
+  }
 }

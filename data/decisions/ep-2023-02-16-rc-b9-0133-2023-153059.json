@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0133/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Council to adopt restrictive measures against those responsible for arbitrary prosecutions and torture against anti-war protesters",
+    "Stresses that Putin must be put on trial for crimes against his own population"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 497 in favour, 17 against, 33 abstained. Result derived from the totals."
@@ -2240,5 +2243,13 @@
   "topics": [
     "Russia",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0133/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0133_EN.html",
+    "paragraphs": [
+      7,
+      6
+    ]
+  }
 }

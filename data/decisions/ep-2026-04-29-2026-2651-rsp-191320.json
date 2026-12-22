@@ -16,7 +16,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2651(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to withdraw its draft implementing decision",
+    "Calls on the Commission not to authorise the GM soybean due to the lack of sufficient evidence on long-term impacts on biodiversity, food safety, farmers’ livelihoods and animal health, in line with the One Health approach",
+    "Considers that the draft Commission implementing decision exceeds the implementing powers provided for in Regulation (EC) No 1829/2003"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 412 in favour, 145 against, 11 abstained."
@@ -2954,5 +2958,14 @@
   ],
   "tabledBy": [
     "ENVI"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0186/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0186_EN.html",
+    "paragraphs": [
+      4,
+      5,
+      1
+    ]
+  }
 }

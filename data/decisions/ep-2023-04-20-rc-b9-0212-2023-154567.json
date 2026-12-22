@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0212/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Nigerian Government to tackle the impunity surrounding blasphemy accusations",
+    "Calls for the EU and its Member States, as key development partners, to raise individual cases, human rights concerns and blasphemy laws with the Nigerian authorities",
+    "Recalls the international efforts to abolish the death penalty and urges Nigeria to immediately withdraw the use of capital punishment for blasphemy and take steps towards full abolition"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 550 in favour, 7 against, 4 abstained. Result derived from the totals."
@@ -2304,5 +2308,14 @@
   "topics": [
     "Nigeria",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0212/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0212_EN.html",
+    "paragraphs": [
+      5,
+      7,
+      6
+    ]
+  }
 }

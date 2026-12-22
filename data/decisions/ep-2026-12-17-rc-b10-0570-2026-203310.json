@@ -24,7 +24,11 @@
     "Members"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Tunisian authorities to repeal Decree-Law 2022-54 and Article 86 of the Telecommunications Code",
+    "Calls for the EU and the Member States to systematically raise human rights concerns in their political dialogues with Tunisia",
+    "Urges the Commission to strengthen its human rights-based approach in EU-funded projects in Tunisia, including identifying, mitigating and redressing identified risks or violations"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 461 in favour, 17 against, 97 abstained."
@@ -2368,5 +2372,14 @@
   "topics": [
     "Tunisia",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0570/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0570_EN.html",
+    "paragraphs": [
+      2,
+      7,
+      9
+    ]
+  }
 }

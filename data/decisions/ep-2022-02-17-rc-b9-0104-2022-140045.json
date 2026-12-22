@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0104/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the immediate and unconditional release of President Kaboré and all other government officials",
+    "Underlines that a true and honest national dialogue, involving all sectors of civil society, is needed in order to outline a clear future vision for Burkinabe democracy",
+    "Reiterates that the protection and safety of civilians is one of the key tasks of any government and underlines that additional measures should be taken in Burkina Faso to improve the protection of civilians"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 627 in favour, 10 against, 47 abstained. Result derived from the totals."
@@ -2781,5 +2785,14 @@
   "countries": {},
   "topics": [
     "Sahel"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0104/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0104_EN.html",
+    "paragraphs": [
+      2,
+      5,
+      9
+    ]
+  }
 }

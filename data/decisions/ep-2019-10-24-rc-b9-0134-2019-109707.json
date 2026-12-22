@@ -17,7 +17,11 @@
   },
   "document": "RC-B9-0134/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU to enhance the defence and promotion of human rights in Uganda, notably through targeted support to civil society organisations and full implementation of the EU Guidelines on Human Rights Defenders",
+    "Recalls Uganda’s commitments under the Cotonou Agreement and international law to respect human rights and fundamental freedoms",
+    "Takes note of the statement made by President Museveni’s spokesperson denying any intention by the government to propose a new bill, and calls on the Ugandan government to stand by this statement"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 521 in favour, 4 against, 110 abstained. Result derived from the totals."
@@ -2583,5 +2587,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0134/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0134_EN.html",
+    "paragraphs": [
+      13,
+      9,
+      2
+    ]
+  }
 }

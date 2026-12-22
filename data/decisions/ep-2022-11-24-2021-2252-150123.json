@@ -2341,5 +2341,17 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the Commission and EFAD institutions to promote transparency in their procurement procedures; recalls that EU businesses should be able to compete on equal terms with businesses based in non-EU countries",
+    "Notes that the lack of market access owing to connectivity issues is one of the main barriers to food security in many regions in Africa; considers that EU investments in this field could have a strong impact"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0270/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0270_EN.html",
+    "paragraphs": [
+      35,
+      43
+    ]
+  }
 }

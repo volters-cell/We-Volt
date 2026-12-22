@@ -18,9 +18,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Calls on the European Labour Authority to take a leading role in facilitating the transformation process towards a social-digital economy",
-    "Calls on the Commission to take into full account the different level of preparedness of Member States by evaluating the CAP strategic plans",
-    "Calls on the Commission to design and put in place a digital platform or a website dedicated to AI developments in the Union’s agri-food sector"
+    "Calls for a mandatory information provision to indicate whether consumers are interacting with AI systems",
+    "Calls on the Commission and the Member States to ensure close cooperation when enforcing the regulatory framework in order to prevent a fragmented Single Market",
+    "Calls on the Commission and the Member States to continuously improve the part of the public administration that will be responsible for implementing future legislation on AI"
   ],
   "outcome": {
     "result": "adopted",
@@ -2861,6 +2861,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0149/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0149_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0149_EN.html",
+    "paragraphs": [
+      50,
+      45,
+      40
+    ]
   }
 }

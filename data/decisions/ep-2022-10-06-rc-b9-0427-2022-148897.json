@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0427/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urgently calls on the Haitian authorities and the international community to support programmes aimed at eliminating poverty and ensuring schooling and access to social services, especially in remote areas of the country"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 432 in favour, 63 against, 33 abstained. Result derived from the totals."
@@ -2171,5 +2173,12 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0427/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0427_EN.html",
+    "paragraphs": [
+      11
+    ]
+  }
 }

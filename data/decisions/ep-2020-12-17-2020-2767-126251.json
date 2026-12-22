@@ -2838,7 +2838,12 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "B9-0400/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0400_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0400_EN.html",
+    "paragraphs": [
+      55,
+      49,
+      42
+    ]
   },
   "topics": [
     "Education and culture"

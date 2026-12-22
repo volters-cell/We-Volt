@@ -2265,5 +2265,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls for regular and updated cybersecurity-related training programmes for all staff within the Parliament",
+    "Calls on Parliament to continue highlighting to seniors Union programmes and policies that benefit active ageing",
+    "Urges the Bureau to actively follow-up on finding a feasible, legal and fair solution given the urgency of the Voluntary Pension Fund situation"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0153/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0153_EN.html",
+    "paragraphs": [
+      14,
+      36,
+      40
+    ]
+  }
 }

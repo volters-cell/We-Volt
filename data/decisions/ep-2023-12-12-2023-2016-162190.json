@@ -2525,12 +2525,17 @@
   ],
   "countries": {},
   "whatItMeans": [
-    "Recalls the prerogative of the European Parliament to choose its own President",
-    "Believes that establishing a single common European voting day would create a more coherent pan-European election",
-    "Underlines that it will be the prerogative of the President of the European Parliament to communicate the name of Parliament’s common candidate for the position of President of the European Commission to the European Council"
+    "Expects all European political parties to nominate their candidates for the position of President of the Commission in due time, at least 12 weeks before election day",
+    "Asks its Committee of Constitutional Affairs to examine whether some of the provisions and recommendations of this resolution could be incorporated into Parliament’s Rules of Procedure",
+    "Recalls the prerogative of the European Parliament to choose its own President"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0332/2023",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0332_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0332_EN.html",
+    "paragraphs": [
+      6,
+      29,
+      12
+    ]
   }
 }

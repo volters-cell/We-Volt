@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the immediate repeal of Decrees 349 and 370 and other Cuban laws that violate freedom of expression"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 386 in favour, 236 against, 59 abstained. Result derived from the totals."
@@ -2768,5 +2770,12 @@
   "topics": [
     "Cuba",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0341/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0341_EN.html",
+    "paragraphs": [
+      6
+    ]
+  }
 }

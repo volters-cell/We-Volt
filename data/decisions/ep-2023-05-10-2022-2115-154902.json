@@ -2564,5 +2564,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Authority to aim its focus on disseminating the results of its operations to the public, and to reach out to public via the social media and other media outlets",
+    "Commends the Authority for the progress made in order to become registered with the EU Eco-Management and Audit Scheme (EMAS) by 2022; notes the Authority’s plan to become fully paperless by 2025",
+    "Recalls the importance of investing in ICT staff with long-term contracts, to avoid brain drain, inefficiencies and potentially increased risks and weakness to cyber-attacks"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0137/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0137_EN.html",
+    "paragraphs": [
+      40,
+      35,
+      32
+    ]
+  }
 }

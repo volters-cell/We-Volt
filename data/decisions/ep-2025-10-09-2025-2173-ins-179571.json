@@ -16,7 +16,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2173(INS)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Condemns the Commission’s failure to address both the climate crisis and the social crisis across Europe and not taking any meaningful measures on social issues",
+    "Rejects the EU–Mercosur Agreement on the grounds that it poses a threat to farmers, to the environment and to public health, and calls on the Council not to authorise the signing of the deal"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 133 in favour, 383 against, 78 abstained."
@@ -2927,5 +2930,13 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "B10-0402/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0402_EN.html",
+    "paragraphs": [
+      4,
+      2
+    ]
+  }
 }

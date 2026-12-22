@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2058(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Notes the ambiguities thus far in the application of the CDSM Directive in the context of GenAI training and recommends the swift clarification on its application and implementation"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 460 in favour, 71 against, 88 abstained."
@@ -2950,5 +2952,12 @@
   },
   "topics": [
     "Digital and tech"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0019/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0019_EN.html",
+    "paragraphs": [
+      1
+    ]
+  }
 }

@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Kenyan authorities to continue investigating and to bring full clarity regarding this crime and to hold those responsible to account in accordance with Kenyan law and with respect to international human rights law"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 377 in favour, 115 against, 192 abstained. Result derived from the totals."
@@ -2785,5 +2787,12 @@
   "countries": {},
   "topics": [
     "Migration"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0445/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0445_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

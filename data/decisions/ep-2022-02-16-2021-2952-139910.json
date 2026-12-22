@@ -2818,10 +2818,17 @@
     "Public health"
   ],
   "whatItMeans": [
-    "Welcomes the increase in support for young farmers in the next Common Agricultural Policy"
+    "Encourages the Commission to tackle the main barriers that hold young people back from entering agriculture, such as access to land, finance, knowledge and innovation",
+    "Invites the Commission to propose in 2022 new tools and initiatives aimed at developing youth entrepreneurship and youth social investment in the action plan for social economy",
+    "Recommends strengthening the employment focus of mental healthcare systems, particularly by emphasising the positive contribution that quality work can make to mental health recovery"
   ],
   "whatItMeansFrom": {
     "reference": "B9-0091/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0091_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0091_EN.html",
+    "paragraphs": [
+      31,
+      20,
+      14
+    ]
   }
 }

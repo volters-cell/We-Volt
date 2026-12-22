@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2602(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Syrian authorities to intensify efforts to include all components of Syrian society in decision-making",
+    "Calls on the Commission to adopt a stand-alone strategy on Syria and ensure that Syrian civil society and diaspora communities are meaningfully consulted",
+    "Calls on the EEAS and the Member States to intensify diplomatic efforts aimed at de-escalation, civilian protection and confidence-building in Syria and its north-eastern region"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 363 in favour, 71 against, 81 abstained."
@@ -2941,5 +2945,14 @@
     "Renew",
     "Greens/EFA",
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0114/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0114_EN.html",
+    "paragraphs": [
+      12,
+      15,
+      13
+    ]
+  }
 }

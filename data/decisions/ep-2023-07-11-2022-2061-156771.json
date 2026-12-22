@@ -2542,5 +2542,19 @@
   "countries": {},
   "topics": [
     "Economy"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Commission to ensure that all existing AML rules are applied; takes note of the opening of infringement procedures against Member States that are not correctly applying AMLD V[13]",
+    "Encourages the SRB to move towards further using transfer strategies in resolutions, building on existing best practices",
+    "Points out that any EDIS should take into account clear rules for the participation of non–euro area Member States"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0177/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0177_EN.html",
+    "paragraphs": [
+      30,
+      45,
+      49
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2255(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expresses concern about the scale and scope of contracts awarded that are exempted from the existing legislative framework on public procurement",
+    "Welcomes the fact that banks in Serbia officially began executing cross-border euro transactions through the Single Euro Payments Area (SEPA) system",
+    "Expresses concern regarding the increasing political influence of religious institutions and calls on the authorities to ensure respect for secularism, equal treatment and full recognition of all religious communities"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 468 in favour, 116 against, 79 abstained."
@@ -2950,5 +2954,14 @@
   },
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0163/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0163_EN.html",
+    "paragraphs": [
+      87,
+      89,
+      63
+    ]
+  }
 }

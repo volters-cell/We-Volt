@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the immediate and unconditional release of Swedish bookseller Gui Minhai imprisoned in the PRC",
+    "Calls on the EU Member States to carefully consider how to avoid economic and in particular technological dependency on the PRC, including in EU Member State decisions on developing their 5G networks",
+    "Calls on the Council and the Commission to consider the creation of a ‘life boat’ scheme for the citizens of Hong Kong in the case of any further deterioration of human rights and fundamental freedoms"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 565 in favour, 34 against, 62 abstained. Result derived from the totals."
@@ -2693,5 +2697,14 @@
   "countries": {},
   "topics": [
     "China"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0169/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0169_EN.html",
+    "paragraphs": [
+      21,
+      14,
+      15
+    ]
+  }
 }

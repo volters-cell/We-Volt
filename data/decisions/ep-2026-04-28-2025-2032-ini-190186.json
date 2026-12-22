@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2032(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for unambiguous compliance criteria to determine when any performance-based instruments fulfil planned outputs or results, with uniform definitions across Member States",
+    "Demands that the Commission establish and publish clear thresholds for corrective measures, including severity levels, to guarantee equal treatment and consistent enforcement",
+    "Calls for improved audit trails by requiring systematic documentation of verification steps and ensuring that records are complete, accessible and auditable at both EU and national levels"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 527 in favour, 85 against, 33 abstained."
@@ -2925,5 +2929,14 @@
     "code": "CONT",
     "label": "Budgetary Control",
     "short": "Budget Control"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0022/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0022_EN.html",
+    "paragraphs": [
+      28,
+      32,
+      37
+    ]
   }
 }

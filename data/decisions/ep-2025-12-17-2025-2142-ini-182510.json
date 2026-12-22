@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2142(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU Payment Observatory to carry out a study on compliance with payment deadlines in the EDTIB compared to other branches of industry, and to rank the most rigorous companies in this regard",
+    "Welcomes the ongoing work aiming at using frozen Russian assets to finance Ukraine’s defence efforts, while addressing financial stability and litigation concerns"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 425 in favour, 120 against, 96 abstained."
@@ -2937,5 +2940,13 @@
   "countries": {},
   "topics": [
     "Defence and security"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0243/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0243_EN.html",
+    "paragraphs": [
+      20,
+      33
+    ]
+  }
 }

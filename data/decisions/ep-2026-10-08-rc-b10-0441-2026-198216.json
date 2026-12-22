@@ -24,7 +24,10 @@
     "Members"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the second Brussels Dialogue with Russian pro-democracy and anti-war actors which was held at the European Parliament in June 2026",
+    "Condemns the fact that so-called elections were conducted in Crimea and in parts of the Donetsk, Kherson, Luhansk and Zaporizhzhia regions that are temporarily occupied by Russia"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 482 in favour, 41 against, 39 abstained."
@@ -2307,5 +2310,13 @@
   "countries": {},
   "topics": [
     "Russia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0441/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0441_EN.html",
+    "paragraphs": [
+      15,
+      3
+    ]
+  }
 }

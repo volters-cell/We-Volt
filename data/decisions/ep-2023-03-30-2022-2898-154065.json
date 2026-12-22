@@ -2354,5 +2354,19 @@
   "countries": {},
   "topics": [
     "Rule of law"
-  ]
+  ],
+  "whatItMeans": [
+    "Urges the Commission to initiate the relevant procedures without hesitation or delay, especially when governments show no willingness to comply with the country-specific recommendations",
+    "Calls on the Commission to use the relevant elements of the methodology applied in the annual rule of law reports in its evaluation of all candidate and potential candidate countries for EU accession",
+    "Calls for the inclusion in the annual report of important missing elements of the Venice Commission’s 2016 Rule of Law Checklist, such as prevention of the abuse of powers, equality before the law and non-discrimination"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0189/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2023-0189_EN.html",
+    "paragraphs": [
+      13,
+      10,
+      19
+    ]
+  }
 }

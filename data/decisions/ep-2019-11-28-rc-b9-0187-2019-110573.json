@@ -17,7 +17,11 @@
   },
   "document": "RC-B9-0187/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Demands that the new electoral process take place in the presence of credible and transparent international observers who are free to operate and share their independent observations",
+    "Expresses its readiness to assist in such an electoral process and calls on the VP/HR to deploy a fully-fledged EU election observation mission",
+    "Expresses its full support for and recognition of the work of the OAS electoral observers operating under the extremely difficult conditions in Bolivia"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 425 in favour, 132 against, 109 abstained. Result derived from the totals."
@@ -2725,5 +2729,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0187/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0187_EN.html",
+    "paragraphs": [
+      9,
+      10,
+      4
+    ]
+  }
 }

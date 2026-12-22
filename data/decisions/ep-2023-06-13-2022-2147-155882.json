@@ -2571,5 +2571,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls for the impacts of the current crisis in the ORs to be taken into account in the revision of the MFF 2021-2027",
+    "Urges the Commission to take the ORs as the European Union benchmark in the fields of ocean governance, ocean knowledge, the blue economy and fishing",
+    "Calls for greater participation by young people from the ORs in the voluntary work and local solidarity projects made possible by the European Solidarity Corps"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0156/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0156_EN.html",
+    "paragraphs": [
+      14,
+      57,
+      40
+    ]
+  }
 }

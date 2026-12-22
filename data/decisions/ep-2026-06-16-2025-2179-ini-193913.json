@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2179(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Member States to advocate for a Council of Europe convention on TNR",
+    "Calls on the Commission to include TNR as a category in its Rule of Law Reports and enlargement reports",
+    "Calls on law enforcement and judiciaries to investigate and prosecute acts of TNR that amount to crimes against humanity under the Rome Statute"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 434 in favour, 128 against, 104 abstained."
@@ -2921,5 +2925,14 @@
     "code": "AFET",
     "label": "Foreign Affairs",
     "short": "Foreign Affairs"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0142/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0142_EN.html",
+    "paragraphs": [
+      80,
+      76,
+      66
+    ]
   }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2166(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Insists that Parliament must be actively involved in the preparation of the new action plan",
+    "Calls for the promotion of academic freedom as a key component of open and democratic societies",
+    "Calls for the extended use of the EU GHRSR – EU Magnitsky Act to sanction individuals who persecute or harass HRDs, including environmental and land rights defenders"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 421 in favour, 120 against, 108 abstained."
@@ -2942,5 +2946,14 @@
   },
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0262/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0262_EN.html",
+    "paragraphs": [
+      31,
+      75,
+      92
+    ]
+  }
 }

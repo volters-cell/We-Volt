@@ -2619,5 +2619,15 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Welcomes the fact that the co-ordinated package of personalised services was drawn up by Belgium in consultation with targeted beneficiaries, their representatives and social partners"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0228/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0228_EN.html",
+    "paragraphs": [
+      6
+    ]
+  }
 }

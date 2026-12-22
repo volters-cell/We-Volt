@@ -2281,5 +2281,19 @@
     }
   ],
   "countries": {},
-  "topics": []
+  "topics": [],
+  "whatItMeans": [
+    "Calls for the EU and its Member States to include the right to abortion in the Charter of Fundamental Rights of the European Union",
+    "Calls for the EU and its Member States to strongly support SRHR for all, including by promoting strengthened legal protections within the EU’s borders and the removal of barriers to the enjoyment of these rights",
+    "Calls on the US Government to take the necessary measures to ensure social support, in particular in the cases of single-mother households and teenage pregnancy, including through universal childcare and healthcare"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0299/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0299_EN.html",
+    "paragraphs": [
+      24,
+      23,
+      14
+    ]
+  }
 }

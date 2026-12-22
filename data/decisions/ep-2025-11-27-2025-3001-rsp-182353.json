@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/3001(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Insists that no sanctions will be lifted before a peace agreement is negotiated and implemented; calls for the EU, in the event that Russia refuses to join serious peace talks, to impose further substantial sanctions",
+    "Underlines that any agreement with Russia should include a commitment by Russia to immediately cease its hybrid warfare against the EU and its partners, including Ukraine"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 401 in favour, 70 against, 90 abstained."
@@ -2945,5 +2948,13 @@
     "Renew",
     "Greens/EFA",
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0545/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0545_EN.html",
+    "paragraphs": [
+      10,
+      9
+    ]
+  }
 }

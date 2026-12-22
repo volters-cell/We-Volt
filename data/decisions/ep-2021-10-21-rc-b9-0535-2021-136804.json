@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Insists that State aid rules should be accommodating enough to facilitate the integration of new zero-emission, circular and sustainable solutions in all sectors, especially in hard-to-abate sectors",
+    "Calls on the Commission to perform sector categorisation with sufficient granularity in order to avoid excluding otherwise eligible companies from State aid due to an unfavourable sector categorisation",
+    "Stresses the key importance of preserving and creating sustainable and quality jobs in the context of the sustainable transition"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 415 in favour, 220 against, 51 abstained. Result derived from the totals."
@@ -2793,5 +2797,14 @@
   "countries": {},
   "topics": [
     "Climate"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0535/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0535_EN.html",
+    "paragraphs": [
+      16,
+      10,
+      23
+    ]
+  }
 }

@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0431/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to demonstrate that the Everything But Arms scheme does not in any benefit way the junta or otherwise to temporarily withdraw from this mechanism",
+    "Urges the EU and its Member States to increase the pressure on the UN Security Council to negotiate a strong draft resolution instituting a comprehensive global arms embargo on Myanmar",
+    "Calls on the NUG to clearly express its position on the status of the Rohingya, notably on their right of citizenship and equal recognition as an ethnic group of Myanmar and the right to return to the country"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 505 in favour, 22 against, 40 abstained. Result derived from the totals."
@@ -2314,5 +2318,14 @@
   "topics": [
     "Myanmar",
     "Education and culture"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0431/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0431_EN.html",
+    "paragraphs": [
+      9,
+      15,
+      7
+    ]
+  }
 }

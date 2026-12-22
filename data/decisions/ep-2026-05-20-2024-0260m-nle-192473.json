@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0260M(NLE)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Uzbek authorities to guarantee the rehabilitation, protection and social reintegration of former political prisoners, including effective remedies for past abuses and safeguards against harassment and discrimination",
+    "Welcomes the first Central Asia-EU Parliamentary Cooperation Forum, held in Samarkand on 30 and 31 March 2026, as a significant step in deepening parliamentary diplomacy and democratic dialogue between the EU and Central Asia",
+    "Underlines the participation of Uzbekistan in a number of EU regional programmes and its benefits from investments under the EFSD+"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 423 in favour, 16 against, 208 abstained."
@@ -2917,5 +2921,14 @@
     "code": "AFET",
     "label": "Foreign Affairs",
     "short": "Foreign Affairs"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0107/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0107_EN.html",
+    "paragraphs": [
+      31,
+      7,
+      52
+    ]
   }
 }

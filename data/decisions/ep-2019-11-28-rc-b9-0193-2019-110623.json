@@ -17,7 +17,10 @@
   },
   "document": "RC-B9-0193/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Algerian authorities to guarantee the full exercise of the freedom of thought, conscience and religion or belief to all, which is guaranteed by the Algerian Constitution and the ICCPR",
+    "Highlights that an independent judiciary is one of the fundamental elements for the functioning of a democracy and calls on the Algerian authorities to foster and ensure judiciary independence"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 140 in favour, 484 against, 37 abstained. Result derived from the totals."
@@ -2697,5 +2700,13 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0193/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0193_EN.html",
+    "paragraphs": [
+      10,
+      7
+    ]
+  }
 }

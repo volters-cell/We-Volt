@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2905(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for justice reform to end impunity and ensure that all criminals are held accountable; calls for international support to rebuild judicial capacity",
+    "Strongly condemns the Cabaret massacre and the alarming escalation of gang violence in Haiti",
+    "Strongly condemns systematic sexual violence against women and girls; demands action to abolish the Restavèk system; calls for support for survivors of sexual violence"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 550 in favour, 3 against, 54 abstained."
@@ -2949,5 +2953,14 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0411/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0411_EN.html",
+    "paragraphs": [
+      2,
+      1,
+      8
+    ]
+  }
 }

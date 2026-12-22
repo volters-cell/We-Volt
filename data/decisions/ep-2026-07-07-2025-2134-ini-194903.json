@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2134(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to explore avenues towards strengthening the independence of EU competition enforcement",
+    "Calls on the Commission to make full use of Article 13 DMA to address any circumvention by gatekeepers of their obligations under Articles 5 and 6 DMA",
+    "Calls on the Commission and NCAs to establish easily accessible and SME-friendly complaint mechanisms for anti-competitive practices, ensuring the swift and effective handling of cases"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 501 in favour, 61 against, 95 abstained."
@@ -2934,5 +2938,14 @@
   },
   "topics": [
     "Single market"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0171/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0171_EN.html",
+    "paragraphs": [
+      16,
+      31,
+      37
+    ]
+  }
 }

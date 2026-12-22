@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0810R(NLE)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the rapid establishment of subcommittees on areas such as development and international cooperation and anti-corruption on trade and investment, and of other bodies as deemed appropriate by the Joint Committee",
+    "Commends dedicated mechanisms for public health cooperation, digital transformation and modernisation",
+    "Stresses the need to ensure that the relevant institutional bodies are tasked with monitoring the implementation, operation and impact of the Agreement"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 388 in favour, 161 against, 120 abstained."
@@ -2951,5 +2955,14 @@
   "topics": [
     "Mexico",
     "Trade"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0182/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0182_EN.html",
+    "paragraphs": [
+      57,
+      14,
+      56
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2018(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges BiH to ensure and effectively enforce relevant laws on general human rights; urges BiH to prosecute discriminatory crimes",
+    "Urges the country to implement measures to protect the biodiversity and ecologic integrity of rivers in line with the Espoo Convention",
+    "Calls upon BiH to urgently finalise and adopt the legal designation of Livanjsko Polje as a Category V Protected Landscape, ensure appropriate monitoring"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 495 in favour, 130 against, 63 abstained."
@@ -2929,5 +2933,14 @@
   "countries": {},
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0108/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0108_EN.html",
+    "paragraphs": [
+      46,
+      70,
+      73
+    ]
+  }
 }

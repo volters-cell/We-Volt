@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0058/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expresses solidarity with democratically elected President Lula da Silva, his government and Brazilian institutions"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 319 in favour, 46 against, 74 abstained. Result derived from the totals."
@@ -1811,5 +1813,12 @@
   "countries": {},
   "topics": [
     "Brazil"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0058/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0058_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

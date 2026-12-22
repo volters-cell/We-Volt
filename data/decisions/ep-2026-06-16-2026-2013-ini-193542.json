@@ -16,7 +16,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2013(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the adoption of the recast Regulation as an important step towards modernising the legal framework for European political parties and foundations and strengthening democratic integrity at EU level",
+    "Notes that the Regulation has improved legal clarity in several areas, notably with regard to joint European political activities, transparency requirements and safeguards against foreign interference",
+    "Underlines, furthermore, that the Regulation does not prohibit national foundations, other than political foundations, from becoming members of and paying a membership contribution to European political foundations"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 426 in favour, 140 against, 107 abstained."
@@ -2935,5 +2939,14 @@
   },
   "topics": [
     "Energy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0145/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0145_EN.html",
+    "paragraphs": [
+      1,
+      2,
+      11
+    ]
+  }
 }

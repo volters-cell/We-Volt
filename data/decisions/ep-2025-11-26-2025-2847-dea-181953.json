@@ -17,7 +17,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2847(DEA)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to submit a new delegated act which takes account of the concerns set out above",
+    "Reaffirms its conviction that simplification should not lead to erosion of environmental sustainability or social standards"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 88 in favour, 388 against, 184 abstained."
@@ -2938,5 +2941,13 @@
   ],
   "tabledBy": [
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0499/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0499_EN.html",
+    "paragraphs": [
+      10,
+      9
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the DRC Government to adopt a zero-tolerance approach to collaboration between political leaders, the armed forces and the police, and armed groups",
+    "Calls on the European Union to step up funding for the DRC in order to address the severe underfunding of the UN agencies working with local authorities and communities to protect civilians",
+    "Condemns the killings of Virunga Park ecoguards during the attacks carried out in 2020; urges the DRC Government to disarm rebels and restore security in the park region"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 669 in favour, 4 against, 17 abstained. Result derived from the totals."
@@ -2800,5 +2804,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0173/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0173_EN.html",
+    "paragraphs": [
+      11,
+      21,
+      17
+    ]
+  }
 }

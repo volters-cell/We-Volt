@@ -2298,5 +2298,19 @@
   "countries": {},
   "topics": [
     "Single market"
-  ]
+  ],
+  "whatItMeans": [
+    "Encourages close European and EU-NATO cooperation regarding harmonisation of standards in the field of defence in order to enhance interoperability",
+    "Recalls that the ESOs should always consider the EU policy objectives when drafting standards",
+    "Considers that EU product legislation should focus on essential health and safety requirements, applying where possible a technology-neutral approach, leaving the technical requirements to harmonised EU standards"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0136/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0136_EN.html",
+    "paragraphs": [
+      41,
+      4,
+      19
+    ]
+  }
 }

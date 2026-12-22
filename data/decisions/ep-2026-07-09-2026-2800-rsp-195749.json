@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2800(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Nigerian Government to address the situation of internally displaced persons effectively by providing adequate temporary shelter and prioritising their safe return to their home communities",
+    "Urges the Nigerian federal and state authorities to conduct a thorough, transparent, and independent investigation into the Kawel massacre to bring perpetrators to justice and end the culture of impunity",
+    "Calls on the EU Special Envoy for the promotion of freedom of religion or belief outside the EU to pay particular attention to the deteriorating situation of Christians and all persecuted religious communities in Nigeria"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 510 in favour, 1 against, 86 abstained."
@@ -2936,5 +2940,14 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0345/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0345_EN.html",
+    "paragraphs": [
+      8,
+      2,
+      7
+    ]
+  }
 }

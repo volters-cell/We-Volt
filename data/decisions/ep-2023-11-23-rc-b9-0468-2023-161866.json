@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0468/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Denounces Russian violations of Georgia’s sovereignty and territorial integrity and interference in Georgian domestic politics; underlines that this must not influence Georgia’s Euro-Atlantic integration"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 495 in favour, 7 against, 50 abstained. Result derived from the totals."
@@ -2253,5 +2255,12 @@
   "countries": {},
   "topics": [
     "Russia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0468/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0468_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

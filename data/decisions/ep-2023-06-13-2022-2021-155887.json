@@ -2574,5 +2574,19 @@
   "countries": {},
   "topics": [
     "Transport"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls for the European Cross-Border Mechanism to be swiftly adopted, as it would improve the efficiency of EU investments in cross-border transport infrastructure",
+    "Calls on the Commission to submit an annual implementation report to the European Parliament and national parliaments outlining progress on the completion of the TEN-T",
+    "Encourages the Commission to consider a way in which it could be more visible in the stakeholder involvement process, which could be extremely beneficial in promoting the EU added value of large transport projects"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0181/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0181_EN.html",
+    "paragraphs": [
+      36,
+      12,
+      28
+    ]
+  }
 }

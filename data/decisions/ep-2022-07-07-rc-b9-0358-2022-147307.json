@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0358/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Deplores the decision by the Hong Kong authorities to ban, for the third consecutive year, the annual 4 June Tiananmen Square vigil",
+    "Supports the call issued by 50 United Nations human rights experts to establish a special mandate at the UN Human Rights Council to monitor and report on human rights conditions across China, including Hong Kong"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 242 in favour, 300 against, 10 abstained. Result derived from the totals."
@@ -2253,5 +2256,13 @@
   "countries": {},
   "topics": [
     "China"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0358/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0358_EN.html",
+    "paragraphs": [
+      7,
+      11
+    ]
+  }
 }

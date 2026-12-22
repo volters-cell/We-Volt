@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0311/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Condemns the use of torture and ill treatment by the Cuban authorities; calls for prompt and impartial investigations, and immediate access to the medical care of their choice for detainees, as well as access to their families",
+    "Reiterates its demand for the right to a fair trial and for the independence of the judiciary, and for persons deprived of their liberty to be guaranteed access to an independent lawyer",
+    "Reiterates its firm and unconditional support for the Cuban people, for all human rights defenders in Cuba and for their commendable dedication to freedoms that have been denied by the Cuban regime for decades"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 359 in favour, 226 against, 50 abstained. Result derived from the totals."
@@ -2591,5 +2595,14 @@
   "countries": {},
   "topics": [
     "Cuba"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0311/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0311_EN.html",
+    "paragraphs": [
+      5,
+      6,
+      9
+    ]
+  }
 }

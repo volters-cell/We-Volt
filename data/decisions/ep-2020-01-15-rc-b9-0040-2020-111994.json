@@ -17,7 +17,11 @@
   },
   "document": "RC-B9-0040/2020",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Insists on a rapid phase-out of direct and indirect fossil fuel subsidies by 2020 in the EU and in each Member State",
+    "Welcomes the global climate movements, such as the Fridays for Future movement, which are bringing the climate crisis to the forefront of public debate and consciousness",
+    "Supports the Commission’s ambition to end EU exports of waste resources and enhance the circular economy worldwide; calls for the introduction of a global ban on single-use plastic"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 482 in favour, 136 against, 95 abstained. Result derived from the totals."
@@ -2917,5 +2921,14 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0040/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0040_EN.html",
+    "paragraphs": [
+      24,
+      105,
+      114
+    ]
+  }
 }

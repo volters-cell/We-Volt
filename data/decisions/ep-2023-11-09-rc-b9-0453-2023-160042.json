@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0453/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the restrictive measures against Belarus to be fully aligned with those currently in place against Russia, as the Lukashenka regime is gravely complicit in the Russian war of aggression against Ukraine"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 448 in favour, 115 against, 31 abstained. Result derived from the totals."
@@ -2435,5 +2437,12 @@
   "countries": {},
   "topics": [
     "Russia"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0453/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0453_EN.html",
+    "paragraphs": [
+      20
+    ]
+  }
 }

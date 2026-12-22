@@ -2570,5 +2570,19 @@
   "countries": {},
   "topics": [
     "Food and farming"
-  ]
+  ],
+  "whatItMeans": [
+    "Asks the Commission to pay particular attention to the implementation of Article 174 TFEU and ensure that all EU policies apply the ‘do no harm to cohesion’ principle, particularly in rural areas",
+    "Recognises the importance in social, economic, cultural and biodiversity conservation terms of sustainable game management for the future of rural areas",
+    "Notes the importance of microgeneration on farms; stresses that farmers must not be disadvantaged when supplying electricity into the grid as a result of the use of public grants, including the CAP"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0269/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0269_EN.html",
+    "paragraphs": [
+      65,
+      39,
+      47
+    ]
+  }
 }

@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2056(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Expresses its appreciation for the constructive cooperation between the European Ombudsman and the European Parliament, in particular its Committee on Petitions, as well as the other EU institutions",
+    "Emphasises the essential role of transparency, good administration and institutional checks and balances in the work of the EU institutions"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 598 in favour, 17 against, 37 abstained."
@@ -2926,5 +2929,13 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A10-0016/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2024-0016_EN.html",
+    "paragraphs": [
+      3,
+      15
+    ]
+  }
 }

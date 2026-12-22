@@ -16,7 +16,9 @@
   },
   "document": "A9-0320/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 603 in favour, 23 against, 10 abstained. Result derived from the totals."
@@ -2593,5 +2595,12 @@
   "countries": {},
   "topics": [
     "Tax"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0320/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0320_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

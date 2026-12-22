@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2575(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes the publication of a roadmap for phasing out Russian energy imports, which must pave the way for their definitive end as soon as possible",
+    "Emphasises that energy dependence on Russia also should not be replaced by new dependencies on individual suppliers of energy technologies, components or critical raw materials"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 459 in favour, 170 against, 30 abstained."
@@ -2923,5 +2926,13 @@
   "countries": {},
   "topics": [
     "Energy"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0121/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0121_EN.html",
+    "paragraphs": [
+      36,
+      47
+    ]
+  }
 }

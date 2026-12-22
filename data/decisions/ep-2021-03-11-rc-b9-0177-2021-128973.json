@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Member States to protect child nationals who may be detained for security-related offences or association with armed groups",
+    "Calls on Member States to facilitate the child’s return to their country of origin for rehabilitation, reintegration and/or prosecution, as appropriate, in full compliance with international law",
+    "Urges all EU Member States without exception to be fully cooperative in the fight against impunity; expresses its deep concern over certain Member States’ lack of cooperation in prosecuting Syrian war criminals"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 568 in favour, 79 against, 37 abstained. Result derived from the totals."
@@ -2779,5 +2783,14 @@
   "countries": {},
   "topics": [
     "Syria"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0177/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0177_EN.html",
+    "paragraphs": [
+      42,
+      43,
+      25
+    ]
+  }
 }

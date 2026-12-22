@@ -15,7 +15,9 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Turkish authorities to refrain from fuelling incitement against the HDP and to take the necessary measures to protect the party’s offices and officials, including MPs and elected local councillors and co-mayors"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 603 in favour, 2 against, 67 abstained. Result derived from the totals."
@@ -2731,5 +2733,12 @@
   "countries": {},
   "topics": [
     "Türkiye"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0406/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0406_EN.html",
+    "paragraphs": [
+      5
+    ]
+  }
 }

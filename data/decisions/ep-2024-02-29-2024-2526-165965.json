@@ -24,7 +24,11 @@
     "Members"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Condemns Russia’s intention to conduct presidential elections in the temporarily occupied territories of Ukraine on 15-17 March 2024 and underlines that it will not recognise the results of these illegal elections",
+    "Reiterates its unwavering solidarity with the people and leadership of Ukraine and its support for the independence, sovereignty and territorial integrity of Ukraine, within its internationally recognised borders",
+    "Acknowledges the resilience and determination demonstrated by the Ukrainian people in their pursuit of democratic values, reform efforts and aspirations for integration into the Euro-Atlantic community of nations"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 451 in favour, 46 against, 49 abstained."
@@ -2255,5 +2259,14 @@
   "countries": {},
   "topics": [
     "Ukraine"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0143/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0143_EN.html",
+    "paragraphs": [
+      20,
+      1,
+      8
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2986(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to guarantee that the Everything But Arms scheme does not benefit the junta, or otherwise to temporarily withdraw the mechanism",
+    "Urges the provision of increased humanitarian aid for Rohingya refugees in Cox’s Bazar, Bangladesh, internally displaced people in Myanmar and refugees along the Thai-Myanmar border",
+    "Condemns international actors, particularly Russia and China, for their political, economic and military backing of the Myanmar junta"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 519 in favour, 3 against, 57 abstained."
@@ -2937,5 +2941,14 @@
     "Renew",
     "Greens/EFA",
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0508/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0508_EN.html",
+    "paragraphs": [
+      19,
+      20,
+      17
+    ]
+  }
 }

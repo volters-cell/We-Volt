@@ -2488,5 +2488,19 @@
   "countries": {},
   "topics": [
     "Armenia and Azerbaijan"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls for the completion of the comprehensive investigation into the alleged cases of abuse of force by police against protesters, journalists, opposition figures and activists",
+    "Welcomes the fact that Armenia joined the European Migration Network as an observer in October 2022",
+    "Welcomes the signing of the Common Aviation Area Agreement on 15 November 2021 and calls on Member States to ensure its swift ratification"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0036/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0036_EN.html",
+    "paragraphs": [
+      42,
+      58,
+      56
+    ]
+  }
 }

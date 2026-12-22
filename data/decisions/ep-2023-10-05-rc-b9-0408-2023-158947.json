@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0408/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for the EU and its Member States to continue to provide political, economic, and humanitarian support to the Republic of Moldova, including through the Moldova Support Platform",
+    "Calls for the EU and its institutions to continue to support the Republic of Moldova’s efforts to modernise its payments system so as to enable it to meet the conditions for integration into the Single Euro Payments Area",
+    "Reiterates its call on the Commission and the European Council to start the EU accession negotiations with the Republic of Moldova by the end of 2023"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 448 in favour, 45 against, 43 abstained. Result derived from the totals."
@@ -2195,5 +2199,14 @@
   "countries": {},
   "topics": [
     "Moldova"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0408/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0408_EN.html",
+    "paragraphs": [
+      13,
+      19,
+      2
+    ]
+  }
 }

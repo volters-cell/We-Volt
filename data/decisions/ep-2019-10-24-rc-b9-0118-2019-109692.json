@@ -17,7 +17,10 @@
   },
   "document": "RC-B9-0118/2019",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to include tourism in the priorities of its strategy and rename the transport portfolio ‘Transport and Tourism’",
+    "Stresses the importance of securing a well-functioning internal market for transport services, maintaining a high level of consumer and employee protection and improving the competitiveness of businesses in the tourism sector"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 272 in favour, 310 against, 56 abstained. Result derived from the totals."
@@ -2595,5 +2598,13 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0118/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2019-0118_EN.html",
+    "paragraphs": [
+      7,
+      12
+    ]
+  }
 }

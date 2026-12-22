@@ -23,7 +23,9 @@
     "ECR"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Underscores that the EU should be ready to impose sanctions on any individuals and entities that threaten the sovereignty, independence and territorial integrity of Armenia"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 504 in favour, 4 against, 32 abstained."
@@ -2212,5 +2214,12 @@
   "countries": {},
   "topics": [
     "Armenia and Azerbaijan"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0163/2024",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2024-0163_EN.html",
+    "paragraphs": [
+      13
+    ]
+  }
 }

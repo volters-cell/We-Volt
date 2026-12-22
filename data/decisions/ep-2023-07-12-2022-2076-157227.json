@@ -2618,5 +2618,19 @@
   "countries": {},
   "topics": [
     "Public health"
-  ]
+  ],
+  "whatItMeans": [
+    "Stresses that a united and coordinated European health policy could be one factor in contributing to tackling the spread of false health information",
+    "Underlines that the pandemic also increased global inequities in production, supply and access to life-saving medical products and health technologies",
+    "Recognises that many healthcare professionals, essential workers and volunteers sacrificed their lives and health to protect the European population during the pandemic"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0217/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0217_EN.html",
+    "paragraphs": [
+      35,
+      14,
+      4
+    ]
+  }
 }

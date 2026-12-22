@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0369/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EU Delegation to support Gubad Ibadoghlu’s case by observing his trial, visiting him in detention and monitoring his health",
+    "Calls for EU sanctions under the EU Global Human Rights Sanctions Regime to be imposed on Azerbaijani officials who have committed serious human rights violations",
+    "Calls on Azerbaijan to protect its citizens’ human rights and ensure a free and safe environment for the peaceful exercise of the rights to freedom of expression, assembly and association"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 539 in favour, 6 against, 24 abstained. Result derived from the totals."
@@ -2331,5 +2335,14 @@
   "countries": {},
   "topics": [
     "Armenia and Azerbaijan"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0369/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0369_EN.html",
+    "paragraphs": [
+      5,
+      7,
+      6
+    ]
+  }
 }

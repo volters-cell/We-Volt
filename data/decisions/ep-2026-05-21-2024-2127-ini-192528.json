@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2127(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for a new, regionally adapted approach to the management of risk",
+    "Calls on the Commission and the Member States to strengthen regional cooperation in line with Article 18 of the CFP",
+    "Calls on the Commission and the Member States to launch a coordinated, long-term, adequately funded EU programme aimed at identifying, neutralising and removing Baltic Sea UXO"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 337 in favour, 178 against, 44 abstained."
@@ -2917,5 +2921,14 @@
     "code": "PECH",
     "label": "Fisheries",
     "short": "Fisheries"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0121/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0121_EN.html",
+    "paragraphs": [
+      49,
+      53,
+      40
+    ]
   }
 }

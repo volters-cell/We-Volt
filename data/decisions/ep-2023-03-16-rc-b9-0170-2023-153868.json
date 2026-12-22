@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0170/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Condemns the regime’s months-long failure to act on, and deliberate suppression of, credible reports of systematic toxic attacks against schoolgirls",
+    "Condemns, in the strongest terms, this atrocious attempt to silence women and girls in Iran; expresses its deep solidarity with the Iranian students poisoned in the incidents and with their families",
+    "Reiterates its condemnation of the regime’s anti-women and anti-girls policies and reaffirms its absolute support for Iranian women’s and girls’ demand to abolish all systemic discrimination"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 516 in favour, 5 against, 14 abstained. Result derived from the totals."
@@ -2185,5 +2189,14 @@
   "countries": {},
   "topics": [
     "Iran"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0170/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0170_EN.html",
+    "paragraphs": [
+      5,
+      1,
+      2
+    ]
+  }
 }

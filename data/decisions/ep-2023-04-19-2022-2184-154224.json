@@ -2670,5 +2670,17 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Commission to develop a robust methodology for tracking social expenditure in the EU budget based on the principles of the European Pillar of Social Rights",
+    "Stresses that the 2024 budget should be aligned with the Union’s obligations under the Paris and Montreal Agreements and with its international climate pledges, in particular the Loss and Damage Fund"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0124/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0124_EN.html",
+    "paragraphs": [
+      59,
+      44
+    ]
+  }
 }

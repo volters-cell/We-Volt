@@ -16,7 +16,10 @@
   },
   "document": null,
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the EDA to include the concept of critical technologies in its annual CARD procedure",
+    "Notes the danger of overdependence on non-EU raw materials and recommends strengthening efforts to avoid this"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 520 in favour, 76 against, 31 abstained. Result derived from the totals."
@@ -2563,5 +2566,13 @@
   "countries": {},
   "topics": [
     "Defence and security"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0120/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0120_EN.html",
+    "paragraphs": [
+      8,
+      10
+    ]
+  }
 }

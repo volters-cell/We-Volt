@@ -2577,5 +2577,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the Commission to revise and reinforce the EU Ecolabel for textiles to enable the identification of the most sustainable textiles",
+    "Calls on the Commission and the Member States to facilitate the creation of sustainable business models and the competitiveness of the sector",
+    "Calls on the Commission, the EEAS and the Member States to provide relevant support to third countries to help decarbonise textile supply chains"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0176/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0176_EN.html",
+    "paragraphs": [
+      72,
+      48,
+      21
+    ]
+  }
 }

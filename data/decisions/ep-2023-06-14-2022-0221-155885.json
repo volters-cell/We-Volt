@@ -2515,5 +2515,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls for the Malaysian authorities and the EU to involve civil society, trade unions and human rights defenders in a meaningful way in the implementation of this agreement",
+    "Welcomes the fact that the PCA supports the promotion of education and cultural cooperation, including people‑to‑people exchanges",
+    "Stresses that human rights concerns need to be considered during any negotiations with Malaysia"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0194/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0194_EN.html",
+    "paragraphs": [
+      26,
+      15,
+      27
+    ]
+  }
 }

@@ -2598,5 +2598,15 @@
   "countries": {},
   "topics": [
     "Climate"
-  ]
+  ],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to substantially amend the Commission proposal"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0046/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0046_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

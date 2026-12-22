@@ -17,9 +17,9 @@
   "document": "A10-0219/2026",
   "summary": "",
   "whatItMeans": [
-    "Calls on the Commission to develop a monitoring and evaluation system for the post-2027 EUYS",
-    "Calls on the Member States to support marginalised young people in accessing formal education",
-    "Calls on the Member States to ensure that national youth councils are equipped with adequate resources"
+    "Calls on the Member States to ensure that national youth councils are equipped with adequate resources",
+    "Urges the Commission and the Member States to ensure that the European youth work agenda is translated into action and funding plans",
+    "Calls on the Commission, other EU bodies and the Member States to strengthen the sharing of best practices in youth participation, inclusion and empowerment"
   ],
   "outcome": {
     "result": "adopted",
@@ -2751,6 +2751,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A10-0219/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0219_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0219_EN.html",
+    "paragraphs": [
+      10,
+      69,
+      11
+    ]
   }
 }

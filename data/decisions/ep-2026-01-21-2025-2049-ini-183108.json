@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2049(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Council to review derogation clauses to ensure that contracts concluded before a person is listed do not benefit their family members or associates, or any entities controlled by the sanctioned person",
+    "Encourages the cross-listing of entities under both the EUGHRSR – EU Magnitsky Act and geographical sanctions regimes where appropriate",
+    "Recommends enhanced transparency and clear guidelines in the sanctions process, while upholding the rights of listed individuals to effective judicial review"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 440 in favour, 127 against, 59 abstained."
@@ -2934,5 +2938,14 @@
   },
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0266/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0266_EN.html",
+    "paragraphs": [
+      34,
+      33,
+      27
+    ]
+  }
 }

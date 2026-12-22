@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2108(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for joint efforts by both parties to promote scientific research and exchange best practice to identify and remove ammunition from the seafloor",
+    "Calls for the EU to facilitate the accession of the UK to the Lugano Convention to enable mutual recognition and enforcement of judgments between the UK and the Member States",
+    "Calls for the EU and the UK to ensure that immobilised Russian state assets can be used to support Ukraine’s defence, reconstruction and reparations through confiscation or any other necessary legal means"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 490 in favour, 41 against, 74 abstained."
@@ -2924,5 +2928,14 @@
   "topics": [
     "United Kingdom",
     "Trade"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0226/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0226_EN.html",
+    "paragraphs": [
+      189,
+      124,
+      254
+    ]
+  }
 }

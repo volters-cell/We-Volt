@@ -19,7 +19,11 @@
     "PfE"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges Türkiye to align its policies with the ECHR and fully implement all ECtHR rulings, in line with Article 46 ECHR, including in cases involving political imprisonment",
+    "Calls for judicial reforms to abolish the trustee system, in line with the recommendation by the Council of Europe and the Venice Commission, and restore the independence of the judiciary",
+    "Calls for the immediate release, acquittal and reinstatement of all elected mayors, unless there is credible, court-verified evidence of wrongdoing, in line with international legal standards"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 114 in favour, 415 against, 12 abstained."
@@ -2218,5 +2222,14 @@
   "countries": {},
   "topics": [
     "Türkiye"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0100/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0100_EN.html",
+    "paragraphs": [
+      5,
+      4,
+      2
+    ]
+  }
 }

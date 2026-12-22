@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges the Saudi Government to ratify the International Covenant on Civil and Political Rights",
+    "Urges the EU delegation and the diplomatic missions of EU Member States in Saudi Arabia to urgently request to visit child offenders detained on death row",
+    "Calls on the Saudi authorities to review the cases of all prisoners currently under a death sentence with the aim of commuting their sentences or offering a new and fair trial where the death penalty will not be imposed"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 661 in favour, 3 against, 23 abstained. Result derived from the totals."
@@ -2791,5 +2795,14 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0392/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0392_EN.html",
+    "paragraphs": [
+      18,
+      7,
+      6
+    ]
+  }
 }

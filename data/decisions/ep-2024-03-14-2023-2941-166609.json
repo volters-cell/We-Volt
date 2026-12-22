@@ -2209,10 +2209,16 @@
   "countries": {},
   "whatItMeans": [
     "Urges the Commission to correct its systematic and significant delays in processing requests for public access to documents",
-    "Requests that the Commission inform Parliament about how it plans to comply with the time limits laid down in the relevant EU legislation"
+    "Requests that the Commission inform Parliament about how it plans to comply with the time limits laid down in the relevant EU legislation",
+    "Calls for the Commission to reform its management of public access to documents in order to tackle the major issue of delays and its failure to respect time limits set out by the relevant legislation"
   ],
   "whatItMeansFrom": {
     "reference": "B9-0162/2024",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2024-0162_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2024-0162_EN.html",
+    "paragraphs": [
+      7,
+      12,
+      9
+    ]
   }
 }

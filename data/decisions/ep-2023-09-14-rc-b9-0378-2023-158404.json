@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0378/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls again on the GoB to repeal the Digital Security Act and encourages it to adopt cybersecurity legislation that fully complies with international standards",
+    "Urges the GoB to comply with core International Labour Organization standards and implement its labour roadmap, as per its commitment within the enhanced engagement process",
+    "Urges the GoB to immediately and unconditionally drop all charges against Odhikar’s representatives and reinstate its registration, and to ensure that civil society organisations can access approved foreign grants"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 157 in favour, 404 against, 9 abstained. Result derived from the totals."
@@ -2331,5 +2335,14 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0378/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0378_EN.html",
+    "paragraphs": [
+      7,
+      6,
+      2
+    ]
+  }
 }

@@ -21,7 +21,9 @@
     "Greens/EFA"
   ],
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Welcomes Hungary’s uninterrupted participation in the Rome Statute and calls for full cooperation with the International Criminal Court and the enforcement of its rulings, in full compliance with the Rome Statute"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 293 in favour, 178 against, 166 abstained."
@@ -2599,5 +2601,12 @@
   "topics": [
     "Hungary",
     "Rule of law"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0551/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0551_EN.html",
+    "paragraphs": [
+      12
+    ]
+  }
 }

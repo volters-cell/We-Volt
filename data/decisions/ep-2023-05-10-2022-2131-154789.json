@@ -2568,5 +2568,15 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Welcomes the fact that the IHI Joint Undertaking has maintained a good geographical balance (20 different countries) and a good gender balance (22 women, 17 men) when external experts were consulted"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0069/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0069_EN.html",
+    "paragraphs": [
+      14
+    ]
+  }
 }

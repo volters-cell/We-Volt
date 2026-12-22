@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2987(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Urges Iran to repeal the 1991 Memorandum and allow Baha’is access to education, employment and basic services and to halt property confiscations, return all seized assets and provide legal remedies and compensation to victims",
+    "Strongly condemns the desecration, destruction and confiscation of Baha’i cemeteries and obstruction of funeral rites",
+    "Expresses deep concern over the targeting of Baha’i women, facing religious and gender-based persecution and accounting for two thirds of Baha’is imprisoned"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 549 in favour, 7 against, 31 abstained."
@@ -2941,5 +2945,14 @@
     "Renew",
     "Greens/EFA",
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0528/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0528_EN.html",
+    "paragraphs": [
+      7,
+      6,
+      3
+    ]
+  }
 }

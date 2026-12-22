@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2131(INL)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Encourages community-level renovation schemes covering neighbourhoods or villages, reducing costs, strengthening cohesion, and accelerating transition",
+    "Stresses that digitalisation must be implemented in a human-centred way, preventing excessive surveillance of workers and ensuring the right to disconnect, as well as fair working time arrangements"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 420 in favour, 207 against, 20 abstained."
@@ -2943,5 +2946,13 @@
     "code": "EMPL",
     "label": "Employment and Social Affairs",
     "short": "Employment"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0261/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0261_EN.html",
+    "paragraphs": [
+      15,
+      3
+    ]
   }
 }

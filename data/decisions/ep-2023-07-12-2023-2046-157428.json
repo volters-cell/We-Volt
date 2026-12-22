@@ -2511,5 +2511,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Points out that, in 2022, the biggest share of financing was allocated in Italy, France and Spain",
+    "Reiterates its request for EIB Global to be centred on an equitable and sustainable agenda in recipients’ countries, while demonstrating clear development",
+    "Points out that investments in SMEs, education, research and development, efficient administration and local infrastructure are among the most effective ways of promoting growth"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0212/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0212_EN.html",
+    "paragraphs": [
+      7,
+      56,
+      17
+    ]
+  }
 }

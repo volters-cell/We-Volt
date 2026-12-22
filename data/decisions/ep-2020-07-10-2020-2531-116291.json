@@ -17,9 +17,9 @@
   },
   "summary": "",
   "whatItMeans": [
+    "Calls for a phasing out of substances of very high concern in FCMs",
     "Calls on ECHA to make publicly available the toxicological and ecotoxicological studies that are submitted by registrants and applicants",
-    "Calls on the Commission to set specific targets to significantly reduce both the use of chemical pesticides and the risk arising from them",
-    "Requests that the Commission ask ECHA on a regular basis to evaluate the performance and impact of the EU Observatory for Nanomaterials (EUON)"
+    "Calls on the Commission to set specific targets to significantly reduce both the use of chemical pesticides and the risk arising from them"
   ],
   "outcome": {
     "result": "adopted",
@@ -2778,7 +2778,12 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "B9-0222/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0222_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0222_EN.html",
+    "paragraphs": [
+      67,
+      56,
+      87
+    ]
   },
   "topics": [
     "Environment"

@@ -2465,5 +2465,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the Commission to encourage the Member States to use the eID signature tool",
+    "Calls on the Commission to engage with organisers of valid ECIs after it has issued its communication, thereby increasing the possibility of legislative follow-up in the long term",
+    "Invites the Commission to encourage the Member States to lower the minimum age entitling to support an ECI in accordance with their national laws"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0182/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0182_EN.html",
+    "paragraphs": [
+      25,
+      30,
+      24
+    ]
+  }
 }

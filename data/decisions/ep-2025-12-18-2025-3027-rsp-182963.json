@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/3027(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on Guinea-Bissau’s electoral commission to publish the verified electoral results without military or political interference",
+    "Calls on the Council to consider restrictive measures on those responsible for the coup and for widespread human rights violations",
+    "Urges inclusive political dialogue among all key stakeholders, with the support of regional actors, to implement structural reforms for strengthening democracy and the rule of law"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 535 in favour, 0 against, 42 abstained."
@@ -2928,5 +2932,14 @@
     "Renew",
     "Greens/EFA",
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0568/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0568_EN.html",
+    "paragraphs": [
+      5,
+      8,
+      6
+    ]
+  }
 }

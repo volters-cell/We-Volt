@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0268/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Condemns the targeting, persecution and torture of children in situations of armed conflict and direct attacks on objects protected under international law, including schools and hospitals"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 425 in favour, 3 against, 15 abstained. Result derived from the totals."
@@ -1832,5 +1834,12 @@
   "topics": [
     "Ukraine",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0268/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0268_EN.html",
+    "paragraphs": [
+      3
+    ]
+  }
 }

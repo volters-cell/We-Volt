@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
+    "Calls specifically on the Conference of the Committee Chairs",
     "Welcomes clarification that registrants are not released from the obligation to ensure the observance of the same ethical standards when they outsource part of their activities to others",
-    "Welcomes the timely and regular review of the implementation measures taken pursuant to Article 5 of the Agreement, with a view to making recommendations for the improvement and reinforcement of those measures",
-    "Welcomes clarifications concerning the activities covered and not covered, including the exclusion of spontaneous encounters and coverage of intermediaries of third countries which do not enjoy diplomatic status"
+    "Welcomes the timely and regular review of the implementation measures taken pursuant to Article 5 of the Agreement, with a view to making recommendations for the improvement and reinforcement of those measures"
   ],
   "outcome": {
     "result": "adopted",
@@ -2854,6 +2854,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "A9-0123/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0123_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0123_EN.html",
+    "paragraphs": [
+      20,
+      23,
+      14
+    ]
   }
 }

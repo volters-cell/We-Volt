@@ -2548,5 +2548,19 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeans": [
+    "Notes that the Foundation has developed and implemented its own anti-fraud strategy elaborated using the methodology developed by OLAF",
+    "Notes that the Foundation published all the declarations of conflicts of interest and CVs for management board members and senior and middle managers",
+    "Notes that the e-submission of procurement tenders became the norm in the Foundation; welcomes that a green selection and award criteria for tenders was piloted under a newly established green procurement working group"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0135/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0135_EN.html",
+    "paragraphs": [
+      20,
+      12,
+      15
+    ]
+  }
 }

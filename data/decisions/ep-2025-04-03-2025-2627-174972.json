@@ -16,7 +16,10 @@
   },
   "document": "RC-B10-0230/2025",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Member States to facilitate humanitarian visa applications for Cameroonian journalists at risk of persecution",
+    "Reiterates its call on the Member States to support a UN Human Rights Council fact-finding mission to Cameroon, particularly in light of the conflict in the North-West and South-West Regions"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 418 in favour, 108 against, 59 abstained."
@@ -2391,5 +2394,13 @@
   "countries": {},
   "topics": [
     "Education and culture"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0230/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0230_EN.html",
+    "paragraphs": [
+      6,
+      5
+    ]
+  }
 }

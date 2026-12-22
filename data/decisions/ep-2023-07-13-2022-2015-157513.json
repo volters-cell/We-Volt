@@ -16,7 +16,9 @@
   },
   "document": "A9-0179/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for more transparency on national applications for EU funding, on communication between the Commission and the Member States and on the implementation of EU funding"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 481 in favour, 9 against, 3 abstained. Result derived from the totals."
@@ -2024,5 +2026,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0179/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0179_EN.html",
+    "paragraphs": [
+      19
+    ]
+  }
 }

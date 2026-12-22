@@ -16,7 +16,9 @@
   },
   "document": "A9-0360/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Asks the Commission and the Member States to actively promote breastfeeding, in line with WHO recommendations"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 386 in favour, 87 against, 141 abstained. Result derived from the totals."
@@ -2524,5 +2526,12 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeansFrom": {
+    "reference": "A9-0360/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0360_EN.html",
+    "paragraphs": [
+      30
+    ]
+  }
 }

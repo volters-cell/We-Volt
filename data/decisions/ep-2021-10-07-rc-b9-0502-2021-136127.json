@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for an immediate end to the violence towards labourers and unions, and for the rights of unions and their members to be protected, including the right to operate freely",
+    "Calls on the Tatmadaw to stop denying the right of the population to protection against and proper treatment for COVID-19, which could cause significant loss of life in Myanmar",
+    "Expresses its support for the people of Myanmar in their struggle for democracy, freedom and human rights"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 647 in favour, 2 against, 31 abstained. Result derived from the totals."
@@ -2764,5 +2768,14 @@
   "topics": [
     "Myanmar",
     "Human rights"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0502/2021",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0502_EN.html",
+    "paragraphs": [
+      13,
+      18,
+      3
+    ]
+  }
 }

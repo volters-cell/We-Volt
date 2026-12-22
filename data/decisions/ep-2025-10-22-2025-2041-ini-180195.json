@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2041(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Considers that the next MFF will be crucial for preparing the EU for enlargement and the candidate countries for accession",
+    "Reiterates its call to revise the governance of the MFF, namely by attributing full co-legislative powers over the expenditure side of the EU budget, including the adoption of the MFF",
+    "Recognises that ad hoc solutions could serve as temporary fixes, but they lack the predictability, democratic transparency and accountability, and long-term sustainability that only structural reforms can bring about"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 310 in favour, 277 against, 53 abstained."
@@ -2929,5 +2933,14 @@
   "countries": {},
   "topics": [
     "Enlargement"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0177/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0177_EN.html",
+    "paragraphs": [
+      15,
+      13,
+      6
+    ]
+  }
 }

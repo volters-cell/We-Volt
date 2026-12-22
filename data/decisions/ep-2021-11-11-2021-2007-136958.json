@@ -16,9 +16,9 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Urges the Commission to maintain its strong support for innovation and intellectual property rights in global discussions",
-    "Calls on the Commission to ensure that owners of standard essential patents commit to licensing their patents on fair, reasonable and non-discriminatory terms in developing countries",
-    "Welcomes the efforts of all Member States to make sure that the courts take the principle of proportionality into consideration when dealing with injunction cases"
+    "Welcomes the efforts of all Member States to make sure that the courts take the principle of proportionality into consideration when dealing with injunction cases",
+    "Underlines that, despite a high level of harmonisation of IP rights across Europe, there is still a lack of efficient cross-border enforcement of these rights in the EU",
+    "Acknowledges that the UPP does not provide for a unitary SPC title and calls on the Member States to support the establishment of such a title as a logical extension of unitary patent protection"
   ],
   "outcome": {
     "result": "adopted",
@@ -2353,6 +2353,11 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "A9-0284/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0284_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0284_EN.html",
+    "paragraphs": [
+      49,
+      46,
+      10
+    ]
   }
 }

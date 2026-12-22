@@ -2520,5 +2520,19 @@
   "countries": {},
   "topics": [
     "United Kingdom"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the UK Government to continue guaranteeing the residence rights of imprisoned EU citizens with pre-settled status, as provided for by the Withdrawal Agreement",
+    "Calls on the UK authorities to guarantee the social and employment rights of EU citizens and the freedom of movement of cross-border workers, based on non-discrimination and reciprocity",
+    "Deplores the UK’s decision to charge different fees to visa applicants depending on their EU country of origin"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0052/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0052_EN.html",
+    "paragraphs": [
+      25,
+      35,
+      24
+    ]
+  }
 }

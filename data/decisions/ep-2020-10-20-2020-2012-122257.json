@@ -17,7 +17,7 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Calls on the European Union and on the Member States to promote public awareness of the risks and opportunities of the use of AI as an ethical requirement",
+    "Calls for increased investment in European AI for defence and in the critical infrastructure that sustains it",
     "Calls on Member States to assess whether job losses resulting from the deployment of these technologies should lead to appropriate public policies such as a reduction of working time",
     "Calls on the Commission to carry out a study on the impact of AI technology’s carbon footprint and the positive and negative impacts of the transition to the use of AI technology by consumers"
   ],
@@ -2821,6 +2821,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0186/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0186_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0186_EN.html",
+    "paragraphs": [
+      98,
+      46,
+      58
+    ]
   }
 }

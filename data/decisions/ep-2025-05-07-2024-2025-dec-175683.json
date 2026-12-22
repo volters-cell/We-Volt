@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2025(DEC)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Commends the initiatives undertaken by the Committee aimed at fostering the active engagement of youth in the policy-making process",
+    "Notes that a restructuration of the Internal Audit Service (IAS) took place in 2023, strengthening its compliance with international audit standards and streamlining and documenting all its process"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 538 in favour, 96 against, 27 abstained."
@@ -2923,5 +2926,13 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A10-0054/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0054_EN.html",
+    "paragraphs": [
+      16,
+      20
+    ]
+  }
 }

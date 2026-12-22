@@ -2581,12 +2581,17 @@
     "The EU budget"
   ],
   "whatItMeans": [
-    "Stresses its importance, autonomy and added value in its field of expertise",
     "Stresses the Foundation’s importance, autonomy and added value in its field of expertise",
+    "Acknowledges the fact that the delivery of work programme outputs planned for 2020 reached 98 % of achievement, with 45 out of 46 deliverables achieved in 2020",
     "Notes that in September 2020 the Foundation signed up to a Parliament initiative providing a Green Public Procurement Helpdesk for assistance in sustainable procurement"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0109/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0109_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0109_EN.html",
+    "paragraphs": [
+      9,
+      4,
+      33
+    ]
   }
 }

@@ -16,7 +16,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A9-0122/2020"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Asks the Council to consult Parliament again if it intends to substantially amend the Commission proposal"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 159 in favour, 501 against, 34 abstained. Result derived from the totals."
@@ -2839,5 +2841,12 @@
   "countries": {},
   "topics": [
     "Public health"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0122/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0122_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

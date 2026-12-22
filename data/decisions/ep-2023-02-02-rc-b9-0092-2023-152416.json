@@ -16,7 +16,9 @@
   },
   "document": "RC-B9-0092/2023",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Member States to support the 10 peace proposals presented by President of Ukraine Volodymyr Zelenskyy"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 489 in favour, 36 against, 49 abstained. Result derived from the totals."
@@ -2355,5 +2357,12 @@
   "countries": {},
   "topics": [
     "Ukraine"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0092/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2023-0092_EN.html",
+    "paragraphs": [
+      8
+    ]
+  }
 }

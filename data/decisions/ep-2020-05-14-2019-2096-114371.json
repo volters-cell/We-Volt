@@ -17,8 +17,7 @@
   },
   "summary": "",
   "whatItMeans": [
-    "Calls on the Office to focus on disseminating the results of its research to the public and to reach out to public via social media and other media outlets",
-    "Stresses the necessity for the Office to establish an internal audit capability along with an effective ex post verification policy in order to guarantee that all transactions are legal and regular"
+    "Calls on the Office to focus on disseminating the results of its research to the public and to reach out to public via social media and other media outlets"
   ],
   "outcome": {
     "result": "adopted",
@@ -2822,6 +2821,9 @@
   ],
   "whatItMeansFrom": {
     "reference": "A9-0077/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0077_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0077_EN.html",
+    "paragraphs": [
+      30
+    ]
   }
 }

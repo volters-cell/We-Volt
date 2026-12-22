@@ -2714,5 +2714,19 @@
   "countries": {},
   "topics": [
     "Disinformation"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls on the Commission to classify electoral equipment as critical infrastructure so as to ensure that in the event of a breach NIS Directive[9] responses can be applied",
+    "Calls for an upgrade of the EU East StratCom Task Force to a permanent structure within the European External Action Service with significantly higher financing and staffing levels than hitherto",
+    "Calls on the next Vice-President of the Commission and High Representative of the Union for Foreign Affairs and Security Policy to make the fight against disinformation a central foreign policy objective"
+  ],
+  "whatItMeansFrom": {
+    "reference": "B9-0108/2019",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2019-0108_EN.html",
+    "paragraphs": [
+      23,
+      21,
+      27
+    ]
+  }
 }

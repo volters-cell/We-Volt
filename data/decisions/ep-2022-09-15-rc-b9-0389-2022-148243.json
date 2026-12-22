@@ -16,7 +16,11 @@
   },
   "document": "RC-B9-0389/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to change the name of the European Economic and Trade Office in Taipei in order to reflect the broad scope of our ties",
+    "Expresses its firm solidarity with the people of Taiwan; applauds the Taiwanese authorities and political leaders for their measured and responsible reaction to the PRC’s provocations",
+    "Underlines that on the democratic island of Taiwan, it is up to the people to decide how they want to live"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 424 in favour, 14 against, 46 abstained. Result derived from the totals."
@@ -1991,5 +1995,14 @@
   "countries": {},
   "topics": [
     "China"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0389/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0389_EN.html",
+    "paragraphs": [
+      16,
+      4,
+      5
+    ]
+  }
 }

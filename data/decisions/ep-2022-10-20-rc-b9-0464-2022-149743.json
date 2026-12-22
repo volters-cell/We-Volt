@@ -16,7 +16,10 @@
   },
   "document": "RC-B9-0464/2022",
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Member States to comply with their international obligations and implement a thorough check and tracing system for their arms exports in order to avoid their misuse and the fuelling of human rights violations",
+    "Condemns the military coup of 30 September 2022 in Burkina Faso; regrets that this action undermines the recent progress made towards an orderly return to constitutional order"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 114 in favour, 426 against, 23 abstained. Result derived from the totals."
@@ -2297,5 +2300,13 @@
   "countries": {},
   "topics": [
     "Sahel"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0464/2022",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2022-0464_EN.html",
+    "paragraphs": [
+      16,
+      1
+    ]
+  }
 }

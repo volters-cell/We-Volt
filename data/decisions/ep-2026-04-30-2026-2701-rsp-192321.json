@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2701(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Encourages enhanced information-sharing and cooperation with the Republic of Moldova, facilitated by the EU, in the light of comparable experiences of electoral interference",
+    "Welcomes the strong momentum in EU-Armenia relations and Armenia’s continued commitment to democracy, the rule of law, human rights and ambitious political and economic reforms"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 476 in favour, 47 against, 48 abstained."
@@ -2948,5 +2951,13 @@
     "ECR",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0195/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0195_EN.html",
+    "paragraphs": [
+      11,
+      5
+    ]
+  }
 }

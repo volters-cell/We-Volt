@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2933(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for a dedicated Africa-EU youth innovation fund to finance start-ups and community projects led by young entrepreneurs",
+    "Calls on the 22 EU Member States and the 66 African partners who have not yet ratified the Samoa Agreement to do so without delay, to move it from provisional application to full entry into force",
+    "Calls on its President to invite African heads of state to address Parliament on a more regular basis, ensuring balanced geographical representation and fostering deeper political dialogue between the two continents"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 367 in favour, 98 against, 113 abstained."
@@ -2932,5 +2936,14 @@
     "S&D",
     "Renew",
     "Greens/EFA"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0471/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0471_EN.html",
+    "paragraphs": [
+      22,
+      4,
+      31
+    ]
+  }
 }

@@ -15,7 +15,10 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2809(DEA)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission to allow the use of low-carbon hydrogen to meet the targets set for renewable fuels of non-biological origin for industry and transport, as set out in Directive (EU) 2023/2413",
+    "Reiterates the importance of scaling up low-carbon hydrogen in the Union in order to safeguard the Union’s competitiveness and regain its position on a global level, while serving as a complementary fuel to renewable hydrogen"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 180 in favour, 373 against, 20 abstained."
@@ -2926,5 +2929,13 @@
   ],
   "tabledBy": [
     "ECR"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0457/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0457_EN.html",
+    "paragraphs": [
+      9,
+      3
+    ]
+  }
 }

@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2906(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Strongly urges China to ratify the International Covenant on Civil and Political Rights",
+    "Calls on China to end the censorship, harassment and intimidation of publishers, writers, journalists and academics",
+    "Expresses solidarity with Gui Minhai’s family, in particular with his daughter Angela Gui, who continues to advocate tirelessly for his release"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 546 in favour, 3 against, 44 abstained."
@@ -2931,5 +2935,14 @@
     "Renew",
     "Greens/EFA",
     "The Left"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B10-0412/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2025-0412_EN.html",
+    "paragraphs": [
+      9,
+      6,
+      2
+    ]
+  }
 }

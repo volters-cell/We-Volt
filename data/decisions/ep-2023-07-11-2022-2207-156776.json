@@ -2429,5 +2429,19 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "whatItMeans": [
+    "Calls on the Commission and the Member States to increase investment through the ESF+ to support measures aimed at integrating disadvantaged youth and NEETs into the labour market as well as reducing the school dropout rate",
+    "Highlights that employees should have access to vocational training during working hours",
+    "Stresses the need for lifelong learning for all persons in society, particularly older persons, allowing them to learn and acquire new skills and to stay physically and mentally active"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0232/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0232_EN.html",
+    "paragraphs": [
+      32,
+      2,
+      27
+    ]
+  }
 }

@@ -2841,7 +2841,12 @@
   "countries": {},
   "whatItMeansFrom": {
     "reference": "A9-0134/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0134_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0134_EN.html",
+    "paragraphs": [
+      33,
+      81,
+      37
+    ]
   },
   "topics": [
     "Energy"

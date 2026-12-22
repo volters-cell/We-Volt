@@ -15,7 +15,11 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2248(INI)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls for improved data and monitoring, particularly in informal settlements and water-scarce regions, and for targeted, climate-resilient investments to ensure long-term sustainability and resilience",
+    "Stresses that achieving SDG 7 requires a modernised, interconnected European grid; recognises the potential of the European Grids Package for enabling the cross-border flow of affordable energy",
+    "Stresses that energy poverty in fragile and displacement-affected contexts undermines livelihoods, essential service delivery, human development and social stability, particularly affecting vulnerable groups"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 374 in favour, 185 against, 74 abstained."
@@ -2939,5 +2943,14 @@
     "code": "DEVE",
     "label": "Development",
     "short": "Development"
+  },
+  "whatItMeansFrom": {
+    "reference": "A10-0187/2026",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0187_EN.html",
+    "paragraphs": [
+      14,
+      25,
+      37
+    ]
   }
 }

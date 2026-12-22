@@ -2527,5 +2527,15 @@
   "countries": {},
   "topics": [
     "How Parliament works"
-  ]
+  ],
+  "whatItMeans": [
+    "Points out that the amendments will enter into force on the first day of the next part-session"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0072/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0072_EN.html",
+    "paragraphs": [
+      2
+    ]
+  }
 }

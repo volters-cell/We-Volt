@@ -15,7 +15,11 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Calls on the Commission and the ECDC to evaluate the possibility of using reliable, but inexpensive, 15-minute tests",
+    "Calls on the Commission to promote a common methodology for collecting health data and for counting and reporting the number of deaths",
+    "Urges the Member States to adopt the same definition for a positive case of COVID-19, for a death by COVID-19 and for recovery from infection"
+  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 595 in favour, 50 against, 41 abstained. Result derived from the totals."
@@ -2797,5 +2801,14 @@
   "countries": {},
   "topics": [
     "Migration"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "RC-B9-0257/2020",
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2020-0257_EN.html",
+    "paragraphs": [
+      26,
+      16,
+      17
+    ]
+  }
 }

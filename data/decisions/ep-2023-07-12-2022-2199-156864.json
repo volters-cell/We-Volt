@@ -2536,5 +2536,19 @@
   "countries": {},
   "topics": [
     "Western Balkans"
-  ]
+  ],
+  "whatItMeans": [
+    "Calls for further progress in reforming the electricity sector and in ensuring sustainable energy-efficiency funding mechanisms",
+    "Calls for thoroughly planned measures on biodiversity, water, air, climate, regional waste management, recycling and industrial pollution",
+    "Urges the Albanian Government to step up its efforts to improve air quality and to reduce lethal air pollution, in particular in urban areas"
+  ],
+  "whatItMeansFrom": {
+    "reference": "A9-0204/2023",
+    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0204_EN.html",
+    "paragraphs": [
+      73,
+      74,
+      77
+    ]
+  }
 }

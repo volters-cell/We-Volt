@@ -15,7 +15,9 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2967(RSP)"
   },
   "summary": "",
-  "whatItMeans": [],
+  "whatItMeans": [
+    "Instructs its President to take the necessary measures to obtain such an opinion from the Court of Justice and to forward this resolution, for information, to the Council and the Commission"
+  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 136 in favour, 432 against, 71 abstained."
@@ -2960,5 +2962,12 @@
   ],
   "tabledBy": [
     "Members"
-  ]
+  ],
+  "whatItMeansFrom": {
+    "reference": "B10-0479/2025",
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0479_EN.html",
+    "paragraphs": [
+      4
+    ]
+  }
 }

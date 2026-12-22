@@ -16,6 +16,7 @@
   },
   "summary": "",
   "whatItMeans": [
+    "Calls for the promotion of the development of secure and reliable network and information systems, infrastructure and connectivity across the Union",
     "Welcomes the initiatives outlined by the Commission in the joint communication entitled ‘The EU’s Cybersecurity Strategy for the Digital Decade’",
     "Recalls the importance of the human factor in the cyber-security strategy; Calls for continued efforts to spread cyber-security awareness, including cyber-hygiene and cyber-literacy"
   ],
@@ -2798,6 +2799,11 @@
   ],
   "whatItMeansFrom": {
     "reference": "B9-0305/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2021-0305_EN.html"
+    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2021-0305_EN.html",
+    "paragraphs": [
+      2,
+      1,
+      16
+    ]
   }
 }
