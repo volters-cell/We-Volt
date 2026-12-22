@@ -64,7 +64,7 @@
       "label": "This Parliament",
       "span": "2024–2029",
       "start": "2024-07-16",
-      "votes": 938,
+      "votes": 956,
       "from": "2024-07-17",
       "until": "2026-12-17",
       "file": null
@@ -74,7 +74,7 @@
       "label": "Previous Parliament",
       "span": "2019–2024",
       "start": "2019-07-02",
-      "votes": 2973,
+      "votes": 3116,
       "from": "2019-07-15",
       "until": "2024-04-25",
       "file": "data/decisions/term-9.json"
@@ -1309,7 +1309,7 @@
       "aside": true,
       "text": "C10-0258/2026",
       "committee": null,
-      "rollCalls": 3,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -1319,7 +1319,63 @@
       ],
       "mepCount": 595,
       "keywords": "c10-0258/2026",
+      "twin": true,
       "by": "S&D and Greens/EFA"
+    },
+    {
+      "id": "ep-2026-11-26-c10-0258-2026-201321",
+      "sourceId": 201321,
+      "title": "Reduction of methane emissions in the energy sector: postponement of certain obligations",
+      "subtitle": "C10-0258/2026 – Provisional agreement – Am 34 — vote in plenary",
+      "date": "2026-11-26",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Climate"
+      ],
+      "voteType": "Provisional agreement",
+      "text": "C10-0258/2026",
+      "committee": null,
+      "rollCalls": 3,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        341,
+        224,
+        31
+      ],
+      "mepCount": 596,
+      "keywords": "c10-0258/2026",
+      "twin": true,
+      "by": "the committee responsible"
+    },
+    {
+      "id": "ep-2026-11-26-c10-0258-2026-201499",
+      "sourceId": 201499,
+      "title": "Reduction of methane emissions in the energy sector: postponement of certain obligations",
+      "subtitle": "C10-0258/2026 – Rejection – Am 33 — vote in plenary",
+      "date": "2026-11-26",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Climate"
+      ],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "text": "C10-0258/2026",
+      "committee": null,
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        136,
+        398,
+        61
+      ],
+      "mepCount": 595,
+      "keywords": "c10-0258/2026",
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-11-25-2025-0102-200563",
@@ -1351,6 +1407,70 @@
       "keywords": "2025/0102",
       "twin": true,
       "by": "the committee responsible"
+    },
+    {
+      "id": "ep-2026-11-25-2025-0391-201352",
+      "sourceId": 201352,
+      "title": "Speeding-up environmental assessments (Omnibus VIII on environmental legislation)",
+      "subtitle": "A10-0290/2026 – Emma Ytterell – Proposal for rejection – Am 90= 104= — vote in plenary",
+      "date": "2026-11-25",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Environment"
+      ],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "text": "A10-0290/2026",
+      "committee": {
+        "code": "ENVI",
+        "label": "Environment, Climate and Food Safety",
+        "short": "Environment"
+      },
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        120,
+        533,
+        8
+      ],
+      "mepCount": 661,
+      "keywords": "2025/0391",
+      "twin": true,
+      "by": "The Left and Greens/EFA"
+    },
+    {
+      "id": "ep-2026-11-25-2025-0405-201119",
+      "sourceId": 201119,
+      "title": "Placing on the market of genetically modified micro-organisms and the processing of organs",
+      "subtitle": "A10-0304/2026 – Marta Temido, Adam Jarubas – Proposal for rejection – Am 118 — vote in plenary",
+      "date": "2026-11-25",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Food and farming"
+      ],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "text": "A10-0304/2026",
+      "committee": {
+        "code": "ENVI",
+        "label": "Environment, Climate and Food Safety",
+        "short": "Environment"
+      },
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        118,
+        436,
+        107
+      ],
+      "mepCount": 661,
+      "keywords": "2025/0405",
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2026-11-25-a10-0235-2026-200558",
@@ -1559,6 +1679,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0290/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -1573,7 +1694,8 @@
         25
       ],
       "mepCount": 660,
-      "keywords": "a10-0290/2026"
+      "keywords": "a10-0290/2026",
+      "twin": true
     },
     {
       "id": "ep-2026-11-25-a10-0291-2026-201349",
@@ -1815,6 +1937,7 @@
         "Food and farming"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0304/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -1829,7 +1952,8 @@
         132
       ],
       "mepCount": 659,
-      "keywords": "a10-0304/2026 amending directives 2001/18/ec 2010/53/eu"
+      "keywords": "a10-0304/2026 amending directives 2001/18/ec 2010/53/eu",
+      "twin": true
     },
     {
       "id": "ep-2026-11-25-a10-0305-2026-200606",
@@ -2098,6 +2222,37 @@
       "keywords": "2025/0134"
     },
     {
+      "id": "ep-2026-11-24-2025-0417-200577",
+      "sourceId": 200577,
+      "title": "Organic production: amending certain production, labelling and certification rules and certain rules on trade with third countries",
+      "subtitle": "A10-0209/2026 – Camilla Laureti – Provisional agreement – Am 51 — vote in plenary",
+      "date": "2026-11-24",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Trade"
+      ],
+      "voteType": "Provisional agreement",
+      "text": "A10-0209/2026",
+      "committee": {
+        "code": "AGRI",
+        "label": "Agriculture and Rural Development",
+        "short": "Agriculture"
+      },
+      "rollCalls": 2,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        486,
+        39,
+        140
+      ],
+      "mepCount": 665,
+      "keywords": "2025/0417",
+      "twin": true,
+      "by": "the committee responsible"
+    },
+    {
       "id": "ep-2026-11-24-2025-0417-200972",
       "sourceId": 200972,
       "title": "Organic production: amending certain production, labelling and certification rules and certain rules on trade with third countries",
@@ -2110,12 +2265,13 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A10-0209/2026",
       "committee": {
         "code": "AGRI",
         "label": "Agriculture and Rural Development",
         "short": "Agriculture"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -2125,6 +2281,7 @@
       ],
       "mepCount": 662,
       "keywords": "2025/0417",
+      "twin": true,
       "by": "PfE"
     },
     {
@@ -2305,6 +2462,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0271/2026",
       "committee": {
         "code": "SANT",
         "label": "Public Health",
@@ -2319,7 +2477,40 @@
         83
       ],
       "mepCount": 612,
-      "keywords": "2025/0223"
+      "keywords": "2025/0223",
+      "twin": true
+    },
+    {
+      "id": "ep-2026-11-12-2025-0223-200346",
+      "sourceId": 200346,
+      "title": "Union Civil Protection Mechanism and Union support for health emergency preparedness and response",
+      "subtitle": "A10-0271/2026 – Leire Pajín, Aurelijus Veryga – Proposal for rejection – Am 339 — vote in plenary",
+      "date": "2026-11-12",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Public health"
+      ],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "text": "A10-0271/2026",
+      "committee": {
+        "code": "SANT",
+        "label": "Public Health",
+        "short": "Public Health"
+      },
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        111,
+        486,
+        10
+      ],
+      "mepCount": 607,
+      "keywords": "2025/0223",
+      "twin": true,
+      "by": "ESN"
     },
     {
       "id": "ep-2026-11-12-2025-0264-199977",
@@ -2567,6 +2758,36 @@
       "by": "the committee responsible"
     },
     {
+      "id": "ep-2026-10-22-2026-0211-199560",
+      "sourceId": 199560,
+      "title": "Revised heat and fuel benchmark values for 2026-2030",
+      "subtitle": "A10-0276/2026 – Adam Jarubas – Proposal for rejection – Am 6= 7= — vote in plenary",
+      "date": "2026-10-22",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "text": "A10-0276/2026",
+      "committee": {
+        "code": "ENVI",
+        "label": "Environment, Climate and Food Safety",
+        "short": "Environment"
+      },
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        94,
+        482,
+        1
+      ],
+      "mepCount": 577,
+      "keywords": "2026/0211",
+      "twin": true,
+      "by": "The Left and Greens/EFA"
+    },
+    {
       "id": "ep-2026-10-22-a10-0104-2026-199380",
       "sourceId": 199380,
       "title": "Simplification of certain requirements and procedures for chemical products",
@@ -2677,7 +2898,8 @@
         28
       ],
       "mepCount": 584,
-      "keywords": "a10-0276/2026 amending directive 2003/87/ec benchmarks period 2026 2030"
+      "keywords": "a10-0276/2026 amending directive 2003/87/ec benchmarks period 2026 2030",
+      "twin": true
     },
     {
       "id": "ep-2026-10-22-b10-0468-2026-199356",
@@ -2711,6 +2933,34 @@
       "by": "ECR"
     },
     {
+      "id": "ep-2026-10-22-c10-0258-2026-199567",
+      "sourceId": 199567,
+      "title": "Reduction of methane emissions in the energy sector: postponement of certain obligations",
+      "subtitle": "C10-0258/2026 – Proposal for rejection – Am 1= 2= — vote in plenary",
+      "date": "2026-10-22",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Climate"
+      ],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "text": "C10-0258/2026",
+      "committee": null,
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        123,
+        374,
+        41
+      ],
+      "mepCount": 538,
+      "keywords": "c10-0258/2026",
+      "twin": true,
+      "by": "Greens/EFA and The Left"
+    },
+    {
       "id": "ep-2026-10-22-c10-0258-2026-199592",
       "sourceId": 199592,
       "title": "Reduction of methane emissions in the energy sector: postponement of certain obligations",
@@ -2733,7 +2983,8 @@
         6
       ],
       "mepCount": 572,
-      "keywords": "c10-0258/2026"
+      "keywords": "c10-0258/2026",
+      "twin": true
     },
     {
       "id": "ep-2026-10-22-rc-b10-0476-2026-199517",
@@ -3436,10 +3687,40 @@
       "keywords": ""
     },
     {
-      "id": "ep-2026-10-08-2026-2790-197902",
-      "sourceId": 197902,
+      "id": "ep-2026-10-08-2026-2624-198192",
+      "sourceId": 198192,
+      "title": "State of play of advancing EU-Africa trade and investment relations",
+      "subtitle": "B10-0435/2026 – After recital P – Am 4 — vote in plenary",
+      "date": "2026-10-08",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Trade"
+      ],
+      "voteType": "Amendment",
+      "aside": true,
+      "committee": {
+        "code": "INTA",
+        "label": "International Trade",
+        "short": "Trade"
+      },
+      "rollCalls": 10,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        206,
+        370,
+        12
+      ],
+      "mepCount": 588,
+      "keywords": "2026/2624",
+      "by": "ECR"
+    },
+    {
+      "id": "ep-2026-10-08-2026-2790-197906",
+      "sourceId": 197906,
       "title": "Upcoming EU anti-corruption strategy",
-      "subtitle": "B10-0423/2026 – After recital F – Am 1 — vote in plenary",
+      "subtitle": "B10-0423/2026 – After recital Q – Am 7 — vote in plenary",
       "date": "2026-10-08",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -3457,13 +3738,13 @@
       "result": "rejected",
       "status": "verified",
       "tally": [
-        195,
-        389,
-        4
+        191,
+        248,
+        144
       ],
-      "mepCount": 588,
-      "keywords": "2026/2790 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls for additional resources for, and the general reinforcement of, the eppo to better address serious cross-border corruption affecting eu interests",
-      "by": "PfE"
+      "mepCount": 583,
+      "keywords": "2026/2790",
+      "by": "ECR"
     },
     {
       "id": "ep-2026-10-08-b10-0424-2026-198051",
@@ -3537,36 +3818,6 @@
       "mepCount": 548,
       "keywords": "b10-0432/2026 opposes adoption of the draft commission regulation considers that the draft commission regulation is not compatible with the requirements laid down in article 68(1) of regulation (ec) no 1907/2006 amending annex xvii concerning registration evaluation authorisation restriction chemicals reach",
       "twin": true,
-      "by": "PfE"
-    },
-    {
-      "id": "ep-2026-10-08-b10-0435-2026-198190",
-      "sourceId": 198190,
-      "title": "State of play of advancing EU-Africa trade and investment relations",
-      "subtitle": "B10-0435/2026 – After recital G – Am 7 — vote in plenary",
-      "date": "2026-10-08",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Trade"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "committee": {
-        "code": "INTA",
-        "label": "International Trade",
-        "short": "Trade"
-      },
-      "rollCalls": 10,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        188,
-        384,
-        10
-      ],
-      "mepCount": 582,
-      "keywords": "b10-0435/2026 stresses that long-term, stable trade and investment relations must be mutually beneficial and constitute a win-win for all parties involved recalls that the eu has been a reliable partner that adheres to the international rules-based order, providing stability and predictability, which create a competitive advantage for its trade partners notes that several epas remain non-operational or only partially applied; calls on the commission to intensify political dialogue aimed at concluding mutually beneficial agreements and ensuring their swift implementation",
       "by": "PfE"
     },
     {
@@ -4108,6 +4359,37 @@
       "keywords": "2025/2210 notes in general that international taxation rules should seek to provide greater legal certainty, administrative stability and simplicity, thereby reducing compliance burdens by avoiding overlapping reporting requirements"
     },
     {
+      "id": "ep-2026-10-06-2026-0078-197360",
+      "sourceId": 197360,
+      "title": "Programme for agile and rapid defence innovation (AGILE)",
+      "subtitle": "A10-0188/2026 – Tonino Picula, Ivars Ijabs – Provisional agreement – Am 2 — vote in plenary",
+      "date": "2026-10-06",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Defence and security"
+      ],
+      "voteType": "Provisional agreement",
+      "text": "A10-0188/2026",
+      "committee": {
+        "code": "SEDE",
+        "label": "Security and Defence",
+        "short": "Security and Defence"
+      },
+      "rollCalls": 2,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        536,
+        101,
+        16
+      ],
+      "mepCount": 653,
+      "keywords": "2026/0078",
+      "twin": true,
+      "by": "the committee responsible"
+    },
+    {
       "id": "ep-2026-10-06-2026-0078-197601",
       "sourceId": 197601,
       "title": "Programme for agile and rapid defence innovation (AGILE)",
@@ -4120,12 +4402,13 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0188/2026",
       "committee": {
         "code": "SEDE",
         "label": "Security and Defence",
         "short": "Security and Defence"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -4135,6 +4418,7 @@
       ],
       "mepCount": 647,
       "keywords": "2026/0078",
+      "twin": true,
       "by": "The Left"
     },
     {
@@ -5403,10 +5687,10 @@
       "keywords": "2025/2211(ini) recalls that tax rates must remain within member states’ competence; notes, however, that they could be filed through a single filing interface highlights its adoption of a resolution with recommendations to the commission on the 28th regime: a new legal framework for innovative companies stresses that double taxation must be effectively prevented through, for instance, the uniform definition and classification of capital gains, intra-regime payments or the automatic mutual recognition of tax status"
     },
     {
-      "id": "ep-2026-07-09-2026-2734-195609",
-      "sourceId": 195609,
+      "id": "ep-2026-07-09-2026-2734-195616",
+      "sourceId": 195616,
       "title": "Joint communication on humanitarian aid",
-      "subtitle": "B10-0339/2026 – After § 1 – Am 2 — vote in plenary",
+      "subtitle": "B10-0339/2026 – Recital K – Am 15 — vote in plenary",
       "date": "2026-07-09",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -5422,13 +5706,13 @@
       "result": "rejected",
       "status": "verified",
       "tally": [
-        255,
-        315,
+        208,
+        347,
         19
       ],
-      "mepCount": 589,
-      "keywords": "2026/2734 invites the commission to condemn disregard for ihl and to consistently hold actors accountable for violations of ihl in its external relations stresses the importance of conflict-sensitive programming and calls on the commission and partners to systematically integrate conflict analysis into humanitarian and development interventions in fragile contexts stresses the need to strengthen the eu’s capacity to monitor and document violations of ihl, including through support for independent accountability mechanisms and cooperation with international investigative bodies",
-      "by": "Greens/EFA"
+      "mepCount": 574,
+      "keywords": "2026/2734",
+      "by": "ECR"
     },
     {
       "id": "ep-2026-07-09-2026-2799-rsp-195769",
@@ -5444,7 +5728,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 18,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -5468,7 +5752,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -5690,7 +5974,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 1,
+      "rollCalls": 36,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -5718,7 +6002,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -5746,7 +6030,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -5774,7 +6058,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 64,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -5830,7 +6114,7 @@
         "label": "Women's Rights and Gender Equality",
         "short": "Gender Equality"
       },
-      "rollCalls": 1,
+      "rollCalls": 20,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -5858,7 +6142,7 @@
         "label": "Industry, Research and Energy",
         "short": "Industry and Energy"
       },
-      "rollCalls": 1,
+      "rollCalls": 8,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6015,7 +6299,7 @@
         "label": "Economic and Monetary Affairs",
         "short": "Economy"
       },
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6095,7 +6379,7 @@
         "label": "Economic and Monetary Affairs",
         "short": "Economy"
       },
-      "rollCalls": 1,
+      "rollCalls": 11,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6121,7 +6405,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 8,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6149,7 +6433,7 @@
         "label": "Culture and Education",
         "short": "Culture and Education"
       },
-      "rollCalls": 1,
+      "rollCalls": 13,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6203,7 +6487,7 @@
         "label": "Budgets",
         "short": "Budgets"
       },
-      "rollCalls": 1,
+      "rollCalls": 14,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6257,7 +6541,7 @@
         "label": "Budgets",
         "short": "Budgets"
       },
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6336,7 +6620,7 @@
       "topics": [],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6439,7 +6723,7 @@
         "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6519,7 +6803,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6531,10 +6815,10 @@
       "keywords": "2026/2652(rsp) stresses that the financial responsibility for quaternary treatment should not fall on municipalities or water users, but be shared equitably among the main polluters in line with the polluter pays principle underlines the importance of the uwwtd in protecting public health and the environment, while stressing the need to avoid unintended consequences for the accessibility, availability and affordability of medicines highlights the need for coordinated eu action to harmonise standards and best practices for removing pharmaceutical and cosmetic residues, while avoiding distortions in the internal market and ensuring fair competition"
     },
     {
-      "id": "ep-2026-06-18-2026-2725-194407",
-      "sourceId": 194407,
+      "id": "ep-2026-06-18-2026-2725-194545",
+      "sourceId": 194545,
       "title": "Recruitment of children by organised crime",
-      "subtitle": "B10-0275/2026 – After § 15 – Am 8 — vote in plenary",
+      "subtitle": "B10-0275/2026 – After § 14 – Am 1 — vote in plenary",
       "date": "2026-06-18",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -6545,16 +6829,16 @@
       "aside": true,
       "committee": null,
       "rollCalls": 10,
-      "result": "rejected",
+      "result": "adopted",
       "status": "verified",
       "tally": [
-        167,
-        363,
-        36
+        372,
+        139,
+        58
       ],
-      "mepCount": 566,
-      "keywords": "2026/2725 calls for stronger international cooperation with partner countries to address cross-border recruitment networks and prevent the externalisation of criminal exploitation calls on the commission and the member states to ensure the robust, consistent and child-rights-compliant enforcement of the digital services act, in line with the commission guidelines on the protection of minors strongly condemns the recruitment and exploitation of children by organised criminal and terrorist groups in all forms, both online and offline",
-      "by": "ECR"
+      "mepCount": 569,
+      "keywords": "2026/2725",
+      "by": "EPP"
     },
     {
       "id": "ep-2026-06-18-2026-2735-rsp-194562",
@@ -6569,7 +6853,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 16,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6621,7 +6905,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 7,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6645,7 +6929,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 8,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6669,7 +6953,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 23,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6923,7 +7207,7 @@
         "label": "Economic and Monetary Affairs",
         "short": "Economy"
       },
-      "rollCalls": 1,
+      "rollCalls": 11,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -6949,7 +7233,7 @@
         "label": "Economic and Monetary Affairs",
         "short": "Economy"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -6977,7 +7261,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 7,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7005,7 +7289,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 16,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7033,7 +7317,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7061,7 +7345,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7089,7 +7373,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7113,7 +7397,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 22,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7141,7 +7425,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 28,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7165,7 +7449,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7361,7 +7645,7 @@
         "label": "Development",
         "short": "Development"
       },
-      "rollCalls": 1,
+      "rollCalls": 15,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7411,7 +7695,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7467,7 +7751,7 @@
         "label": "Constitutional Affairs",
         "short": "Constitutional Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 13,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7633,7 +7917,7 @@
         "label": "Fisheries",
         "short": "Fisheries"
       },
-      "rollCalls": 1,
+      "rollCalls": 27,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7738,7 +8022,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 31,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7764,7 +8048,7 @@
         "label": "Employment and Social Affairs",
         "short": "Employment"
       },
-      "rollCalls": 1,
+      "rollCalls": 14,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7789,7 +8073,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 13,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7814,7 +8098,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 7,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7838,7 +8122,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7910,7 +8194,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7938,7 +8222,7 @@
         "label": "Fisheries",
         "short": "Fisheries"
       },
-      "rollCalls": 1,
+      "rollCalls": 8,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -8120,7 +8404,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 53,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -8145,7 +8429,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 18,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -8376,7 +8660,7 @@
         "label": "Agriculture and Rural Development",
         "short": "Agriculture"
       },
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -8404,7 +8688,7 @@
         "label": "Economic and Monetary Affairs",
         "short": "Economy"
       },
-      "rollCalls": 1,
+      "rollCalls": 7,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -8456,7 +8740,7 @@
         "label": "Budgets",
         "short": "Budgets"
       },
-      "rollCalls": 1,
+      "rollCalls": 13,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -8468,10 +8752,10 @@
       "keywords": "2025/2247(bui) notes that the increase for non-statutory expenditure between 2026 and 2027 is 2 % notes that parliament does not request any additional posts for 2027, the fourth year in a row highlights that requests voted by the plenary should be implemented as a matter of high priority"
     },
     {
-      "id": "ep-2026-04-30-2026-2596-192348",
-      "sourceId": 192348,
+      "id": "ep-2026-04-30-2026-2596-192353",
+      "sourceId": 192353,
       "title": "Enforcement of the Digital Markets Act",
-      "subtitle": "B10-0190/2026 – After § 14 – Am 6 — vote in plenary",
+      "subtitle": "B10-0190/2026 – After § 30 – Am 14 — vote in plenary",
       "date": "2026-04-30",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -8486,16 +8770,16 @@
         "short": "Single Market"
       },
       "rollCalls": 6,
-      "result": "adopted",
+      "result": "rejected",
       "status": "verified",
       "tally": [
-        399,
-        104,
-        75
+        167,
+        375,
+        28
       ],
-      "mepCount": 578,
-      "keywords": "2026/2596 calls on the commission to ensure complementarity, coherence and legal certainty between the dma, the data act and the artificial intelligence act[13], including through coordinated guidance and implementation calls on the commission to ensure sufficient human and financial resources for dma enforcement, in line with the regulation’s scope, complexity and strategic importance, and calls for a significant reinforcement of staffing",
-      "by": "Greens/EFA and S&D"
+      "mepCount": 570,
+      "keywords": "2026/2596",
+      "by": "ECR"
     },
     {
       "id": "ep-2026-04-30-2026-2693-192305",
@@ -8536,7 +8820,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 10,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -8560,7 +8844,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -8584,7 +8868,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -8608,7 +8892,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -8632,7 +8916,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -8885,7 +9169,7 @@
         "label": "Internal Market and Consumer Protection",
         "short": "Single Market"
       },
-      "rollCalls": 1,
+      "rollCalls": 15,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -8972,7 +9256,7 @@
         "label": "Legal Affairs",
         "short": "Legal Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 14,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -8998,7 +9282,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 1,
+      "rollCalls": 107,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9026,7 +9310,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 38,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9054,7 +9338,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 26,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9082,7 +9366,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9110,7 +9394,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9138,7 +9422,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9166,7 +9450,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9274,7 +9558,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9302,7 +9586,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9330,7 +9614,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 18,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9386,7 +9670,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 1,
+      "rollCalls": 32,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9502,7 +9786,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9646,7 +9930,7 @@
         "label": "Budgets",
         "short": "Budgets"
       },
-      "rollCalls": 1,
+      "rollCalls": 90,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9698,7 +9982,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 1,
+      "rollCalls": 31,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9726,7 +10010,7 @@
         "label": "Fisheries",
         "short": "Fisheries"
       },
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9780,7 +10064,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9806,7 +10090,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 37,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -9834,7 +10118,7 @@
         "label": "Budgets",
         "short": "Budgets"
       },
-      "rollCalls": 1,
+      "rollCalls": 43,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -10166,7 +10450,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -10321,7 +10605,7 @@
         "label": "Internal Market and Consumer Protection",
         "short": "Single Market"
       },
-      "rollCalls": 1,
+      "rollCalls": 30,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -10348,7 +10632,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -10579,7 +10863,7 @@
       "voteType": "Commission proposal",
       "text": "C10-0351/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -10634,7 +10918,7 @@
         "label": "Petitions",
         "short": "Petitions"
       },
-      "rollCalls": 1,
+      "rollCalls": 20,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -10687,7 +10971,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -10735,7 +11019,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -10848,7 +11132,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 1,
+      "rollCalls": 10,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -10877,7 +11161,7 @@
         "label": "Employment and Social Affairs",
         "short": "Employment"
       },
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -10905,7 +11189,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -10933,7 +11217,7 @@
         "label": "Security and Defence",
         "short": "Security and Defence"
       },
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11017,7 +11301,7 @@
         "label": "Employment and Social Affairs",
         "short": "Employment"
       },
-      "rollCalls": 1,
+      "rollCalls": 13,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11045,7 +11329,7 @@
         "label": "Economic and Monetary Affairs",
         "short": "Economy"
       },
-      "rollCalls": 1,
+      "rollCalls": 16,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11301,7 +11585,7 @@
         "label": "Fisheries",
         "short": "Fisheries"
       },
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11355,7 +11639,7 @@
         "label": "Legal Affairs",
         "short": "Legal Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11383,7 +11667,7 @@
         "label": "the Housing Crisis",
         "short": "Housing"
       },
-      "rollCalls": 1,
+      "rollCalls": 154,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11409,7 +11693,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 1,
+      "rollCalls": 15,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11435,7 +11719,7 @@
         "label": "Industry, Research and Energy",
         "short": "Industry and Energy"
       },
-      "rollCalls": 1,
+      "rollCalls": 12,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11484,7 +11768,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 43,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11534,7 +11818,7 @@
         "label": "Employment and Social Affairs",
         "short": "Employment"
       },
-      "rollCalls": 1,
+      "rollCalls": 24,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11558,7 +11842,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 15,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11586,7 +11870,7 @@
         "label": "Women's Rights and Gender Equality",
         "short": "Gender Equality"
       },
-      "rollCalls": 1,
+      "rollCalls": 57,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11598,10 +11882,10 @@
       "keywords": "2025/2240(ini)"
     },
     {
-      "id": "ep-2026-02-12-2026-2586-185228",
-      "sourceId": 185228,
+      "id": "ep-2026-02-12-2026-2586-185234",
+      "sourceId": 185234,
       "title": "World Cancer Day",
-      "subtitle": "RC-B10-0112/2026 – § 13/4 — vote in plenary",
+      "subtitle": "RC-B10-0112/2026 – Recital D — vote in plenary",
       "date": "2026-02-12",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -11615,12 +11899,12 @@
       "result": "adopted",
       "status": "verified",
       "tally": [
-        459,
-        45,
-        40
+        363,
+        150,
+        33
       ],
-      "mepCount": 544,
-      "keywords": "2026/2586 calls for stronger mechanisms to facilitate cross-border access to specialised cancer care and clinical trials, particularly for rare and complex cancers, in full alignment with the cross-border healthcare directive[5]"
+      "mepCount": 546,
+      "keywords": "2026/2586"
     },
     {
       "id": "ep-2026-02-12-2026-2602-rsp-185339",
@@ -11635,7 +11919,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 26,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11657,7 +11941,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11681,7 +11965,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 7,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11706,7 +11990,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11732,7 +12016,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12081,7 +12365,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12231,7 +12515,7 @@
         "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12293,7 +12577,7 @@
         "label": "Economic and Monetary Affairs",
         "short": "Economy"
       },
-      "rollCalls": 1,
+      "rollCalls": 28,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12373,7 +12657,7 @@
         "label": "Industry, Research and Energy",
         "short": "Industry and Energy"
       },
-      "rollCalls": 1,
+      "rollCalls": 13,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12401,7 +12685,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12474,7 +12758,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 11,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12496,7 +12780,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 24,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12680,7 +12964,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 40,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12708,7 +12992,7 @@
         "label": "Security and Defence",
         "short": "Security and Defence"
       },
-      "rollCalls": 1,
+      "rollCalls": 32,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12736,7 +13020,7 @@
         "label": "Foreign Affairs",
         "short": "Foreign Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 34,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12841,7 +13125,7 @@
         "label": "Public Health",
         "short": "Public Health"
       },
-      "rollCalls": 1,
+      "rollCalls": 16,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12902,7 +13186,7 @@
         "label": "Constitutional Affairs",
         "short": "Constitutional Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 13,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12956,7 +13240,7 @@
         "label": "Legal Affairs",
         "short": "Legal Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 17,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12982,7 +13266,7 @@
         "label": "Development",
         "short": "Development"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13008,7 +13292,7 @@
         "label": "Employment and Social Affairs",
         "short": "Employment"
       },
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13020,10 +13304,10 @@
       "keywords": "2025/2131(inl) encourages community-level renovation schemes covering neighbourhoods or villages, reducing costs, strengthening cohesion, and accelerating transition stresses that digitalisation must be implemented in a human-centred way, preventing excessive surveillance of workers and ensuring the right to disconnect, as well as fair working time arrangements"
     },
     {
-      "id": "ep-2026-01-20-2025-3020-183539",
-      "sourceId": 183539,
+      "id": "ep-2026-01-20-2025-3020-183556",
+      "sourceId": 183556,
       "title": "Murder of Mehdi Kessaci – urgent need for ambitious European action against drug trafficking",
-      "subtitle": "B10-0057/2026 – § 3 – Am 5 — vote in plenary",
+      "subtitle": "B10-0057/2026 – After recital G – Am 2 — vote in plenary",
       "date": "2026-01-20",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -13034,16 +13318,16 @@
       "aside": true,
       "committee": null,
       "rollCalls": 12,
-      "result": "rejected",
+      "result": "adopted",
       "status": "verified",
       "tally": [
-        202,
-        442,
-        4
+        499,
+        112,
+        41
       ],
-      "mepCount": 648,
-      "keywords": "2025/3020 calls for the fight against drug trafficking to be made a priority of the european union customs authority and for customs agencies to be given the same tools as port staff calls for drug-strategy governance bodies, associated stakeholder committees and member states to include representatives of victims and affected families in a structured manner calls for an enhancement of the human resources assigned to local police forces, specialised police forces and courts dedicated to combating drug trafficking, including anti-money laundering courts",
-      "by": "PfE and ECR"
+      "mepCount": 652,
+      "keywords": "2025/3020",
+      "by": "Renew"
     },
     {
       "id": "ep-2025-12-18-2024-2123-ini-182388",
@@ -13058,7 +13342,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 7,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13082,7 +13366,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 17,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13106,7 +13390,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 10,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13152,7 +13436,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13176,7 +13460,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13272,7 +13556,7 @@
       "voteType": "Provisional agreement",
       "text": "A10-0195/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13378,7 +13662,7 @@
       "voteType": "Provisional agreement",
       "text": "C10-0263/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13404,7 +13688,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13452,7 +13736,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13522,7 +13806,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 21,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13785,7 +14069,7 @@
       "voteType": "Commission proposal",
       "text": "A10-0254/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 46,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13809,7 +14093,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -13831,7 +14115,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14027,7 +14311,7 @@
       ],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14052,7 +14336,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 28,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14074,7 +14358,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14096,7 +14380,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 27,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14120,7 +14404,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 28,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14144,7 +14428,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14168,7 +14452,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14193,7 +14477,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14241,7 +14525,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 25,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14311,7 +14595,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14336,7 +14620,7 @@
       "voteType": "Commission proposal",
       "text": "C10-0263/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 36,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14411,7 +14695,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 16,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14433,7 +14717,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14455,7 +14739,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 13,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14576,10 +14860,10 @@
       "by": "EPP"
     },
     {
-      "id": "ep-2025-11-26-2025-2971-182035",
-      "sourceId": 182035,
+      "id": "ep-2025-11-26-2025-2971-182041",
+      "sourceId": 182041,
       "title": "Protecting EU consumers against the practices of certain e-commerce platforms: the case of child-like sex dolls, weapons and other illegal products and material",
-      "subtitle": "B10-0500/2025 – After § 31 – Am 12 — vote in plenary",
+      "subtitle": "B10-0500/2025 – After recital E – Am 2 — vote in plenary",
       "date": "2025-11-26",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -14593,12 +14877,12 @@
       "result": "rejected",
       "status": "verified",
       "tally": [
-        170,
-        399,
-        71
+        182,
+        436,
+        31
       ],
-      "mepCount": 640,
-      "keywords": "2025/2971 emphasises that the recent findings concerning shein demonstrate systemic failures rather than isolated incidents and cannot be remedied merely through product withdrawal or public apologies",
+      "mepCount": 649,
+      "keywords": "2025/2971",
       "twin": true,
       "by": "The Left"
     },
@@ -14641,7 +14925,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 41,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14774,7 +15058,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 20,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14798,7 +15082,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15090,7 +15374,7 @@
       ],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 16,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15114,7 +15398,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 55,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15214,7 +15498,7 @@
       "voteType": "Commission proposal",
       "text": "A10-0197/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 138,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15287,7 +15571,7 @@
       ],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15550,7 +15834,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15634,10 +15918,10 @@
       "by": "ESN and individual members"
     },
     {
-      "id": "ep-2025-10-23-2025-2618-180282",
-      "sourceId": 180282,
+      "id": "ep-2025-10-23-2025-2618-180289",
+      "sourceId": 180289,
       "title": "Key objectives for the CITES COP20 meeting in Uzbekistan",
-      "subtitle": "B10-0450/2025 – § 55 — vote in plenary",
+      "subtitle": "B10-0450/2025 – § 71/2 — vote in plenary",
       "date": "2025-10-23",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -15653,18 +15937,18 @@
       "result": "adopted",
       "status": "verified",
       "tally": [
-        378,
-        127,
-        63
+        374,
+        149,
+        34
       ],
-      "mepCount": 568,
-      "keywords": "2025/2618 calls on all parties to cites to step up their implementation and enforcement of the convention, making full use of the available legal framework calls for the eu and all parties to support measures to improve the conservation status of, and regulation of international trade in, invertebrates calls for the integration of emerging technologies, such as ai-based tracking systems and drone surveillance, to enhance detection and enforcement efforts"
+      "mepCount": 557,
+      "keywords": "2025/2618"
     },
     {
-      "id": "ep-2025-10-23-2025-2666-180259",
-      "sourceId": 180259,
+      "id": "ep-2025-10-23-2025-2666-180278",
+      "sourceId": 180278,
       "title": "UN Climate Change Conference 2025 in Belém, Brazil (COP30)",
-      "subtitle": "B10-0445/2025 – After § 45 – Am 7 — vote in plenary",
+      "subtitle": "B10-0445/2025 – After § 127 – Am 12 — vote in plenary",
       "date": "2025-10-23",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -15683,12 +15967,12 @@
       "result": "rejected",
       "status": "verified",
       "tally": [
-        156,
-        404,
-        10
+        198,
+        361,
+        11
       ],
       "mepCount": 570,
-      "keywords": "2025/2666 calls for the eu to further investigate and address ways it contributes to climate change beyond its borders reiterates its call for loss and damage to be a standing agenda item at cop meetings stresses the importance of granular and transparent reporting to assess progress on the ndcs",
+      "keywords": "2025/2666",
       "by": "ESN"
     },
     {
@@ -15778,7 +16062,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 20,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15811,7 +16095,35 @@
         11
       ],
       "mepCount": 560,
-      "keywords": ""
+      "keywords": "",
+      "twin": true
+    },
+    {
+      "id": "ep-2025-10-23-dates-of-application-and-transitional-provisions-for-chemi-180521",
+      "sourceId": 180521,
+      "title": "Dates of application and transitional provisions for chemical products",
+      "subtitle": "Proposal for rejection – Am 1 — vote in plenary",
+      "date": "2025-10-23",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Environment"
+      ],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "committee": null,
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        93,
+        431,
+        7
+      ],
+      "mepCount": 531,
+      "keywords": "",
+      "twin": true,
+      "by": "Greens/EFA"
     },
     {
       "id": "ep-2025-10-22-2024-2021-dec-179934",
@@ -15826,7 +16138,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15850,7 +16162,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15874,7 +16186,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 126,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15898,7 +16210,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 12,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15922,7 +16234,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15946,7 +16258,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16284,6 +16596,36 @@
       "keywords": ""
     },
     {
+      "id": "ep-2025-10-09-2024-0006-179585",
+      "sourceId": 179585,
+      "title": "Establishment and functioning of European Works Councils - effective enforcement",
+      "subtitle": "A10-0029/2024 – Dennis Radtke – Rejection – Am 81 — vote in plenary",
+      "date": "2025-10-09",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "text": "A10-0029/2024",
+      "committee": {
+        "code": "EMPL",
+        "label": "Employment and Social Affairs",
+        "short": "Employment"
+      },
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        116,
+        469,
+        30
+      ],
+      "mepCount": 615,
+      "keywords": "2024/0006",
+      "twin": true,
+      "by": "PfE"
+    },
+    {
       "id": "ep-2025-10-09-2024-0006-cod-179280",
       "sourceId": 179280,
       "title": "Establishment and functioning of European Works Councils - effective enforcement",
@@ -16295,7 +16637,7 @@
       "voteType": "Provisional agreement",
       "text": "A10-0029/2024",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16304,7 +16646,9 @@
         61
       ],
       "mepCount": 719,
-      "keywords": "2024/0006(cod)"
+      "keywords": "2024/0006(cod)",
+      "twin": true,
+      "by": "the committee responsible"
     },
     {
       "id": "ep-2025-10-09-2024-2118-ini-179441",
@@ -16341,7 +16685,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 11,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16411,7 +16755,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 19,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16466,7 +16810,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 8,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16490,7 +16834,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 16,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16512,7 +16856,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16655,7 +16999,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16679,7 +17023,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16704,7 +17048,7 @@
       "voteType": "Commission proposal",
       "text": "A10-0164/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 10,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16728,7 +17072,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16750,7 +17094,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16867,6 +17211,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "C10-0130/2025",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -16877,7 +17222,36 @@
         11
       ],
       "mepCount": 651,
-      "keywords": "c10-0130/2025"
+      "keywords": "c10-0130/2025",
+      "twin": true
+    },
+    {
+      "id": "ep-2025-10-07-c10-0130-2025-179411",
+      "sourceId": 179411,
+      "title": "Extension of the derogation for heavy-duty vehicles with zero emissions",
+      "subtitle": "C10-0130/2025 – Rejection – Am 1= 2= — vote in plenary",
+      "date": "2025-10-07",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Climate"
+      ],
+      "voteType": "Motion to reject",
+      "aside": true,
+      "text": "C10-0130/2025",
+      "committee": null,
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        183,
+        445,
+        21
+      ],
+      "mepCount": 649,
+      "keywords": "c10-0130/2025",
+      "twin": true,
+      "by": "PfE and ECR"
     },
     {
       "id": "ep-2025-10-06-tuesday-s-agenda-request-by-the-left-group-179466",
@@ -16940,7 +17314,7 @@
       "topics": [],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16964,7 +17338,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16986,7 +17360,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17032,7 +17406,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 41,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17056,7 +17430,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17080,7 +17454,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17102,7 +17476,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17194,7 +17568,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17216,7 +17590,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17383,7 +17757,7 @@
         "label": "Regional Development",
         "short": "Regional Development"
       },
-      "rollCalls": 3,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -17406,7 +17780,7 @@
       "topics": [],
       "voteType": "Provisional agreement",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17456,7 +17830,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17481,7 +17855,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 8,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17525,7 +17899,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17547,7 +17921,7 @@
       "topics": [],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 30,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17594,7 +17968,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 57,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17618,7 +17992,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 10,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17667,7 +18041,7 @@
       ],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17689,7 +18063,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 8,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17783,7 +18157,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 10,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17807,7 +18181,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 10,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17855,7 +18229,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 7,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17926,7 +18300,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 30,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17950,7 +18324,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 23,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17974,7 +18348,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 14,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -17998,7 +18372,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 21,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18022,7 +18396,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 10,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18046,7 +18420,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18070,7 +18444,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 14,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18263,7 +18637,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18331,7 +18705,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 13,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18499,7 +18873,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 25,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18547,7 +18921,7 @@
       "voteType": "Commission proposal",
       "text": "A10-0104/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 22,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18571,7 +18945,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 20,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18593,7 +18967,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 32,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18642,7 +19016,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18666,7 +19040,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 7,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18763,7 +19137,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 28,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18785,7 +19159,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 33,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18809,7 +19183,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18833,7 +19207,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 18,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18855,7 +19229,7 @@
       "topics": [],
       "voteType": "Draft Council act",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18878,7 +19252,7 @@
       "voteType": "Commission proposal",
       "text": "A10-0097/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 14,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19123,7 +19497,7 @@
       ],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19148,7 +19522,7 @@
       ],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19196,7 +19570,7 @@
       ],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 18,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19218,7 +19592,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 21,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19318,7 +19692,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 25,
+      "rollCalls": 1,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19341,7 +19715,7 @@
       "topics": [],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 25,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19366,7 +19740,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 11,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19390,7 +19764,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 13,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19438,7 +19812,7 @@
       ],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 7,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19486,7 +19860,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 16,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19580,7 +19954,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19677,7 +20051,7 @@
       "voteType": "Proposal for a decision",
       "text": "A10-0074/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 66,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19753,7 +20127,7 @@
       "voteType": "Proposal for a decision",
       "text": "A10-0052/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19805,7 +20179,7 @@
       "voteType": "Proposal for a decision",
       "text": "A10-0050/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19857,7 +20231,7 @@
       "voteType": "Proposal for a decision",
       "text": "A10-0047/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19909,7 +20283,7 @@
       "voteType": "Proposal for a decision",
       "text": "A10-0069/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 10,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -19961,7 +20335,7 @@
       "voteType": "Proposal for a decision",
       "text": "A10-0054/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20013,7 +20387,7 @@
       "voteType": "Proposal for a decision",
       "text": "A10-0046/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20065,7 +20439,7 @@
       "voteType": "Proposal for a decision",
       "text": "A10-0055/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20117,7 +20491,7 @@
       "voteType": "Proposal for a decision",
       "text": "A10-0053/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20169,7 +20543,7 @@
       "voteType": "Proposal for a decision",
       "text": "A10-0051/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 15,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20280,7 +20654,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20304,7 +20678,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 13,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20328,7 +20702,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 18,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20352,7 +20726,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20376,7 +20750,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20400,7 +20774,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 30,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20516,7 +20890,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20540,7 +20914,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20738,7 +21112,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 23,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20750,10 +21124,10 @@
       "keywords": "2024/2111(bui)"
     },
     {
-      "id": "ep-2025-04-03-2025-2536-174658",
-      "sourceId": 174658,
+      "id": "ep-2025-04-03-2025-2536-174835",
+      "sourceId": 174835,
       "title": "Energy-intensive industries",
-      "subtitle": "B10-0209/2025 - § 3 - Am 10 — vote in plenary",
+      "subtitle": "B10-0209/2025 - § 6 - Am 15/6 — vote in plenary",
       "date": "2025-04-03",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -20771,13 +21145,13 @@
       "result": "adopted",
       "status": "verified",
       "tally": [
-        300,
-        248,
-        59
+        376,
+        229,
+        7
       ],
-      "mepCount": 607,
-      "keywords": "2025/2536 reiterates its commitment to the eu’s decarbonisation objectives and to stable and predictable climate and industrial policies",
-      "by": "ECR"
+      "mepCount": 612,
+      "keywords": "2025/2536",
+      "by": "individual members"
     },
     {
       "id": "ep-2025-04-03-2025-2612-175000",
@@ -20829,10 +21203,10 @@
       "keywords": "2025/2627 calls on the member states to facilitate humanitarian visa applications for cameroonian journalists at risk of persecution reiterates its call on the member states to support a un human rights council fact-finding mission to cameroon, particularly in light of the conflict in the north-west and south-west regions"
     },
     {
-      "id": "ep-2025-04-03-2025-2628-174973",
-      "sourceId": 174973,
+      "id": "ep-2025-04-03-2025-2628-174977",
+      "sourceId": 174977,
       "title": "Execution spree in Iran and the confirmation of the death sentences of activists Behrouz Ehsani and Mehdi Hassani",
-      "subtitle": "RC-B10-0220/2025 - Après le § 4 - Am 4 — vote in plenary",
+      "subtitle": "RC-B10-0220/2025 - Après le considérant C - Am 1 — vote in plenary",
       "date": "2025-04-03",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -20843,16 +21217,16 @@
       "aside": true,
       "committee": null,
       "rollCalls": 4,
-      "result": "rejected",
+      "result": "adopted",
       "status": "verified",
       "tally": [
-        180,
-        404,
-        13
+        424,
+        54,
+        120
       ],
-      "mepCount": 597,
-      "keywords": "2025/2628 calls on the council and member states to make the abolition of the death sentence and the release of political prisoners and eu nationals a condition for improving relations with iran calls for their release, together with all prisoners currently on death row for political activism; recalls, in particular, the urgent cases of pakhshan azizi, wirishe moradi, sharifeh mohammadi and mahvash sabet demands the immediate release and repatriation of and dropping of all charges against condemned eu nationals, including cécile kohler, jacques paris and ahmadreza djalali; condemns iran’s use of hostage diplomacy",
-      "by": "PfE"
+      "mepCount": 598,
+      "keywords": "2025/2628",
+      "by": "ECR"
     },
     {
       "id": "ep-2025-04-03-2025-2629-rsp-174988",
@@ -20867,7 +21241,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20889,7 +21263,7 @@
       "topics": [],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 8,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20959,7 +21333,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21006,7 +21380,7 @@
       "topics": [],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 7,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21028,7 +21402,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 68,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21052,7 +21426,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 48,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21076,7 +21450,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 47,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21100,7 +21474,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 76,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21200,7 +21574,7 @@
       "voteType": "Commission proposal",
       "text": "A10-0037/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 29,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21422,7 +21796,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21446,7 +21820,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21517,7 +21891,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 17,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21541,7 +21915,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 23,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21565,7 +21939,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 46,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21589,7 +21963,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 106,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21613,7 +21987,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 33,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21682,7 +22056,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21726,7 +22100,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21800,7 +22174,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 12,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21902,7 +22276,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21974,7 +22348,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -21998,7 +22372,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22094,7 +22468,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 29,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22144,7 +22518,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 17,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22193,7 +22567,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22215,7 +22589,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 7,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22239,7 +22613,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 13,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22263,7 +22637,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22386,7 +22760,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 39,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22459,7 +22833,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22575,7 +22949,7 @@
       "topics": [],
       "voteType": "Proposal for a decision",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 13,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22597,7 +22971,7 @@
       "topics": [],
       "voteType": "Proposal for a decision",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 7,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22621,7 +22995,7 @@
       ],
       "voteType": "Proposal for a decision",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 9,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22737,7 +23111,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 8,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22774,6 +23148,32 @@
       "keywords": "c10-0119/2024"
     },
     {
+      "id": "ep-2024-11-28-2024-2911-170768",
+      "sourceId": 170768,
+      "title": "Smoke- and aerosol-free environments",
+      "subtitle": "B10-0174/2024 – § 2/2 — vote in plenary",
+      "date": "2024-11-28",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Environment"
+      ],
+      "voteType": "Part of the text",
+      "aside": true,
+      "committee": null,
+      "rollCalls": 2,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        184,
+        245,
+        50
+      ],
+      "mepCount": 479,
+      "keywords": "2024/2911",
+      "twin": true
+    },
+    {
       "id": "ep-2024-11-28-2024-2911-rsp-170765",
       "sourceId": 170765,
       "title": "Smoke- and aerosol-free environments",
@@ -22786,7 +23186,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 17,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -22795,7 +23195,9 @@
         26
       ],
       "mepCount": 719,
-      "keywords": "2024/2911(rsp) calls on the commission and the member states to undertake studies and stimulate further research on the risks associated with second-hand exposure to heated tobacco and aerosols, including from e-cigarettes invites the commission to report to parliament and the council, four years after the adoption of this resolution, on the progress in its implementation and the implementation of the council recommendation in the member states underlines that there are no proven safe levels of exposure to smoke and aerosols from tobacco and new and emerging products"
+      "keywords": "2024/2911(rsp) calls on the commission and the member states to undertake studies and stimulate further research on the risks associated with second-hand exposure to heated tobacco and aerosols, including from e-cigarettes invites the commission to report to parliament and the council, four years after the adoption of this resolution, on the progress in its implementation and the implementation of the council recommendation in the member states underlines that there are no proven safe levels of exposure to smoke and aerosols from tobacco and new and emerging products",
+      "twin": true,
+      "by": "EPP, S&D, Renew and Greens/EFA"
     },
     {
       "id": "ep-2024-11-28-2024-2933-rsp-170866",
@@ -22810,7 +23212,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 8,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22835,7 +23237,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 26,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -22884,7 +23286,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23048,7 +23450,7 @@
       "topics": [],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 4,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -23117,7 +23519,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23165,7 +23567,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23189,7 +23591,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23213,7 +23615,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23237,7 +23639,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23426,7 +23828,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 15,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23436,6 +23838,32 @@
       ],
       "mepCount": 719,
       "keywords": "2024/2718(rsp) calls on all parties to also include specific methane reduction targets in their ndcs calls for the accelerated development and deployment of sustainable fuels in in the aviation and maritime sectors calls on the member states and the commission to ensure effective water infrastructure, as a tool to combat climate change and enhance resilience"
+    },
+    {
+      "id": "ep-2024-11-14-2024-2885-170492",
+      "sourceId": 170492,
+      "title": "EU actions against the Russian shadow fleets and ensuring a full enforcement of sanctions against Russia",
+      "subtitle": "RC-B10-0161/2024 – Recital G – Am 5 — vote in plenary",
+      "date": "2024-11-14",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Russia"
+      ],
+      "voteType": "Amendment",
+      "aside": true,
+      "committee": null,
+      "rollCalls": 8,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        252,
+        318,
+        64
+      ],
+      "mepCount": 634,
+      "keywords": "2024/2885",
+      "by": "The Left"
     },
     {
       "id": "ep-2024-11-14-c10-0119-2024-170398",
@@ -23451,7 +23879,7 @@
       "voteType": "Commission proposal",
       "text": "C10-0119/2024",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 10,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23526,7 +23954,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 8,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23551,7 +23979,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23575,7 +24003,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 99,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -23599,7 +24027,7 @@
       ],
       "voteType": "Commission proposal",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 11,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23609,6 +24037,31 @@
       ],
       "mepCount": 719,
       "keywords": "2024/0599(nle) asks the council to consult parliament again if it intends to substantially amend the commission proposal"
+    },
+    {
+      "id": "ep-2024-10-23-2024-2849-170227",
+      "sourceId": 170227,
+      "title": "Urgent need to revise the Medical Devices Regulation",
+      "subtitle": "RC-B10-0123/2024/REV1 – § 1/2 — vote in plenary",
+      "date": "2024-10-23",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Public health"
+      ],
+      "voteType": "Part of the text",
+      "aside": true,
+      "committee": null,
+      "rollCalls": 2,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        420,
+        208,
+        12
+      ],
+      "mepCount": 640,
+      "keywords": "2024/2849"
     },
     {
       "id": "ep-2024-10-22-2023-2131-dec-169894",
@@ -23623,7 +24076,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23647,7 +24100,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23671,7 +24124,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23781,6 +24234,32 @@
       "keywords": ""
     },
     {
+      "id": "ep-2024-10-10-2024-2856-169855",
+      "sourceId": 169855,
+      "title": "Case of Bülent Mumay in Türkiye",
+      "subtitle": "RC-B10-0095/2024 – After § 5 – Am 2 — vote in plenary",
+      "date": "2024-10-10",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Türkiye"
+      ],
+      "voteType": "Amendment",
+      "aside": true,
+      "committee": null,
+      "rollCalls": 2,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        132,
+        442,
+        27
+      ],
+      "mepCount": 601,
+      "keywords": "2024/2856",
+      "by": "PfE"
+    },
+    {
       "id": "ep-2024-10-10-2024-2857-rsp-169857",
       "sourceId": 169857,
       "title": "Cases of unjustly imprisoned Uyghurs in China, notably Ilham Tohti and Gulshan Abbas",
@@ -23793,7 +24272,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23817,7 +24296,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 8,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23841,7 +24320,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 10,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23962,7 +24441,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 43,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -23987,7 +24466,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 6,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -24012,7 +24491,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -24036,7 +24515,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 8,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -24046,6 +24525,33 @@
       ],
       "mepCount": 717,
       "keywords": "2024/2805(rsp) urges the cuban regime to immediately and unconditionally release josé daniel ferrer and all persons politically and arbitrarily detained for exercising their rights to freedom of expression and peaceful assembly reiterates its call on the council to apply the eu global human rights sanctions regime (the eu magnitsky act) and adopt sanctions against those responsible for the persistent human rights violations in cuba reiterates its previous positions regarding the possibility of activating the pdca’s suspension clause, given that the core human rights clauses of the agreement have been continuously breached by the cuban regime"
+    },
+    {
+      "id": "ep-2024-09-19-2024-2810-169589",
+      "sourceId": 169589,
+      "title": "Situation in Venezuela",
+      "subtitle": "B10-0023/2024 – Before § 1 – Am 11 — vote in plenary",
+      "date": "2024-09-19",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Venezuela"
+      ],
+      "voteType": "Amendment",
+      "aside": true,
+      "committee": null,
+      "rollCalls": 1,
+      "result": "rejected",
+      "status": "verified",
+      "tally": [
+        251,
+        322,
+        28
+      ],
+      "mepCount": 601,
+      "keywords": "2024/2810",
+      "twin": true,
+      "by": "The Left"
     },
     {
       "id": "ep-2024-09-19-2024-2810-rsp-169623",
@@ -24060,7 +24566,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 11,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -24069,7 +24575,34 @@
         12
       ],
       "mepCount": 717,
-      "keywords": "2024/2810(rsp) urges the eu and its member states to recognise edmundo gonzález urrutia as the legitimate and democratically elected president of venezuela calls for the eu and its member states to request an international arrest warrant for nicolás maduro for crimes against humanity, on the basis of all the grave violations of human rights he has committed calls for the eu and its member states to do their utmost to ensure that the legitimate and democratically elected president can take office on 10 january 2025, in accordance with the venezuelan constitution"
+      "keywords": "2024/2810(rsp) urges the eu and its member states to recognise edmundo gonzález urrutia as the legitimate and democratically elected president of venezuela calls for the eu and its member states to request an international arrest warrant for nicolás maduro for crimes against humanity, on the basis of all the grave violations of human rights he has committed calls for the eu and its member states to do their utmost to ensure that the legitimate and democratically elected president can take office on 10 january 2025, in accordance with the venezuelan constitution",
+      "twin": true,
+      "by": "EPP, PfE and ECR"
+    },
+    {
+      "id": "ep-2024-09-19-2024-2817-169678",
+      "sourceId": 169678,
+      "title": "Devastating floods in central and eastern Europe, the loss of lives and the EU’s preparedness to act on such disasters exacerbated by climate change",
+      "subtitle": "RC-B10-0057/2024 – Recital B — vote in plenary",
+      "date": "2024-09-19",
+      "body": "parliament",
+      "bodyLabel": "European Parliament",
+      "topics": [
+        "Climate"
+      ],
+      "voteType": "Part of the text",
+      "aside": true,
+      "committee": null,
+      "rollCalls": 20,
+      "result": "adopted",
+      "status": "verified",
+      "tally": [
+        458,
+        77,
+        72
+      ],
+      "mepCount": 607,
+      "keywords": "2024/2817"
     },
     {
       "id": "ep-2024-09-18-2024-2758-rps-169418",
@@ -24207,7 +24740,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 21,
       "result": "adopted",
       "status": "verified",
       "tally": [

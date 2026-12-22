@@ -2923,5 +2923,6 @@
     }
   ],
   "countries": {},
-  "votedOn": "Proposition de la Commission"
+  "votedOn": "Proposition de la Commission",
+  "rollCalls": 8
 }

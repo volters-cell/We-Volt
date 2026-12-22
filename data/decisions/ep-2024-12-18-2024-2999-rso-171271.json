@@ -2931,5 +2931,6 @@
     }
   ],
   "countries": {},
-  "votedOn": "Proposition de décision (ensemble du texte)"
+  "votedOn": "Proposition de décision (ensemble du texte)",
+  "rollCalls": 7
 }
