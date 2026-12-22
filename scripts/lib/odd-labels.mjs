@@ -8,8 +8,9 @@
  *
  * A machine cannot say which label is wrong. It can say which do not agree with
  * what stands around them, and those are few enough to be looked up in the
- * minutes. What is found there goes into published.mjs. So this only points, and
- * the audit prints what it points at:
+ * minutes. What is found there goes into published.mjs. So this only points. The
+ * job that quotes the texts leaves a report alone whose cover names somebody
+ * else than the vote's label does (`anothersReport`), and the audit prints:
  *
  *   - in two languages the label names two texts;
  *   - one report has two rapporteurs with nothing in common (or it changed
@@ -34,10 +35,31 @@ export function rapporteurIn(label) {
 }
 
 /* The same person, or at least one of two, however either spells it. */
+const words = (text) => plain(text).replace(/ł/g, 'l').replace(/ø/g, 'o').split(/[^a-z]+/)
+  .filter(function (word) { return word.length > 3; });
+
 export function sameName(a, b) {
-  const words = (text) => plain(text).replace(/[łŁ]/g, 'l').split(/[^a-z]+/).filter(function (word) { return word.length > 3; });
   const other = new Set(words(b));
   return words(a).some(function (word) { return other.has(word); });
+}
+
+/* Who wrote a report, as its cover says: "Rapporteur: Giuseppe Ferrandino", or
+   several of them. Those of the opinions in the back come after it. */
+export function rapporteursOn(text) {
+  const cover = String(text || '').slice(0, 8000);
+  const found = /(?:^|\n)[^\S\n]*(?:co-)?rapporteure?s?\s*:\s*([\s\S]{2,300}?)(?=\n\s*\n|\n?\s*(?:CONTENTS|SOMMAIRE|PR_)|$)/i.exec(cover);
+  return found ? found[1].replace(/\s+/g, ' ').trim() : '';
+}
+
+/* Does the label of a vote name somebody the report it is filed under does not
+   have on its cover? Then the number may be a mistype, and nothing should be
+   taken from that report. '' where they agree or where either is silent, and
+   otherwise what each says. */
+export function anothersReport(label, text) {
+  const named = rapporteurIn(label);
+  const wrote = named && rapporteursOn(text);
+  if (!wrote || !words(named).length || sameName(named, wrote)) return '';
+  return `the vote names ${named}, the report ${wrote}`;
 }
 
 /* The odd ones of one day. `votes` as sittingRollCalls gives them, in

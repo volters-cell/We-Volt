@@ -123,7 +123,7 @@ function checkText(file, decision) {
   const lines = decision.whatItMeans || [];
   const from = decision.whatItMeansFrom || {};
   if (lines.length && !(from.reference && from.url)) fail(file, 'whatItMeans is quoted from nowhere: whatItMeansFrom is missing');
-  if ('paragraphs' in from && !(Array.isArray(from.paragraphs) && from.paragraphs.length === lines.length &&
+  if (lines.length && !(Array.isArray(from.paragraphs) && from.paragraphs.length === lines.length &&
       from.paragraphs.every((n) => Number.isInteger(n) && n > 0))) {
     fail(file, 'whatItMeansFrom.paragraphs must give the number of each paragraph quoted');
   }

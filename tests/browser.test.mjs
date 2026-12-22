@@ -683,6 +683,29 @@ check('what a vote was on and what it took', async function () {
   await page.close();
 });
 
+/* From a motion to throw a law out to the vote on the law, and back. */
+check('the other votes on a text', async function () {
+  const page = await open(390, false);
+  const say = (what, got) => problems.push(`the other votes on a text: ${what} — ${JSON.stringify(got).slice(0, 200)}`);
+  await page.goto(base + '/#/182614', { waitUntil: 'load' });
+  const row = page.locator('#vote-others [data-id$="-182518"]');
+  await row.waitFor();
+  const said = await row.innerText();
+  if (!/Provisional agreement/.test(said) || !/Adopted/.test(said)) say('the law’s adoption is not named', said);
+  if (await page.locator('#vote-others [data-id$="-182614"]').count()) say('the vote lists itself', 1);
+  await row.click();
+  await page.locator('#vote-others [data-id$="-182614"]').waitFor();
+  const type = await page.locator('#decision-type').textContent();
+  if (type !== 'Provisional agreement') say('it opened another vote', type);
+  await page.goBack();
+  await row.waitFor();
+  await page.goto('about:blank');
+  await page.goto(base + '/#/201823', { waitUntil: 'load' });
+  await page.locator('.roll-member').first().waitFor();
+  if (await page.locator('#vote-others').isVisible()) say('a text voted on once has a list', 1);
+  await page.close();
+});
+
 /* What the Parliament says around a vote, and what its members were that day.
    The record is changed on its way to the page, so this reads the same
    whatever the data on file says: who tabled the text, a member who said

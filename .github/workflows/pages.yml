@@ -228,6 +228,20 @@ jobs:
       - name: Leave the tools behind
         run: rm -rf node_modules
 
+      # As long as the Pages settings name a branch as the source, GitHub also
+      # publishes the bare repository after every push, without the pages and
+      # pictures built here. Ours has to come last. Reading the list of runs of a
+      # public repository needs no permission of its own.
+      - name: Let GitHub's own copy go first
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 40); do
+            left=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?event=dynamic&per_page=10" --jq '[.workflow_runs[] | select(.name == "pages build and deployment" and .status != "completed")] | length' || echo 0)
+            echo "GitHub's own builds under way: $left"
+            [ "$left" = 0 ] && break
+            sleep 15
+          done
       - uses: actions/configure-pages@v5
       # The package is called after the attempt: started again after a failure,
       # the job finds two of one name otherwise, and publishes neither.
@@ -296,6 +310,16 @@ jobs:
           host=${SITE#*://}; host=${host%/}
           sed -i "s#__SITE__#$SITE#g; s#__HOST__#$host#g; s#__PREFIX__#/${GITHUB_REPOSITORY#*/}#g" forward/404.html
           cp forward/404.html forward/index.html
+      - name: Let GitHub's own copy go first
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 40); do
+            left=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?event=dynamic&per_page=10" --jq '[.workflow_runs[] | select(.name == "pages build and deployment" and .status != "completed")] | length' || echo 0)
+            echo "GitHub's own builds under way: $left"
+            [ "$left" = 0 ] && break
+            sleep 15
+          done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

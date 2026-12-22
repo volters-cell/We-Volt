@@ -125,6 +125,7 @@
         "Climate"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0343/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -568,6 +569,7 @@
         "Jobs and workers"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0301/2022",
       "committee": {
         "code": "EMPL",
         "label": "Employment and Social Affairs",
@@ -624,6 +626,7 @@
         "Migration"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0280/2023",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -650,6 +653,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0184/2023",
       "committee": {
         "code": "JURI",
         "label": "Legal Affairs",
@@ -708,6 +712,7 @@
         "Public health"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0395/2023",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -734,6 +739,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0250/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -762,6 +768,7 @@
         "Single market"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0246/2023",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -846,6 +853,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0238/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -872,6 +880,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0233/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -900,6 +909,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0319/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -1330,6 +1340,7 @@
         "Food and farming"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0014/2024",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -1843,6 +1854,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "C9-0120/2024",
       "committee": null,
       "rollCalls": 24,
       "result": "adopted",
@@ -1943,6 +1955,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0218/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -2053,6 +2066,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0271/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -2107,6 +2121,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0316/2023",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -2215,6 +2230,7 @@
         "Economy and Budget"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0439/2023",
       "committee": {
         "code": "ECON",
         "label": "Economic and Monetary Affairs",
@@ -2465,6 +2481,7 @@
         "Energy"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0077/2024",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -2902,6 +2919,7 @@
         "Energy"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0255/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -4518,6 +4536,7 @@
       "topics": [],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0120/2024",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -4686,6 +4705,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0002/2024",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -4766,6 +4786,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0021/2024",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -4792,6 +4813,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0045/2024",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -4989,6 +5011,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A9-0127/2023",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -5318,6 +5341,7 @@
         "Migration"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0148/2023",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -5345,6 +5369,7 @@
       "topics": [],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A9-0149/2023",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -5375,6 +5400,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A9-0152/2023",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -5461,6 +5487,7 @@
         "Climate"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0162/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -5542,6 +5569,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0207/2023",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -5568,6 +5596,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0276/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -5596,6 +5625,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0296/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -5625,6 +5655,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A9-0313/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -5655,6 +5686,7 @@
       ],
       "voteType": "Agenda request",
       "aside": true,
+      "text": "A9-0329/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -5737,6 +5769,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0385/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -6391,6 +6424,7 @@
         "Digital and tech"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0188/2023",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -6474,6 +6508,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A9-0264/2023",
       "committee": {
         "code": "CULT",
         "label": "Culture and Education",
@@ -6503,6 +6538,7 @@
         "Climate"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0298/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -6557,6 +6593,7 @@
         "Transport"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0370/2023",
       "committee": {
         "code": "TRAN",
         "label": "Transport and Tourism",
@@ -6942,6 +6979,7 @@
         "Energy"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0077/2024",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -7052,6 +7090,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A9-0033/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -7082,6 +7121,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A9-0216/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -7111,6 +7151,7 @@
         "Climate"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0211/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -7582,6 +7623,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A9-0038/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -7930,6 +7972,7 @@
         "Food and farming"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0173/2023",
       "committee": {
         "code": "AGRI",
         "label": "Agriculture and Rural Development",
@@ -8362,6 +8405,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0290/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -8388,6 +8432,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0009/2023",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -8444,6 +8489,7 @@
         "Human rights"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0223/2023",
       "committee": {
         "code": "JURI",
         "label": "Legal Affairs",
@@ -8473,6 +8519,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A9-0220/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -8580,6 +8627,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0290/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -8608,6 +8656,7 @@
         "Ukraine"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0286/2023",
       "committee": {
         "code": "BUDG",
         "label": "Budgets",
@@ -9312,6 +9361,7 @@
         "Food and farming"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0014/2024",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -9339,6 +9389,7 @@
       "topics": [],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0021/2024",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -9465,6 +9516,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0311/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -10077,6 +10129,7 @@
         "Consumers"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0099/2023",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -10134,6 +10187,7 @@
       ],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0439/2023",
       "committee": {
         "code": "ECON",
         "label": "Economic and Monetary Affairs",
@@ -10160,6 +10214,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0002/2024",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -10702,6 +10757,7 @@
         "Climate"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0048/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -10728,6 +10784,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0050/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -11552,6 +11609,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0395/2023",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -11869,6 +11927,7 @@
         "Public health"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0224/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -11979,6 +12038,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0260/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -12005,6 +12065,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0385/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -12061,6 +12122,7 @@
         "Transport"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0370/2023",
       "committee": {
         "code": "TRAN",
         "label": "Transport and Tourism",
@@ -12927,6 +12989,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0319/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -13256,6 +13319,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0172/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -13308,6 +13372,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0329/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -13388,6 +13453,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0313/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -13416,6 +13482,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0343/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -13442,6 +13509,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0316/2023",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -13815,6 +13883,7 @@
         "Digital and tech"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0031/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -13871,6 +13940,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0296/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -13899,6 +13969,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0298/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -13953,6 +14024,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0311/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -15334,6 +15406,7 @@
       "topics": [
         "Fisheries"
       ],
+      "text": "A9-0016/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "rejected",
@@ -15467,6 +15540,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0290/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -15495,6 +15569,7 @@
         "Ukraine"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0286/2023",
       "committee": {
         "code": "BUDG",
         "label": "Budgets",
@@ -15675,6 +15750,7 @@
       ],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0280/2023",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -15727,6 +15803,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0276/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -15900,6 +15977,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0271/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -16090,6 +16168,7 @@
         "Education and culture"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0264/2023",
       "committee": {
         "code": "CULT",
         "label": "Culture and Education",
@@ -16463,6 +16542,7 @@
       ],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0255/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -16489,6 +16569,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0260/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -16618,6 +16699,7 @@
         "Transport"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0199/2022",
       "committee": {
         "code": "TRAN",
         "label": "Transport and Tourism",
@@ -16646,6 +16728,7 @@
         "Single market"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0246/2023",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -16672,6 +16755,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0233/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -16920,6 +17004,7 @@
         "Energy"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0208/2022",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -16972,6 +17057,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0250/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -17028,6 +17114,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0238/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -17263,6 +17350,7 @@
         "Defence and security"
       ],
       "voteType": "Provisional agreement",
+      "text": "C9-0161/2023",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -17468,6 +17556,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0218/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -17496,6 +17585,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0220/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -17524,6 +17614,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0224/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -17785,6 +17876,7 @@
         "Energy"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0221/2022",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -17813,6 +17905,7 @@
         "Transport"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0233/2022",
       "committee": {
         "code": "TRAN",
         "label": "Transport and Tourism",
@@ -17839,6 +17932,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0234/2022",
       "committee": {
         "code": "TRAN",
         "label": "Transport and Tourism",
@@ -17893,6 +17987,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0207/2023",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -17922,6 +18017,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0216/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -17950,6 +18046,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0211/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -17979,6 +18076,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0223/2023",
       "committee": {
         "code": "JURI",
         "label": "Legal Affairs",
@@ -18611,6 +18709,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0031/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -18665,6 +18764,7 @@
         "Digital and tech"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0188/2023",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -19287,6 +19387,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0184/2023",
       "committee": {
         "code": "JURI",
         "label": "Legal Affairs",
@@ -19315,6 +19416,7 @@
         "Food and farming"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0173/2023",
       "committee": {
         "code": "AGRI",
         "label": "Agriculture and Rural Development",
@@ -19572,6 +19674,7 @@
         "Defence and security"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0161/2023",
       "committee": null,
       "rollCalls": 20,
       "result": "adopted",
@@ -19696,6 +19799,7 @@
         "Consumers"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0099/2023",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -21584,6 +21688,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0162/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -21772,6 +21877,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0161/2023",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -22112,6 +22218,7 @@
       "topics": [],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0148/2023",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -22193,6 +22300,7 @@
       ],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0127/2023",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -22247,6 +22355,7 @@
       "topics": [],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0149/2023",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -22276,6 +22385,7 @@
       ],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0152/2023",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -22400,6 +22510,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0219/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -22642,6 +22753,7 @@
         "Climate"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0157/2022",
       "committee": {
         "code": "EMPL",
         "label": "Employment and Social Affairs",
@@ -22670,6 +22782,7 @@
         "Climate"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0155/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -22728,6 +22841,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A9-0162/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -22756,6 +22870,7 @@
         "Climate"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0160/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -22968,6 +23083,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A9-0056/2022",
       "committee": {
         "code": "FEMM",
         "label": "Women's Rights and Gender Equality",
@@ -23049,6 +23165,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0048/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -23075,6 +23192,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0050/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -23159,6 +23277,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A9-0056/2022",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -23336,6 +23455,7 @@
       ],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0038/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -23735,6 +23855,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A9-0163/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -23764,6 +23885,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A9-0161/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -23792,6 +23914,7 @@
         "Climate"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0045/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -23820,6 +23943,7 @@
         "Energy"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0033/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -23900,6 +24024,7 @@
         "Digital and tech"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0031/2023",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -24672,6 +24797,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A9-0150/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -24832,6 +24958,7 @@
       "body": "parliament",
       "bodyLabel": "European Parliament",
       "topics": [],
+      "text": "A9-0260/2022",
       "committee": {
         "code": "ECON",
         "label": "Economic and Monetary Affairs",
@@ -25085,6 +25212,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0009/2023",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -25140,6 +25268,7 @@
       ],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0301/2022",
       "committee": {
         "code": "EMPL",
         "label": "Employment and Social Affairs",
@@ -25735,6 +25864,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0290/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -26212,6 +26342,7 @@
         "Climate"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0145/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -26737,6 +26868,7 @@
         "Russia"
       ],
       "voteType": "Provisional agreement",
+      "text": "C9-0302/2022",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -27686,6 +27818,7 @@
         "Single market"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0135/2022",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -27712,6 +27845,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0260/2022",
       "committee": {
         "code": "ECON",
         "label": "Economic and Monetary Affairs",
@@ -28056,6 +28190,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "C9-0302/2022",
       "committee": null,
       "rollCalls": 8,
       "result": "adopted",
@@ -28989,6 +29124,7 @@
         "Transport"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0233/2022",
       "committee": {
         "code": "TRAN",
         "label": "Transport and Tourism",
@@ -29015,6 +29151,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0234/2022",
       "committee": {
         "code": "TRAN",
         "label": "Transport and Tourism",
@@ -29824,6 +29961,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0253/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -29926,6 +30064,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0092/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -30164,6 +30303,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0223/2022",
       "committee": {
         "code": "AFCO",
         "label": "Constitutional Affairs",
@@ -30443,6 +30583,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0325/2021",
       "committee": {
         "code": "EMPL",
         "label": "Employment and Social Affairs",
@@ -30471,6 +30612,7 @@
         "Energy"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0221/2022",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -30499,6 +30641,7 @@
         "Energy"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0208/2022",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -30635,6 +30778,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0219/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -30929,6 +31073,7 @@
         "Transport"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0199/2022",
       "committee": {
         "code": "TRAN",
         "label": "Transport and Tourism",
@@ -31555,6 +31700,7 @@
         "Digital and tech"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0356/2021",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -31583,6 +31729,7 @@
         "Digital and tech"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0332/2021",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -32075,6 +32222,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A9-0137/2022",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -32103,6 +32251,7 @@
         "Public health"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0138/2022",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -32507,6 +32656,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0157/2022",
       "committee": {
         "code": "EMPL",
         "label": "Employment and Social Affairs",
@@ -32535,6 +32685,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0160/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -32563,6 +32714,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0162/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -32591,6 +32743,7 @@
         "Single market"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0337/2021",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -32793,6 +32946,7 @@
         "Justice and policing"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0287/2021",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -32821,6 +32975,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0150/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -32849,6 +33004,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0163/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -32877,6 +33033,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0161/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -32905,6 +33062,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0145/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -32934,6 +33092,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0157/2022",
       "committee": {
         "code": "EMPL",
         "label": "Employment and Social Affairs",
@@ -32962,6 +33121,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0155/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -32990,6 +33150,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0162/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -33876,6 +34037,7 @@
       ],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0137/2022",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -33905,6 +34067,7 @@
       ],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0138/2022",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -34077,6 +34240,7 @@
         "Justice and policing"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0290/2021",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -34105,6 +34269,7 @@
         "Single market"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0135/2022",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -35638,6 +35803,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0092/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -36349,6 +36515,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0045/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -36514,6 +36681,7 @@
       ],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0056/2022",
       "committee": {
         "code": "FEMM",
         "label": "Women's Rights and Gender Equality",
@@ -37023,6 +37191,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0031/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -37105,6 +37274,7 @@
         "Economy"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0034/2022",
       "committee": {
         "code": "ECON",
         "label": "Economic and Monetary Affairs",
@@ -37286,6 +37456,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0203/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -37311,6 +37482,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0031/2022",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -37339,6 +37511,7 @@
         "Disinformation"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0022/2022",
       "committee": {
         "code": "INGE",
         "label": "Foreign Interference in Democratic Processes",
@@ -37365,6 +37538,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0018/2022",
       "committee": {
         "code": "PETI",
         "label": "Petitions",
@@ -37506,6 +37680,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0034/2022",
       "committee": {
         "code": "ECON",
         "label": "Economic and Monetary Affairs",
@@ -37585,6 +37760,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0028/2022",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -37792,6 +37968,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0018/2022",
       "committee": {
         "code": "PETI",
         "label": "Petitions",
@@ -37957,6 +38134,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0022/2022",
       "committee": {
         "code": "INGE",
         "label": "Foreign Interference in Democratic Processes",
@@ -37984,6 +38162,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0028/2022",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -38241,6 +38420,7 @@
         "Public health"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0001/2022",
       "committee": {
         "code": "BECA",
         "label": "Beating Cancer",
@@ -38491,6 +38671,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0001/2022",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -38515,6 +38696,7 @@
         "Ukraine"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0028/2022",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -38537,6 +38719,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0172/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -38590,6 +38773,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0001/2022",
       "committee": {
         "code": "BECA",
         "label": "Beating Cancer",
@@ -38813,6 +38997,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0013/2022",
       "committee": {
         "code": "BUDG",
         "label": "Budgets",
@@ -38969,6 +39154,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0172/2021",
       "committee": null,
       "rollCalls": 10,
       "result": "adopted",
@@ -39022,6 +39208,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0013/2022",
       "committee": {
         "code": "BUDG",
         "label": "Budgets",
@@ -39051,6 +39238,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0001/2022",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -39076,6 +39264,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0028/2022",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -39101,6 +39290,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0356/2021",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -39229,6 +39419,7 @@
         "Public health"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0216/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -39254,6 +39445,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0356/2021",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -39446,6 +39638,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0331/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -39664,6 +39857,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0331/2021",
       "committee": null,
       "rollCalls": 27,
       "result": "adopted",
@@ -39710,6 +39904,7 @@
         "Gender equality"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0315/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -39734,6 +39929,7 @@
         "Energy"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0321/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -39758,6 +39954,7 @@
         "Defence and security"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0324/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -39783,6 +39980,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0332/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -39807,6 +40005,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0381/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -39830,6 +40029,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0236/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -39853,6 +40053,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0237/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -39927,6 +40128,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0315/2021",
       "committee": null,
       "rollCalls": 71,
       "result": "adopted",
@@ -39976,6 +40178,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0321/2021",
       "committee": null,
       "rollCalls": 6,
       "result": "rejected",
@@ -40001,6 +40204,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0324/2021",
       "committee": null,
       "rollCalls": 5,
       "result": "rejected",
@@ -40026,6 +40230,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0332/2021",
       "committee": null,
       "rollCalls": 36,
       "result": "adopted",
@@ -40075,6 +40280,7 @@
         "Single market"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0337/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -40099,6 +40305,7 @@
         "Gender equality"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0338/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -40244,6 +40451,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0338/2021",
       "committee": null,
       "rollCalls": 16,
       "result": "adopted",
@@ -40269,6 +40477,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0381/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -40317,6 +40526,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0319/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -40341,6 +40551,7 @@
         "Digital and tech"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0551/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -40363,6 +40574,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "B9-0550/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -40506,6 +40718,7 @@
         "Migration"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0314/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -40529,6 +40742,7 @@
       "topics": [],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0325/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -40621,6 +40835,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0280/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -40645,6 +40860,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0295/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -40670,6 +40886,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0314/2021",
       "committee": null,
       "rollCalls": 14,
       "result": "rejected",
@@ -40694,6 +40911,7 @@
         "Public health"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0317/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -40719,6 +40937,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0319/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -40815,6 +41034,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0550/2021",
       "committee": null,
       "rollCalls": 12,
       "result": "adopted",
@@ -40840,6 +41060,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0551/2021",
       "committee": null,
       "rollCalls": 17,
       "result": "adopted",
@@ -40865,6 +41086,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A8-0200/2019",
       "committee": null,
       "rollCalls": 4,
       "result": "adopted",
@@ -40890,6 +41112,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A8-0199/2019",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -40915,6 +41138,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A8-0198/2019",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -41004,6 +41228,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0280/2021",
       "committee": null,
       "rollCalls": 37,
       "result": "rejected",
@@ -41029,6 +41254,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0317/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -41076,6 +41302,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0295/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -41265,6 +41492,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0247/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -41381,6 +41609,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0246/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -41429,6 +41658,7 @@
         "Climate"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0277/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -41454,6 +41684,7 @@
       ],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0287/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -41479,6 +41710,7 @@
       ],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A9-0290/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -41503,6 +41735,7 @@
         "Public health"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0519/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -41528,6 +41761,7 @@
         "Climate"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0521/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -43468,6 +43702,7 @@
       "topics": [],
       "voteType": "Amendments",
       "aside": true,
+      "text": "A9-0246/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -43492,6 +43727,7 @@
         "China"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0265/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -43517,6 +43753,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0277/2021",
       "committee": null,
       "rollCalls": 19,
       "result": "adopted",
@@ -43566,6 +43803,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0519/2021",
       "committee": null,
       "rollCalls": 29,
       "result": "rejected",
@@ -43592,6 +43830,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0521/2021",
       "committee": null,
       "rollCalls": 32,
       "result": "rejected",
@@ -44176,6 +44415,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0265/2021",
       "committee": null,
       "rollCalls": 22,
       "result": "rejected",
@@ -44296,6 +44536,7 @@
         "Tax"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0245/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -44320,6 +44561,7 @@
         "Economy"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0256/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -44528,6 +44770,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0245/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -44552,6 +44795,7 @@
         "United States"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0250/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -44602,6 +44846,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0256/2021",
       "committee": null,
       "rollCalls": 21,
       "result": "adopted",
@@ -44723,6 +44968,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0152/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -44794,6 +45040,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0250/2021",
       "committee": null,
       "rollCalls": 11,
       "result": "adopted",
@@ -45012,6 +45259,7 @@
         "Gender equality"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0249/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -45228,6 +45476,7 @@
         "Animal welfare"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0195/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -45323,6 +45572,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Single vote",
+      "text": "A9-0236/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -45346,6 +45596,7 @@
       "topics": [],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0237/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -45371,6 +45622,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0247/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -45396,6 +45648,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0249/2021",
       "committee": null,
       "rollCalls": 47,
       "result": "adopted",
@@ -45466,6 +45719,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0253/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -45609,6 +45863,7 @@
         "Transport"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0314/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -45728,6 +45983,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0247/2021",
       "committee": null,
       "rollCalls": 11,
       "result": "adopted",
@@ -45751,6 +46007,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0253/2021",
       "committee": null,
       "rollCalls": 14,
       "result": "adopted",
@@ -45842,6 +46099,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0314/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -45889,6 +46147,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0203/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -45914,6 +46173,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0216/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -45960,6 +46220,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "B9-0370/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -46198,6 +46459,7 @@
         "Defence and security"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0192/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -46220,6 +46482,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0194/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -46245,6 +46508,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0203/2021",
       "committee": null,
       "rollCalls": 58,
       "result": "adopted",
@@ -46313,6 +46577,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0213/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -46338,6 +46603,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0216/2021",
       "committee": null,
       "rollCalls": 15,
       "result": "adopted",
@@ -46428,6 +46694,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0370/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "rejected",
@@ -46778,6 +47045,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0192/2021",
       "committee": null,
       "rollCalls": 17,
       "result": "adopted",
@@ -46801,6 +47069,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0194/2021",
       "committee": null,
       "rollCalls": 23,
       "result": "adopted",
@@ -46848,6 +47117,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0213/2021",
       "committee": null,
       "rollCalls": 32,
       "result": "adopted",
@@ -47085,6 +47355,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0162/2020",
       "committee": null,
       "rollCalls": 3,
       "result": "rejected",
@@ -47109,6 +47380,7 @@
         "Public health"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0169/2021",
       "committee": null,
       "rollCalls": 77,
       "result": "adopted",
@@ -47179,6 +47451,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0195/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -47250,6 +47523,7 @@
       ],
       "voteType": "Inadmissibility motion",
       "aside": true,
+      "text": "A9-0169/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -47296,6 +47570,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0174/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -47396,6 +47671,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0195/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -47535,6 +47811,7 @@
         "Digital and tech"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0305/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -47629,6 +47906,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "RC-B9-0331/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -47819,6 +48097,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Recommendation",
+      "text": "A9-0173/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -47842,6 +48121,7 @@
       "topics": [],
       "voteType": "Adjournment request",
       "aside": true,
+      "text": "A9-0174/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -47890,6 +48170,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0305/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -47914,6 +48195,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0185/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -47961,6 +48243,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "RC-B9-0331/2021",
       "committee": null,
       "rollCalls": 10,
       "result": "rejected",
@@ -48055,6 +48338,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0083/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -48078,6 +48362,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0173/2021",
       "committee": null,
       "rollCalls": 35,
       "result": "adopted",
@@ -48103,6 +48388,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "C9-0100/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -48128,6 +48414,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "C9-0104/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -48199,6 +48486,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0083/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -48320,6 +48608,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0185/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -48344,6 +48633,7 @@
         "United Kingdom"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0272/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -48369,6 +48659,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0152/2021",
       "committee": null,
       "rollCalls": 20,
       "result": "adopted",
@@ -48415,6 +48706,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0058/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -48463,6 +48755,7 @@
         "Migration"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0143/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -48487,6 +48780,7 @@
         "Digital and tech"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0149/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -48537,6 +48831,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0272/2021",
       "committee": null,
       "rollCalls": 58,
       "result": "adopted",
@@ -48678,6 +48973,7 @@
         "Climate"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0039/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -48701,6 +48997,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0058/2021",
       "committee": null,
       "rollCalls": 4,
       "result": "rejected",
@@ -48725,6 +49022,7 @@
         "Migration"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0060/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -48771,6 +49069,7 @@
         "Energy"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0062/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -48819,6 +49118,7 @@
         "Energy"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0116/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -48867,6 +49167,7 @@
         "Western Balkans"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0131/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -48892,6 +49193,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0143/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -48917,6 +49219,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0149/2021",
       "committee": null,
       "rollCalls": 18,
       "result": "adopted",
@@ -48941,6 +49244,7 @@
         "Türkiye"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0153/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49011,6 +49315,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0135/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49081,6 +49386,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0039/2021",
       "committee": null,
       "rollCalls": 32,
       "result": "adopted",
@@ -49106,6 +49412,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0060/2021",
       "committee": null,
       "rollCalls": 16,
       "result": "rejected",
@@ -49131,6 +49438,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0062/2021",
       "committee": null,
       "rollCalls": 53,
       "result": "adopted",
@@ -49180,6 +49488,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0116/2021",
       "committee": null,
       "rollCalls": 79,
       "result": "rejected",
@@ -49252,6 +49561,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0131/2021",
       "committee": null,
       "rollCalls": 27,
       "result": "adopted",
@@ -49397,6 +49707,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0153/2021",
       "committee": null,
       "rollCalls": 22,
       "result": "adopted",
@@ -49588,6 +49899,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0044/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49637,6 +49949,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0055/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49661,6 +49974,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0056/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49685,6 +49999,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0059/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49709,6 +50024,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0063/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49733,6 +50049,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0064/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49757,6 +50074,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0065/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49781,6 +50099,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0067/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49805,6 +50124,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0068/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49829,6 +50149,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0069/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49853,6 +50174,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0070/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49877,6 +50199,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0071/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49901,6 +50224,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0072/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49925,6 +50249,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0073/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49949,6 +50274,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0074/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -49973,6 +50299,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0075/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -49997,6 +50324,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0076/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50021,6 +50349,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0077/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50045,6 +50374,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0078/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50069,6 +50399,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0079/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50093,6 +50424,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0080/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50117,6 +50449,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0081/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50141,6 +50474,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0082/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50165,6 +50499,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0084/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50189,6 +50524,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0085/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50213,6 +50549,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0086/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50237,6 +50574,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0087/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50261,6 +50599,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0088/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50285,6 +50624,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0089/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50309,6 +50649,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0090/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50333,6 +50674,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0091/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50357,6 +50699,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0092/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50381,6 +50724,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0093/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50405,6 +50749,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0095/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50429,6 +50774,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0096/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50453,6 +50799,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0097/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50477,6 +50824,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0098/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50501,6 +50849,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0099/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50525,6 +50874,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0100/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50549,6 +50899,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0101/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50573,6 +50924,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0104/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50597,6 +50949,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0105/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50621,6 +50974,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0106/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50645,6 +50999,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0107/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50669,6 +51024,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0108/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50693,6 +51049,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0109/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50717,6 +51074,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0110/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50741,6 +51099,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0111/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50765,6 +51124,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0113/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50789,6 +51149,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0117/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50860,6 +51221,7 @@
         "India"
       ],
       "voteType": "Recommendation",
+      "text": "A9-0124/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -50930,6 +51292,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0057/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -51117,6 +51480,7 @@
       "topics": [
         "The EU budget"
       ],
+      "text": "A9-0044/2021",
       "committee": null,
       "rollCalls": 66,
       "result": "adopted",
@@ -51142,6 +51506,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0055/2021",
       "committee": null,
       "rollCalls": 7,
       "result": "adopted",
@@ -51167,6 +51532,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0056/2021",
       "committee": null,
       "rollCalls": 31,
       "result": "adopted",
@@ -51192,6 +51558,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0057/2021",
       "committee": null,
       "rollCalls": 4,
       "result": "adopted",
@@ -51217,6 +51584,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0059/2021",
       "committee": null,
       "rollCalls": 5,
       "result": "adopted",
@@ -51242,6 +51610,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0063/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -51267,6 +51636,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0064/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -51292,6 +51662,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0065/2021",
       "committee": null,
       "rollCalls": 5,
       "result": "rejected",
@@ -51317,6 +51688,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0067/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -51342,6 +51714,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0068/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -51367,6 +51740,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0071/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -51392,6 +51766,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0073/2021",
       "committee": null,
       "rollCalls": 5,
       "result": "rejected",
@@ -51417,6 +51792,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0074/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -51442,6 +51818,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0075/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -51467,6 +51844,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0076/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -51492,6 +51870,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0078/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -51517,6 +51896,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0080/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -51542,6 +51922,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0081/2021",
       "committee": null,
       "rollCalls": 26,
       "result": "adopted",
@@ -51567,6 +51948,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0082/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -51592,6 +51974,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0086/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -51617,6 +52000,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0087/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -51642,6 +52026,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0095/2021",
       "committee": null,
       "rollCalls": 9,
       "result": "rejected",
@@ -51667,6 +52052,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0096/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -51692,6 +52078,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0097/2021",
       "committee": null,
       "rollCalls": 4,
       "result": "rejected",
@@ -51717,6 +52104,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0098/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -51742,6 +52130,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0100/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -51767,6 +52156,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0101/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -51792,6 +52182,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0104/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -51817,6 +52208,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0105/2021",
       "committee": null,
       "rollCalls": 6,
       "result": "adopted",
@@ -51842,6 +52234,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0106/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -51867,6 +52260,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0107/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -51892,6 +52286,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0108/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -51917,6 +52312,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0109/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -51942,6 +52338,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0110/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -51967,6 +52364,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0111/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -51992,6 +52390,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0113/2021",
       "committee": null,
       "rollCalls": 11,
       "result": "adopted",
@@ -52017,6 +52416,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0124/2021",
       "committee": null,
       "rollCalls": 11,
       "result": "rejected",
@@ -52039,6 +52439,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0149/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52063,6 +52464,7 @@
         "Environment"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0221/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52087,6 +52489,7 @@
         "Digital and tech"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0100/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -52112,6 +52515,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "C9-0104/2021",
       "committee": null,
       "rollCalls": 40,
       "result": "adopted",
@@ -52159,6 +52563,7 @@
         "Transport"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0029/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52255,6 +52660,7 @@
         "Trade"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0054/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52329,6 +52735,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0044/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52353,6 +52760,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0055/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52377,6 +52785,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0056/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52401,6 +52810,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0057/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52425,6 +52835,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0059/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52449,6 +52860,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0065/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52473,6 +52885,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0067/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52497,6 +52910,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0068/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52521,6 +52935,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0069/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52545,6 +52960,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0070/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52569,6 +52985,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0071/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52593,6 +53010,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0072/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52617,6 +53035,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0073/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52641,6 +53060,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0074/2021",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -52665,6 +53085,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0075/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52689,6 +53110,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0076/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52713,6 +53135,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0077/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52737,6 +53160,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0078/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52761,6 +53185,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0079/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52785,6 +53210,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0080/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52809,6 +53235,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0081/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52833,6 +53260,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0082/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52857,6 +53285,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0084/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52881,6 +53310,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0085/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52905,6 +53335,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0086/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52929,6 +53360,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0087/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52953,6 +53385,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0088/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -52977,6 +53410,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0089/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53001,6 +53435,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0090/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53025,6 +53460,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0091/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53049,6 +53485,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0092/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53073,6 +53510,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0093/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53097,6 +53535,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0095/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53121,6 +53560,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0096/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53145,6 +53585,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0097/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53169,6 +53610,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0098/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53193,6 +53635,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0099/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53217,6 +53660,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0101/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53241,6 +53685,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0104/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53265,6 +53710,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0105/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53289,6 +53735,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0106/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53313,6 +53760,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0107/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53337,6 +53785,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0108/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53361,6 +53810,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0109/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53385,6 +53835,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0110/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53409,6 +53860,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0111/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53433,6 +53885,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0113/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53458,6 +53911,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0117/2021",
       "committee": null,
       "rollCalls": 121,
       "result": "adopted",
@@ -53550,6 +54004,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Proposal for a decision",
+      "text": "A9-0123/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53573,6 +54028,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0148/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53596,6 +54052,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0149/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -53621,6 +54078,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0221/2021",
       "committee": null,
       "rollCalls": 37,
       "result": "adopted",
@@ -53743,6 +54201,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0029/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -53817,6 +54276,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0054/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -53840,6 +54300,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0123/2021",
       "committee": null,
       "rollCalls": 7,
       "result": "adopted",
@@ -53985,6 +54446,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0215/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54010,6 +54472,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0213/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54221,6 +54684,7 @@
         "Defence and security"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0025/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54243,6 +54707,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0037/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54267,6 +54732,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0046/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54291,6 +54757,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0048/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54315,6 +54782,7 @@
         "Tax"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0049/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54339,6 +54807,7 @@
         "Rule of law"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0208/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54364,6 +54833,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0100/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54389,6 +54859,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0104/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54438,6 +54909,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0025/2021",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -54461,6 +54933,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0037/2021",
       "committee": null,
       "rollCalls": 56,
       "result": "adopted",
@@ -54486,6 +54959,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0046/2021",
       "committee": null,
       "rollCalls": 44,
       "result": "rejected",
@@ -54511,6 +54985,7 @@
       ],
       "voteType": "Amendments",
       "aside": true,
+      "text": "A9-0048/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54536,6 +55011,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0049/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54561,6 +55037,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0213/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -54586,6 +55063,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0215/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -54611,6 +55089,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0208/2021",
       "committee": null,
       "rollCalls": 11,
       "result": "adopted",
@@ -54635,6 +55114,7 @@
         "Economy"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0026/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54659,6 +55139,7 @@
         "Economy"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0036/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54935,6 +55416,7 @@
         "Tax"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0015/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -54960,6 +55442,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0016/2021",
       "committee": null,
       "rollCalls": 110,
       "result": "adopted",
@@ -54982,6 +55465,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0018/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -55006,6 +55490,7 @@
         "Climate"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0019/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -55031,6 +55516,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0026/2021",
       "committee": null,
       "rollCalls": 44,
       "result": "adopted",
@@ -55056,6 +55542,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0036/2021",
       "committee": null,
       "rollCalls": 68,
       "result": "adopted",
@@ -55130,6 +55617,7 @@
         "Gender equality"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0014/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -55155,6 +55643,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0196/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -55180,6 +55669,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0014/2021",
       "committee": null,
       "rollCalls": 28,
       "result": "adopted",
@@ -55206,6 +55696,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0015/2021",
       "committee": null,
       "rollCalls": 7,
       "result": "adopted",
@@ -55229,6 +55720,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0018/2021",
       "committee": null,
       "rollCalls": 65,
       "result": "rejected",
@@ -55254,6 +55746,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0019/2021",
       "committee": null,
       "rollCalls": 27,
       "result": "rejected",
@@ -55277,6 +55770,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0203/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -55302,6 +55796,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0014/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -55324,6 +55819,7 @@
       "body": "parliament",
       "bodyLabel": "European Parliament",
       "topics": [],
+      "text": "A9-0203/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -55425,6 +55921,7 @@
         "Gender equality"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0114/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -55686,6 +56183,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0208/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -55711,6 +56209,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0114/2021",
       "committee": null,
       "rollCalls": 88,
       "result": "adopted",
@@ -55733,6 +56232,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "C9-0004/2021",
       "committee": null,
       "rollCalls": 6,
       "result": "adopted",
@@ -55757,6 +56257,7 @@
         "Transport"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0420/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -55824,6 +56325,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0214/2020",
       "committee": null,
       "rollCalls": 4,
       "result": "adopted",
@@ -55987,6 +56489,7 @@
       "body": "parliament",
       "bodyLabel": "European Parliament",
       "topics": [],
+      "text": "A9-0214/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -56010,6 +56513,7 @@
       "topics": [],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0004/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56034,6 +56538,7 @@
       "topics": [],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0420/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56105,6 +56610,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0246/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56129,6 +56635,7 @@
         "Housing"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0247/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56177,6 +56684,7 @@
         "Tax"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0052/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56199,6 +56707,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0269/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56385,6 +56894,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0270/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56409,6 +56919,7 @@
         "Transport"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0251/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56433,6 +56944,7 @@
         "Education and culture"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0210/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56455,6 +56967,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0248/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56504,6 +57017,7 @@
         "Digital and tech"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0001/2021",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56550,6 +57064,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0266/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56574,6 +57089,7 @@
         "Defence and security"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0265/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56598,6 +57114,7 @@
         "Human rights"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0259/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56621,6 +57138,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0246/2020",
       "committee": null,
       "rollCalls": 10,
       "result": "adopted",
@@ -56646,6 +57164,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0247/2020",
       "committee": null,
       "rollCalls": 30,
       "result": "rejected",
@@ -56669,6 +57188,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0269/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -56694,6 +57214,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0052/2021",
       "committee": null,
       "rollCalls": 25,
       "result": "adopted",
@@ -56814,6 +57335,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0001/2021",
       "committee": null,
       "rollCalls": 12,
       "result": "adopted",
@@ -56839,6 +57361,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0210/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -56862,6 +57385,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0248/2020",
       "committee": null,
       "rollCalls": 26,
       "result": "adopted",
@@ -56887,6 +57411,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0251/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -56912,6 +57437,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0259/2020",
       "committee": null,
       "rollCalls": 63,
       "result": "adopted",
@@ -56937,6 +57463,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0265/2020",
       "committee": null,
       "rollCalls": 46,
       "result": "adopted",
@@ -56960,6 +57487,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0266/2020",
       "committee": null,
       "rollCalls": 44,
       "result": "adopted",
@@ -56983,6 +57511,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0270/2020",
       "committee": null,
       "rollCalls": 45,
       "result": "rejected",
@@ -57032,6 +57561,7 @@
         "Fisheries"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0396/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -57057,6 +57587,7 @@
         "Transport"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0397/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -57081,6 +57612,7 @@
         "United Kingdom"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0398/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -57105,6 +57637,7 @@
         "United Kingdom"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0399/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -57153,6 +57686,7 @@
       "topics": [],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0187/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -57222,6 +57756,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0233/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -57295,6 +57830,7 @@
         "Environment"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0401/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -57319,6 +57855,7 @@
         "Education and culture"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0400/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -57341,6 +57878,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "B9-0421/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -57363,6 +57901,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "B9-0403/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -57507,6 +58046,7 @@
         "Gender equality"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0402/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -57529,6 +58069,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0240/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -57605,6 +58146,7 @@
         "Transport"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0379/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -57723,6 +58265,7 @@
       "topics": [],
       "voteType": "Amendments",
       "aside": true,
+      "text": "A9-0187/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -57746,6 +58289,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0233/2020",
       "committee": null,
       "rollCalls": 90,
       "result": "adopted",
@@ -57768,6 +58312,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0238/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -57791,6 +58336,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0240/2020",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -57813,6 +58359,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0245/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -57886,6 +58433,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0400/2020",
       "committee": null,
       "rollCalls": 5,
       "result": "rejected",
@@ -57911,6 +58459,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0401/2020",
       "committee": null,
       "rollCalls": 39,
       "result": "rejected",
@@ -57936,6 +58485,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0402/2020",
       "committee": null,
       "rollCalls": 7,
       "result": "adopted",
@@ -57959,6 +58509,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0403/2020",
       "committee": null,
       "rollCalls": 48,
       "result": "adopted",
@@ -57982,6 +58533,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0421/2020",
       "committee": null,
       "rollCalls": 49,
       "result": "adopted",
@@ -58005,6 +58557,7 @@
       "topics": [
         "Food and farming"
       ],
+      "text": "A9-0101/2020",
       "committee": null,
       "rollCalls": 5,
       "result": "rejected",
@@ -58102,6 +58655,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0238/2020",
       "committee": null,
       "rollCalls": 10,
       "result": "rejected",
@@ -58125,6 +58679,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0245/2020",
       "committee": null,
       "rollCalls": 11,
       "result": "adopted",
@@ -58173,6 +58728,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0396/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58199,6 +58755,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0397/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58225,6 +58782,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0398/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58251,6 +58809,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0399/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58370,6 +58929,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0379/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58392,6 +58952,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0226/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58488,6 +59049,7 @@
         "United Kingdom"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0345/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -58512,6 +59074,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0352/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58536,6 +59099,7 @@
         "Türkiye"
       ],
       "voteType": "Motion for a resolution",
+      "text": "RC-B9-0355/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58631,6 +59195,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0212/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58655,6 +59220,7 @@
         "Consumers"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0207/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58679,6 +59245,7 @@
         "Disinformation"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0205/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58703,6 +59270,7 @@
         "Consumers"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0209/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58774,6 +59342,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0208/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -58796,6 +59365,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0211/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58820,6 +59390,7 @@
         "Trade"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0216/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -58843,6 +59414,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0226/2020",
       "committee": null,
       "rollCalls": 130,
       "result": "rejected",
@@ -58936,6 +59508,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "RC-B9-0355/2020",
       "committee": null,
       "rollCalls": 9,
       "result": "adopted",
@@ -58961,6 +59534,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0205/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -58986,6 +59560,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0207/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -59011,6 +59586,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0208/2020",
       "committee": null,
       "rollCalls": 19,
       "result": "rejected",
@@ -59036,6 +59612,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0209/2020",
       "committee": null,
       "rollCalls": 10,
       "result": "adopted",
@@ -59059,6 +59636,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0211/2020",
       "committee": null,
       "rollCalls": 78,
       "result": "rejected",
@@ -59082,6 +59660,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0212/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -59107,6 +59686,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0216/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -59252,6 +59832,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0352/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -59278,6 +59859,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0345/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -59327,6 +59909,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0196/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -59349,6 +59932,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0198/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -59371,6 +59955,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0203/2020",
       "committee": null,
       "rollCalls": 60,
       "result": "adopted",
@@ -59420,6 +60005,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0196/2020",
       "committee": null,
       "rollCalls": 68,
       "result": "adopted",
@@ -59443,6 +60029,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0198/2020",
       "committee": null,
       "rollCalls": 14,
       "result": "adopted",
@@ -62590,6 +63177,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A8-0200/2019",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -62615,6 +63203,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A8-0199/2019",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -62638,6 +63227,7 @@
       "topics": [
         "Food and farming"
       ],
+      "text": "A8-0198/2019",
       "committee": null,
       "rollCalls": 80,
       "result": "adopted",
@@ -62662,6 +63252,7 @@
         "Gender equality"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0145/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -62687,6 +63278,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A8-0200/2019",
       "committee": null,
       "rollCalls": 181,
       "result": "adopted",
@@ -62712,6 +63304,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A8-0199/2019",
       "committee": null,
       "rollCalls": 58,
       "result": "adopted",
@@ -62737,6 +63330,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0145/2020",
       "committee": null,
       "rollCalls": 39,
       "result": "adopted",
@@ -62761,6 +63355,7 @@
         "Environment"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0179/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -62786,6 +63381,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A8-0200/2019",
       "committee": null,
       "rollCalls": 405,
       "result": "adopted",
@@ -62810,6 +63406,7 @@
         "Energy"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0020/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -62835,6 +63432,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0179/2020",
       "committee": null,
       "rollCalls": 89,
       "result": "adopted",
@@ -62907,6 +63505,7 @@
         "Belarus"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0167/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -62978,6 +63577,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A8-0200/2019",
       "committee": null,
       "rollCalls": 15,
       "result": "adopted",
@@ -63003,6 +63603,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A8-0199/2019",
       "committee": null,
       "rollCalls": 24,
       "result": "adopted",
@@ -63027,6 +63628,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0189/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -63051,6 +63653,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0188/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -63100,6 +63703,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0020/2020",
       "committee": null,
       "rollCalls": 52,
       "result": "adopted",
@@ -63291,6 +63895,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0167/2020",
       "committee": null,
       "rollCalls": 34,
       "result": "adopted",
@@ -63315,6 +63920,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0189/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63339,6 +63945,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0188/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63409,6 +64016,7 @@
         "Economy"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0155/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63457,6 +64065,7 @@
         "Rule of law"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0309/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63481,6 +64090,7 @@
         "Digital and tech"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0161/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63528,6 +64138,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "C9-0211/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63552,6 +64163,7 @@
         "Transport"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0212/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63574,6 +64186,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "C9-0286/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63669,6 +64282,7 @@
         "Environment"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0154/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63693,6 +64307,7 @@
         "Trade"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0160/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63717,6 +64332,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0162/2020",
       "committee": null,
       "rollCalls": 73,
       "result": "adopted",
@@ -63741,6 +64357,7 @@
         "Rule of law"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0170/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63812,6 +64429,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0155/2020",
       "committee": null,
       "rollCalls": 5,
       "result": "rejected",
@@ -63837,6 +64455,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0161/2020",
       "committee": null,
       "rollCalls": 15,
       "result": "adopted",
@@ -63861,6 +64480,7 @@
         "Ukraine"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0164/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63886,6 +64506,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0309/2020",
       "committee": null,
       "rollCalls": 50,
       "result": "rejected",
@@ -63909,6 +64530,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "C9-0211/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63934,6 +64556,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "C9-0212/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -63959,6 +64582,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0154/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -63984,6 +64608,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0160/2020",
       "committee": null,
       "rollCalls": 44,
       "result": "rejected",
@@ -64009,6 +64634,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0162/2020",
       "committee": null,
       "rollCalls": 113,
       "result": "adopted",
@@ -64034,6 +64660,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0164/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -64059,6 +64686,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0170/2020",
       "committee": null,
       "rollCalls": 35,
       "result": "rejected",
@@ -64198,6 +64826,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0211/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64223,6 +64852,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0212/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64248,6 +64878,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0286/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64273,6 +64904,7 @@
         "Rule of law"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0138/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64319,6 +64951,7 @@
         "Environment"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0242/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64341,6 +64974,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0147/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64365,6 +64999,7 @@
         "Energy"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0134/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64389,6 +65024,7 @@
         "Public health"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0142/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64435,6 +65071,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0186/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64531,6 +65168,7 @@
         "Türkiye"
       ],
       "voteType": "Motion for a resolution",
+      "text": "RC-B9-0260/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64555,6 +65193,7 @@
         "Belarus"
       ],
       "voteType": "Motion for a resolution",
+      "text": "RC-B9-0271/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64579,6 +65218,7 @@
         "Russia"
       ],
       "voteType": "Motion for a resolution",
+      "text": "RC-B9-0280/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64669,6 +65309,7 @@
         "The EU budget"
       ],
       "voteType": "Draft Council act",
+      "text": "A9-0146/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64691,6 +65332,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0148/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -64716,6 +65358,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0134/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -64738,6 +65381,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0135/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -64762,6 +65406,7 @@
         "Georgia"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0136/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64786,6 +65431,7 @@
         "Defence and security"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0137/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -64812,6 +65458,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0138/2020",
       "committee": null,
       "rollCalls": 85,
       "result": "rejected",
@@ -64837,6 +65484,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A9-0139/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -64862,6 +65510,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0142/2020",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -64884,6 +65533,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A9-0144/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -64907,6 +65557,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0147/2020",
       "committee": null,
       "rollCalls": 24,
       "result": "adopted",
@@ -64932,6 +65583,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0242/2020",
       "committee": null,
       "rollCalls": 4,
       "result": "rejected",
@@ -64957,6 +65609,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "C9-0186/2020",
       "committee": null,
       "rollCalls": 11,
       "result": "adopted",
@@ -64982,6 +65635,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "RC-B9-0260/2020",
       "committee": null,
       "rollCalls": 10,
       "result": "adopted",
@@ -65007,6 +65661,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "RC-B9-0271/2020",
       "committee": null,
       "rollCalls": 14,
       "result": "adopted",
@@ -65032,6 +65687,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "RC-B9-0280/2020",
       "committee": null,
       "rollCalls": 5,
       "result": "adopted",
@@ -65056,6 +65712,7 @@
         "Sahel"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0129/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65079,6 +65736,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0135/2020",
       "committee": null,
       "rollCalls": 71,
       "result": "adopted",
@@ -65104,6 +65762,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0136/2020",
       "committee": null,
       "rollCalls": 21,
       "result": "adopted",
@@ -65129,6 +65788,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0137/2020",
       "committee": null,
       "rollCalls": 61,
       "result": "adopted",
@@ -65154,6 +65814,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0139/2020",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -65178,6 +65839,7 @@
         "Environment"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0143/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65201,6 +65863,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0144/2020",
       "committee": null,
       "rollCalls": 29,
       "result": "adopted",
@@ -65226,6 +65889,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0146/2020",
       "committee": null,
       "rollCalls": 31,
       "result": "adopted",
@@ -65249,6 +65913,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0148/2020",
       "committee": null,
       "rollCalls": 13,
       "result": "adopted",
@@ -65320,6 +65985,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0129/2020",
       "committee": null,
       "rollCalls": 4,
       "result": "adopted",
@@ -65345,6 +66011,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0143/2020",
       "committee": null,
       "rollCalls": 16,
       "result": "adopted",
@@ -65370,6 +66037,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0186/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65465,6 +66133,7 @@
         "Jobs and workers"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0124/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65489,6 +66158,7 @@
         "Justice and policing"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0131/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65514,6 +66184,7 @@
         "Migration"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0127/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65563,6 +66234,7 @@
         "Environment"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0222/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65587,6 +66259,7 @@
         "Energy"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0122/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65631,6 +66304,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "B9-0203/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65655,6 +66329,7 @@
         "Justice and policing"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0207/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65679,6 +66354,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0161/2020",
       "committee": null,
       "rollCalls": 6,
       "result": "adopted",
@@ -65703,6 +66379,7 @@
         "Food and farming"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0185/2020",
       "committee": null,
       "rollCalls": 7,
       "result": "adopted",
@@ -65727,6 +66404,7 @@
         "Public health"
       ],
       "voteType": "Motion for a resolution",
+      "text": "RC-B9-0216/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65749,6 +66427,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0081/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65771,6 +66450,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0118/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65793,6 +66473,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "A9-0103/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65817,6 +66498,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0122/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -65842,6 +66524,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0124/2020",
       "committee": null,
       "rollCalls": 26,
       "result": "adopted",
@@ -65868,6 +66551,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0127/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -65893,6 +66577,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0131/2020",
       "committee": null,
       "rollCalls": 6,
       "result": "adopted",
@@ -65918,6 +66603,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0122/2020",
       "committee": null,
       "rollCalls": 14,
       "result": "rejected",
@@ -65941,6 +66627,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0203/2020",
       "committee": null,
       "rollCalls": 4,
       "result": "adopted",
@@ -65966,6 +66653,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0207/2020",
       "committee": null,
       "rollCalls": 40,
       "result": "adopted",
@@ -65991,6 +66679,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0222/2020",
       "committee": null,
       "rollCalls": 21,
       "result": "adopted",
@@ -66016,6 +66705,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "C9-0142/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -66066,6 +66756,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "RC-B9-0216/2020",
       "committee": null,
       "rollCalls": 47,
       "result": "adopted",
@@ -66259,6 +66950,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0081/2020",
       "committee": null,
       "rollCalls": 27,
       "result": "adopted",
@@ -66282,6 +66974,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0103/2020",
       "committee": null,
       "rollCalls": 17,
       "result": "adopted",
@@ -66305,6 +66998,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0118/2020",
       "committee": null,
       "rollCalls": 27,
       "result": "adopted",
@@ -66330,6 +67024,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0122/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "rejected",
@@ -66355,6 +67050,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0161/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -66380,6 +67076,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0185/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -66404,6 +67101,7 @@
         "Economy"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0026/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -66428,6 +67126,7 @@
         "Western Balkans"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0091/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -66452,6 +67151,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0110/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -66568,6 +67268,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "B9-0192/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -66614,6 +67315,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0128/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -66638,6 +67340,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0134/2020",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -66663,6 +67366,7 @@
       ],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "C9-0142/2020",
       "committee": null,
       "rollCalls": 5,
       "result": "adopted",
@@ -66685,6 +67389,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "RC-B9-0166/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -66805,6 +67510,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "B9-0123/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -66828,6 +67534,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0192/2020",
       "committee": null,
       "rollCalls": 11,
       "result": "adopted",
@@ -66852,6 +67559,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0113/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -66876,6 +67584,7 @@
         "United Kingdom"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0117/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -66898,6 +67607,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Motion for a resolution",
+      "text": "B9-0170/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -66970,6 +67680,7 @@
         "Disinformation"
       ],
       "voteType": "Proposal for a decision",
+      "text": "B9-0190/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -66994,6 +67705,7 @@
         "Digital and tech"
       ],
       "voteType": "Proposal for a decision",
+      "text": "B9-0189/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -67019,6 +67731,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0026/2020",
       "committee": null,
       "rollCalls": 42,
       "result": "rejected",
@@ -67044,6 +67757,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0091/2020",
       "committee": null,
       "rollCalls": 49,
       "result": "adopted",
@@ -67069,6 +67783,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "A9-0110/2020",
       "committee": null,
       "rollCalls": 46,
       "result": "adopted",
@@ -67092,6 +67807,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "RC-B9-0166/2020",
       "committee": null,
       "rollCalls": 21,
       "result": "adopted",
@@ -67382,6 +68098,7 @@
       "topics": [],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B9-0123/2020",
       "committee": null,
       "rollCalls": 34,
       "result": "adopted",
@@ -67407,6 +68124,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0117/2020",
       "committee": null,
       "rollCalls": 39,
       "result": "rejected",
@@ -67550,6 +68268,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0190/2020",
       "committee": null,
       "rollCalls": 15,
       "result": "rejected",
@@ -67575,6 +68294,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0189/2020",
       "committee": null,
       "rollCalls": 15,
       "result": "rejected",
@@ -67626,6 +68346,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "A9-0113/2020",
       "committee": null,
       "rollCalls": 4,
       "result": "rejected",
@@ -67649,6 +68370,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0170/2020",
       "committee": null,
       "rollCalls": 27,
       "result": "rejected",
@@ -67674,6 +68396,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0128/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -67699,6 +68422,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0134/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -67724,6 +68448,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0142/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -67748,6 +68473,7 @@
         "Food and farming"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0101/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -67772,6 +68498,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "B9-0158/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -67796,6 +68523,7 @@
         "Public health"
       ],
       "voteType": "Single vote",
+      "text": "C9-0119/2020",
       "committee": null,
       "rollCalls": 4,
       "result": "adopted",
@@ -67820,6 +68548,7 @@
         "Transport"
       ],
       "voteType": "Single vote",
+      "text": "C9-0123/2020",
       "committee": null,
       "rollCalls": 9,
       "result": "adopted",
@@ -67844,6 +68573,7 @@
         "Transport"
       ],
       "voteType": "Single vote",
+      "text": "C9-0124/2020",
       "committee": null,
       "rollCalls": 11,
       "result": "adopted",
@@ -67868,6 +68598,7 @@
         "Transport"
       ],
       "voteType": "Single vote",
+      "text": "C9-0125/2020",
       "committee": null,
       "rollCalls": 12,
       "result": "adopted",
@@ -67890,6 +68621,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Single vote",
+      "text": "C9-0126/2020",
       "committee": null,
       "rollCalls": 6,
       "result": "adopted",
@@ -67914,6 +68646,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0069/2020",
       "committee": null,
       "rollCalls": 16,
       "result": "adopted",
@@ -67938,6 +68671,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0021/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -67962,6 +68696,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0038/2020",
       "committee": null,
       "rollCalls": 5,
       "result": "adopted",
@@ -67986,6 +68721,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0027/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -68010,6 +68746,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0031/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -68034,6 +68771,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0078/2020",
       "committee": null,
       "rollCalls": 7,
       "result": "adopted",
@@ -68058,6 +68796,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0071/2020",
       "committee": null,
       "rollCalls": 8,
       "result": "adopted",
@@ -68082,6 +68821,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0028/2020",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -68106,6 +68846,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0029/2020",
       "committee": null,
       "rollCalls": 4,
       "result": "adopted",
@@ -68130,6 +68871,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0043/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68154,6 +68896,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0057/2020",
       "committee": null,
       "rollCalls": 14,
       "result": "adopted",
@@ -68178,6 +68921,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0040/2020",
       "committee": null,
       "rollCalls": 5,
       "result": "adopted",
@@ -68202,6 +68946,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0051/2020",
       "committee": null,
       "rollCalls": 4,
       "result": "adopted",
@@ -68226,6 +68971,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0070/2020",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -68250,6 +68996,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0073/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68274,6 +69021,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0064/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68298,6 +69046,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0033/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68322,6 +69071,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0035/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68346,6 +69096,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0076/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68370,6 +69121,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0048/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68394,6 +69146,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0047/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68418,6 +69171,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0066/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68442,6 +69196,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0074/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68466,6 +69221,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0068/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68490,6 +69246,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0065/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68514,6 +69271,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0039/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -68538,6 +69296,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0061/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68562,6 +69321,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0062/2020",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -68586,6 +69346,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0072/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68610,6 +69371,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0067/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68634,6 +69396,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0041/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68658,6 +69421,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0063/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -68682,6 +69446,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0056/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68706,6 +69471,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0075/2020",
       "committee": null,
       "rollCalls": 3,
       "result": "adopted",
@@ -68730,6 +69496,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0058/2020",
       "committee": null,
       "rollCalls": 2,
       "result": "adopted",
@@ -68754,6 +69521,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0060/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68778,6 +69546,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0042/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68802,6 +69571,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0059/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68826,6 +69596,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0052/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68850,6 +69621,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0050/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68874,6 +69646,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0054/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68898,6 +69671,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0077/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68922,6 +69696,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0053/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68970,6 +69745,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0049/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -68994,6 +69770,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0044/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69018,6 +69795,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0032/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69042,6 +69820,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0034/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69066,6 +69845,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0046/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69090,6 +69870,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0030/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69114,6 +69895,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0055/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69138,6 +69920,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A9-0045/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69185,6 +69968,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B9-0158/2020",
       "committee": null,
       "rollCalls": 13,
       "result": "rejected",
@@ -69207,6 +69991,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Single vote",
+      "text": "C9-0133/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69424,6 +70209,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0069/2020",
       "committee": null,
       "rollCalls": 27,
       "result": "adopted",
@@ -69448,6 +70234,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0021/2020",
       "committee": null,
       "rollCalls": 64,
       "result": "adopted",
@@ -69472,6 +70259,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0038/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69496,6 +70284,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0027/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69520,6 +70309,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0031/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69544,6 +70334,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0078/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69568,6 +70359,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0071/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69592,6 +70384,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0028/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69616,6 +70409,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0029/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69640,6 +70434,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0043/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69664,6 +70459,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0057/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69688,6 +70484,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0040/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69712,6 +70509,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0051/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69736,6 +70534,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0070/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69760,6 +70559,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0073/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69784,6 +70584,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0064/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69808,6 +70609,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0033/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69832,6 +70634,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0035/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69856,6 +70659,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0076/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69880,6 +70684,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0048/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69904,6 +70709,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0047/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69928,6 +70734,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0066/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69952,6 +70759,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0074/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -69976,6 +70784,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0068/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70000,6 +70809,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0065/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70024,6 +70834,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0039/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70048,6 +70859,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0061/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70072,6 +70884,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0062/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70096,6 +70909,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0072/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70120,6 +70934,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0067/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70144,6 +70959,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0041/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70168,6 +70984,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0063/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70192,6 +71009,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0056/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70216,6 +71034,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0075/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70240,6 +71059,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0058/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70264,6 +71084,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0060/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70288,6 +71109,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0042/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70312,6 +71134,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0059/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70336,6 +71159,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0052/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70360,6 +71184,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0050/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70384,6 +71209,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0054/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70408,6 +71234,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0077/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70432,6 +71259,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0053/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70456,6 +71284,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0049/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70480,6 +71309,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0044/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70504,6 +71334,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0032/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70528,6 +71359,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0034/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70552,6 +71384,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0046/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70576,6 +71409,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0030/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70600,6 +71434,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0055/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70624,6 +71459,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A9-0045/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70769,6 +71605,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0119/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70794,6 +71631,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0123/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70819,6 +71657,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0124/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70844,6 +71683,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0125/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70869,6 +71709,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0126/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70894,6 +71735,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0133/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70918,6 +71760,7 @@
         "Migration"
       ],
       "voteType": "Single vote",
+      "text": "C9-0092/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70942,6 +71785,7 @@
         "Fisheries"
       ],
       "voteType": "Single vote",
+      "text": "C9-0093/2020",
       "committee": null,
       "rollCalls": 17,
       "result": "adopted",
@@ -70966,6 +71810,7 @@
         "Public health"
       ],
       "voteType": "Single vote",
+      "text": "C9-0094/2020",
       "committee": null,
       "rollCalls": 5,
       "result": "adopted",
@@ -70990,6 +71835,7 @@
         "Public health"
       ],
       "voteType": "Single vote",
+      "text": "C9-0095/2020",
       "committee": null,
       "rollCalls": 4,
       "result": "adopted",
@@ -71014,6 +71860,7 @@
         "Public health"
       ],
       "voteType": "Single vote",
+      "text": "C9-0096/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71038,6 +71885,7 @@
         "Public health"
       ],
       "voteType": "Single vote",
+      "text": "C9-0097/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71062,6 +71910,7 @@
         "Public health"
       ],
       "voteType": "Single vote",
+      "text": "C9-0098/2020",
       "committee": null,
       "rollCalls": 5,
       "result": "adopted",
@@ -71111,6 +71960,7 @@
         "Public health"
       ],
       "voteType": "Single vote",
+      "text": "C9-0109/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71135,6 +71985,7 @@
         "Public health"
       ],
       "voteType": "Single vote",
+      "text": "RC-B9-0143/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71160,6 +72011,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0092/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71185,6 +72037,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0093/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71210,6 +72063,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0094/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71235,6 +72089,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0095/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71258,6 +72113,7 @@
       "topics": [
         "Public health"
       ],
+      "text": "C9-0096/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71283,6 +72139,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0097/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71308,6 +72165,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0098/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71333,6 +72191,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0109/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71358,6 +72217,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "RC-B9-0143/2020",
       "committee": null,
       "rollCalls": 107,
       "result": "rejected",

@@ -599,6 +599,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A10-0097/2025",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -627,6 +628,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0266/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -654,6 +656,7 @@
       "topics": [],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0276/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -1140,6 +1143,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "C10-0258/2026",
       "committee": null,
       "rollCalls": 3,
       "result": "rejected",
@@ -1165,6 +1169,7 @@
         "Public health"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0272/2025",
       "committee": {
         "code": "SANT",
         "label": "Public Health",
@@ -1248,6 +1253,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0272/2025",
       "committee": {
         "code": "SANT",
         "label": "Public Health",
@@ -1969,6 +1975,7 @@
         "Climate"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0230/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -2105,6 +2112,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0093/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -2375,6 +2383,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0104/2026",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -2407,6 +2416,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0468/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -2439,6 +2449,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0468/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -2471,6 +2482,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0468/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -2500,6 +2512,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "RC-B10-0482/2026",
       "committee": null,
       "rollCalls": 9,
       "result": "adopted",
@@ -2525,6 +2538,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "RC-B10-0482/2026",
       "committee": null,
       "rollCalls": 9,
       "result": "rejected",
@@ -2550,6 +2564,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "RC-B10-0482/2026",
       "committee": null,
       "rollCalls": 9,
       "result": "rejected",
@@ -2575,6 +2590,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "RC-B10-0482/2026",
       "committee": null,
       "rollCalls": 9,
       "result": "rejected",
@@ -2600,6 +2616,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "RC-B10-0482/2026",
       "committee": null,
       "rollCalls": 9,
       "result": "rejected",
@@ -2627,6 +2644,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0104/2026",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -2709,6 +2727,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A10-0276/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -2739,6 +2758,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0468/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -2769,6 +2789,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "C10-0258/2026",
       "committee": null,
       "rollCalls": 23,
       "result": "adopted",
@@ -2817,6 +2838,7 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
+      "text": "RC-B10-0482/2026",
       "committee": null,
       "rollCalls": 9,
       "result": "rejected",
@@ -3202,6 +3224,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0266/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -3494,6 +3517,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0435/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -3525,6 +3549,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0435/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -3556,6 +3581,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B10-0435/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -3586,6 +3612,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0435/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -3617,6 +3644,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0423/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -3648,6 +3676,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0423/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -3679,6 +3708,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0423/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -3710,6 +3740,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B10-0423/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -3740,6 +3771,7 @@
       ],
       "voteType": "Part of the text",
       "aside": true,
+      "text": "B10-0423/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -3770,6 +3802,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0423/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -3801,6 +3834,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0423/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -3832,6 +3866,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0423/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -3937,6 +3972,7 @@
       ],
       "voteType": "Amendment",
       "aside": true,
+      "text": "B10-0435/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -4872,6 +4908,7 @@
         "Defence and security"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0271/2025",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -4903,6 +4940,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0271/2025",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -4933,6 +4971,7 @@
         "Defence and security"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0273/2025",
       "committee": {
         "code": "SEDE",
         "label": "Security and Defence",
@@ -4964,6 +5003,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0273/2025",
       "committee": {
         "code": "SEDE",
         "label": "Security and Defence",
@@ -5380,6 +5420,7 @@
         "Transport"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0098/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -5657,6 +5698,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0230/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -5739,6 +5781,7 @@
       "topics": [],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "C10-0178/2026",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -5894,6 +5937,7 @@
       "topics": [],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "C10-0178/2026",
       "committee": null,
       "rollCalls": 28,
       "result": "rejected",
@@ -6443,6 +6487,7 @@
       "topics": [],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C10-0178/2026",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -6810,6 +6855,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A10-0158/2025",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -6839,6 +6885,7 @@
       "topics": [],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0158/2025",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -7121,6 +7168,7 @@
       "topics": [],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A10-0048/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -7149,6 +7197,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A10-0048/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -7178,6 +7227,7 @@
       "topics": [],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0048/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -7588,6 +7638,7 @@
         "Food and farming"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0161/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -7612,6 +7663,7 @@
         "Trade"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0070/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -7640,6 +7692,7 @@
         "Trade"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0069/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -7670,6 +7723,7 @@
         "Digital and tech"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0073/2026",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -7859,6 +7913,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A10-0069/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -7890,6 +7945,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A10-0073/2026",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -8532,6 +8588,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A10-0061/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -9128,6 +9185,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0093/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -9183,6 +9241,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A10-0098/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -9212,6 +9271,7 @@
         "Transport"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0098/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -9241,6 +9301,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0104/2026",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -9271,6 +9332,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0104/2026",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -9826,6 +9888,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A9-0147/2022",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -9855,6 +9918,7 @@
         "Trade"
       ],
       "voteType": "Commission proposal",
+      "text": "A9-0147/2022",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -9885,6 +9949,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A9-0147/2022",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -9913,6 +9978,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A10-0104/2025",
       "committee": {
         "code": "AGRI",
         "label": "Agriculture and Rural Development",
@@ -10314,6 +10380,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A9-0048/2024",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -10344,6 +10411,7 @@
         "Rule of law"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0048/2024",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -10428,6 +10496,7 @@
       "topics": [],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A10-0048/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -10483,6 +10552,7 @@
       ],
       "voteType": "Adjournment request",
       "aside": true,
+      "text": "A10-0070/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -10512,6 +10582,7 @@
         "Trade"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0070/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -10542,6 +10613,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0070/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -10573,6 +10645,7 @@
       ],
       "voteType": "Adjournment request",
       "aside": true,
+      "text": "A10-0069/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -10602,6 +10675,7 @@
         "Trade"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0069/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -10632,6 +10706,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0069/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -10662,6 +10737,7 @@
         "Digital and tech"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0073/2026",
       "committee": {
         "code": "IMCO",
         "label": "Internal Market and Consumer Protection",
@@ -10688,6 +10764,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A10-0040/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -10922,6 +10999,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "C10-0351/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -10948,6 +11026,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "C10-0351/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -11156,6 +11235,7 @@
       "topics": [],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0040/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -11184,6 +11264,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A10-0040/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -11462,6 +11543,7 @@
       "topics": [],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A10-0126/2025",
       "committee": {
         "code": "JURI",
         "label": "Legal Affairs",
@@ -11490,6 +11572,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A10-0126/2025",
       "committee": {
         "code": "JURI",
         "label": "Legal Affairs",
@@ -11519,6 +11602,7 @@
       "topics": [],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A10-0045/2025",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -11548,6 +11632,7 @@
       "topics": [],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0045/2025",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -11576,6 +11661,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A10-0045/2025",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -12384,6 +12470,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A10-0259/2025",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -12410,6 +12497,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A10-0255/2025",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -12439,6 +12527,7 @@
       "topics": [],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0255/2025",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -12496,6 +12585,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A10-0254/2025",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -12526,6 +12616,7 @@
         "Food and farming"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0254/2025",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -12556,6 +12647,7 @@
         "Climate"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0223/2025",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -12587,6 +12679,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0223/2025",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -13164,6 +13257,7 @@
         "Public health"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0272/2025",
       "committee": {
         "code": "SANT",
         "label": "Public Health",
@@ -13194,6 +13288,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0272/2025",
       "committee": {
         "code": "SANT",
         "label": "Public Health",
@@ -13547,6 +13642,7 @@
       "topics": [],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A10-0259/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -13570,6 +13666,7 @@
       "topics": [],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A10-0255/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -13595,6 +13692,7 @@
         "Energy"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0195/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -13623,6 +13721,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0195/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -13672,6 +13771,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "C10-0263/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -13698,6 +13798,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "C10-0263/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -13927,6 +14028,7 @@
       "topics": [],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A10-0197/2025",
       "committee": {
         "code": "JURI",
         "label": "Legal Affairs",
@@ -13955,6 +14057,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A10-0197/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -13980,6 +14083,7 @@
       "topics": [],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0197/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -14030,6 +14134,7 @@
         "Food and farming"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0164/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -14100,6 +14205,7 @@
         "Food and farming"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0254/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -14650,6 +14756,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "C10-0263/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -14676,6 +14783,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "C10-0263/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -15003,6 +15111,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A10-0084/2025",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -15033,6 +15142,7 @@
         "Defence and security"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0084/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -15060,6 +15170,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0084/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -15495,6 +15606,7 @@
       "topics": [],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A10-0197/2025",
       "committee": {
         "code": "JURI",
         "label": "Legal Affairs",
@@ -15522,6 +15634,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A10-0197/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -15546,6 +15659,7 @@
       "topics": [],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0197/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -15773,6 +15887,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A10-0223/2025",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -15802,6 +15917,7 @@
         "Climate"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0223/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -15828,6 +15944,7 @@
       ],
       "voteType": "Motion to reject",
       "aside": true,
+      "text": "A10-0223/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "rejected",
@@ -16272,6 +16389,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A9-0223/2022",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -16296,6 +16414,7 @@
         "Digital and tech"
       ],
       "voteType": "Provisional agreement",
+      "text": "A9-0045/2024",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -16321,6 +16440,7 @@
       ],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A10-0175/2025",
       "committee": {
         "code": "AGRI",
         "label": "Agriculture and Rural Development",
@@ -16350,6 +16470,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0175/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -16401,6 +16522,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0018/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -16425,6 +16547,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0019/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -16449,6 +16572,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0020/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -16591,6 +16715,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Provisional agreement",
+      "text": "A10-0029/2024",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -16878,6 +17003,7 @@
         "Food and farming"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0161/2025",
       "committee": null,
       "rollCalls": 22,
       "result": "adopted",
@@ -16998,6 +17124,7 @@
         "Food and farming"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0164/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -18650,6 +18777,7 @@
       ],
       "voteType": "Request to vote on amendments",
       "aside": true,
+      "text": "A10-0079/2025",
       "committee": {
         "code": "ITRE",
         "label": "Industry, Research and Energy",
@@ -18680,6 +18808,7 @@
         "Energy"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0079/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -18707,6 +18836,7 @@
       ],
       "voteType": "Adjournment request",
       "aside": true,
+      "text": "A10-0113/2025",
       "committee": {
         "code": "ECON",
         "label": "Economic and Monetary Affairs",
@@ -18736,6 +18866,7 @@
         "Economy"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0113/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -18836,6 +18967,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A10-0104/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -18979,6 +19111,7 @@
         "Egypt"
       ],
       "voteType": "Provisional agreement",
+      "text": "A10-0037/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -19165,6 +19298,7 @@
       "bodyLabel": "European Parliament",
       "topics": [],
       "voteType": "Commission proposal",
+      "text": "A10-0097/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -19600,6 +19734,7 @@
       "topics": [],
       "voteType": "Referral back to committee",
       "aside": true,
+      "text": "A10-0061/2025",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -19936,6 +20071,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A10-0074/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -19961,6 +20097,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A10-0074/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20010,6 +20147,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A10-0052/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20035,6 +20173,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A10-0052/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20060,6 +20199,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A10-0050/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20085,6 +20225,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A10-0050/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20110,6 +20251,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A10-0047/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20135,6 +20277,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A10-0047/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20160,6 +20303,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A10-0069/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20185,6 +20329,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A10-0069/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20210,6 +20355,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A10-0054/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20235,6 +20381,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A10-0054/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20260,6 +20407,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A10-0046/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20285,6 +20433,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A10-0046/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20310,6 +20459,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A10-0055/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20335,6 +20485,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A10-0055/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20360,6 +20511,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A10-0053/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20385,6 +20537,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A10-0053/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20410,6 +20563,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A10-0051/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20435,6 +20589,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A10-0051/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -20460,6 +20615,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A10-0065/2025",
       "committee": {
         "code": "CONT",
         "label": "Budgetary Control",
@@ -20489,6 +20645,7 @@
         "The EU budget"
       ],
       "voteType": "Proposal for a decision",
+      "text": "A10-0065/2025",
       "committee": {
         "code": "CONT",
         "label": "Budgetary Control",
@@ -20518,6 +20675,7 @@
         "The EU budget"
       ],
       "voteType": "Motion for a resolution",
+      "text": "A10-0065/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -21387,6 +21545,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0018/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -21411,6 +21570,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0019/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -21435,6 +21595,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0020/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -21459,6 +21620,7 @@
         "Egypt"
       ],
       "voteType": "Commission proposal",
+      "text": "A10-0037/2025",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -22620,6 +22782,7 @@
       "topics": [],
       "voteType": "Mandate for negotiations",
       "aside": true,
+      "text": "A10-0029/2024",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -23019,6 +23182,7 @@
         "Environment"
       ],
       "voteType": "Provisional agreement",
+      "text": "C10-0119/2024",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -23707,6 +23871,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "C10-0119/2024",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",

@@ -31,6 +31,8 @@ import path from 'node:path';
 import { documentPath } from './lib/portal.mjs';
 import { quotesFrom, isProcedural, isDangling } from './lib/operative.mjs';
 import { settleText, textOf } from './lib/voted-text.mjs';
+import { voteLabel } from './lib/vote-types.mjs';
+import { anothersReport } from './lib/odd-labels.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const DIR = 'data/decisions';
@@ -187,7 +189,7 @@ async function quotesOf(reference) {
   if (!got) return { why: 'silent' };
   if (got.missing || !plain(got.title + ' ' + got.text).includes(reference)) return { why: 'missing' };
   const quotes = quotesFrom(got.text);
-  return quotes.length ? { quotes: quotes, url: url } : { why: 'nothing' };
+  return { ...(quotes.length ? { quotes: quotes, url: url } : { why: 'nothing' }), text: got.text };
 }
 
 const counts = new Map(KINDS.map(function (kind) {
@@ -199,6 +201,7 @@ let emptied = 0;
 let inARow = 0;
 let stopped = '';
 const gone = [];
+const anothers = [];
 
 for (const one of queue) {
   const count = counts.get(kindOf(one.reference));
@@ -216,7 +219,11 @@ for (const one of queue) {
   for (const name of one.names) {
     const record = await read(name);
     const before = JSON.stringify(record.whatItMeans || []);
-    if (found.quotes) {
+    // A mistyped number leads to somebody else's report. The plan for bluefin
+    // tuna quoted one on artificial intelligence that way.
+    const another = anothersReport(voteLabel(record), found.text);
+    if (another) anothers.push(`${record.date} ${record.sourceId} ${one.reference}: ${another} | ${record.title}`);
+    if (found.quotes && !another) {
       record.whatItMeans = found.quotes.map(function (quote) { return quote.text; });
       record.whatItMeansFrom = {
         reference: one.reference, url: found.url,
@@ -242,5 +249,10 @@ counts.forEach(function (count, kind) {
     `${count.nothing} with nothing to quote, ${count.missing} not there, ${count.silent} not answered, ${count.left} not reached.`);
 });
 if (gone.length) console.log(`  Not there: ${gone.join(', ')}`);
+if (anothers.length) {
+  console.log('  Not quoted, because the vote names another rapporteur than the report does. Either the report changed');
+  console.log('  hands or the number is a mistype: look it up in the minutes, and see scripts/lib/published.mjs.');
+  anothers.forEach(function (line) { console.log(`    ${line}`); });
+}
 if (stopped) console.log(`${stopped}. What is written here is kept; run it again to go on.`);
 if (DRY) console.log('Dry run: nothing written.');

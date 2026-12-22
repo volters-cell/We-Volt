@@ -1796,6 +1796,11 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
 .member-vote .mv-title { font-size: .88rem; font-weight: 500; }
 .member-vote .result { font-size: .76rem; text-align: right; }
 .member-vote .mv-date { font-size: .76rem; color: var(--ink-faint); font-variant-numeric: tabular-nums; }
+/* The other votes on the same text, under a vote's result. */
+.vote-others { margin: 1.1rem 0 0; }
+.vote-others ul { list-style: none; margin: 0 -.45rem; padding: 0; display: grid; gap: .2rem; }
+.vote-others .member-vote { min-height: 2.75rem; }
+.vote-others .mv-title { color: var(--focus); font-weight: 600; }
 /* What they voted on, where it was not the text the row names. */
 .voted-on { font-weight: 600; color: var(--ink-soft); }
 /* What they said afterwards they had meant: a line of its own, under how they voted. */

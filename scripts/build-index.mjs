@@ -19,6 +19,7 @@ import path from 'node:path';
 import vm from 'node:vm';
 import { PLACE_NAMES } from './lib/topics.mjs';
 import { voteType, NOT_THE_TEXT, MEANING } from './lib/vote-types.mjs';
+import { textOf } from './lib/voted-text.mjs';
 import { allTerms, termOf as termNumberOf, labelOf, spanOf } from './lib/terms.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -101,6 +102,7 @@ for (const name of files) {
     // text's own fate — a motion to reject, one amendment, a referral back.
     ...(voteType(decision) ? { voteType: voteType(decision) } : {}),
     ...(NOT_THE_TEXT.has(voteType(decision)) ? { aside: true } : {}),
+    ...(textOf(decision) ? { text: textOf(decision) } : {}),
     committee: decision.committee || null,
     rollCalls: decision.rollCalls || 1,
     result: (decision.outcome && decision.outcome.result) || 'recorded',
@@ -136,6 +138,11 @@ decisions.forEach((decision) => {
   if (sameDay(decision)) decision.twin = true;
   if ((decision.twin || decision.aside) && tablers.has(decision.id)) decision.by = tablers.get(decision.id);
 });
+/* The other votes on one text, for the vote's page: a law's adoption is one
+   step from the refused motion to throw it out. A text voted on once needs no
+   number here. */
+const sameText = shared((decision) => decision.text || decision.id);
+decisions.filter((decision) => !sameText(decision)).forEach((decision) => { delete decision.text; });
 const sameWords = shared((decision) => decision.date + '\n' + decision.title + '\n' + wordsFor(decision));
 decisions.forEach((decision) => { if (decision.twin && sameWords(decision)) decision.twin = 'document'; });
 

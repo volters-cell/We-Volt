@@ -274,7 +274,7 @@
 
   ['sample-banner', 'sample-banner-text', 'decision-list', 'decision-body', 'decision-status',
    'decision-date', 'decision-type', 'decision-title', 'decision-subtitle', 'decision-summary', 'decision-asks',
-   'vote-links', 'vote-share',
+   'vote-links', 'vote-others', 'vote-share',
    'outcome', 'map', 'legend', 'map-heading', 'map-hint',
    'panel-empty', 'panel-body', 'header-plenary', 'search-input', 'search-go', 'search-status',
    'member-face', 'member-party',
@@ -3268,6 +3268,29 @@
       '</section>';
   }
 
+  /* The other votes on the same text, the first one first. "Rejected" on a
+     motion to throw a law out says little without the vote on the law. */
+  function renderOthers(decision) {
+    const box = dom['vote-others'];
+    if (!box) return;
+    const own = index.decisions.find(function (item) { return item.id === decision.id; });
+    const others = !own || !own.text ? [] : index.decisions.filter(function (item) {
+      return item.text === own.text && item.id !== own.id;
+    }).sort(function (a, b) {
+      return a.date < b.date ? -1 : a.date > b.date ? 1 : Number(a.sourceId) - Number(b.sourceId);
+    });
+    box.hidden = !others.length;
+    box.innerHTML = !others.length ? '' : '<h3 class="sources-title">' +
+      (others.length === 1 ? 'The other vote on this text' : 'Other votes on this text') + '</h3><ul>' +
+      others.map(function (item) {
+        const what = Voted.words(Object.assign({}, item, { twin: item.twin || true })) || 'Vote on the text';
+        return '<li><button type="button" class="member-vote" data-id="' + esc(item.id) + '">' +
+          '<span class="mv-title">' + esc(what) + '</span>' +
+          '<span class="result result-' + esc(item.result) + '">' + esc(RESULT_LABEL[item.result] || item.result) + '</span>' +
+          '<span class="mv-date">' + esc(Data.formatDate(item.date)) + '</span></button></li>';
+      }).join('') + '</ul>';
+  }
+
   /* Under the title: the part of the text that was voted, who leads on it and
      the document, out of the label the Parliament gave the vote (voted.js). A
      name opens that member's own record, like every other name here. The law's
@@ -4159,6 +4182,7 @@
 
 
 
+    renderOthers(decision);
     dom['vote-links'].innerHTML = sourceBlock(decision);
     dom['vote-links'].hidden = false;
     votemapBlock(decision).then(function (html) {
@@ -4741,6 +4765,10 @@
         });
       });
 
+      if (dom['vote-others']) dom['vote-others'].addEventListener('click', function (event) {
+        const row = event.target.closest('[data-id]');
+        if (row) loadDecision(row.getAttribute('data-id'), state.country);
+      });
       dom['member-votes'].addEventListener('click', function (event) {
         if (event.target.closest('.compare-more-votes')) {
           const before = memberLimit;

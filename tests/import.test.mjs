@@ -19,7 +19,7 @@ import {
   plainTitle, subjectFromLabel
 } from '../scripts/fetch-plenary.mjs';
 import { authorsOf, correctionsOf, unknownAuthors, rightText, saidOf } from '../scripts/lib/published.mjs';
-import { oddOnTheDay, twoRapporteurs, rapporteurIn, sameName } from '../scripts/lib/odd-labels.mjs';
+import { oddOnTheDay, twoRapporteurs, rapporteurIn, sameName, rapporteursOn, anothersReport } from '../scripts/lib/odd-labels.mjs';
 import { setAfter } from '../scripts/lib/record.mjs';
 import { committeeOn } from '../scripts/lib/committees.mjs';
 import { foldSessions, locationOf, termNumber } from '../scripts/fetch-sessions.mjs';
@@ -855,6 +855,22 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
     .map((v) => ({ date: '2021-04-28', votingId: v.decision.notation_votingId, code: v.code, label: v.label }));
   assert.deepEqual(twoRapporteurs(said).map((r) => [r.text, r.people.map((p) => p.name + ' ' + p.votes)]),
     [['A9-0056/2021', ['Pascal Durand 2', 'Petri Sarvamaa 1']]]);
+}
+
+/* The cover of a report says who wrote it, and a vote that names somebody else
+   was not on that report. */
+{
+  const cover = (who, more) => 'REPORT on something\n\n30.4.2021 - (2020/2216(INI))\n\nCommittee on the Internal Market and Consumer Protection\n' +
+    who + '\n\nPR_INI\n\nCONTENTS\n\nMOTION FOR A EUROPEAN PARLIAMENT RESOLUTION' + (more || '');
+  assert.equal(rapporteursOn(cover('Rapporteur: Deirdre Clune')), 'Deirdre Clune');
+  assert.equal(rapporteursOn(cover('Rapporteurs:\nSiegfried Mureşan, Dragoş Pîslaru')), 'Siegfried Mureşan, Dragoş Pîslaru');
+  assert.equal(rapporteursOn(cover('', '\nThe rapporteur thanks: everybody')), '', 'not a sentence about them');
+  const label = 'A9-0149/2021 - Giuseppe Ferrandino - Commission proposal';
+  assert.match(anothersReport(label, cover('Rapporteur: Deirdre Clune')), /Ferrandino.*Clune/);
+  assert.equal(anothersReport(label, cover('Rapporteurs: Deirdre Clune, FERRANDINO Giuseppe')), '');
+  assert.equal(anothersReport(label, 'a page that does not say'), '');
+  assert.equal(anothersReport('A9-0149/2021 - Commission proposal', cover('Rapporteur: Deirdre Clune')), '');
+  assert.equal(anothersReport('A9-0304/2023 – Antonius Manders, Domènec Ruiz Devesa – Annex, remainder', cover('Rapporteur: Domènec Ruiz Devesa')), '', 'one of two');
 }
 
 /* A group's own motion is put to the vote before the joint one, and carries
