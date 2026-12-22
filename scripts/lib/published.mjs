@@ -64,9 +64,14 @@ export function documentReference(uri) {
    15 June 2023, the recommendation on Pegasus: P9_TA(2023)0244 says it is
    B9-0260/2023, and there is no B9-0664/2022. */
 const MISLABELLED = new Map([
+  // The right number and the wrong year: results of votes of 10 March 2021,
+  // items 15 and 16, and of 7 April 2022, items 3 and 4.
+  ['128850', ['C9-0430/2021', 'C9-0430/2020']],
+  ['128851', ['C9-0431/2021', 'C9-0431/2020']],
+  ['141901', ['C9-0132/2021', 'C9-0132/2022']],
+  ['141902', ['C9-0126/2021', 'C9-0126/2022']],
   ['126314', ['B9-0425/2020', 'RC-B9-0426/2020']],
   ['125904', ['A9-0621/2020', 'A9-0261/2020']],
-  ['130123', ['A9-0056/2021', 'A9-0044/2021']],
   ['130628', ['A9-0074/2021', 'A9-0094/2021']],
   ['130862', ['A9-0074/2021', 'A9-0094/2021']],
   ['130719', ['A9-0149/2021', 'A9-0149/2020']],
@@ -97,7 +102,11 @@ export function isCorrected(id) {
 export function rightText(id, label) {
   if (RELABELLED.has(String(id))) return RELABELLED.get(String(id));
   const [wrong, right] = MISLABELLED.get(String(id)) || [];
-  return wrong ? String(label).replace(wrong, right) : label;
+  if (wrong) return String(label).replace(wrong, right);
+  // 28 April 2021: a good part of the votes on Petri Sarvamaa's report on the
+  // Parliament's own accounts carry the number of Pascal Durand's on the
+  // Council's (results of votes, items 49 and 50).
+  return typeof label === 'string' ? label.replace(/A9-0056\/2021(?=\s*[–-]\s*Petri Sarvamaa)/, 'A9-0044/2021') : label;
 }
 
 /* The Parliament's own number for one roll-call: what a record's sourceId is

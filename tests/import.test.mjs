@@ -805,6 +805,8 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   assert.equal(rightText('125904', 'A9-0621/2020 - Esteban González Pons - Decision'), 'A9-0261/2020 - Esteban González Pons - Decision');
   assert.equal(rightText(130719, 'Plan pluriannuel - A9-0149/2021 - Giuseppe Ferrandino'), 'Plan pluriannuel - A9-0149/2020 - Giuseppe Ferrandino',
     'the plan for bluefin tuna, and not the report on artificial intelligence a year later');
+  assert.equal(rightText(130116, 'A9-0056/2021 - Petri Sarvamaa - § 115/1'), 'A9-0044/2021 - Petri Sarvamaa - § 115/1');
+  assert.equal(rightText(129618, 'A9-0056/2021 - Pascal Durand - § 19 - Am 6'), 'A9-0056/2021 - Pascal Durand - § 19 - Am 6');
 
   /* 26 March 2020, as the portal has it: the English labels of two requests
      stand on two votes on another law. */

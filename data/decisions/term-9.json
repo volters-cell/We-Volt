@@ -32584,6 +32584,7 @@
         "Energy"
       ],
       "voteType": "Provisional agreement",
+      "text": "C9-0126/2022",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -36227,7 +36228,7 @@
       "id": "ep-2022-04-07-c9-0126-2021-141902",
       "sourceId": 141902,
       "title": "Gas storage",
-      "subtitle": "Gas storage - C9-0126/2021 - Commission proposal — vote in plenary",
+      "subtitle": "Gas storage - C9-0126/2022 - Commission proposal — vote in plenary",
       "date": "2022-04-07",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -36235,6 +36236,7 @@
         "Energy"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0126/2022",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -36245,13 +36247,13 @@
         15
       ],
       "mepCount": 556,
-      "keywords": "c9-0126/2021"
+      "keywords": "c9-0126/2022"
     },
     {
       "id": "ep-2022-04-07-c9-0132-2021-141901",
       "sourceId": 141901,
       "title": "Increased pre-financing from REACT-EU",
-      "subtitle": "Increased pre-financing from REACT-EU - C9-0132/2021 - Commission proposal — vote in plenary",
+      "subtitle": "Increased pre-financing from REACT-EU - C9-0132/2022 - Commission proposal — vote in plenary",
       "date": "2022-04-07",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -36267,7 +36269,7 @@
         8
       ],
       "mepCount": 558,
-      "keywords": "c9-0132/2021"
+      "keywords": "c9-0132/2022"
     },
     {
       "id": "ep-2022-04-07-c9-0475-2021-141896",
@@ -51520,32 +51522,6 @@
       "keywords": "a9-0055/2021 stresses the importance of promoting the involvement of regional and local authorities in the shaping of union policies via enhanced cooperation with the commission and the co-legislators acknowledges the efforts made by the negotiating teams to reconcile the two parties and commends them for brokering a potential basis for a fair, just and appropriately honourable resolution to this dispute respect implementation financial year section vii"
     },
     {
-      "id": "ep-2021-04-28-a9-0056-2021-130123",
-      "sourceId": 130123,
-      "title": "Discharge 2019: EU general budget – Council and European Council",
-      "subtitle": "A9-0056/2021 - Petri Sarvamaa - § 127/1 — vote in plenary",
-      "date": "2021-04-28",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "The EU budget"
-      ],
-      "voteType": "Part of the text",
-      "aside": true,
-      "text": "A9-0056/2021",
-      "committee": null,
-      "rollCalls": 31,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        596,
-        58,
-        47
-      ],
-      "mepCount": 701,
-      "keywords": "a9-0056/2021 calls on the council to tackle gender and geographical imbalances in order to establish a proper representation of nationals from all member states, including at management level notes that over the course of almost twenty years parliament has developed the practice of granting discharge to all union institutions, bodies, offices and agencies underlines the need to re-start negotiations with the council with a view to reaching a mutually satisfactory agreement to finally overcome this situation of deadlock respect implementation financial year section"
-    },
-    {
       "id": "ep-2021-04-28-a9-0057-2021-129694",
       "sourceId": 129694,
       "title": "Discharge 2019: EU general budget – European Economic and Social Committee",
@@ -55559,7 +55535,7 @@
       "id": "ep-2021-03-10-c9-0430-2021-128850",
       "sourceId": 128850,
       "title": "Equivalence of forest reproductive material produced in the UK",
-      "subtitle": "Equivalence of forest reproductive material produced in the UK - C9-0430/2021 - Commision proposal — vote in plenary",
+      "subtitle": "Equivalence of forest reproductive material produced in the UK - C9-0430/2020 - Commision proposal — vote in plenary",
       "date": "2021-03-10",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -55568,6 +55544,7 @@
         "Environment"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0430/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -55578,13 +55555,13 @@
         77
       ],
       "mepCount": 695,
-      "keywords": "c9-0430/2021"
+      "keywords": "c9-0430/2020"
     },
     {
       "id": "ep-2021-03-10-c9-0431-2021-128851",
       "sourceId": 128851,
       "title": "Equivalence of field inspections and equivalence of checks on practices for the maintenance of varieties of agricultural plant species carried out in the UK",
-      "subtitle": "Equivalence of field inspections and equivalence of checks on practices for the maintenance of varieties of agricultural plant species carried out in the UK - C9-0431/2021 - Commission proposal — vote in plenary",
+      "subtitle": "Equivalence of field inspections and equivalence of checks on practices for the maintenance of varieties of agricultural plant species carried out in the UK - C9-0431/2020 - Commission proposal — vote in plenary",
       "date": "2021-03-10",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -55593,6 +55570,7 @@
         "Food and farming"
       ],
       "voteType": "Commission proposal",
+      "text": "C9-0431/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -55603,7 +55581,7 @@
         73
       ],
       "mepCount": 695,
-      "keywords": "c9-0431/2021"
+      "keywords": "c9-0431/2020"
     },
     {
       "id": "ep-2021-03-10-equal-treatment-in-employment-and-occupation-in-light-of-t-128846",
@@ -55818,6 +55796,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0430/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -55844,6 +55823,7 @@
       ],
       "voteType": "Urgent procedure request",
       "aside": true,
+      "text": "C9-0431/2020",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",

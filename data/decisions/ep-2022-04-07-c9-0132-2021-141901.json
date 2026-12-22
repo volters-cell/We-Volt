@@ -6,15 +6,15 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Increased pre-financing from REACT-EU",
-  "subtitle": "Increased pre-financing from REACT-EU - C9-0132/2021 - Commission proposal — vote in plenary",
+  "subtitle": "Increased pre-financing from REACT-EU - C9-0132/2022 - Commission proposal — vote in plenary",
   "date": "2022-04-07",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
   "procedure": {
-    "reference": "C9-0132/2021",
-    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=C9-0132/2021"
+    "reference": "C9-0132/2022",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=C9-0132/2022"
   },
-  "document": "C9-0132/2021",
+  "document": "C9-0132/2022",
   "summary": "",
   "whatItMeans": [],
   "outcome": {
@@ -2269,8 +2269,8 @@
       "role": "minutes"
     },
     {
-      "label": "Procedure file C9-0132/2021",
-      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=C9-0132/2021",
+      "label": "Procedure file for C9-0132/2022",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=C9-0132/2022",
       "role": "procedure"
     },
     {
