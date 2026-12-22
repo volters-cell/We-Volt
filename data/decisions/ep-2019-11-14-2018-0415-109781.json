@@ -2657,15 +2657,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the Commission proposal"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A9-0019/2019",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2019-0019_EN.html",
-    "paragraphs": [
-      4
-    ]
-  }
+  "countries": {}
 }

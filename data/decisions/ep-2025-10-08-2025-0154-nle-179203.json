@@ -15,9 +15,6 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0154(NLE)"
   },
   "summary": "",
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 412 in favour, 129 against, 98 abstained."
@@ -2947,12 +2944,5 @@
   "countries": {},
   "topics": [
     "Jobs and workers"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A10-0160/2025",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0160_EN.html",
-    "paragraphs": [
-      3
-    ]
-  }
+  ]
 }

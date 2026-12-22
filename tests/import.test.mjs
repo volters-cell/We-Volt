@@ -574,6 +574,11 @@ assert.equal(isProcedural('Instructs its President to forward this resolution to
 assert.equal(isProcedural('Instructs its President to forward its position to the Commission'), true);
 assert.equal(isProcedural('Calls on the Commission to refer the matter to Parliament if it intends to amend its proposal'), true);
 assert.equal(isProcedural('Calls on the Council to notify Parliament if it intends to depart from the text approved'), true);
+assert.equal(isProcedural('Asks the Council to consult Parliament again if it intends to substantially amend the Commission proposal'), true);
+assert.equal(isProcedural('Calls on the Commission to withdraw its proposal'), true, 'nature restoration was adopted');
+assert.equal(isProcedural('Calls on the Commission to refer the matter to the Parliament again if it replaces its proposal'), true);
+assert.equal(isProcedural('Calls on the Commission to withdraw the proposal for a regulation and to submit a new one'), false);
+assert.equal(isProcedural('Rejects the Commission’s proposal to cut cohesion funding, and calls for more'), false);
 assert.equal(isProcedural('Calls on Member States to maintain their ports open to NGO vessels'), false,
   'and a real demand is not procedural');
 assert.equal(isProcedural('Urges the Commission to withdraw its draft implementing regulation'), false);

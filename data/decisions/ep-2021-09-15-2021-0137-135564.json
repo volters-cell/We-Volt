@@ -15,9 +15,6 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the Commission proposal"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 502 in favour, 91 against, 94 abstained. Result derived from the totals."
@@ -2803,12 +2800,5 @@
   "countries": {},
   "topics": [
     "Jobs and workers"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A9-0262/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0262_EN.html",
-    "paragraphs": [
-      4
-    ]
-  }
+  ]
 }

@@ -20,9 +20,6 @@
     "ESN"
   ],
   "summary": "",
-  "whatItMeans": [
-    "Notes that the act is adopted in accordance with the Council position"
-  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 122 in favour, 470 against, 69 abstained."
@@ -2705,12 +2702,5 @@
   "countries": {},
   "topics": [
     "Consumers"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A10-0249/2025",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0249_EN.html",
-    "paragraphs": [
-      2
-    ]
-  }
+  ]
 }

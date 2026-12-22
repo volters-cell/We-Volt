@@ -15,9 +15,6 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 603 in favour, 27 against, 57 abstained. Result derived from the totals."
@@ -2790,12 +2787,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "whatItMeansFrom": {
-    "reference": "A9-0244/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0244_EN.html",
-    "paragraphs": [
-      3
-    ]
-  }
+  "countries": {}
 }

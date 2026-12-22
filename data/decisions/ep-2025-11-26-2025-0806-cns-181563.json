@@ -15,9 +15,6 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0806(CNS)"
   },
   "summary": "",
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the draft proposed in the recommendation of the European Central Bank"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 521 in favour, 110 against, 35 abstained."
@@ -2955,12 +2952,5 @@
   "countries": {},
   "topics": [
     "Economy"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A10-0222/2025",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0222_EN.html",
-    "paragraphs": [
-      3
-    ]
-  }
+  ]
 }

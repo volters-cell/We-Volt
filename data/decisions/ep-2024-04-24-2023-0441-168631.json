@@ -16,9 +16,6 @@
   },
   "document": "A9-0178/2024",
   "summary": "",
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the Commission proposal"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 521 in favour, 89 against, 17 abstained."
@@ -2556,12 +2553,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "whatItMeansFrom": {
-    "reference": "A9-0178/2024",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2024-0178_EN.html",
-    "paragraphs": [
-      4
-    ]
-  }
+  "countries": {}
 }

@@ -21,9 +21,6 @@
     "Members"
   ],
   "summary": "",
-  "whatItMeans": [
-    "Notes that the act is adopted in accordance with the Council position"
-  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 147 in favour, 507 against, 7 abstained."
@@ -2719,12 +2716,5 @@
   "countries": {},
   "topics": [
     "Public health"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A10-0297/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0297_EN.html",
-    "paragraphs": [
-      2
-    ]
-  }
+  ]
 }

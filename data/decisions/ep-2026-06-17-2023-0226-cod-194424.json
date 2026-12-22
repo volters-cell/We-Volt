@@ -16,9 +16,6 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0226(COD)"
   },
   "summary": "",
-  "whatItMeans": [
-    "Notes that the act is adopted in accordance with the Council position"
-  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 201 in favour, 431 against, 29 abstained."
@@ -2966,12 +2963,5 @@
     "The Left",
     "Greens/EFA"
   ],
-  "rollCalls": 18,
-  "whatItMeansFrom": {
-    "reference": "A10-0175/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0175_EN.html",
-    "paragraphs": [
-      2
-    ]
-  }
+  "rollCalls": 18
 }

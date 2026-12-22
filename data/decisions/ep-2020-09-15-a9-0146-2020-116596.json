@@ -16,9 +16,6 @@
   },
   "document": "A9-0146/2020",
   "summary": "",
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend its draft"
-  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 70 in favour, 587 against, 35 abstained. Result derived from the totals."
@@ -2824,12 +2821,5 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A9-0146/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0146_EN.html",
-    "paragraphs": [
-      3
-    ]
-  }
+  ]
 }

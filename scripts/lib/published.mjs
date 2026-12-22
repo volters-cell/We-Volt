@@ -64,6 +64,9 @@ export function documentReference(uri) {
    15 June 2023, the recommendation on Pegasus: P9_TA(2023)0244 says it is
    B9-0260/2023, and there is no B9-0664/2022. */
 const MISLABELLED = new Map([
+  // The right number with two other members' names: the recommendation is
+  // Thijs Reuten's (its cover, and results of votes of 10 April 2024, item 48).
+  ['167902', ['Cindy Franssen, Kira Marie Peter-Hansen', 'Thijs Reuten']],
   // Two amendments labelled without a number: results of votes of 19 June
   // 2020, item 44, with the same figures.
   ['114906', ['Resolutions: Schengen', 'B9-0165/2020']],

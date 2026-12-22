@@ -15,9 +15,6 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0413(COD)"
   },
   "summary": "",
-  "whatItMeans": [
-    "Calls on the Commission to withdraw its proposal"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 370 in favour, 264 against, 9 abstained."
@@ -2958,12 +2955,5 @@
   ],
   "tabledBy": [
     "committee"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A10-0176/2025",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0176_EN.html",
-    "paragraphs": [
-      2
-    ]
-  }
+  ]
 }

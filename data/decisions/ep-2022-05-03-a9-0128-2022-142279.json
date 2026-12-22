@@ -2591,14 +2591,12 @@
     "Tax"
   ],
   "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament",
     "Asks the Commission to carry out an assessment of the effects of the reverse charge mechanism before any further extension of its application period"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0128/2022",
     "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0128_EN.html",
     "paragraphs": [
-      4,
       2
     ]
   }

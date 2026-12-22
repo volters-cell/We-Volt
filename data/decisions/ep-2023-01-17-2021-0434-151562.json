@@ -2634,15 +2634,5 @@
   "countries": {},
   "topics": [
     "Tax"
-  ],
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the Commission proposal"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A9-0293/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2022-0293_EN.html",
-    "paragraphs": [
-      4
-    ]
-  }
+  ]
 }

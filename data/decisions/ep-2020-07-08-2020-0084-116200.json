@@ -16,9 +16,6 @@
     "url": null
   },
   "summary": "",
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the Commission proposal"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 494 in favour, 165 against, 35 abstained. Result derived from the totals."
@@ -2840,12 +2837,5 @@
   "countries": {},
   "topics": [
     "Public health"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A9-0123/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0123_EN.html",
-    "paragraphs": [
-      4
-    ]
-  }
+  ]
 }

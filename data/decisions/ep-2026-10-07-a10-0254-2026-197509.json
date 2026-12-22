@@ -18,9 +18,6 @@
   },
   "document": "A10-0254/2026",
   "summary": "",
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the Commission proposal"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 470 in favour, 180 against, 18 abstained."
@@ -2733,12 +2730,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "whatItMeansFrom": {
-    "reference": "A10-0254/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0254_EN.html",
-    "paragraphs": [
-      4
-    ]
-  }
+  "countries": {}
 }

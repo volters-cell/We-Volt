@@ -16,9 +16,6 @@
   },
   "document": "A10-0113/2025",
   "summary": "",
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament"
-  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 71 in favour, 539 against, 64 abstained."
@@ -2805,12 +2802,5 @@
   "countries": {},
   "topics": [
     "Economy"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A10-0113/2025",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0113_EN.html",
-    "paragraphs": [
-      3
-    ]
-  }
+  ]
 }

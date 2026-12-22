@@ -16,9 +16,6 @@
   },
   "document": "A9-0368/2023",
   "summary": "",
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the Commission proposal"
-  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 128 in favour, 395 against, 9 abstained. Result derived from the totals."
@@ -2186,12 +2183,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "whatItMeansFrom": {
-    "reference": "A9-0368/2023",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2023-0368_EN.html",
-    "paragraphs": [
-      4
-    ]
-  }
+  "countries": {}
 }

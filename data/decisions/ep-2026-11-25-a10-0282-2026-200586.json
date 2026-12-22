@@ -18,9 +18,6 @@
   },
   "document": "A10-0282/2026",
   "summary": "",
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 629 in favour, 2 against, 26 abstained."
@@ -2692,12 +2689,5 @@
   "countries": {},
   "topics": [
     "Tax"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A10-0282/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0282_EN.html",
-    "paragraphs": [
-      3
-    ]
-  }
+  ]
 }

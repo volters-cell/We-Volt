@@ -48,8 +48,15 @@ function rankOf(body) {
    They are excluded by what they say, not by where they sit, because the
    Parliament does not always put them last. */
 const PROCEDURAL = [
-  /^Instructs its President to (forward|declare|sign|transmit)/i,
-  /^Calls on the Commission to refer the matter to Parliament/i,
+  /^Instructs its Presidents? to (forward|declare|sign|transmit|send|arrange for publication)/i,
+  /^Calls on the Commission to refer the matter to (?:the )?Parliament/i,
+  /^(?:Asks|Calls on) the Council to (?:consult|notify|inform) (?:the )?Parliament (?:again )?(?:if|where|should) it intends to/i,
+  // What a committee would have the House say when it wants a law thrown out.
+  // The House went on to adopt nature restoration, and under "Adopted" stood
+  // "Calls on the Commission to withdraw its proposal".
+  /^Rejects the (?:Commission|Council)(?:['’]s)? (?:proposal|position|draft)\b[^,;]*$/i,
+  /^Calls on the Commission to withdraw its proposal[.;]?$/i,
+  /^Notes that the act is adopted in accordance with the Council position/i,
   /^Calls on the Council to (notify|inform) Parliament if it intends to depart/i,
   /^(Approves|Takes note of) the (Commission|Council|joint)/i,
   /^Approves the .{0,40}(proposal|position|draft|text) (annexed|as amended|thereto)/i,
@@ -58,7 +65,7 @@ const PROCEDURAL = [
   /^Consents? to (the )?conclusion of/i,
   /alter its proposal accordingly, in accordance with Article 293\(2\)/i,
   // The closing line of every request for a legislative proposal (INL).
-  /financial implications of the requested proposal/i
+  /financial implications of the requested proposal|requested proposal (?:will|does) not have (?:any )?financial implications/i
 ];
 
 export function isProcedural(text) {

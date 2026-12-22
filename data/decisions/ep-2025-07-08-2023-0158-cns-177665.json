@@ -15,9 +15,6 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2023/0158(CNS)"
   },
   "summary": "",
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to amend its draft substantially"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 623 in favour, 26 against, 28 abstained."
@@ -2925,12 +2922,5 @@
   "countries": {},
   "topics": [
     "Tax"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A10-0119/2025",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2025-0119_EN.html",
-    "paragraphs": [
-      3
-    ]
-  }
+  ]
 }

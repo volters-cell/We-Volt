@@ -15,9 +15,6 @@
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0803(CNS)"
   },
   "summary": "",
-  "whatItMeans": [
-    "Asks the Council to consult Parliament again if it intends to substantially amend the text approved by Parliament"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 510 in favour, 105 against, 27 abstained."
@@ -2922,12 +2919,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "whatItMeansFrom": {
-    "reference": "A10-0013/2024",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2024-0013_EN.html",
-    "paragraphs": [
-      3
-    ]
-  }
+  "countries": {}
 }
