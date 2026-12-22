@@ -431,6 +431,27 @@ for (const width of [390, 1280]) check('back to the same place at ' + width, asy
   now = await spot(page);
   if (now.vote || now.typed !== 'ukraine' || Math.abs(now.y - before.y) > 4) say('Back from that vote did not return to the search', { before, now });
 
+  // One of the votes on a member's own page, and back to that row.
+  await page.locator('.decision-card[data-id="' + id + '"]').click();
+  await settled();
+  await page.locator('#roll-body [data-member]').nth(3).click().catch(() => {});
+  await settled();
+  const cast = page.locator('#member-votes .member-vote').nth(24);
+  await cast.scrollIntoViewIfNeeded();
+  await page.waitForTimeout(300);
+  const row = await cast.getAttribute('data-id');
+  const from = await spot(page);
+  await cast.click();
+  await settled();
+  await page.goBack();
+  await settled();
+  now = await spot(page);
+  if (!now.member || now.on !== row || Math.abs(now.y - from.y) > 4) say('a member’s page was not put back as it was', { from, now, row });
+  await page.goBack();
+  await settled();
+  await page.goBack();
+  await settled();
+
   // A country opened on a vote: its own button closes the country, the
   // vote's closes both.
   await page.locator('.decision-card[data-id="' + id + '"]').click();

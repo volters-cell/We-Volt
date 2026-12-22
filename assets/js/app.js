@@ -915,6 +915,7 @@
     dom['map-hint'].textContent = member.name + ' sits for ' + country.name + '. ' +
       'Click any country for its MEPs.';
     dom.legend.innerHTML = '';
+    return true;
   }
 
   /* A member's votes come a page at a time, like a comparison's: the most
