@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Temporary derogation from certain provisions of the ePrivacy Directive to combat online child sexual abuse",
-  "subtitle": "2025/0429(COD) — vote in plenary",
+  "subtitle": "C10-0178/2026 – Request for an urgent decision — vote in plenary",
   "date": "2026-07-07",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Demande de décision d'urgence"
+  "countries": {}
 }

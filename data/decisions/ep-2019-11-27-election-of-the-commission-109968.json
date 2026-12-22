@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Election of the Commission",
-  "subtitle": "vote in plenary",
+  "subtitle": "Election of the Commission — vote in plenary",
   "date": "2019-11-27",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",

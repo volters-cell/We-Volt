@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Impact of artificial intelligence on the financial sector",
-  "subtitle": "2025/2056(INI) — vote in plenary",
+  "subtitle": "A10-0225/2025 – Arba Kokalari – Motion for a resolution — vote in plenary",
   "date": "2025-11-25",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Digital and tech"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

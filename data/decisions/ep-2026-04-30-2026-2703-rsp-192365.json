@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "New Chinese law on ‘ethnic unity and progress’ and the intensified suppression of ethnic identities",
-  "subtitle": "2026/2703(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0216/2026 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-04-30",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "China"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

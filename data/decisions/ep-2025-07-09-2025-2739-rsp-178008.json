@@ -6,7 +6,8 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Deforestation Regulation - list of countries presenting a low or high risk",
-  "subtitle": "2025/2739(RSP) — vote in plenary",
+  "officialTitle": "Objection pursuant to Rule 115(2) and (3): Deforestation Regulation - list of countries presenting a low or high risk",
+  "subtitle": "B10-0321/2025 – Motion for a resolution — vote in plenary",
   "date": "2025-07-09",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2924,5 @@
   "countries": {},
   "topics": [
     "Environment"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

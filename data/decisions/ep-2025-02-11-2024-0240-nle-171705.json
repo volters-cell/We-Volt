@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Renewal of the Agreement on cooperation in science and technology between the European Community and Ukraine",
-  "subtitle": "2024/0240(NLE) — vote in plenary",
+  "subtitle": "A10-0007/2025 – Borys Budka – Draft Council decision — vote in plenary",
   "date": "2025-02-11",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Ukraine"
-  ],
-  "votedOn": "Projet de décision du Conseil"
+  ]
 }

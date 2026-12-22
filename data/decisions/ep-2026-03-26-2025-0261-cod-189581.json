@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Adjustment of customs duties and opening of tariff quotas for the import of certain goods originating in the United States of America",
-  "subtitle": "2025/0261(COD) — vote in plenary",
+  "subtitle": "A10-0069/2026 – Bernd Lange – Proposal for rejection – Am 47 — vote in plenary",
   "date": "2026-03-26",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   },
   "topics": [
     "Trade"
-  ],
-  "votedOn": "Proposition de rejet - Am 47"
+  ]
 }

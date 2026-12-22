@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Existence of a clear risk of a serious breach by Hungary of the values on which the Union is founded",
-  "subtitle": "2018/0902R(NLE) — vote in plenary",
+  "subtitle": "A10-0231/2025 – Tineke Strik – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-11-25",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Hungary"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

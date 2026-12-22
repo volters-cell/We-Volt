@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Cases of unjustly imprisoned Uyghurs in China, notably Ilham Tohti and Gulshan Abbas",
-  "subtitle": "2024/2857(RSP) — vote in plenary",
+  "subtitle": "B10-0101/2024 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2024-10-10",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "China"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

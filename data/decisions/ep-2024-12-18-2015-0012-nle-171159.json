@@ -5,8 +5,9 @@
   "dataNote": "Vote of the European Parliament. The record is the annex to the minutes of the sitting, which names every member and how they voted. The summary is editorial and left empty.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Conclusion, on behalf of the European Union, of the United Nations Convention on Transparency in Treaty-based Investor-State Arbitration",
-  "subtitle": "2015/0012(NLE) — vote in plenary",
+  "title": "United Nations Convention on Transparency in Treaty-based Investor-State Arbitration",
+  "officialTitle": "Conclusion, on behalf of the European Union, of the United Nations Convention on Transparency in Treaty-based Investor-State Arbitration",
+  "subtitle": "A10-0021/2024 – Anna Cavazzini – Draft Council decision — vote in plenary",
   "date": "2024-12-18",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2921,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Projet de décision du Conseil"
+  "countries": {}
 }

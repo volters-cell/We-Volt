@@ -833,15 +833,77 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   assert.deepEqual(Object.keys(same[0]).slice(0, 3), ['sourceId', 'title', 'officialTitle'], 'the formal title sits behind the title');
 
   // No English anywhere: what the Parliament published stays.
-  const french = [vote('Ordre du jour de mardi - demande du groupe ID')];
+  const french = [vote('Loi européenne sur le climat')];
   nameVotes(french);
-  assert.match(french[0].title, /^Ordre du jour de mardi/);
+  assert.equal(french[0].title, 'Loi européenne sur le climat');
+  // Only a request about the agenda has one English form, whatever it is about.
+  const agenda = [vote('Ordre du jour de mardi - demande du groupe ID'),
+    vote('Ordre du jour de lundi - Demande du groupe ECR – Émeutes de lycéens en France')];
+  nameVotes(agenda);
+  assert.deepEqual(agenda.map((record) => record.title), ['Tuesday’s agenda – Request by the ID Group',
+    'Monday’s agenda – Request by the ECR Group – Émeutes de lycéens en France']);
   const unknown = [vote('RC-B9-0375/2020 - Resolution', 'vote in plenary', { date: '2020-11-26' })];
   nameVotes(unknown, { known: new Map() });
   assert.equal(unknown[0].title, 'RC-B9-0375/2020 - Resolution');
   assert.equal(nameVotes(unknown, { found: new Map([[String(unknown[0].sourceId), 'MOTION FOR A RESOLUTION on EU Trade Policy Review']]) }).length, 1);
   assert.equal(unknown[0].title, 'EU Trade Policy Review');
   assert.equal(unknown[0].subtitle, 'RC-B9-0375/2020 - Resolution — vote in plenary');
+  // A text published in French alone still says more than its number.
+  const algeria = [vote('RC-B9-0375/2020 - Resolution', 'vote in plenary', { date: '2020-11-26' })];
+  nameVotes(algeria, { found: new Map([[String(algeria[0].sourceId),
+    'PROPOSITION DE RÉSOLUTION sur la situation en Algérie']]) });
+  assert.equal(algeria[0].title, 'Situation en Algérie');
+  assert.equal(algeria[0].officialTitle, undefined);
+
+  /* What the Parliament calls a vote today, where it was imported in French
+     on the day: the item's short name is the title, the label is in English,
+     and the formal name is kept. */
+  const formal = 'Amending Regulation (EU) 2023/956 as regards the extension of its scope to downstream goods and anti-circumvention measures';
+  const cbam = [vote(formal, 'A10-0200/2026 — vote in plenary', { date: '2026-10-08', votedOn: 'Proposition de la Commission' })];
+  const names = new Map([[String(cbam[0].sourceId), {
+    name: 'Carbon Border Adjustment Mechanism: extension of its scope to downstream goods ***I',
+    label: 'A10-0200/2026 – A Rapporteur – Commission proposal' }]]);
+  assert.equal(nameVotes(cbam, { names }).length, 1);
+  assert.equal(cbam[0].title, 'Carbon Border Adjustment Mechanism: extension of its scope to downstream goods');
+  assert.equal(cbam[0].officialTitle, formal);
+  assert.equal(cbam[0].subtitle, 'A10-0200/2026 – A Rapporteur – Commission proposal — vote in plenary');
+  assert.equal(cbam[0].votedOn, undefined, 'the French one is not wanted beside it');
+  assert.equal(voteType(cbam[0]), 'Commission proposal');
+  assert.equal(nameVotes(cbam, { names }).length, 0, 'nothing more to change');
+  assert.equal(nameVotes(cbam).length, 0, 'nor where the Parliament cannot be asked');
+
+  // The same text, voted on another day under a label that leaves the name out.
+  const sister = [vote(formal, 'A10-0200/2026 – A Rapporteur – Provisional agreement – Am 3 — vote in plenary', { date: '2026-12-15' })];
+  nameVotes(sister, { known: subjectsByCode([cbam[0], sister[0]]) });
+  assert.equal(sister[0].title, cbam[0].title);
+
+  // A label that says less than the one on file does not replace it.
+  const mandate = [vote('Economic governance', 'Decision to enter into interinstitutional negotiations — vote in plenary', { date: '2024-01-17' })];
+  nameVotes(mandate, { names: new Map([[String(mandate[0].sourceId), { name: 'Economic governance', label: 'A9-0439/2023 – Esther de Lange' }]]) });
+  assert.equal(voteType(mandate[0]), 'Mandate for negotiations');
+
+  // The House votes on a draft of the Commission's only to object to it.
+  const maize = [vote('MOTION FOR A RESOLUTION on the draft Commission implementing decision authorising the placing on the market of products ' +
+    'containing genetically modified maize MZHG0JG (SYN-ØØØJG-2), pursuant to Regulation (EC) No 1829/2003 of the European Parliament and of the Council',
+  'B9-0107/2019 - Resolution — vote in plenary', { date: '2019-10-10', document: 'B9-0107/2019' })];
+  nameVotes(maize);
+  assert.equal(maize[0].title, 'Objection: draft Commission implementing decision authorising genetically modified maize MZHG0JG (SYN-ØØØJG-2)');
+  assert.equal(nameVotes(maize).length, 0);
+  const council = [vote('Draft Council implementing decision on the launch of automated data exchange', 'A9-0003/2019 — vote in plenary', { document: 'A9-0003/2019' })];
+  nameVotes(council);
+  assert.doesNotMatch(council[0].title, /^Objection/);
+
+  // The fund for workers who lost their jobs: whose, and where.
+  const fund = ['Mobilisation of the European Globalisation Adjustment Fund for Displaced Workers: application EGF/2026/003 FI/Valmet Automotive – Finland',
+    'Mobilisation of the European Globalisation Adjustment Fund (application from Belgium – EGF/2019/001 BE/Carrefour)',
+    'Mobilisation of the European Globalisation Adjustment Fund: application EGF/2024/001 BE/Match-Smatch',
+    'Mobilisation of the European Globalisation Adjustment Fund: Application EGF/2025/000 TA 2025 - Technical assistance at the initiative of the Commission'];
+  assert.deepEqual(fund.map((title) => shorten(title).replace(/^Mobilisation of the European Globalisation Adjustment Fund: /, '')),
+    ['Valmet Automotive – Finland', 'Carrefour – Belgium', 'Match-Smatch – Belgium', 'technical assistance 2025']);
+
+  // Names of people are not a language.
+  assert.ok(looksEnglish('Human rights situation in Vietnam, in particular the case of Nguyen Tuong Thuy and Le Huu Minh Tuan'));
+  assert.ok(!looksEnglish('Relations UE-Inde'));
 
   assert.deepEqual(topicsFor('Discharge 2019: EU general budget – European Economic and Social Committee'), ['The EU budget']);
   assert.deepEqual(topicsFor('Lead in gunshot', 'Restriction of Chemicals (REACH) as regards lead in gunshot').length > 0, true);

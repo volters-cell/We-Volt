@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Case of José Daniel Ferrier García in Cuba",
-  "subtitle": "2024/2805(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0022/2024 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2024-09-19",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2915,6 +2915,5 @@
   "countries": {},
   "topics": [
     "Cuba"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

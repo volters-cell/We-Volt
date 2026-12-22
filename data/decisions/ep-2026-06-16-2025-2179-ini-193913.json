@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Countering transnational repression – towards an EU strategy to protect Europe’s sovereignty and democratic values",
-  "subtitle": "2025/2179(INI) — vote in plenary",
+  "subtitle": "A10-0142/2026 – Hannah Neumann – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-06-16",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2921,6 +2921,5 @@
     "code": "AFET",
     "label": "Foreign Affairs",
     "short": "Foreign Affairs"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

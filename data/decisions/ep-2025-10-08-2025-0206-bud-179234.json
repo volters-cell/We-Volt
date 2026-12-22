@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Draft amending budget No 2/2025: update of revenue (own resources) and adjustments to expenditure",
-  "subtitle": "2025/0206(BUD) — vote in plenary",
+  "subtitle": "A10-0165/2025 – Victor Negrescu – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-10-08",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

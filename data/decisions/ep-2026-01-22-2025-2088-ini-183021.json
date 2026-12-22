@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Drones and new systems of warfare – the EU’s need to adapt to be fit for today’s security challenges",
-  "subtitle": "2025/2088(INI) — vote in plenary",
+  "subtitle": "A10-0270/2025 – Reinis Pozņaks – Motion for a resolution — vote in plenary",
   "date": "2026-01-22",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "SEDE",
     "label": "Security and Defence",
     "short": "Security and Defence"
-  },
-  "votedOn": "Proposition de résolution"
+  }
 }

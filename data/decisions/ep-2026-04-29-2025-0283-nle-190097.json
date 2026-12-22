@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "International Cocoa Agreement",
-  "subtitle": "2025/0283(NLE) — vote in plenary",
+  "subtitle": "A10-0074/2026 – Bernd Lange – Draft Council decision — vote in plenary",
   "date": "2026-04-29",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "INTA",
     "label": "International Trade",
     "short": "Trade"
-  },
-  "votedOn": "Projet de décision du Conseil"
+  }
 }

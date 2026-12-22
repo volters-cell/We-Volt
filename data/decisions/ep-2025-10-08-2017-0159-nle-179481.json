@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Withdrawal of the European Union from the International Rubber Study Group (IRSG)",
-  "subtitle": "2017/0159(NLE) — vote in plenary",
+  "subtitle": "A10-0186/2025 – Bernd Lange – Draft Council decision — vote in plenary",
   "date": "2025-10-08",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Projet de décision du Conseil"
+  "countries": {}
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Increasing the efficiency of the EU guarantee under the InvestEU Regulation and simplifying reporting requirements",
-  "subtitle": "2025/0040(COD) — vote in plenary",
+  "subtitle": "A10-0117/2025 – Aura Salla, Irene Tinagli – Provisional agreement – Am 2 — vote in plenary",
   "date": "2025-11-26",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Accord provisoire - Am 2"
+  "countries": {}
 }

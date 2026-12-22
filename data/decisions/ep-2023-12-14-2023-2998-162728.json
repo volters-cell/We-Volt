@@ -6,6 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Maximum residue levels for tricyclazole",
+  "officialTitle": "Objection pursuant to Rule 112(2) and (3), and (4)(c): Maximum residue levels for tricyclazole",
   "subtitle": "Objection pursuant to Rule 112(2) and (3), and (4)(c): Maximum residue levels for tricyclazole – B9-0494/2023 – Motion for a resolution (text as a whole) — vote in plenary",
   "date": "2023-12-14",
   "voteRule": "simple-majority",
@@ -2230,7 +2231,9 @@
     }
   ],
   "countries": {},
-  "topics": [],
+  "topics": [
+    "How Parliament works"
+  ],
   "whatItMeans": [
     "Calls on the Commission to withdraw the proposal for a regulation",
     "Calls on the Commission to safeguard a level playing field for the European farmers",

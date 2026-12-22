@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "EU-Bosnia and Herzegovina Agreement: cooperation between Eurojust and the authorities of Bosnia and Herzegovina competent for judicial cooperation in criminal matters",
-  "subtitle": "2024/0167(NLE) — vote in plenary",
+  "subtitle": "A10-0027/2025 – Jaroslav Bžoch – Draft Council decision — vote in plenary",
   "date": "2025-04-02",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
   "topics": [
     "Western Balkans",
     "Justice and policing"
-  ],
-  "votedOn": "Projet de décision du Conseil"
+  ]
 }

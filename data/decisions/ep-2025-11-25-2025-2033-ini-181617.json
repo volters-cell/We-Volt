@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "2024 budget: assessing the implementation of the gender mainstreaming methodology in the EU budget",
-  "subtitle": "2025/2033(INI) — vote in plenary",
+  "subtitle": "A10-0212/2025 – Marit Maij – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-11-25",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Gender equality"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

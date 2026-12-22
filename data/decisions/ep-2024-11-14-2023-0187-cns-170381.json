@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Faster and Safer Relief of Excess Withholding Taxes",
-  "subtitle": "2023/0187(CNS) — vote in plenary",
+  "subtitle": "A10-0011/2024 – Herbert Dorfmann – Commission proposal to the Council — vote in plenary",
   "date": "2024-11-14",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Proposition de la Commission au Conseil"
+  "countries": {}
 }

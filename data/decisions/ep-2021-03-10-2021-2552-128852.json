@@ -6,6 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Active substances, including dimoxystrobin",
+  "officialTitle": "Objection pursuant to Rule 112(2) and (3): Active substances, including dimoxystrobin",
   "subtitle": "Objection pursuant to Rule 112(2) and (3): Active substances, including dimoxystrobin - B9-0162/2021 - Motion for a resolution — vote in plenary",
   "date": "2021-03-10",
   "voteRule": "simple-majority",
@@ -2825,7 +2826,9 @@
     }
   ],
   "countries": {},
-  "topics": [],
+  "topics": [
+    "How Parliament works"
+  ],
   "whatItMeansFrom": {
     "reference": "B9-0162/2021",
     "url": "https://www.europarl.europa.eu/doceo/document/B-9-2021-0162_EN.html"

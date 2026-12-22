@@ -6,6 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Monacolins from red yeast rice",
+  "officialTitle": "Objection pursuant to Rule 115(2), (3) and (4)(c): Monacolins from red yeast rice",
   "subtitle": "B10-0466/2026 – Motion for a resolution — vote in plenary",
   "date": "2026-10-08",
   "voteRule": "absolute-majority",
@@ -2373,5 +2374,8 @@
   "whatItMeansFrom": {
     "reference": "B10-0466/2026",
     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0466_EN.html"
-  }
+  },
+  "topics": [
+    "How Parliament works"
+  ]
 }

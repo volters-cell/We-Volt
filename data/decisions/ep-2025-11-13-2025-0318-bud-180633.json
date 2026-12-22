@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Mobilisation of the European Union Solidarity Fund: assistance to Spain and France in relation to natural disasters in 2024 and 2025",
-  "subtitle": "2025/0318(BUD) — vote in plenary",
+  "subtitle": "A10-0215/2025 – Sandra Gómez López – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-11-13",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

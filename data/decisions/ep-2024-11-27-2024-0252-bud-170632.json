@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Draft amending budget No 5/2024: adjustment in payment appropriations, update of revenues and other technical updates",
-  "subtitle": "2024/0252(BUD) — vote in plenary",
+  "subtitle": "A10-0017/2024 – Siegfried Mureşan – Motion for a resolution — vote in plenary",
   "date": "2024-11-27",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

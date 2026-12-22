@@ -5,7 +5,9 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Discharge in respect of the implementation of the budget of the Euratom Supply Agency for the financial year 2020",
+  "title": "Discharge 2020: Euratom Supply Agency",
+  "officialTitle": "Discharge in respect of the implementation of the budget of the Euratom Supply Agency for the financial year 2020",
+  "shortTitle": "Discharge 2020: Euratom Supply Agency",
   "subtitle": "Discharge 2020: Euratom Supply Agency - A9-0121/2022 - Lefteris Christoforou - Motion for a resolution — vote in plenary",
   "date": "2022-05-04",
   "voteRule": "simple-majority",
@@ -2316,7 +2318,7 @@
   ],
   "countries": {},
   "topics": [
-    "Energy"
+    "The EU budget"
   ],
   "whatItMeans": [
     "Notes that the Agency reported a gender ratio for all staff of 56 % women and 44 % men and that the Agency has an equal opportunities policy in place",

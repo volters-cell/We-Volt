@@ -16,6 +16,8 @@
  * this is kept on the record as officialTitle, and the vote's page shows it.
  */
 
+import { STAMPED } from './ep-sources.mjs';
+
 /* The parts of the Union's budget, by the number a formal title calls them.
    Fixed by the budget itself, and the same every year: "Section VIII" is the
    Ombudsman's and tells a reader nothing. */
@@ -66,7 +68,26 @@ function discharge(text) {
    Greens/EFA, and those are the names this site uses everywhere else. */
 const AGENDA = /\bagenda\b.*\b(?:request|group)\b/i;
 
-function agenda(text) {
+export function isAgendaRequest(text) {
+  return AGENDA.test(String(text || ''));
+}
+
+/* On the day itself the label is in French only, and it opens the plenary, so
+   it stood at the top of the start page: "Ordre du jour de mardi - Demande du
+   groupe Renew - …". The form is fixed and has one English one. What the
+   request is about stays as the Parliament wrote it. */
+const DAYS = { lundi: 'Monday', mardi: 'Tuesday', mercredi: 'Wednesday', jeudi: 'Thursday', vendredi: 'Friday' };
+const ORDRE_DU_JOUR = /^ordre du jour d[eu] (lundi|mardi|mercredi|jeudi|vendredi)\s*[-–]\s*demande du groupe\s+(.+?)(\s+[-–]\s+.+)?$/i;
+
+function ordreDuJour(text) {
+  const match = ORDRE_DU_JOUR.exec(text);
+  if (!match) return text;
+  const group = match[2].replace(/^the left$/i, 'The Left');
+  return `${DAYS[match[1].toLowerCase()]}’s agenda – Request by ${group === 'The Left' ? '' : 'the '}${group} Group${match[3] || ''}`;
+}
+
+function agenda(title) {
+  const text = ordreDuJour(title);
   if (!AGENDA.test(text)) return text;
   return dashes(text)
     .replace(/(day’s) Agenda\b/, '$1 agenda')
@@ -125,7 +146,7 @@ const BY_BOTH = /(\d\/\d+(?:\/(?:EU|EC|EEC|JHA|Euratom))?)\s+of\s+the\s+European
 
 /* The laws a new one replaces or touches on its way: true, on nearly every
    legislative title, and never the reason anyone is reading. */
-const OTHER_LAWS = '\\s+(?:certain\\s+|the\\s+proposed\\s+)?(?:(?:Council|Commission|Implementing|Delegated|Framework)\\s+)*(?:Regulation|Directive|Decision)s?\\b.*$';
+const OTHER_LAWS = '\\s+(?:certain\\s+|the\\s+proposed\\s+)?(?:(?:Council|Commission|Implementing|Delegated|Framework)\\s+)*(?:Regulation|Directive|Decision|Joint\\s+Action)s?\\b.*$';
 const REPEALING = new RegExp('\\s*,?\\s+(?:and\\s+)?repealing' + OTHER_LAWS, 'i');
 const AMENDING = new RegExp('\\s*,?\\s+(?:and\\s+)?amending' + OTHER_LAWS, 'i');
 // Where these come first, the law that is amended is the subject.
@@ -133,7 +154,11 @@ const ABOUT_A_LAW = /^(?:draft\s+)?(?:commission|council|objection|no\s+objectio
 
 function withoutTail(text, tail) {
   const cut = text.replace(tail, '');
-  return cut.length >= 20 && !/\bas\s+regards\b/i.test(text.slice(cut.length)) ? cut : text;
+  const rest = text.slice(cut.length);
+  // "European Union Agency for Railways and amending … as regards …" can be
+  // about the last of these, unless what comes first is a title of its own.
+  const enough = cut.length >= 60 && /^\s*,?\s+and\b/i.test(rest);
+  return cut.length >= 20 && (enough || !/\bas\s+regards\b/i.test(rest)) ? cut : text;
 }
 
 /* "Amending Regulation (EU) No 575/2013 on prudential requirements for credit
@@ -154,7 +179,7 @@ function asRegards(text) {
   // "Objection: amending Delegated Regulation (EU) 2023/2429 as regards …".
   if (/^objection:\s+amending\b/i.test(before)) return 'Objection: ' + parts[1];
 
-  const act = /^((?:no\s+objections:\s+)?(?:draft\s+)?commission\s+(?:implementing\s+|delegated\s+)?(?:regulation|decision|directive))\b.*?\bamending\b/i.exec(before);
+  const act = /^((?:(?:no\s+)?objections?:\s+)?(?:draft\s+)?commission\s+(?:implementing\s+|delegated\s+)?(?:regulation|decision|directive))\b.*?\bamending\b/i.exec(before);
   if (act) return act[1] + ' on ' + parts[1];
 
   const amending = /^amending\s+(?:of\s+)?(?:the\s+)?(.+)$/i.exec(before);
@@ -176,6 +201,24 @@ function authorisation(text) {
     .replace(/(genetically modified\b.*?)\s*,?\s+pursuant to Regulation \(EC\) No 1829\/2003\b.*$/i, '$1');
 }
 
+/* The fund for workers who lost their jobs: which ones, and where, stand behind
+   the fund's full name and the number of the application. "EGF/2024/001
+   BE/Match-Smatch" has the country in it, as the Union's two letters for it. */
+const FUND = /^(mobilisation\s+of\s+the\s+european\s+globalisation\s+adjustment\s+fund)\b.*?\bEGF\/(\d{4})\/\d{3}\s*(.+)$/i;
+const COUNTRY = new Intl.DisplayNames(['en'], { type: 'region' });
+
+function displacedWorkers(text) {
+  const match = FUND.exec(text);
+  if (!match) return text;
+  const [, fund, year, rest] = match;
+  if (/^TA\b/.test(rest)) return `${fund}: technical assistance ${year}`;
+  const applied = /^([A-Z]{2})\s*\/\s*(.+?)\)?$/.exec(rest);
+  if (!applied) return text;
+  const country = COUNTRY.of(applied[1] === 'EL' ? 'GR' : applied[1]);
+  const who = dashes(applied[2]);
+  return `${fund}: ${who}${who.includes(country) ? '' : ' – ' + country}`;
+}
+
 /* Thirty pesticides by name: three say what kind of list it is. */
 function longList(text) {
   const at = /\bactive substances\s+/i.exec(text);
@@ -195,6 +238,7 @@ const OPENINGS = [
   [/^report\s+(?=towards\b)/i, ''],
   [/^second\s+report\s+on\s+(?=discharge\b)/i, ''],
   [/^proposal\s+for\s+a\s+decision\s+on\s+(?:the\s+)?/i, ''],
+  [/^laying\s+down\s+(?:an?\s+|the\s+)?/i, ''],
   [/^regulation\s+(?=guidelines\s+for\b)/i, ''],
   [/^MOTION\s+FOR\s+A\s+RESOLUTION\s+(?:on\s+)?(?:[Tt]he\s+)?/, ''],
   [/^report\s+with\s+recommendations\s+to\s+the\s+commission\s+on\s+(?:the\s+)?/i, ''],
@@ -215,11 +259,28 @@ const OPENINGS = [
 export function plainCharacters(text) {
   return String(text || '')
     .replace(/_x000D_/g, ' ')
-    // The hyphen that does not break, as in "A9\u20110164/2023", and a stray
-    // accent where an apostrophe was meant.
+    // The hyphen that does not break, as in "A9\u20110164/2023", the dash in
+    // "A10–0004/2024", and a stray accent where an apostrophe was meant.
     .replace(/\u2011/g, '-')
+    .replace(/\b(?:RC[–-])?([A-Z]{1,2}\d{1,2})[–-](\d{4}\/\d{4})\b/g, function (code) { return code.replace(/–/g, '-'); })
     .replace(/([a-z])`(s)\b/g, '$1’$2')
     .replace(/\s+/g, ' ').trim();
+}
+
+/* The Parliament marks the procedure a text is under in its own title: *** for
+   consent, ***I, ***II and ***III for the readings of the ordinary legislative
+   procedure, * for consultation. It means something to a clerk and nothing to a
+   reader, and the record keeps the procedure in its own field anyway. */
+export function plainTitle(text) {
+  return String(text || '')
+    // "09/03/2021 16:47:58.618" is when the vote was taken, not part of its
+    // name, and the date is already on the record.
+    .replace(STAMPED, '')
+    .replace(/\*{1,3}(?:I{1,3})?(?=\s|$)/g, ' ')
+    .replace(/\s{2,}/g, ' ')
+    .replace(/^\s*[–—-]\s+/, '')
+    .replace(/\s+([–—-])\s*$/, '')
+    .trim();
 }
 
 /* "Macro-financial assistance to Moldova - A9-0166/2023 - Markéta Gregorová -
@@ -228,26 +289,35 @@ export function plainCharacters(text) {
    exactly was put to the vote. The subject is the title. The label is kept,
    because it is what says whether the House voted on the text or on one
    amendment to it (scripts/lib/vote-types.mjs). */
-const CODED = /^(.{6,}?)\s+[-–]\s+((?:RC-)?[A-Z]{1,3}\d{1,2}-\d{3,4}\/\d{4}\b.*)$/;
+const CODED = /^(.{6,}?)(?:\s+[-–]\s*|\s*[-–]\s+)((?:RC-)?[A-Z]{1,3}\d{1,2}-\d{3,4}\/\d{4}\b.*)$/;
+// The dash left out: "… Council and European Council A9-0056/2021 – Pascal
+// Durand". And a procedure's number that closes the title.
+const NUMBERED = /^(.{6,}?)\s+([A-Z]{1,3}\d{1,2}-\d{3,4}\/\d{4}\s+[-–]\s+.+|\((?:RC-)?[A-Z]{1,3}\d{1,2}-\d{3,4}\/\d{4}\)|\(\d{4}\/\d{3,4}\([A-Z]{3}\)\))$/;
 const PROPOSAL = /^(.{6,}?)\s*[-–(]\s*\(?((?:COM|JOIN)\(\d{4}\)\s?\d{4})\)?$/;
+// "Research Fund for Coal and Steel - Cristian-Silviu Buşoi - Am 1-2, 4-6".
+const BY_NAME = /^(.{6,}?)\s+[-–]\s+(\p{Lu}[\p{L}’'-]+(?:\s\p{Lu}[\p{L}’'-]+){1,3}\s+[-–]\s+Ams?\s?\d.*)$/u;
 const PUT_TO_THE_VOTE = /^(.{6,}?)\s+[-–]\s+((?:proposals? for (?:a )?decisions?|motions? for (?:a )?(?:decision|resolution)|consent procedure|commission proposal|draft council decision|provisional agreement|single vote|ams?\s?\d|§\s?\d|recital\s\w).*)$/i;
 
 export function splitLabel(title) {
   let text = plainCharacters(title);
   const labels = [];
-  const final = /^(?:final vote|decision to enter into interinstitutional negotiations)\s*[-–:]\s*(?=.{10,}$)/i.exec(text);
+  const final = /^(?:final votes?(?:\s*[-–]\s*\w+ voting session)?|decision to enter into interinstitutional negotiations)\s*[-–:]\s*(?=.{10,}$)/i.exec(text);
   if (final) {
     labels.push(final[0].replace(/\s*[-–:]\s*$/, ''));
     text = text.slice(final[0].length);
   }
   if (!/^draft\s+general\s+budget\b/i.test(text) && !AGENDA.test(text)) {
-    for (const pattern of [CODED, PROPOSAL, PUT_TO_THE_VOTE]) {
-      const match = pattern.exec(text);
-      if (!match) continue;
+    const take = function (patterns) {
+      const match = patterns.map(function (pattern) { return pattern.exec(text); }).find(Boolean);
+      if (!match) return false;
       text = match[1];
       labels.unshift(match[2]);
-      break;
-    }
+      return true;
+    };
+    const numbered = take([CODED, NUMBERED, BY_NAME]);
+    // The number of the document can stand behind the Commission's own:
+    // "… outbreak (COM(2020)0171 - C9-0096/2020 - 2020/2056(BUD))".
+    if (!take([PROPOSAL]) && !numbered) take([PUT_TO_THE_VOTE]);
   }
   return { title: text.trim(), label: labels.join(' - ') };
 }
@@ -258,7 +328,8 @@ export function headline(title, options) {
 
   for (const [opening, instead] of OPENINGS) {
     const rest = text.replace(opening, '');
-    if (rest === text || rest.length < 12) continue;
+    // "MOTION FOR A RESOLUTION on Egypt" is about Egypt.
+    if (rest === text || rest.length < (/^MOTION\b/.test(text) ? 4 : 12)) continue;
     text = instead ? instead + rest : capital(rest.replace(/^on\s+/i, ''));
     if (/^report\s/i.test(title)) text = text.replace(/[’”'"]$/, '');
     break;
@@ -271,8 +342,11 @@ export function headline(title, options) {
     .replace(/\s*,?\s+of\s+the\s+(?:one|other)\s+part\b\s*,?/gi, '');
 
   text = withoutTail(text, REPEALING);
-  if (!ABOUT_A_LAW.test(text)) text = withoutTail(text, AMENDING);
+  // "… for SMEs – amending directive" and "… for SMEs – amending certain
+  // regulations" are two laws of one package, voted on one day.
+  const oneOfTwo = options && options.keepLaw && /\s[–—-]\s+amending\b/i.test(text);
+  if (!oneOfTwo && !ABOUT_A_LAW.test(text)) text = withoutTail(text, AMENDING);
   if (!options || !options.keepLaw) text = asRegards(text);
-  text = longList(authorisation(text));
+  text = longList(authorisation(displacedWorkers(text)));
   return text.replace(/[\s,;:–—-]+$/, '').replace(/([a-z)])\.$/, '$1').trim();
 }

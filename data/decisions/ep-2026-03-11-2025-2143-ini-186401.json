@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Tackling barriers to the single market for defence",
-  "subtitle": "2025/2143(INI) — vote in plenary",
+  "subtitle": "A10-0017/2026 – Tobias Cremer – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-03-11",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   },
   "topics": [
     "Defence and security"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

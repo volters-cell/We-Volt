@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Rule of law, fundamental rights and misuse of EU funds in Slovakia: the need for an EU response",
-  "subtitle": "2026/2607(RSP) — vote in plenary",
+  "subtitle": "B10-0245/2026/REV1 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-05-20",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2916,6 +2916,5 @@
   "topics": [
     "Slovakia",
     "Rule of law"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

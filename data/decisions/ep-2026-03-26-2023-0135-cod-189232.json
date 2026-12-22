@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Combating corruption",
-  "subtitle": "2023/0135(COD) — vote in plenary",
+  "subtitle": "A9-0048/2024 – Raquel García Hermida-Van Der Walle – Provisional agreement – Am 221 — vote in plenary",
   "date": "2026-03-26",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   },
   "topics": [
     "Rule of law"
-  ],
-  "votedOn": "Accord provisoire - Am 221"
+  ]
 }

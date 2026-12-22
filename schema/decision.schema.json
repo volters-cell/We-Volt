@@ -47,6 +47,10 @@
       "type": "string",
       "description": "The formal name in full, where the title is short for it. Absent where the title says as much."
     },
+    "shortTitle": {
+      "type": "string",
+      "description": "The name the Parliament itself gives the vote in English, where the title was made from it and says it differently. Kept so that a run that cannot ask the Parliament arrives at the same title."
+    },
     "subtitle": {
       "type": "string"
     },

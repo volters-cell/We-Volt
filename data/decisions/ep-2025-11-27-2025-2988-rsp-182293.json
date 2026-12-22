@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Rule of law and human rights situation in Tunisia, particularly the case of Sonia Dahmani",
-  "subtitle": "2025/2988(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0518/2025 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-11-27",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   "topics": [
     "Tunisia",
     "Human rights"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

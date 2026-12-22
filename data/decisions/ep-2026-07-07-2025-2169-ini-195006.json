@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Changing geopolitical situation in East Asia and the need for closer cooperation with like-minded partners in the region",
-  "subtitle": "2025/2169(INI) — vote in plenary",
+  "subtitle": "A10-0189/2026 – Adam Bielan – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-07-07",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "AFET",
     "label": "Foreign Affairs",
     "short": "Foreign Affairs"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

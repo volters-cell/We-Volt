@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Harmonising certain aspects of insolvency law",
-  "subtitle": "2022/0408(COD) — vote in plenary",
+  "subtitle": "A10-0126/2025 – Emil Radev – Provisional agreement – Am 201 — vote in plenary",
   "date": "2026-03-10",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2921,6 +2921,5 @@
     "code": "JURI",
     "label": "Legal Affairs",
     "short": "Legal Affairs"
-  },
-  "votedOn": "Accord provisoire - Am 201"
+  }
 }

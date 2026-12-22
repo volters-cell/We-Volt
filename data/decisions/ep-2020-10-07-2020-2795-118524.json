@@ -5,7 +5,8 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Objection formulée conformément à l’article 112 paragraphes 2 et 3 et à l’article 112 paragraphe 4 point c): spécifications du dioxyde de titane (E 171)",
+  "title": "Objection: draft Commission regulation on specifications for titanium dioxide (E 171)",
+  "officialTitle": "MOTION FOR A RESOLUTION on the draft Commission regulation amending the Annex to Regulation (EU) No 231/2012 laying down specifications for food additives listed in Annexes II and III to Regulation (EC) No 1333/2008 of the European Parliament and of the Council as regards specifications for titanium dioxide (E 171)",
   "subtitle": "B9-0308/2020 - Résolution — vote in plenary",
   "date": "2020-10-07",
   "voteRule": "simple-majority",
@@ -2832,5 +2833,8 @@
   "whatItMeansFrom": {
     "reference": "B9-0308/2020",
     "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0308_EN.html"
-  }
+  },
+  "topics": [
+    "Food and farming"
+  ]
 }

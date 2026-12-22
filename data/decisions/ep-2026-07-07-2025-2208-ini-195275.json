@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Digital assets – challenges for the competitiveness and integrity of the European Union’s financial system",
-  "subtitle": "2025/2208(INI) — vote in plenary",
+  "subtitle": "A10-0186/2026 – Johan Van Overtveldt – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-07-07",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2928,6 +2928,5 @@
   },
   "topics": [
     "Digital and tech"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

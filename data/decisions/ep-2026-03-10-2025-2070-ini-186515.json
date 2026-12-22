@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Housing crisis in the European Union with the aim of proposing solutions for decent, sustainable and affordable housing",
-  "subtitle": "2025/2070(INI) — vote in plenary",
+  "subtitle": "A10-0025/2026 – Borja Giménez Larraz – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-03-10",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   },
   "topics": [
     "Housing"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

@@ -5,7 +5,8 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Objection en vertu de l'article 111 du règlement intérieur: liste des projets d'intérêt commun de l'Union",
+  "title": "Objection: Commission delegated regulation on the Union list of projects of common interest",
+  "officialTitle": "MOTION FOR A RESOLUTION on the Commission delegated regulation of 31 October 2019 amending Regulation (EU) No 347/2013 of the European Parliament and of the Council as regards the Union list of projects of common interest",
   "subtitle": "B9-0091/2020 - Resolution — vote in plenary",
   "date": "2020-02-12",
   "voteRule": "simple-majority",
@@ -2633,7 +2634,5 @@
     }
   ],
   "countries": {},
-  "topics": [
-    "How Parliament works"
-  ]
+  "topics": []
 }

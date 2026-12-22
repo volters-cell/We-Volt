@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Financial literacy and the rise of finfluencers in the context of the savings and investments union",
-  "subtitle": "2025/2209(INI) — vote in plenary",
+  "subtitle": "A10-0082/2026 – Lídia Pereira – Motion for a resolution — vote in plenary",
   "date": "2026-04-30",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "ECON",
     "label": "Economic and Monetary Affairs",
     "short": "Economy"
-  },
-  "votedOn": "Proposition de résolution"
+  }
 }

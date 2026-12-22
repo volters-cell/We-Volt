@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Union framework for the national calculation of life-cycle global warming potential",
-  "subtitle": "2025/3044(DEA) — vote in plenary",
+  "subtitle": "B10-0178/2026 – Motion for a resolution — vote in plenary",
   "date": "2026-03-26",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2917,6 +2917,5 @@
     }
   ],
   "countries": {},
-  "topics": [],
-  "votedOn": "Proposition de résolution"
+  "topics": []
 }

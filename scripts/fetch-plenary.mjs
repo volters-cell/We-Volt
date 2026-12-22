@@ -36,12 +36,15 @@ import {
   PORTAL, get, getAll, english, lastSegment, fetchMembers, meetingDate,
   documentTitle, documentCommittee, englishOnly, isRollCall, ballotsOf, tallyOf
 } from './lib/portal.mjs';
-import { sourcesFor, procedureUrl, isPartOfAText, STAMPED } from './lib/ep-sources.mjs';
+import { sourcesFor, procedureUrl, isPartOfAText } from './lib/ep-sources.mjs';
 import { committeeName, committeeShort } from './lib/committees.mjs';
 import { looksEnglish, shorten, englishPart, officialFor } from './lib/titles.mjs';
-import { splitLabel, budgetLabel, plainCharacters } from './lib/headlines.mjs';
-import { nameVotes, subjectsByCode } from './lib/naming.mjs';
+import { splitLabel, budgetLabel, plainCharacters, plainTitle } from './lib/headlines.mjs';
+import { nameVotes, subjectsByCode, setAfterTitle } from './lib/naming.mjs';
+import { idsOf, documentReference, votingIdOf, itemFinder, namesOf } from './lib/published.mjs';
 import { currentTerm } from './lib/terms.mjs';
+
+export { plainTitle, documentReference, votingIdOf };
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 // The Parliament sitting now, from data/reference/terms.json, which
@@ -85,12 +88,6 @@ export function slug(value) {
 export function procedureReference(uri) {
   const match = String(uri || '').match(/proc\/(\d{4})-(\d{4})/);
   return match ? `${match[1]}/${match[2]}` : null;
-}
-
-/* "eli/dl/doc/A-10-2026-0185" is the report A10-0185/2026. */
-export function documentReference(uri) {
-  const match = String(uri || '').match(/doc\/([AB])-(\d{1,2})-(\d{4})-(\d{4})/);
-  return match ? `${match[1]}${match[2]}-${match[4]}/${match[3]}` : null;
 }
 
 /* The report a decision was taken on, read off its own label.
@@ -151,27 +148,6 @@ export function plainSubject(title) {
 
 /* The portal returns a link either as a bare string or as an object with an
    id. Both mean the same thing. */
-function idsOf(value) {
-  return [].concat(value || []).map(function (entry) {
-    return typeof entry === 'string' ? entry : (entry && entry.id) || '';
-  }).filter(Boolean);
-}
-
-/* The Parliament marks the procedure a text is under in its own title: *** for
-   consent, ***I, ***II and ***III for the readings of the ordinary legislative
-   procedure, * for consultation. It means something to a clerk and nothing to a
-   reader, and the record keeps the procedure in its own field anyway. */
-export function plainTitle(text) {
-  return String(text || '')
-    // "09/03/2021 16:47:58.618" is when the vote was taken, not part of its
-    // name, and the date is already on the record.
-    .replace(STAMPED, '')
-    .replace(/(^|\s)\*{1,3}(I{1,3})?(?=\s|$)/g, '$1')
-    .replace(/\s{2,}/g, ' ')
-    .replace(/\s+([–—-])\s*$/, '')
-    .trim();
-}
-
 /* The vote item's structured label states the majority a text needed. */
 export function voteRuleOf(label) {
   const text = String(label || '');
@@ -477,12 +453,6 @@ export function oneVotePerText(rollCalls) {
   return chosen;
 }
 
-/* The Parliament's own number for one roll-call: what a record's sourceId is
-   and what the audit names a missing vote by. */
-export function votingIdOf(decision) {
-  return String(decision.notation_votingId || lastSegment(decision.activity_id));
-}
-
 /* `only`, when given, is a set of voting ids: those roll-calls and nothing
    else, each as a record of its own. It is for the votes the audit finds
    missing because they shared a text with another decision — the election
@@ -508,28 +478,14 @@ export async function sittingVotes(date, everyRollCall, only) {
     console.warn(`${date}: the portal would not serve the vote items ` +
       `(${error.message}). Titles for this sitting come from the reports instead.`);
   }
-  const byId = new Map();
-  items.forEach(function (item) { byId.set(String(item.activity_id || lastSegment(item.id)), item); });
-
-  // The same items, reached by the report they are about, for the decisions
-  // that do not point at them.
-  const byDocument = new Map();
-  items.forEach(function (item) {
-    idsOf(item.based_on_a_realization_of).forEach(function (uri) {
-      const reference = documentReference(uri);
-      if (reference && !byDocument.has(reference)) byDocument.set(reference, item);
-    });
-  });
+  const itemOf = itemFinder(items);
 
   const rollCalls = decisions.filter(isRollCall).map(function (decision) {
     const label = english(decision.activity_label);
     const code = documentCode(label);
-    const parent = idsOf(decision.inverse_consists_of)
-      .map(function (id) { return byId.get(lastSegment(id)) || byId.get(String(id).replace(/^.*event\//, '')); })
-      .find(Boolean) || (code ? byDocument.get(code) || null : null);
     return {
       decision: decision,
-      item: parent,
+      item: itemOf(decision, code),
       code: code,
       label: label,
       subject: subjectFromLabel(label),
@@ -596,10 +552,10 @@ async function alreadyHeld(outDir) {
   for (const name of names) {
     if (!name.endsWith('.json') || name === 'index.json') continue;
     try {
-      const { sourceId, date, title, officialTitle, subtitle, document, procedure, votedOn } =
+      const { sourceId, date, title, officialTitle, shortTitle, subtitle, document, procedure, votedOn } =
         JSON.parse(await readFile(path.join(directory, name), 'utf8'));
       if (sourceId !== undefined && sourceId !== null) held.set(String(sourceId), name);
-      if (title) cited.push({ date, title, officialTitle, subtitle, document, procedure, votedOn });
+      if (title) cited.push({ sourceId, date, title, officialTitle, shortTitle, subtitle, document, procedure, votedOn });
     } catch (error) {
       // a file that will not parse is the validator's problem, not this one's
     }
@@ -624,6 +580,16 @@ function requestedDates(args) {
   return { from: from.toISOString().slice(0, 10), until: until.toISOString().slice(0, 10) };
 }
 
+/* The same fields in the order the file has them, so that a night on which
+   the Parliament changed nothing changes no file. */
+export function inOrderOf(before, record) {
+  const ordered = {};
+  Object.keys(before).forEach(function (name) {
+    if (record[name] !== undefined) ordered[name] = record[name];
+  });
+  return Object.assign(ordered, record);
+}
+
 async function main() {
   const args = parseArgs(process.argv.slice(2));
   const floor = typeof args.from === 'string' ? args.from : TERM_START;
@@ -646,6 +612,7 @@ async function main() {
   const taken = new Set();
   let collapsed = 0;
   let already = 0;
+  let renamed = 0;
 
   for (const date of dates) {
     const votes = await sittingVotes(date, Boolean(args.all), only);
@@ -668,17 +635,56 @@ async function main() {
       delete record._counted;
       return { vote: vote, record: record, counted: counted };
     });
+    /* A vote is read again every night for a fortnight, and in that time the
+       Parliament translates its names. One that is on file under another file
+       name — the names in French made it — keeps that file, because its page
+       and every link to it are called after it, and is only given the names it
+       has today. One that is written anew keeps what this run did not read. */
+    for (const one of built) {
+      const name = held.get(String(one.record.sourceId));
+      if (!name) continue;
+      const text = await readFile(path.join(path.resolve(ROOT, outDir), name), 'utf8');
+      const before = JSON.parse(text);
+      if (name !== `${one.record.id}.json`) {
+        one.record = before;
+        one.held = { name: name, text: text };
+        continue;
+      }
+      if (String(before.officialTitle || '').length > String(one.record.officialTitle || '').length) {
+        setAfterTitle(one.record, 'officialTitle', before.officialTitle);
+      }
+      setAfterTitle(one.record, 'shortTitle', before.shortTitle);
+      ['summary', 'whatItMeans', 'whatItMeansFrom', 'topics'].forEach(function (field) {
+        if (before[field] && before[field].length !== 0) one.record[field] = before[field];
+      });
+      // No label in English today: the one on file may be, from an earlier day.
+      if (!namesOf(one.vote.decision, one.vote.item).label) {
+        ['subtitle', 'votedOn'].forEach(function (field) {
+          if (before[field]) one.record[field] = before[field];
+        });
+      }
+      one.record = inOrderOf(before, one.record);
+    }
+
     /* The day's names are settled together: the budget is named once for
        ninety votes, and two laws can shorten to the same words. */
-    nameVotes(built.map(function (one) { return one.record; }), { known: held.subjects });
+    nameVotes(built.map(function (one) { return one.record; }), {
+      known: held.subjects,
+      names: new Map(built.map(function (one) {
+        return [votingIdOf(one.vote.decision), namesOf(one.vote.decision, one.vote.item)];
+      }))
+    });
 
-    for (const { vote, record, counted } of built) {
+    for (const { vote, record, counted, held: onFile } of built) {
       if (!record.ballots.length) continue;
 
-      // Held already, under whatever name it was first written with.
-      const existing = held.get(String(record.sourceId));
-      if (existing && existing !== `${record.id}.json`) {
+      if (onFile) {
         already += 1;
+        const text = JSON.stringify(record, null, 2) + '\n';
+        if (text === onFile.text) continue;
+        renamed += 1;
+        console.log(`${args['dry-run'] ? 'would rename' : 'renamed'} ${onFile.name} — ${record.title}`);
+        if (!args['dry-run']) await writeFile(path.join(path.resolve(ROOT, outDir), onFile.name), text, 'utf8');
         continue;
       }
       if (taken.has(record.id)) record.id += '-' + taken.size;
@@ -710,8 +716,9 @@ async function main() {
 
   console.log(`\n${written.length} text${written.length === 1 ? '' : 's'}` +
     (collapsed ? ` from ${collapsed} roll-calls` : '') +
-    (already ? `, ${already} already held` : '') + '.');
-  if (written.length && !args['dry-run']) {
+    (already ? `, ${already} already held` : '') +
+    (renamed ? `, ${renamed} of them renamed` : '') + '.');
+  if ((written.length || renamed) && !args['dry-run']) {
     console.log('Next: node scripts/build-index.mjs, then node scripts/validate-data.mjs');
   }
 }

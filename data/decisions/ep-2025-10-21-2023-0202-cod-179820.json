@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "General Data Protection Regulation: additional procedural rules relating to the enforcement of the Regulation",
-  "subtitle": "2023/0202(COD) — vote in plenary",
+  "subtitle": "A9-0045/2024 – Markéta Gregorová – Provisional agreement – Am 215 — vote in plenary",
   "date": "2025-10-21",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Digital and tech"
-  ],
-  "votedOn": "Accord provisoire - Am 215"
+  ]
 }

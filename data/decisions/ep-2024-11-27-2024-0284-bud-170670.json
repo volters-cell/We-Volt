@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Mobilisation of the European Union Solidarity Fund to provide assistance to Germany and Italy relating to floods occurred in 2024",
-  "subtitle": "2024/0284(BUD) — vote in plenary",
+  "subtitle": "A10-0020/2024 – Giuseppe Lupo – Motion for a resolution — vote in plenary",
   "date": "2024-11-27",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

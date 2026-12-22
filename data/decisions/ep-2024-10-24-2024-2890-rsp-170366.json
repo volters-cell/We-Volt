@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Situation in Azerbaijan, violation of human rights and international law and relations with Armenia",
-  "subtitle": "2024/2890(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0133/2024 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2024-10-24",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   "topics": [
     "Armenia and Azerbaijan",
     "Human rights"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

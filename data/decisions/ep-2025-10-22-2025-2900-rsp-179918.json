@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Situation in Belarus, five years after the fraudulent presidential elections",
-  "subtitle": "2025/2900(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0451/2025 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-10-22",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Belarus"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

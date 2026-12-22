@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Temporary derogation from certain provisions of Regulations (EU) 2017/2226 and (EU) 2016/399",
-  "subtitle": "2024/0315(COD) — vote in plenary",
+  "subtitle": "A10-0082/2025 – Assita Kanko – Provisional agreement – Am 2 — vote in plenary",
   "date": "2025-07-08",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Accord provisoire - Am 2"
+  "countries": {}
 }

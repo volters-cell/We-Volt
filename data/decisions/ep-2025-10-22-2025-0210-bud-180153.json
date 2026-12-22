@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "General budget of the European Union for the financial year 2026 – all sections",
-  "subtitle": "2025/0210(BUD) — vote in plenary",
+  "subtitle": "A10-0192/2025 – Andrzej Halicki, Matjaž Nemec – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-10-22",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

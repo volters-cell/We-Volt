@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Protection of the environment through criminal law",
-  "subtitle": "2025/0244(NLE) — vote in plenary",
+  "subtitle": "A10-0156/2026 – Ilhan Kyuchyuk – Draft Council decision — vote in plenary",
   "date": "2026-07-08",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2928,6 +2928,5 @@
   },
   "topics": [
     "Environment"
-  ],
-  "votedOn": "Projet de décision du Conseil"
+  ]
 }

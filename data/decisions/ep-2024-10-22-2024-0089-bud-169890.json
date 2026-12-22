@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Draft amending budget No 2/2024: entering the surplus of the financial year 2023",
-  "subtitle": "2024/0089(BUD) — vote in plenary",
+  "subtitle": "A10-0005/2024 – Siegfried Mureşan – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2024-10-22",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

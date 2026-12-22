@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Addressing transnational repression of human rights defenders",
-  "subtitle": "2025/2048(INI) — vote in plenary",
+  "subtitle": "A10-0206/2025 – Chloé Ridel – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-11-13",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

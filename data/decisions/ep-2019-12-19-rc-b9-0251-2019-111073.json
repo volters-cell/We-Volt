@@ -5,8 +5,9 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "RC-B9-0251/2019 - Résolution",
-  "subtitle": "vote in plenary",
+  "title": "Situation of human rights and democracy in Nicaragua",
+  "officialTitle": "MOTION FOR A RESOLUTION on the situation of human rights and democracy in Nicaragua",
+  "subtitle": "RC-B9-0251/2019 - Résolution — vote in plenary",
   "date": "2019-12-19",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2502,5 +2503,9 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "topics": [
+    "Nicaragua",
+    "Human rights"
+  ]
 }

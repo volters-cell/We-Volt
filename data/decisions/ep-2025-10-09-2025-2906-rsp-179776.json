@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "10th anniversary of the detention of jailed Swedish publisher Gui Minhai in China",
-  "subtitle": "2025/2906(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0412/2025 – Motion for a resolution — vote in plenary",
   "date": "2025-10-09",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "China"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

@@ -6,6 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Maximum residue levels for fipronil",
+  "officialTitle": "Objection pursuant to Rule 112(2) and (3), and (4)(c): Maximum residue levels for fipronil",
   "subtitle": "Objection pursuant to Rule 112(2) and (3), and (4)(c): Maximum residue levels for fipronil – B9-0488/2023 – Motion for a resolution (text as a whole) — vote in plenary",
   "date": "2023-12-14",
   "voteRule": "simple-majority",
@@ -2214,7 +2215,9 @@
     }
   ],
   "countries": {},
-  "topics": [],
+  "topics": [
+    "How Parliament works"
+  ],
   "whatItMeans": [
     "Calls on the Commission to withdraw the draft regulation",
     "Calls on the Commission to maintain the MRLs for fipronil at the current LOD and to refuse any requests for import tolerances",

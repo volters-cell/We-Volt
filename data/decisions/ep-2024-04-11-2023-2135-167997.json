@@ -5,7 +5,7 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "2022 discharge: EU general budget - European Economic and Social Committee",
+  "title": "Discharge 2022: EU general budget – European Economic and Social Committee",
   "subtitle": "A9-0072/2024 – Luke Ming Flanagan – Proposal for a decision — vote in plenary",
   "date": "2024-04-11",
   "voteRule": "simple-majority",
@@ -2403,7 +2403,7 @@
   ],
   "countries": {},
   "topics": [
-    "Economy"
+    "The EU budget"
   ],
   "whatItMeans": [
     "Notes that 14 (23 %) of the 60 transactions contained errors but that the Court, based on the five errors which were quantified, estimates the level of error to be below the materiality threshold"

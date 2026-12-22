@@ -5,8 +5,9 @@
   "dataNote": "Vote of the European Parliament. The record is the annex to the minutes of the sitting, which names every member and how they voted. The summary is editorial and left empty.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Amending Regulation (EU) No 575/2013 on prudential requirements for credit institutions as regards requirements for securitisation exposures",
-  "subtitle": "2025/0825(COD) — vote in plenary",
+  "title": "Prudential requirements for credit institutions: requirements for securitisation exposures",
+  "officialTitle": "Amending Regulation (EU) No 575/2013 on prudential requirements for credit institutions as regards requirements for securitisation exposures",
+  "subtitle": "A10-0137/2026 – Ralf Seekatz – Decision to enter into interinstitutional negotiations — vote in plenary",
   "date": "2026-05-21",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2917,6 +2918,5 @@
     "code": "ECON",
     "label": "Economic and Monetary Affairs",
     "short": "Economy"
-  },
-  "votedOn": "Décision d'engager des négociations interinstitutionnelles"
+  }
 }

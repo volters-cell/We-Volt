@@ -6,6 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Certain botanical species containing hydroxyanthracene derivatives",
+  "officialTitle": "Objection pursuant to Rule 115(2), (3) and (4)(c): Certain botanical species containing hydroxyanthracene derivatives",
   "subtitle": "B10-0465/2026 – Motion for a resolution — vote in plenary",
   "date": "2026-10-08",
   "voteRule": "absolute-majority",
@@ -2307,5 +2308,8 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "topics": [
+    "How Parliament works"
+  ]
 }

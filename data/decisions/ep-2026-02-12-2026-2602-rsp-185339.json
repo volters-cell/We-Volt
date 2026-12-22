@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Situation in Northeast Syria, the violence against civilians and the need to maintain a sustainable ceasefire",
-  "subtitle": "2026/2602(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0114/2026 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-02-12",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Syria"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

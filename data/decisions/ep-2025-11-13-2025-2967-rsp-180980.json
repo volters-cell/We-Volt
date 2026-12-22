@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Opinion from the Court of Justice on the compatibility with the Treaties of the proposed Agreement on Digital Trade between the European Union and the Republic of Singapore",
-  "subtitle": "2025/2967(RSP) — vote in plenary",
+  "subtitle": "B10-0479/2025 – Motion for a resolution — vote in plenary",
   "date": "2025-11-13",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Digital and tech"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

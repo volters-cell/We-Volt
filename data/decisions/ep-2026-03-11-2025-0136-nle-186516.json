@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Council of Europe Framework Convention on Artificial Intelligence and Human Rights, Democracy and the Rule of Law",
-  "subtitle": "2025/0136(NLE) — vote in plenary",
+  "subtitle": "A10-0007/2026 – José Cepeda, Paulo Cunha – Draft Council decision — vote in plenary",
   "date": "2026-03-11",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   },
   "topics": [
     "Human rights"
-  ],
-  "votedOn": "Projet de décision du Conseil"
+  ]
 }

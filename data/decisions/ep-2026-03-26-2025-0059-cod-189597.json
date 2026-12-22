@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Common system for the return of third-country nationals staying illegally in the Union (Return Regulation)",
-  "subtitle": "2025/0059(COD) — vote in plenary",
+  "subtitle": "A10-0048/2026 – Malik Azmani – Decision to enter into interinstitutional negotiations — vote in plenary",
   "date": "2026-03-26",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2921,6 +2921,5 @@
     "code": "LIBE",
     "label": "Civil Liberties, Justice and Home Affairs",
     "short": "Civil Liberties"
-  },
-  "votedOn": "Décision d'engager des négociations interinstitutionnelles"
+  }
 }

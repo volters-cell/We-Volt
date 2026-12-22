@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Importance of consent-based rape legislation in the EU",
-  "subtitle": "2025/2040(INI) — vote in plenary",
+  "subtitle": "A10-0047/2026 – Evin Incir, Joanna Scheuring-Wielgus – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-04-28",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "LIBE",
     "label": "Civil Liberties, Justice and Home Affairs",
     "short": "Civil Liberties"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

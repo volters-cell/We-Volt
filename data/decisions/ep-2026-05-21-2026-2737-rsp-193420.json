@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Situation of women and girls in Afghanistan following the Taliban’s adoption of the Criminal Procedure Code for Courts",
-  "subtitle": "2026/2737(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0247/2026 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-05-21",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2916,6 +2916,5 @@
   "topics": [
     "Afghanistan",
     "Gender equality"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

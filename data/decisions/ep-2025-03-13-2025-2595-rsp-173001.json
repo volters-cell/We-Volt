@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Severe political, humanitarian and human rights crisis in Sudan, in particular the sexual violence and child rape",
-  "subtitle": "2025/2595(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0175/2025 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-03-13",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   "topics": [
     "Sudan",
     "Human rights"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

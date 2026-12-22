@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Phasing out Russian natural gas imports, improving monitoring of potential energy dependencies",
-  "subtitle": "2025/0180(COD) — vote in plenary",
+  "subtitle": "A10-0195/2025 – Inese Vaidere, Ville Niinistö – Proposal for rejection – Am 2 — vote in plenary",
   "date": "2025-12-17",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   "topics": [
     "Russia",
     "Energy"
-  ],
-  "votedOn": "Proposition de rejet - Am 2"
+  ]
 }

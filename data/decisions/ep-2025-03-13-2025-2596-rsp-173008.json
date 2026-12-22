@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Unlawful detention and sham trials of Armenian hostages, including high-ranking political representatives from Nagorno-Karabakh, by Azerbaijan",
-  "subtitle": "2025/2596(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0177/2025 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-03-13",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Armenia and Azerbaijan"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

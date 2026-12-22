@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Multiannual plan for the Baltic Sea and ways forward",
-  "subtitle": "2024/2127(INI) — vote in plenary",
+  "subtitle": "A10-0121/2026 – Isabella Lövin – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-05-21",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2917,6 +2917,5 @@
     "code": "PECH",
     "label": "Fisheries",
     "short": "Fisheries"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

@@ -78,7 +78,7 @@ start a scheduled run some minutes late.
 | `profiles-sync.yml` | The 2nd of each month, 04:20 | Reads members' portraits and national parties |
 | `faces-mirror.yml` | The 3rd, 04:40 | Mirrors the portraits onto the site |
 | `audit-sources.yml` | The 5th, 05:00 | Compares every sitting with what is on file, imports any vote found missing, audits again |
-| `retitle.yml` | Saturdays, 03:47 | Puts the English title on votes of the last four months that came in another language |
+| `retitle.yml` | Saturdays, 03:47 | Asks the Parliament again what each vote of the last four months is called, and gives it that name in English |
 | `summaries.yml` | Sundays, 03:17 | Quotes what each vote of the last four months asks for, once its text is published |
 | `keep-schedules-alive.yml` | The 15th, 06:11 | Switches every schedule above back on, in case GitHub turned it off (see below) |
 

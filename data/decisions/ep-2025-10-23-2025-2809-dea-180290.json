@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objections pursuant to Rule 114(3): Specifying a methodology for assessing greenhouse gas emissions savings from low-carbon fuels",
-  "subtitle": "2025/2809(DEA) — vote in plenary",
+  "subtitle": "B10-0457/2025 – Motion for a resolution — vote in plenary",
   "date": "2025-10-23",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Climate"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

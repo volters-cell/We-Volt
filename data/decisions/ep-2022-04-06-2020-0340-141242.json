@@ -5,7 +5,9 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "European data governance (Data Governance Act)",
+  "title": "Data Governance Act",
+  "officialTitle": "European data governance (Data Governance Act)",
+  "shortTitle": "Data Governance Act",
   "subtitle": "Data Governance Act - A9-0248/2021 - Angelika Niebler - Am 248 — vote in plenary",
   "date": "2022-04-06",
   "voteRule": "simple-majority",
@@ -2253,5 +2255,8 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "topics": [
+    "Digital and tech"
+  ]
 }

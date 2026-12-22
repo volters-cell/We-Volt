@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Soil Monitoring and Resilience (Soil Monitoring Law)",
-  "subtitle": "2023/0232(COD) — vote in plenary",
+  "subtitle": "A10-0204/2025 – Martin Hojsík – Proposal for rejection – Am 1= 2= 3= — vote in plenary",
   "date": "2025-10-23",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Environment"
-  ],
-  "votedOn": "Proposition de rejet - Am 1= 2= 3="
+  ]
 }

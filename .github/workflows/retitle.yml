@@ -1,8 +1,9 @@
-# Put the English title on every vote that has one.
+# Give every vote the English name the Parliament gives it.
 #
-# The subject vocabulary the Parliament tags its documents with cannot be read
-# back — it publishes the tags and no names for them — so the label on a card
-# is the committee that wrote the text, which is on the document as creator.
+# On the day of a vote the Parliament has its names in French, and the English
+# ones follow within the week. So the votes of the last four months are asked
+# for again every Saturday. Before 2024 many votes have no English name of
+# their own, and the document voted on is asked for its title instead.
 #
 # A window, because a backfill rewriting the other term at the same time would
 # undo this work and this would undo the backfill's.
@@ -19,7 +20,7 @@ on:
     inputs:
       from:
         description: "Earliest vote to retitle (YYYY-MM-DD)"
-        default: "2020-01-01"
+        default: "2019-07-01"
       until:
         description: "Latest vote to label (YYYY-MM-DD), blank for no limit"
         default: ""
@@ -67,11 +68,11 @@ jobs:
         env:
           REBUILD: node scripts/tag-topics.mjs && node scripts/build-index.mjs && node scripts/validate-data.mjs
         run: |
-          scripts/push-changes.sh "Put the English title on votes published in another language
+          scripts/push-changes.sh "Put the Parliament's English names on the votes
 
-          Read from each document on the Parliament's open data portal, by
-          .github/workflows/retitle.yml. Nothing is translated: a vote whose
-          document carries no English keeps what the Parliament published." data/
+          Read from the Parliament's open data portal by
+          .github/workflows/retitle.yml. Nothing is translated: a vote the
+          Parliament names in no English keeps what it published." data/
 
   # A push made with the built-in token does not trigger other workflows, so the
   # labels would otherwise sit in the repository and never reach the site. This

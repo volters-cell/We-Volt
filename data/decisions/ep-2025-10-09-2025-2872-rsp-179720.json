@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Situation in Afghanistan: supporting women and communities affected by the recent earthquakes",
-  "subtitle": "2025/2872(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0415/2025 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-10-09",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   "topics": [
     "Afghanistan",
     "Gender equality"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

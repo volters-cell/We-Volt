@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Rights, support and protection of victims of crime",
-  "subtitle": "2023/0250(COD) — vote in plenary",
+  "subtitle": "A9-0157/2024 – Javier Zarzalejos, Lucia Yar – Provisional agreement – Am 136 — vote in plenary",
   "date": "2026-05-21",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2917,6 +2917,5 @@
     "code": "FEMM",
     "label": "Women's Rights and Gender Equality",
     "short": "Gender Equality"
-  },
-  "votedOn": "Accord provisoire - Am 136"
+  }
 }

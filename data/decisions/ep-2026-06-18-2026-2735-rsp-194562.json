@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Political repression and humanitarian situation in Cuba",
-  "subtitle": "2026/2735(RSP) — vote in plenary",
+  "subtitle": "B10-0285/2026 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-06-18",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Cuba"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

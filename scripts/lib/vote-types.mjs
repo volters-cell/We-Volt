@@ -22,7 +22,7 @@
 // Order matters: the first that matches wins, so the specific comes before
 // the general ("Commission proposal and amendments" is the proposal).
 const SPECIFIC = [
-  ['Motion to reject', /\bproposition de rejet\b|\bproposal for rejection\b|\bmotion to reject\b|\brejection of the council'?s position\b/i],
+  ['Motion to reject', /\bproposition de rejet\b|\bproposal (?:for rejection|to reject)\b|\bmotion to reject\b|\brejection of the council'?s position\b/i],
   ['Provisional agreement', /\baccord provisoire\b|\bprovisional agreement\b/i],
   ['Mandate for negotiations', /\binterinstitutional negotiations\b|\bnégociations interinstitutionnelles\b/i],
   ['Referral back to committee', /\breferr?al\b|\bdemande de renvoi\b/i],

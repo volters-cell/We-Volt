@@ -5,7 +5,7 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Tuesday’s agenda – Request by the PPE and Renew groups",
+  "title": "Tuesday’s agenda – Request by the EPP and Renew groups",
   "subtitle": "Ordre du jour de mardi - Demande des groupes PPE et Renew (débat) - Tuesday’s Agenda - Request from the PPE and Renew Group (debate) - Tagesordnung für Dienstag - Antrag der Fraktionen PPE und Renew (Aussprache) — vote in plenary",
   "date": "2024-03-11",
   "voteRule": "simple-majority",

@@ -5,7 +5,7 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Wednesday’s agenda – Request from the PPE, S&D, Renew and Verts/ALE groups",
+  "title": "Wednesday’s agenda – Request from the EPP, S&D, Renew and Greens/EFA groups",
   "subtitle": "vote in plenary",
   "date": "2023-05-31",
   "voteRule": "simple-majority",

@@ -15,7 +15,7 @@
  * about this one.
  */
 
-import { headline } from './headlines.mjs';
+import { headline, isAgendaRequest } from './headlines.mjs';
 
 /* Enough English to serve as an English title.
 
@@ -34,7 +34,7 @@ import { headline } from './headlines.mjs';
    it a subject. And a word carrying a French or German accent, where nothing
    English appears beside it, is the Parliament writing in French or German. */
 const ENGLISH = /\b(the|of|on|and|for|to|in|with|from|by|as|its|European Union)\b/i;
-const NOT_ENGLISH = /\b(de la|du|des|les|le|la|aux|pour|sur|dans|par|une|et|en|ainsi|afin|concernant|relatif|projet|décharge|règlement|accord|rapport|résolution|mise en œuvre|der|die|das|und|für|über|von|zur|Antrag|Fraktion)\b/i;
+const NOT_ENGLISH = /\b(UE|de la|du|des|les|le|la|aux|pour|sur|dans|par|une|et|en|ainsi|afin|concernant|relatif|projet|décharge|règlement|accord|rapport|résolution|mise en œuvre|der|die|das|und|für|über|von|zur|Antrag|Fraktion)\b/i;
 const ACCENTED = /[éèêëàâîïôöûüçäÄÖÜßÉÈÊÀÂÎÔÛÇ]/;
 /* "RC-B9-0280/2020", "C9-0161/2020", "A9-0088/202" — the Parliament's filing
    reference, at the head of a label that names a procedure rather than a
@@ -49,7 +49,10 @@ export function looksEnglish(text) {
   if (FILING.test(value)) return false;
   /* The words, without the codes. "DAS-81419-2" is a genetically modified
      soybean, and the "das" in it had every vote on it read as German. */
-  const words = value.replace(/\S*\d\S*/g, ' ');
+  const words = value.replace(/\S*\d\S*/g, ' ')
+    // And the ones that are part of a name: "Nguyen Tuong Thuy and Le Huu Minh
+    // Tuan" are three journalists in Vietnam, and one French article.
+    .replace(/(\S\s)(?:Le|La|Les|Du|Des|Der|Die|Das|Von|En|Et)(?=\s\p{Lu})/gu, '$1');
   // "(" is a title the Parliament published and it is not English, or any
   // other language. Anything with no word in it has to be looked up again.
   if (!/[\p{L}]{3}/u.test(words)) return false;
@@ -239,11 +242,20 @@ export function shorten(title, options) {
      several things at once, separated by semicolons. The first of them is the
      one the title leads with; the rest can be read on the vote's own page. Cut
      at the first separator past the fortieth character, so the result is a
-     whole clause rather than a word cut in half. */
-  if (text.length > 120) {
-    const at = [text.indexOf('; ', 40), text.indexOf(' — ', 40), text.indexOf(' – ', 40)]
-      .filter(function (where) { return where > 40; });
-    if (at.length) text = text.slice(0, Math.min.apply(null, at)).trim();
+     whole clause rather than a word cut in half. Not a request about the
+     agenda: what it asks for is said last. */
+  if (text.length > 120 && !isAgendaRequest(text) && !(options && options.whole)) {
+    // Not inside brackets: "(EEA: EU-Iceland-Liechtenstein-Norway; Norwegian:
+    // EU-Norway)" is one thing said twice.
+    let depth = 0;
+    for (let at = 0; at < text.length; at += 1) {
+      if (/[([]/.test(text[at])) depth += 1;
+      else if (/[)\]]/.test(text[at])) depth -= 1;
+      else if (at > 40 && depth === 0 && /^(?:; | — | – )/.test(text.slice(at, at + 3))) {
+        text = text.slice(0, at).trim();
+        break;
+      }
+    }
   }
   return text.replace(/[\s,;:–—-]+$/, '').trim();
 }
@@ -260,11 +272,17 @@ export function officialFor(full, short) {
 /* Two laws put to the vote on one day can both be changed "as regards
    simplification of some requirements and reduction of administrative burden",
    and then only the number tells them apart. So where one day would show one
-   title over two different texts, those keep the law in it.
+   title over two different texts, those keep the law in it, and whatever a
+   long title was cut short of: the two halves of one treaty, "– EU accession:
+   institutions" and "– EU accession: judicial cooperation".
 
    Takes a day's records and corrects their titles in place; returns those it
-   changed. */
-export function tellApart(records) {
+   changed. `nameOf` gives the name a title was made from, where that is not
+   the formal one. */
+export function tellApart(records, nameOf) {
+  const full = function (record) {
+    return (nameOf && nameOf(record)) || record.officialTitle || record.title;
+  };
   const byTitle = new Map();
   records.forEach(function (record) {
     if (!byTitle.has(record.title)) byTitle.set(record.title, []);
@@ -272,13 +290,12 @@ export function tellApart(records) {
   });
   const changed = [];
   byTitle.forEach(function (same) {
-    const texts = new Set(same.map(function (record) { return record.officialTitle || record.title; }));
-    if (texts.size < 2) return;
+    if (new Set(same.map(full)).size < 2) return;
     same.forEach(function (record) {
-      if (!record.officialTitle) return;
-      const longer = shorten(record.officialTitle, { keepLaw: true });
+      const longer = shorten(full(record), { keepLaw: true, whole: true });
       if (!longer || longer === record.title) return;
       record.title = longer;
+      if (record.officialTitle === longer) delete record.officialTitle;
       changed.push(record);
     });
   });

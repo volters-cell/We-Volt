@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Arbitrary arrest and torture of Belgian-Portuguese researcher Joseph Figueira Martin in the Central African Republic",
-  "subtitle": "2025/2797(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0327/2025 – Motion for a resolution — vote in plenary",
   "date": "2025-07-10",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

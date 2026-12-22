@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "General budget of the European Union for the financial year 2025 – all sections",
-  "subtitle": "2024/0176(BUD) — vote in plenary",
+  "subtitle": "A10-0008/2024 – Victor Negrescu, Niclas Herbst – Motion for a resolution (text as a whole) — vote in plenary",
   "date": "2024-10-23",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

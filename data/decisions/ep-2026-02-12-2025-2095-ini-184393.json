@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Developing a new EU anti-poverty strategy",
-  "subtitle": "2025/2095(INI) — vote in plenary",
+  "subtitle": "A10-0260/2025 – João Oliveira – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-02-12",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "EMPL",
     "label": "Employment and Social Affairs",
     "short": "Employment"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Fisheries management approaches for safeguarding sensitive species, tackling invasive species and benefiting local economies",
-  "subtitle": "2025/2011(INI) — vote in plenary",
+  "subtitle": "A10-0018/2026 – André Franqueira Rodrigues – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-03-10",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   },
   "topics": [
     "Fisheries"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

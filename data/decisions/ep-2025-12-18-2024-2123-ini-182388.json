@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Decarbonisation and modernisation of EU fisheries, and the development and deployment of fishing gear",
-  "subtitle": "2024/2123(INI) — vote in plenary",
+  "subtitle": "A10-0236/2025 – Ton Diepeveen – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-12-18",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Fisheries"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

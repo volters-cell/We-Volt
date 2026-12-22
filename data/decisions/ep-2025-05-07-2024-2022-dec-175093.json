@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Discharge 2023: EU general budget – Court of Justice of the European Union",
-  "subtitle": "2024/2022(DEC) — vote in plenary",
+  "subtitle": "A10-0050/2025 – Cristian Terheş – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-05-07",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2922,7 +2922,6 @@
   ],
   "countries": {},
   "topics": [
-    "Justice and policing"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+    "The EU budget"
+  ]
 }

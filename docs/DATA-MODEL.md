@@ -29,6 +29,24 @@ publish a record; `npm run validate` will tell you what is missing.
 }
 ```
 
+### Its names
+
+`title` is what the site calls the vote, in plain English. It is made from what the
+Parliament itself calls it, by `scripts/lib/naming.mjs`, and two more fields stand
+beside it only where they say something it does not:
+
+- `officialTitle` — the formal name in full: "Amending Regulation (EU) 2023/956 as
+  regards the extension of its scope to downstream goods and anti-circumvention
+  measures", where the title is "Carbon Border Adjustment Mechanism: extension of its
+  scope to downstream goods".
+- `shortTitle` — the Parliament's own short name for the vote, where the title was made
+  from it and differs. With it on file, a run that cannot reach the Parliament makes the
+  same title again.
+
+The Parliament writes these names in French on the day of the vote and in English within
+the week. `scripts/fetch-plenary.mjs` and `scripts/retitle.mjs` ask for them again until
+they are in English; nothing is translated here.
+
 `status` is the honesty switch. `sample` puts a banner across the page and a chip on
 every figure; `verified` removes them. There is no third state: a record is either
 sourced or it is labelled.

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Need for the EU's continuous support for Ukraine",
-  "subtitle": "2024/2721(RSP) — vote in plenary",
+  "subtitle": "B10-0007/2024 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2024-07-17",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Ukraine"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

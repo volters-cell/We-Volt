@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Brutal repression against protesters in Iran",
-  "subtitle": "2026/2565(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0071/2026 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-01-22",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Iran"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

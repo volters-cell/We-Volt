@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Inland waterway transport: River Information Systems (RIS)",
-  "subtitle": "2024/0011(COD) — vote in plenary",
+  "subtitle": "A10-0033/2025 – Tom Berendsen – Provisional agreement – Am 54 — vote in plenary",
   "date": "2025-10-07",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Transport"
-  ],
-  "votedOn": "Accord provisoire - Am 54"
+  ]
 }

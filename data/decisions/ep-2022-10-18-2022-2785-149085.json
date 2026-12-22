@@ -6,6 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Active substances, including 8-hydroxyquinoline, chlorotoluron and difenoconazole",
+  "officialTitle": "Objection pursuant to Rule 112 (2) and (3): Active substances, including 8-hydroxyquinoline, chlorotoluron and difenoconazole",
   "subtitle": "Objection pursuant to Rule 112 (2) and (3): Active substances, including 8-hydroxyquinoline, chlorotoluron and difenoconazole - B9-0460/2022 - Proposal for a resolution — vote in plenary",
   "date": "2022-10-18",
   "voteRule": "simple-majority",
@@ -2598,7 +2599,9 @@
     }
   ],
   "countries": {},
-  "topics": [],
+  "topics": [
+    "How Parliament works"
+  ],
   "whatItMeans": [
     "Calls on the Commission to withdraw the approvals for substances if proof or reasonable doubt exists that they will not meet the safety criteria laid down in Regulation (EC) No 1107/2009",
     "Considers that Implementing Regulation (EU) 2022/1480 exceeds the implementing powers provided for in Regulation (EC) No 1107/2009",

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Institutional consequences of the EU enlargement negotiations",
-  "subtitle": "2025/2041(INI) — vote in plenary",
+  "subtitle": "A10-0177/2025 – Sandro Gozi – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-10-22",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Enlargement"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

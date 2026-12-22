@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Global Gateway – past impacts and future orientation",
-  "subtitle": "2025/2073(INI) — vote in plenary",
+  "subtitle": "A10-0045/2026 – Chloé Ridel, Hildegard Bentele – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-03-26",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2921,6 +2921,5 @@
     "code": "AFET",
     "label": "Foreign Affairs",
     "short": "Foreign Affairs"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

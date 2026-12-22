@@ -5,8 +5,8 @@
   "dataNote": "Vote of the European Parliament. The record is the annex to the minutes of the sitting, which names every member and how they voted. The summary is editorial and left empty.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Termination of the Voluntary Partnership Agreement between the European Union and the Republic of Cameroon on forest law enforcement governance and trade in timber and derived products to the Union.",
-  "subtitle": "2024/0245M(NLE) — vote in plenary",
+  "title": "Termination of the Voluntary Partnership Agreement between the European Union and the Republic of Cameroon on forest law enforcement governance and trade in timber and derived products to the Union",
+  "subtitle": "A10-0094/2025 – Karin Karlsbro – Motion for a resolution — vote in plenary",
   "date": "2025-06-17",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Environment"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

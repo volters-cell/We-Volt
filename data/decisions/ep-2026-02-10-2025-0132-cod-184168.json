@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Application of the ‘safe third country’ concept",
-  "subtitle": "2025/0132(COD) — vote in plenary",
+  "subtitle": "A10-0255/2025 – Lena Düpont – Provisional agreement – Am 13 — vote in plenary",
   "date": "2026-02-10",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "LIBE",
     "label": "Civil Liberties, Justice and Home Affairs",
     "short": "Civil Liberties"
-  },
-  "votedOn": "Accord provisoire - Am 13"
+  }
 }

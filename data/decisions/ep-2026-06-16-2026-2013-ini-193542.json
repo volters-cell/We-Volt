@@ -6,7 +6,8 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "European political parties and foundations",
-  "subtitle": "2026/2013(INI) — vote in plenary",
+  "officialTitle": "European political parties and foundations – 2026 report on the application of Regulation (EU, Euratom) No 2025/2445 and on the activities funded",
+  "subtitle": "A10-0145/2026 – Loránt Vincze, Charles Goerens – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-06-16",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2922,6 +2923,7 @@
     "label": "Constitutional Affairs",
     "short": "Constitutional Affairs"
   },
-  "topics": [],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "topics": [
+    "Energy"
+  ]
 }

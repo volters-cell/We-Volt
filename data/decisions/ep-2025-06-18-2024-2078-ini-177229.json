@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Commission’s 2024 Rule of Law report",
-  "subtitle": "2024/2078(INI) — vote in plenary",
+  "subtitle": "A10-0100/2025 – Ana Catarina Mendes – Motion for a resolution (text as a whole) — vote in plenary",
   "date": "2025-06-18",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Rule of law"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

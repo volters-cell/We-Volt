@@ -6,7 +6,8 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Genetically modified sugar beet KWS20-1",
-  "subtitle": "2025/2959(RSP) — vote in plenary",
+  "officialTitle": "Objection pursuant to Rule 115(2) and (3): Genetically modified sugar beet KWS20-1",
+  "subtitle": "B10-0559/2025 – Motion for a resolution — vote in plenary",
   "date": "2025-12-16",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2924,5 @@
   "countries": {},
   "topics": [
     "Food and farming"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

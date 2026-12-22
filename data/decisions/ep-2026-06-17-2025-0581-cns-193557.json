@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "General arrangements for excise duty applied to tobacco and tobacco related products",
-  "subtitle": "2025/0581(CNS) — vote in plenary",
+  "subtitle": "A10-0160/2026 – Tomáš Kubín – Commission proposal to the Council — vote in plenary",
   "date": "2026-06-17",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "ECON",
     "label": "Economic and Monetary Affairs",
     "short": "Economy"
-  },
-  "votedOn": "Proposition de la Commission au Conseil"
+  }
 }

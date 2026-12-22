@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Bulgaria’s adoption of the euro on 1 January 2026",
-  "subtitle": "2025/0158(NLE) — vote in plenary",
+  "subtitle": "A10-0113/2025 – Eva Maydell – Commission proposal to the Council — vote in plenary",
   "date": "2025-07-08",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Economy"
-  ],
-  "votedOn": "Proposition de la Commission au Conseil"
+  ]
 }

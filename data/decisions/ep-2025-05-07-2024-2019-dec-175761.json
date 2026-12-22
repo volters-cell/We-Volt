@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Discharge 2023: EU general budget – Commission, executive agencies and European Development Funds",
-  "subtitle": "2024/2019(DEC) — vote in plenary",
+  "subtitle": "A10-0074/2025 – Niclas Herbst – Proposal for a decision — vote in plenary",
   "date": "2025-05-07",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ],
-  "votedOn": "Proposition de décision"
+  ]
 }

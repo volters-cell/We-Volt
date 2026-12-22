@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Escalating trafficking and exploitation by criminal groups in Haiti",
-  "subtitle": "2026/2702(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0209/2026 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-04-30",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Justice and policing"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "2023 and 2024 reports on Türkiye",
-  "subtitle": "2025/2023(INI) — vote in plenary",
+  "subtitle": "A10-0067/2025 – Nacho Sánchez Amor – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-05-07",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Türkiye"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

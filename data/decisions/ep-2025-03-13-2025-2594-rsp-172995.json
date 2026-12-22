@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Democracy and human rights in Thailand, notably the lese-majesty law and the deportation of Uyghur refugees",
-  "subtitle": "2025/2594(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0174/2025 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-03-13",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Migration"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "The 81st session of the United Nations General Assembly",
-  "subtitle": "2025/2167(INI) — vote in plenary",
+  "subtitle": "A10-0103/2026 – Andrey Kovatchev – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-05-20",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2917,6 +2917,5 @@
     "code": "AFET",
     "label": "Foreign Affairs",
     "short": "Foreign Affairs"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "2026 budgetary procedure: joint text",
-  "subtitle": "2025/0210(BUD) — vote in plenary",
+  "subtitle": "A10-0235/2025 – Andrzej Halicki, Matjaž Nemec – Joint text — vote in plenary",
   "date": "2025-11-26",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ],
-  "votedOn": "Projet commun"
+  ]
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "2023 and 2024 reports on Albania",
-  "subtitle": "2025/2017(INI) — vote in plenary",
+  "subtitle": "A10-0106/2025 – Andreas Schieder – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-07-09",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Western Balkans"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

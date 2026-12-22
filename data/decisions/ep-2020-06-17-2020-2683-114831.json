@@ -5,7 +5,8 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Constitution d'une commission spéciale sur l'ingérence étrangère dans l'ensemble des processus démocratiques de l'Union européenne, y compris la désinformation, définition de ses compétences et détermination de sa composition numérique et de la durée de son mandat",
+  "title": "Setting up a special committee on foreign interference in all democratic processes in the European Union, including disinformation, and defining its responsibilities, numerical strength and term of office",
+  "officialTitle": "PROPOSAL FOR A DECISION on setting up a special committee on foreign interference in all democratic processes in the European Union, including disinformation, and defining its responsibilities, numerical strength and term of office",
   "subtitle": "B9-0190/2020 - Am 10 — vote in plenary",
   "date": "2020-06-17",
   "voteRule": "simple-majority",
@@ -2780,7 +2781,7 @@
   ],
   "countries": {},
   "topics": [
-    "Digital and tech"
+    "Disinformation"
   ],
   "whatItMeansFrom": {
     "reference": "B9-0190/2020",

@@ -5,7 +5,7 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Échange automatisé de données pour ce qui est des données dactyloscopiques au Royaume-Uni",
+  "title": "Draft Council implementing decision on the launch of automated data exchange with regard to dactyloscopic data in the United Kingdom",
   "subtitle": "A9-0100/2020 - Juan Fernando López Aguilar - Council draft — vote in plenary",
   "date": "2020-05-13",
   "voteRule": "simple-majority",

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Future of the EU biotechnology and biomanufacturing sector: leveraging research, boosting innovation and enhancing competitiveness",
-  "subtitle": "2025/2008(INI) — vote in plenary",
+  "subtitle": "A10-0123/2025 – Hildegard Bentele – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-07-10",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "countries": {}
 }

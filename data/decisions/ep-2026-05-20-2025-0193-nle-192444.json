@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "International Agreement on Olive Oil and Table Olives: amendment of Article 36",
-  "subtitle": "2025/0193(NLE) — vote in plenary",
+  "subtitle": "A10-0101/2026 – Bernd Lange – Draft Council decision — vote in plenary",
   "date": "2026-05-20",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2917,6 +2917,5 @@
     "code": "INTA",
     "label": "International Trade",
     "short": "Trade"
-  },
-  "votedOn": "Projet de décision du Conseil"
+  }
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Discharge 2023: Joint Undertakings",
-  "subtitle": "2024/2031(DEC) — vote in plenary",
+  "subtitle": "A10-0056/2025 – Michal Wiezik – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-05-07",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

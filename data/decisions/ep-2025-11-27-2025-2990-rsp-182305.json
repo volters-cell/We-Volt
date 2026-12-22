@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Post-election killings and the deteriorating human rights situation in Tanzania, including the case of imprisoned opposition leader Tundu Lissu",
-  "subtitle": "2025/2990(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0514/2025 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-11-27",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Human rights"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

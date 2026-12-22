@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "European Defence Industry Programme and a framework of measures to ensure the timely availability and supply of defence products (‘EDIP’)",
-  "subtitle": "2024/0061(COD) — vote in plenary",
+  "subtitle": "A10-0084/2025 – Raphaël Glucksmann, François-Xavier Bellamy – Proposal for rejection – Am 9 — vote in plenary",
   "date": "2025-11-25",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Defence and security"
-  ],
-  "votedOn": "Proposition de rejet - Am 9"
+  ]
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Non-application of customs duties on imports of certain goods",
-  "subtitle": "2025/0260(COD) — vote in plenary",
+  "subtitle": "A10-0070/2026 – Bernd Lange – Proposal for rejection – Am 17 — vote in plenary",
   "date": "2026-03-26",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   },
   "topics": [
     "Trade"
-  ],
-  "votedOn": "Proposition de rejet - Am 17"
+  ]
 }

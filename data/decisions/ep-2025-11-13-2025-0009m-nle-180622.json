@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Digital Trade Agreement between the European Union and the Republic of Singapore (Resolution)",
-  "subtitle": "2025/0009M(NLE) — vote in plenary",
+  "subtitle": "A10-0190/2025 – Svenja Hahn – Motion for a resolution — vote in plenary",
   "date": "2025-11-13",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Digital and tech"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

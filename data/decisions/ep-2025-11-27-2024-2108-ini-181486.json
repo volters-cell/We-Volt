@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Implementation of the EU-UK Trade and Cooperation Agreement",
-  "subtitle": "2024/2108(INI) — vote in plenary",
+  "subtitle": "A10-0226/2025 – Thijs Reuten, Nina Carberry – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-11-27",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   "topics": [
     "United Kingdom",
     "Trade"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

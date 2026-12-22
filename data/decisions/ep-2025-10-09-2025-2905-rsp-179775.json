@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Humanitarian and security situation in Haiti, in particular the rising power of criminal gangs and the recent massacre in Cabaret",
-  "subtitle": "2025/2905(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0411/2025 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-10-09",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "countries": {}
 }

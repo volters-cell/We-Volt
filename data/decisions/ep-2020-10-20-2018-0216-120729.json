@@ -5,7 +5,8 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Politique agricole commune - aide aux plans stratégiques devant être établis par les États membres et financés par le FEAGA et par le Feader",
+  "title": "Establishing rules on support for strategic plans to be drawn up by Member States under the Common agricultural policy (CAP Strategic Plans) and financed by the European Agricultural Guarantee Fund (EAGF) and by the European Agricultural Fund for Rural Development (EAFRD)",
+  "officialTitle": "REPORT on the proposal for a regulation of the European Parliament and of the Council establishing rules on support for strategic plans to be drawn up by Member States under the Common agricultural policy (CAP Strategic Plans) and financed by the European Agricultural Guarantee Fund (EAGF) and by the European Agricultural Fund for Rural Development (EAFRD) and repealing Regulation (EU) No 1305/2013 of the European Parliament and of the Council and Regulation (EU) No 1307/2013 of the European Parliament and of the Council",
   "subtitle": "A8-0200/2019 - Peter Jahr - Am 1137 — vote in plenary",
   "date": "2020-10-20",
   "voteRule": "simple-majority",
@@ -2814,5 +2815,8 @@
   "whatItMeansFrom": {
     "reference": "A8-0200/2019",
     "url": "https://www.europarl.europa.eu/doceo/document/A-8-2019-0200_EN.html"
-  }
+  },
+  "topics": [
+    "Food and farming"
+  ]
 }

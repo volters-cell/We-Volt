@@ -6,7 +6,8 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Enhancing police cooperation in relation to the prevention, detection and investigation of migrant smuggling and trafficking in human beings",
-  "subtitle": "2023/0438(COD) — vote in plenary",
+  "officialTitle": "Enhancing police cooperation in relation to the prevention, detection and investigation of migrant smuggling and trafficking in human beings; enhancing Europol’s support to preventing and combating such crimes",
+  "subtitle": "A10-0109/2025 – Jeroen Lenaers – Provisional agreement – Am 56 — vote in plenary",
   "date": "2025-11-25",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2924,5 @@
   "countries": {},
   "topics": [
     "Justice and policing"
-  ],
-  "votedOn": "Accord provisoire - Am 56"
+  ]
 }

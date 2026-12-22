@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "The 28th Regime: a new legal framework for innovative companies",
-  "subtitle": "2025/2079(INL) — vote in plenary",
+  "subtitle": "A10-0269/2025 – René Repasi – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-01-20",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "JURI",
     "label": "Legal Affairs",
     "short": "Legal Affairs"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Continued crackdown on civic space and fundamental freedoms in Burkina Faso",
-  "subtitle": "2026/2767(RSP) — vote in plenary",
+  "subtitle": "B10-0303/2026 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-06-18",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Sahel"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

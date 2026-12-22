@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Amending Regulation (EU) 2017/2402 on securitisation and a specific framework for simple, transparent and standardised securitisation",
-  "subtitle": "2025/0826(COD) — vote in plenary",
+  "subtitle": "A10-0138/2026 – Ralf Seekatz – Decision to enter into interinstitutional negotiations — vote in plenary",
   "date": "2026-05-21",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2917,6 +2917,5 @@
     "code": "ECON",
     "label": "Economic and Monetary Affairs",
     "short": "Economy"
-  },
-  "votedOn": "Décision d'engager des négociations interinstitutionnelles"
+  }
 }

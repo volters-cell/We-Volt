@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Advancing towards a care society: addressing the gender care gap",
-  "subtitle": "2025/2039(INI) — vote in plenary",
+  "subtitle": "A10-0083/2026 – Eleonora Meleti, Rosa Estaràs Ferragut – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-05-21",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2915,6 +2915,5 @@
   "countries": {},
   "topics": [
     "Gender equality"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Deteriorating situation of political prisoners in Belarus, in particular the case of Aliaksandra Pulinovich",
-  "subtitle": "2026/2766(RSP) — vote in plenary",
+  "subtitle": "B10-0294/2026 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-06-18",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   "topics": [
     "Belarus",
     "Human rights"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

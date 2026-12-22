@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Circularity requirements for vehicle design and management of end-of-life vehicles",
-  "subtitle": "2023/0284(COD) — vote in plenary",
+  "subtitle": "A10-0158/2025 – Jens Gieseke, Paulius Saudargas – Proposal for rejection – Am 422 — vote in plenary",
   "date": "2026-06-18",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "ENVI",
     "label": "Environment, Public Health and Food Safety",
     "short": "Environment"
-  },
-  "votedOn": "Proposition de rejet - Am 422"
+  }
 }

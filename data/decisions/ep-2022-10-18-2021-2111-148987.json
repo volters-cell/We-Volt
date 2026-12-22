@@ -5,7 +5,7 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Discharge 2020: EU general budget - European Economic and Social Committee",
+  "title": "Discharge 2020: EU general budget – European Economic and Social Committee",
   "subtitle": "Discharge 2020: EU general budget - European Economic and Social Committee - A9-0238/2022 - Isabel García Muñoz - Proposal for a resolution (text as a whole) — vote in plenary",
   "date": "2022-10-18",
   "voteRule": "simple-majority",
@@ -2583,7 +2583,7 @@
   ],
   "countries": {},
   "topics": [
-    "Economy"
+    "The EU budget"
   ],
   "whatItMeans": [
     "Requests that all internal procedures and decisions, including the ones on ethics, be published in a specific column of the Committee’s website",

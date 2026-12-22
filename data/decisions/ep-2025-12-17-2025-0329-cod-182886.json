@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Deforestation Regulation: certain obligations of operators and traders",
-  "subtitle": "2025/0329(COD) — vote in plenary",
+  "subtitle": "C10-0263/2025 – Provisional agreement – Am 137 — vote in plenary",
   "date": "2025-12-17",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Environment"
-  ],
-  "votedOn": "Accord provisoire - Am 137"
+  ]
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Impact of the implementation of the Maritime Spatial Planning Directive 2014/89/EU on fisheries in selected fishing areas and sea basins",
-  "subtitle": "2024/2126(INI) — vote in plenary",
+  "subtitle": "A10-0120/2026 – Stéphanie Yon-Courtin – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-05-20",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
   },
   "topics": [
     "Fisheries"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

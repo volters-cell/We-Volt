@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Measures to reduce incidental catches of common dolphin (Delphinus delphis) and other small cetaceans in the Bay of Biscay",
-  "subtitle": "vote in plenary",
+  "subtitle": "B10-0178/2024 – Motion for a resolution — vote in plenary",
   "date": "2024-11-27",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2916,6 +2916,5 @@
     }
   ],
   "countries": {},
-  "topics": [],
-  "votedOn": "Proposition de résolution"
+  "topics": []
 }

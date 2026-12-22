@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Control of the financial activities of the European Investment Bank Group – annual report 2024",
-  "subtitle": "2025/2237(INI) — vote in plenary",
+  "subtitle": "A10-0086/2026 – Dick Erixon – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-04-28",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "CONT",
     "label": "Budgetary Control",
     "short": "Budget Control"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

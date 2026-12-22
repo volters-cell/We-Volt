@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Implementation and delivery of the Sustainable Development Goals in view of the 2026 High-Level Political Forum",
-  "subtitle": "2025/2248(INI) — vote in plenary",
+  "subtitle": "A10-0187/2026 – Lukas Mandl, Pierfrancesco Maran – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-07-07",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "DEVE",
     "label": "Development",
     "short": "Development"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

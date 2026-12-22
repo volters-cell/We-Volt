@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "EU-Uzbekistan Enhanced Partnership and Cooperation Agreement",
-  "subtitle": "2024/0260(NLE) — vote in plenary",
+  "subtitle": "A10-0102/2026 – Ilhan Kyuchyuk – Draft Council decision — vote in plenary",
   "date": "2026-05-20",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2912,6 +2912,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Projet de décision du Conseil"
+  "countries": {}
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Providing macro-financial assistance to Jordan",
-  "subtitle": "2025/0251(COD) — vote in plenary",
+  "subtitle": "A10-0245/2025 – Céline Imart – Commission proposal — vote in plenary",
   "date": "2025-12-16",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Proposition de la Commission"
+  "countries": {}
 }

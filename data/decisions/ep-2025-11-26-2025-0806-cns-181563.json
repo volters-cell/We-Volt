@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Collection of statistical information by the European Central Bank",
-  "subtitle": "2025/0806(CNS) — vote in plenary",
+  "subtitle": "A10-0222/2025 – Aurore Lalucq – Draft Council regulation — vote in plenary",
   "date": "2025-11-26",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Economy"
-  ],
-  "votedOn": "Projet de règlement du Conseil"
+  ]
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Strengthening Moldova’s resilience against Russian interference ahead of the upcoming presidential elections and a constitutional referendum on EU integration",
-  "subtitle": "2024/2821(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0072/2024 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2024-10-09",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2919,6 +2919,5 @@
   "countries": {},
   "topics": [
     "Russia"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

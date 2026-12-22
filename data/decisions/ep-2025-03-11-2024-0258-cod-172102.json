@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Establishing the Reform and Growth Facility for the Republic of Moldova",
-  "subtitle": "2024/0258(COD) — vote in plenary",
+  "subtitle": "A10-0006/2025 – Siegfried Mureşan, Sven Mikser – Provisional agreement – Am 2 — vote in plenary",
   "date": "2025-03-11",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Moldova"
-  ],
-  "votedOn": "Accord provisoire - Am 2"
+  ]
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Conservation and sustainable use of marine biological diversity of areas beyond national jurisdiction",
-  "subtitle": "2025/0090(COD) — vote in plenary",
+  "subtitle": "A10-0205/2025 – Michal Wiezik – Commission proposal and amendments — vote in plenary",
   "date": "2025-11-13",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Proposition de la Commission et amendements"
+  "countries": {}
 }

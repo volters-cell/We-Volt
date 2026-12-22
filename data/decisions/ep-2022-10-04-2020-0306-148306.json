@@ -5,7 +5,9 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "European Union Single Window Environment for Customs and amending Regulation (EU) No 952/2013",
+  "title": "EU Customs Single Window",
+  "officialTitle": "European Union Single Window Environment for Customs and amending Regulation (EU) No 952/2013",
+  "shortTitle": "EU Customs Single Window",
   "subtitle": "EU Customs Single Window - A9-0279/2021 - Ivan Štefanec - Provisional Agreement - Am 88 — vote in plenary",
   "date": "2022-10-04",
   "voteRule": "simple-majority",
@@ -2539,7 +2541,7 @@
   ],
   "countries": {},
   "topics": [
-    "Environment"
+    "Trade"
   ],
   "whatItMeans": [
     "Recalls that 2/3rds of imports are from Free Trade Agreement preferences, and that the EU Single Window and stronger digitalisation policy for customs procedures will serve to strengthen the importance of trade agreements"

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Protecting EU consumers against the practices of certain e-commerce platforms: the case of child-like sex dolls, weapons and other illegal products and material",
-  "subtitle": "2025/2971(RSP) — vote in plenary",
+  "subtitle": "B10-0496/2025 – Motion for a resolution — vote in plenary",
   "date": "2025-11-26",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Defence and security"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

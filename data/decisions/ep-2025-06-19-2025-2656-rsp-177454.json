@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Clean Industrial Deal",
-  "subtitle": "2025/2656(RSP) — vote in plenary",
+  "subtitle": "B10-0277/2025 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-06-19",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "countries": {}
 }

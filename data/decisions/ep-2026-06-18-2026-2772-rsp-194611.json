@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Russia’s unacceptable provocative actions and drone incursions into Romania, the Baltic states and Finland",
-  "subtitle": "2026/2772(RSP) — vote in plenary",
+  "subtitle": "B10-0295/2026 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-06-18",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Russia"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

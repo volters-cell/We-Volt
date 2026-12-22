@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Measures necessary for the implementation of the Protocol, annexed to the TEU and to the TFEU, on the financial consequences of the expiry of the ECSC Treaty and on the Research Fund for Coal and Steel",
-  "subtitle": "2025/0390(APP) — vote in plenary",
+  "subtitle": "A10-0158/2026 – Johan Van Overtveldt – Draft Council decision — vote in plenary",
   "date": "2026-06-16",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2921,6 +2921,5 @@
     "code": "BUDG",
     "label": "Budgets",
     "short": "Budgets"
-  },
-  "votedOn": "Projet de décision du Conseil"
+  }
 }

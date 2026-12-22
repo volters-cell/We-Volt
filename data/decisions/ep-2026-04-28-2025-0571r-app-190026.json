@@ -5,8 +5,8 @@
   "dataNote": "Vote of the European Parliament. The record is the annex to the minutes of the sitting, which names every member and how they voted. The summary is editorial and left empty.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Interim report on the proposal for the multiannual financial framework for 2028-2034",
-  "subtitle": "2025/0571R(APP) — vote in plenary",
+  "title": "Interim report: proposal for the multiannual financial framework for 2028-2034",
+  "subtitle": "A10-0105/2026 – Siegfried Mureşan, Carla Tavares – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-04-28",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2928,6 +2928,5 @@
   },
   "topics": [
     "The EU budget"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

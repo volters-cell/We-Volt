@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "UN Climate Change Conference 2024 in Baku, Azerbaijan (COP29)",
-  "subtitle": "2024/2718(RSP) — vote in plenary",
+  "subtitle": "B10-0156/2024 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2024-11-14",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   "topics": [
     "Armenia and Azerbaijan",
     "Climate"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

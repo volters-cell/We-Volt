@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Common data platform on chemicals, establishing a monitoring and outlook framework for chemicals",
-  "subtitle": "2023/0453(COD) — vote in plenary",
+  "subtitle": "A10-0018/2025 – Dimitris Tsiodras – Provisional agreement – Am 162 — vote in plenary",
   "date": "2025-10-21",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Environment"
-  ],
-  "votedOn": "Accord provisoire - Am 162"
+  ]
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Financial activities of the European Investment Bank Group – annual report 2025",
-  "subtitle": "2025/2213(INI) — vote in plenary",
+  "subtitle": "A10-0170/2026 – Joachim Streit – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-07-07",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "BUDG",
     "label": "Budgets",
     "short": "Budgets"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

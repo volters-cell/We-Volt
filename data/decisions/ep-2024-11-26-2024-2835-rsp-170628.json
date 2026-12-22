@@ -6,7 +6,8 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Genetically modified cotton COT102",
-  "subtitle": "2024/2835(RSP) — vote in plenary",
+  "officialTitle": "Objection pursuant to Rule 115(2) and (3): Genetically modified cotton COT102",
+  "subtitle": "B10-0145/2024 – Motion for a resolution — vote in plenary",
   "date": "2024-11-26",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2924,5 @@
   "countries": {},
   "topics": [
     "Food and farming"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

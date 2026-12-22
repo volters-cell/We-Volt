@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Air passenger rights",
-  "subtitle": "2013/0072(COD) — vote in plenary",
+  "subtitle": "A10-0191/2026 – Andrey Novakov – Joint text — vote in plenary",
   "date": "2026-07-07",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Projet commun"
+  "countries": {}
 }

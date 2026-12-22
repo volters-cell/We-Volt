@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Framework for achieving climate neutrality",
-  "subtitle": "2025/0524(COD) — vote in plenary",
+  "subtitle": "A10-0223/2025 – Ondřej Knotek – Proposal for rejection – Am 72 — vote in plenary",
   "date": "2026-02-10",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2928,6 +2928,5 @@
   },
   "topics": [
     "Climate"
-  ],
-  "votedOn": "Proposition de rejet - Am 72"
+  ]
 }

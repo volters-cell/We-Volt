@@ -5,7 +5,7 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Création d’un mécanisme de l’Union pour la démocratie l’état de droit et les droits fondamentaux",
+  "title": "Establishment of an EU Mechanism on Democracy, the Rule of Law and Fundamental Rights",
   "subtitle": "A9-0170/2020 - Michal Šimečka - Résolution — vote in plenary",
   "date": "2020-10-07",
   "voteRule": "simple-majority",
@@ -2823,5 +2823,8 @@
   "whatItMeansFrom": {
     "reference": "A9-0170/2020",
     "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0170_EN.html"
-  }
+  },
+  "topics": [
+    "Rule of law"
+  ]
 }

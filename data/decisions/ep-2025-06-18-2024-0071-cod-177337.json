@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Macro-financial assistance to Egypt",
-  "subtitle": "2024/0071(COD) — vote in plenary",
+  "subtitle": "A10-0037/2025 – Céline Imart – Provisional agreement – Am 50 — vote in plenary",
   "date": "2025-06-18",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Egypt"
-  ],
-  "votedOn": "Accord provisoire - Am 50"
+  ]
 }

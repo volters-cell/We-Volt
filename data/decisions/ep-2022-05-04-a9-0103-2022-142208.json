@@ -5,7 +5,9 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Discharge in respect of the implementation of the budget of the European Medicines Agency for the financial year 2020",
+  "title": "Discharge 2020: European Medicines Agency",
+  "officialTitle": "Discharge in respect of the implementation of the budget of the European Medicines Agency for the financial year 2020",
+  "shortTitle": "Discharge 2020: European Medicines Agency",
   "subtitle": "Discharge 2020: European Medicines Agency - A9-0103/2022 - Tomáš Zdechovský - Motion for a resolution (text as a whole) — vote in plenary",
   "date": "2022-05-04",
   "voteRule": "simple-majority",
@@ -2616,7 +2618,7 @@
   ],
   "countries": {},
   "topics": [
-    "Public health"
+    "The EU budget"
   ],
   "whatItMeans": [
     "Welcomes the fact that the Court has stated that it has obtained reasonable assurance that the EMA’s annual accounts for 2020 are reliable and that the underlying transactions are legal and regular",

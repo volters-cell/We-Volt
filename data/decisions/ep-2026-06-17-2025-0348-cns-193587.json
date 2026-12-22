@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "European Public Prosecutor’s Office (EPPO) and European Anti-Fraud Office (OLAF): access to VAT information at Union level",
-  "subtitle": "2025/0348(CNS) — vote in plenary",
+  "subtitle": "A10-0159/2026 – Michalis Hadjipantela – Commission proposal to the Council — vote in plenary",
   "date": "2026-06-17",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2928,6 +2928,5 @@
   },
   "topics": [
     "Tax"
-  ],
-  "votedOn": "Proposition de la Commission au Conseil"
+  ]
 }

@@ -73,22 +73,22 @@ const THEMES = [
   ['Food and farming', /\bagricultur\w*|\bfarm\w*|\bcommon agricultural policy\b|\brural\b|\bfood\b|\balimentaire\b|\bgenetically modified\b|\bgénétiquement modifié\w*|\bmaize\b|\bmaïs\b|\bsoybean\b|\bcotton\b/i],
   ['Fisheries', /\bfisher\w*|\bfishing\b|\bpêche\b|\baquacultur\w*/i],
   ['Animal welfare', /\banimal\w*|\banimaux\b|\bbien-(?:ê|e)tre des animaux\b/i],
-  ['Public health', /\bhealth\b|\bsanté\b|\bcovid\w*|\bpandemic\b|\bpandémie\b|\bmedicin\w*|\bmédicament\w*|\bvaccin\w*|\bcancer\b|\bpharmaceutical\w*/i],
-  ['Gender equality', /\bgender\b|\bwomen\b|\bfemmes?\b|\bféminin\w*|\bg(?:é|e)nitales\b|\b(?:é|e)galit(?:é|e) des genres\b|\bviolence against women\b|\bequal treatment\b|\bcondition de la femme\b/i],
+  ['Public health', /\bhealth\b|\bsanté\b|\bcovid\w*|\bpandemic\b|\bpandémie\b|\bmedicin\w*|\bmedical\b|\bmédicament\w*|\bvaccin\w*|\bcancer\b|\bpharmaceutical\w*/i],
+  ['Gender equality', /\bgender\b|\bwomen\b|\bfemale\b|\bfemmes?\b|\bféminin\w*|\bg(?:é|e)nitales\b|\b(?:é|e)galit(?:é|e) des genres\b|\bviolence against women\b|\bequal treatment\b|\bcondition de la femme\b/i],
   ['Human rights', /\bhuman rights\b|\bdroits de l'homme\b|\bdeath penalty\b|\btorture\b|\bpeine de mort\b|\bpolitical prisoner\w*|\bfreedom of expression\b/i],
   ['Rule of law', /\brule of law\b|\bétat de droit\b|\bjudicial independence\b|\bcorruption\b|\barticle 7\b/i],
-  ['Digital and tech', /\bdigital\w*|\bnumérique\b|\bartificial intelligence\b|\bintelligence artificielle\b|\bcyber\w*|\bdata protection\b|\bdonnées\b|\bonline platform\w*|\belectronic communication\w*|\btelecom\w*|\bsemiconductor\w*|\bchips act\b/i],
+  ['Digital and tech', /\bdigital\w*|\bnumérique\b|\bartificial intelligence\b|\bintelligence artificielle\b|\bcyber\w*|\bdata protection\b|\bstrategy for data\b|\bdata (?:act|economy|exchange|governance|strategy)\b|\bdonnées\b|\bonline platform\w*|\belectronic communication\w*|\btelecom\w*|\bsemiconductor\w*|\bchips act\b/i],
   ['Disinformation', /\bdisinformation\b|\bdésinformation\b|\bforeign interference\b|\bingérence\b|\bhybrid threat\w*/i],
   ['Defence and security', /\bdefence\b|\bdéfense\b|\bmilitary\b|\bmilitaire\b|\bsecurity and defence\b|\bNATO\b|\bOTAN\b|\barms\b|\bweapon\w*|\bammunition\b|\bpeace facility\b/i],
   ['Justice and policing', /\bjustice\b|\bjudicial cooperation\b|\beuropol\b|\beurojust\b|\bterroris\w*|\borganised crime\b|\bmoney laundering\b|\bblanchiment\b|\bpolice\b|\btrafficking\b/i],
   ['Trade', /\btrade\b|\bcommerce\b|\bcommercial\b|\btariff\w*|\bcustoms\b|\bdouane\w*|\bfree trade\b|\blibre-échange\b|\banti-dumping\b|\binvestment protection\b|\bpartnership agreement\b/i],
   ['Economy', /\beconomic\b|\b(?:é|e)conomique\b|\bmonetary\b|\bmon(?:é|e)taire\b|\bbanking\b|\bbancaire\b|\bcentral bank\b|\bbanque centrale\b|\beuro\b|\bfinancial stability\b|\bcapital markets\b|\binflation\b|\bsemester\b/i],
   ['Tax', /\btaxation\b|\bfiscal\w*|\btax\b|\bVAT\b|\bTVA\b|\bimpôt\w*/i],
-  ['The EU budget', /\bdischarge\b|\bdécharge\b|\bbudget\w*|\bbudgétaire\b|\bmobilisation of the\b|\bmobilisation du fonds\b|\bglobalisation adjustment fund\b|\bown resources\b|\bressources propres\b|\bmultiannual financial framework\b|\bcadre financier pluriannuel\b|\bCFP\b|\b(?:é|e)tat pr(?:é|e)visionnel des recettes\b|\bplan de relance\b|\brecovery plan\b|\bbudget rectificatif\b/i],
+  ['The EU budget', /\bdischarge\b|\bdécharge\b|\bbudget\w*|\bbudgétaire\b|\bmobilisation of the\b|\bmobilisation du fonds\b|\bglobalisation adjustment fund\b|\bown resources\b|\bressources propres\b|\bmultiannual financial framework\b|\bMFF\b|\bcadre financier pluriannuel\b|\bCFP\b|\b(?:é|e)tat pr(?:é|e)visionnel des recettes\b|\bplan de relance\b|\brecovery plan\b|\bbudget rectificatif\b/i],
   ['Jobs and workers', /\bemployment\b|\bemploi\b|\bworker\w*|\btravailleurs?\b|\blabour\b|\bsocial fund\b|\bworking conditions\b|\bminimum wage\b|\bplatform work\b/i],
-  ['Transport', /\btransport\w*|\baviation\b|\baérien\w*|\bmaritime\b|\brail\w*|\bferroviaire\b|\broad safety\b|\bshipping\b|\bports?\b/i],
+  ['Transport', /\btransport\w*|\baviation\b|\bair (?:services?|carriers?|traffic)\b|\bairports?\b|\bairlines?\b|\baérien\w*|\bmaritime\b|\brail\w*|\bferroviaire\b|\broad safety\b|\bshipping\b|\bports?\b/i],
   ['Consumers', /\bconsumer\w*|\bconsommateur\w*|\bproduct safety\b/i],
-  ['Single market', /\binternal market\b|\bmarché intérieur\b|\bsingle market\b|\bcompetition\b|\bconcurrence\b|\bstate aid\b|\bmachinery products\b/i],
+  ['Single market', /\binternal market\b|\bforeign subsidies\b|\bmarché intérieur\b|\bsingle market\b|\bcompetition\b|\bconcurrence\b|\bstate aid\b|\bmachinery products\b/i],
   ['Education and culture', /\beducation\b|\béducation\b|\byouth\b|\bjeunesse\b|\berasmus\b|\bcultur\w*|\bmedia freedom\b|\bjournalis\w*|\bsport\b/i],
   ['Housing', /\bhousing\b|\blogement\b/i],
   ['Enlargement', /\baccession\b|\badhésion\b|\benlargement\b|\bélargissement\b|\bcandidate country\b/i],
@@ -141,6 +141,10 @@ export function topicsFor(title, formal) {
     // However the body is called: "Discharge 2019: EU general budget –
     // European Economic and Social Committee" is not about the economy.
     if (DISCHARGE.test(text)) return 'The EU budget';
+    // The Istanbul Convention was voted on in two parts, and one of them names
+    // asylum: "… violence against women … – EU accession: … asylum and
+    // non-refoulement". It is the convention that the vote was about.
+    if (/\bviolence against women\b/i.test(text)) return 'Gender equality';
     return economyAndBudget(text) ? 'Economy and Budget' : firstMatch(THEMES, text);
   });
   if (theme && theme !== place) found.push(theme);

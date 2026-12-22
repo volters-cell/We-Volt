@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "United response to recent Russian violations of the EU Member States’ airspace and critical infrastructure",
-  "subtitle": "2025/2901(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0419/2025 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-10-09",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Russia"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

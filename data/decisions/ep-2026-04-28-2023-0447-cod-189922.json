@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Welfare of dogs and cats and their traceability",
-  "subtitle": "2023/0447(COD) — vote in plenary",
+  "subtitle": "A10-0104/2025 – Veronika Vrecionová – Provisional agreement – Am 317 — vote in plenary",
   "date": "2026-04-28",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "AGRI",
     "label": "Agriculture and Rural Development",
     "short": "Agriculture"
-  },
-  "votedOn": "Accord provisoire - Am 317"
+  }
 }

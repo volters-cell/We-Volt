@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Security of energy supply in the EU",
-  "subtitle": "2025/2575(RSP) — vote in plenary",
+  "subtitle": "A10-0121/2025 – Beata Szydło – Motion for a resolution (text as a whole) — vote in plenary",
   "date": "2025-07-08",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Energy"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

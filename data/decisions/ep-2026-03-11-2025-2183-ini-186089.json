@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "European Semester for economic policy coordination: employment and social priorities for 2026",
-  "subtitle": "2025/2183(INI) — vote in plenary",
+  "subtitle": "A10-0033/2026 – Nela Riehl – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-03-11",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2924,5 @@
   },
   "topics": [
     "Economy"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

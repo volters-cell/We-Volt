@@ -5,7 +5,8 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Décharge 2018: Eurojust",
+  "title": "Discharge 2018: Eurojust",
+  "officialTitle": "REPORT on discharge in respect of the implementation of the budget of Eurojust (now European Union Agency for Criminal Justice Cooperation (Eurojust)) for the financial year 2018",
   "subtitle": "A9-0048/2020 - Ryszard Czarnecki - Decision — vote in plenary",
   "date": "2020-05-13",
   "voteRule": "simple-majority",
@@ -2810,7 +2811,7 @@
   ],
   "countries": {},
   "topics": [
-    "Justice and policing"
+    "The EU budget"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0048/2020",

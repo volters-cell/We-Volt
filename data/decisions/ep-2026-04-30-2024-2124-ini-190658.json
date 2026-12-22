@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Women’s entrepreneurship in rural and island areas and outermost regions",
-  "subtitle": "2024/2124(INI) — vote in plenary",
+  "subtitle": "A10-0058/2026 – Elżbieta Katarzyna Łukacijewska – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-04-30",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Food and farming"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

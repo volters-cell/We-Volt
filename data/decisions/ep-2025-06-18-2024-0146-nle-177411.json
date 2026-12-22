@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "EU/Euratom Agreement on the interpretation and application of the Energy Charter Treaty: adoption by Euratom",
-  "subtitle": "2024/0146(NLE) — vote in plenary",
+  "subtitle": "A10-0008/2025 – Borys Budka – Commission proposal to the Council — vote in plenary",
   "date": "2025-06-18",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Energy"
-  ],
-  "votedOn": "Proposition de la Commission au Conseil"
+  ]
 }

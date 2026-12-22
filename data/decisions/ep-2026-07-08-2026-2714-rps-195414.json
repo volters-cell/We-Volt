@@ -6,7 +6,8 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Lead in certain fishing tackle",
-  "subtitle": "2026/2714(RPS) — vote in plenary",
+  "officialTitle": "Objection pursuant to Rule 115(2) and (3), and (4)(c): Lead in certain fishing tackle",
+  "subtitle": "B10-0344/2026 – Motion for a resolution — vote in plenary",
   "date": "2026-07-08",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2924,5 @@
   "countries": {},
   "topics": [
     "Fisheries"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

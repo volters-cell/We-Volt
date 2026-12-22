@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Implementation of the common foreign and security policy – annual report 2025",
-  "subtitle": "2025/2164(INI) — vote in plenary",
+  "subtitle": "A10-0253/2025 – David McAllister – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-01-21",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "AFET",
     "label": "Foreign Affairs",
     "short": "Foreign Affairs"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: InvestEU Fund strategic investments in the field of defence",
-  "subtitle": "2025/2846(DEA) — vote in plenary",
+  "subtitle": "B10-0456/2025 – Motion for a resolution — vote in plenary",
   "date": "2025-10-23",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Defence and security"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

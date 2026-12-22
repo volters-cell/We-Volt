@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Simplification of certain requirements and procedures for chemical products",
-  "subtitle": "2025/0531(COD) — vote in plenary",
+  "subtitle": "A10-0104/2026 – Dimitris Tsiodras, Piotr Müller – Proposal for rejection – Am 90 — vote in plenary",
   "date": "2026-04-29",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2928,6 +2928,5 @@
   },
   "topics": [
     "Environment"
-  ],
-  "votedOn": "Proposition de rejet - Am 90"
+  ]
 }

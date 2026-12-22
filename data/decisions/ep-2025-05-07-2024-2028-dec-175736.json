@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Discharge 2023: EU general budget – European Data Protection Supervisor",
-  "subtitle": "2024/2028(DEC) — vote in plenary",
+  "subtitle": "A10-0053/2025 – Joachim Stanisław Brudziński – Proposal for a decision — vote in plenary",
   "date": "2025-05-07",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2922,7 +2922,6 @@
   ],
   "countries": {},
   "topics": [
-    "Digital and tech"
-  ],
-  "votedOn": "Proposition de décision"
+    "The EU budget"
+  ]
 }

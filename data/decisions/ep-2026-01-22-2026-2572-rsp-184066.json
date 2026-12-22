@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Case of Joseph Figueira Martin in the Central African Republic",
-  "subtitle": "2026/2572(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0066/2026 – Motion for a resolution — vote in plenary",
   "date": "2026-01-22",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Proposition de résolution"
+  "countries": {}
 }

@@ -5,8 +5,9 @@
   "dataNote": "Vote of the European Parliament. The record is the annex to the minutes of the sitting, which names every member and how they voted. The summary is editorial and left empty.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "European Chemicals Agency and amending regulations",
-  "subtitle": "2025/0207(COD) — vote in plenary",
+  "title": "European Chemicals Agency",
+  "officialTitle": "European Chemicals Agency and amending regulations",
+  "subtitle": "A10-0093/2026 – Christophe Clergeau – Commission proposal and amendments — vote in plenary",
   "date": "2026-04-29",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2928,6 +2929,5 @@
   },
   "topics": [
     "Environment"
-  ],
-  "votedOn": "Proposition de la Commission et amendements"
+  ]
 }

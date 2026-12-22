@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Four years of Russia’s war of aggression against Ukraine and European contributions to a just peace and sustained security for Ukraine",
-  "subtitle": "2026/2599(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0143/2026 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-02-24",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Ukraine"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

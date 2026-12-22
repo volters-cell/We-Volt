@@ -5,8 +5,9 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "A9-0088/202 - Clara Aguilera - Consent procedure",
-  "subtitle": "vote in plenary",
+  "title": "Agreement in the form of an exchange of letters between the European Union and the Islamic Republic of Mauritania concerning the extension of the Protocol setting out the fishing opportunities and financial contribution provided for in the Fisheries Partnership Agreement between the European Community and the Islamic Republic of Mauritania, expiring on 15 November 2019",
+  "officialTitle": "RECOMMENDATION on the draft Council decision on the conclusion of the Agreement in the form of an exchange of letters between the European Union and the Islamic Republic of Mauritania concerning the extension of the Protocol setting out the fishing opportunities and financial contribution provided for in the Fisheries Partnership Agreement between the European Community and the Islamic Republic of Mauritania, expiring on 15 November 2019",
+  "subtitle": "A9-0088/202 - Clara Aguilera - Consent procedure — vote in plenary",
   "date": "2020-05-13",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2800,5 +2801,8 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "topics": [
+    "Fisheries"
+  ]
 }

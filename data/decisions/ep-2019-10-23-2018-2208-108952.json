@@ -5,7 +5,8 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Second report on discharge in respect of the implementation of the budget of the European Asylum Support Office for the financial year 2017",
+  "title": "Discharge 2017: European Asylum Support Office",
+  "officialTitle": "Second report on discharge in respect of the implementation of the budget of the European Asylum Support Office for the financial year 2017",
   "subtitle": "A9-0011/2019 - Petri Sarvamaa - Resolution — vote in plenary",
   "date": "2019-10-23",
   "voteRule": "simple-majority",
@@ -2844,7 +2845,7 @@
   ],
   "countries": {},
   "topics": [
-    "Migration"
+    "The EU budget"
   ],
   "whatItMeansFrom": {
     "reference": "A9-0011/2019",

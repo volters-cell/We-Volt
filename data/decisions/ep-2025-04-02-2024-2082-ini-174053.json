@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Implementation of the common security and defence policy – annual report 2024",
-  "subtitle": "2024/2082(INI) — vote in plenary",
+  "subtitle": "A10-0011/2025 – Nicolás Pascual de la Parte – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-04-02",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2919,6 +2919,5 @@
   "countries": {},
   "topics": [
     "Defence and security"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

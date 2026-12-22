@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "EC-Pacific States Interim Partnership Agreement: accession of Niue",
-  "subtitle": "2024/0010(NLE) — vote in plenary",
+  "subtitle": "A10-0024/2024 – Dariusz Joński – Draft Council decision — vote in plenary",
   "date": "2024-12-18",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Trade"
-  ],
-  "votedOn": "Projet de décision du Conseil"
+  ]
 }

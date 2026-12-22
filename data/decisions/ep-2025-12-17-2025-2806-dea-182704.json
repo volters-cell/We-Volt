@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Simplification of the content and presentation of information to be disclosed concerning environmentally sustainable activities and simplification of certain technical screening criteria for determining whether economic activities cause no significant harm to environmental objectives",
-  "subtitle": "2025/2806(DEA) — vote in plenary",
+  "subtitle": "B10-0566/2025 – Motion for a resolution — vote in plenary",
   "date": "2025-12-17",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Environment"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

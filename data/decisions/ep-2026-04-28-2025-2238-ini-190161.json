@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Protection of the European Union’s financial interests – combating fraud – annual report 2024",
-  "subtitle": "2025/2238(INI) — vote in plenary",
+  "subtitle": "A10-0080/2026 – Julien Sanchez – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-04-28",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "CONT",
     "label": "Budgetary Control",
     "short": "Budget Control"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

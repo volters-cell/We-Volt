@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Escalation of the war and the humanitarian catastrophe in Sudan",
-  "subtitle": "2025/2984(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0533/2025 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-11-27",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Sudan"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

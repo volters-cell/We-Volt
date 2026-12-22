@@ -6,7 +6,8 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Genetically modified maize MON 87427",
-  "subtitle": "2025/2897(RSP) — vote in plenary",
+  "officialTitle": "Objection pursuant to Rule 115(2) and (3): Genetically modified maize MON 87427",
+  "subtitle": "B10-0491/2025 – Motion for a resolution — vote in plenary",
   "date": "2025-11-25",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2924,5 @@
   "countries": {},
   "topics": [
     "Food and farming"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "EC-Côte d’Ivoire Fisheries Partnership Agreement – Protocol on the implementation of the Agreement for 2025-2029",
-  "subtitle": "2025/0046(NLE) — vote in plenary",
+  "subtitle": "A10-0159/2025 – Ton Diepeveen – Draft Council decision — vote in plenary",
   "date": "2025-10-08",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Fisheries"
-  ],
-  "votedOn": "Projet de décision du Conseil"
+  ]
 }

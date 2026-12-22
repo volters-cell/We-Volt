@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Welfare of dogs and cats and their traceability",
-  "subtitle": "2023/0447(COD) — vote in plenary",
+  "subtitle": "A10-0104/2025 – Veronika Vrecionová – Commission proposal — vote in plenary",
   "date": "2025-06-19",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Proposition de la Commission"
+  "countries": {}
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Attempted takeover of Lithuania’s public broadcaster and the threat to democracy in Lithuania",
-  "subtitle": "2026/2568(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0070/2026 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-01-22",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "countries": {}
 }

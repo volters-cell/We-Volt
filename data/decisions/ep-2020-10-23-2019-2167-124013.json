@@ -5,7 +5,7 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "L’égalité des genres dans la politique étrangère et de sécurité de l’Union",
+  "title": "Gender Equality in EU’s foreign and security policy",
   "subtitle": "A9-0145/2020 - Ernest Urtasun - Resolution — vote in plenary",
   "date": "2020-10-23",
   "voteRule": "simple-majority",
@@ -2780,5 +2780,8 @@
   "whatItMeansFrom": {
     "reference": "A9-0145/2020",
     "url": "https://www.europarl.europa.eu/doceo/document/A-9-2020-0145_EN.html"
-  }
+  },
+  "topics": [
+    "Gender equality"
+  ]
 }

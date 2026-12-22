@@ -5,7 +5,8 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Introduction de mesures commerciales exceptionnelles en faveur des pays et territoires participants et liés au processus de stabilisation et d'association mis en œuvre par l'Union européenne",
+  "title": "Amending Council Regulation (EC) No 1215/2009 introducing exceptional trade measures for countries and territories participating in or linked to the European Union’s Stabilisation and Association process",
+  "officialTitle": "REPORT on the proposal for a regulation of the European Parliament and of the Council amending Council Regulation (EC) No 1215/2009 introducing exceptional trade measures for countries and territories participating in or linked to the European Union’s Stabilisation and Association process",
   "subtitle": "A9-0175/2020 - Emmanuel Maurel - Single vote — vote in plenary",
   "date": "2020-11-11",
   "voteRule": "simple-majority",
@@ -2784,5 +2785,8 @@
       "role": "data"
     }
   ],
-  "countries": {}
+  "countries": {},
+  "topics": [
+    "Trade"
+  ]
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Monitoring the application of European Union law in 2023, 2024 and 2025",
-  "subtitle": "2025/2016(INI) — vote in plenary",
+  "subtitle": "A10-0037/2026 – Dainius Žalimas – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-04-29",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "JURI",
     "label": "Legal Affairs",
     "short": "Legal Affairs"
-  },
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  }
 }

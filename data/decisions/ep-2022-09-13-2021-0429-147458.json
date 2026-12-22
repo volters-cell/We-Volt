@@ -5,7 +5,7 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Interim report on the 2021 proposal for a revision of the Multiannual Financial Framework",
+  "title": "Interim report: 2021 proposal for a revision of the Multiannual Financial Framework",
   "subtitle": "Interim report on the 2021 proposal for a revision of the Multiannual Financial Framework - A9-0227/2022 - Jan Olbrycht, Margarida Marques - Motion for a resolution — vote in plenary",
   "date": "2022-09-13",
   "voteRule": "simple-majority",

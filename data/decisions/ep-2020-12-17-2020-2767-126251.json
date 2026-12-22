@@ -5,7 +5,8 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Recommandation du Conseil en matière d’enseignement et de formation professionnels (EFP) en faveur de la compétitivité durable, de l’équité sociale et de la résilience",
+  "title": "Council Recommendation on vocational education and training (VET) for sustainable competitiveness, social fairness and resilience",
+  "officialTitle": "MOTION FOR A RESOLUTION on the Council Recommendation on vocational education and training (VET) for sustainable competitiveness, social fairness and resilience",
   "subtitle": "B9-0400/2020 - Resolution — vote in plenary",
   "date": "2020-12-17",
   "voteRule": "simple-majority",
@@ -2832,5 +2833,8 @@
   "whatItMeansFrom": {
     "reference": "B9-0400/2020",
     "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0400_EN.html"
-  }
+  },
+  "topics": [
+    "Education and culture"
+  ]
 }

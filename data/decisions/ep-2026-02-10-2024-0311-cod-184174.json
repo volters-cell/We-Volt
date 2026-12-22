@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Amending the Measuring Instruments Directive",
-  "subtitle": "2024/0311(COD) — vote in plenary",
+  "subtitle": "A10-0173/2025 – Zala Tomašič – Provisional agreement – Am 24 — vote in plenary",
   "date": "2026-02-10",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "IMCO",
     "label": "Internal Market and Consumer Protection",
     "short": "Single Market"
-  },
-  "votedOn": "Accord provisoire - Am 24"
+  }
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Control, transparency and traceability of performance-based instruments",
-  "subtitle": "2025/2032(INI) — vote in plenary",
+  "subtitle": "A10-0022/2026 – Monika Hohlmeier – Motion for a resolution — vote in plenary",
   "date": "2026-04-28",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2925,6 +2925,5 @@
     "code": "CONT",
     "label": "Budgetary Control",
     "short": "Budget Control"
-  },
-  "votedOn": "Proposition de résolution"
+  }
 }

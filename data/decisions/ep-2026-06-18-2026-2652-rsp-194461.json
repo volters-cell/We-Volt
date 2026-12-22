@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Implementation of the Urban Wastewater Treatment Directive (UWWTD) and risks to the security of supply of medicines",
-  "subtitle": "2026/2652(RSP) — vote in plenary",
+  "subtitle": "B10-0238/2026 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-06-18",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Public health"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

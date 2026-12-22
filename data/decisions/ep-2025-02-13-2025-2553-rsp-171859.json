@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Escalation of violence in the eastern Democratic Republic of the Congo",
-  "subtitle": "2025/2553(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0102/2025 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-02-13",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "countries": {}
 }

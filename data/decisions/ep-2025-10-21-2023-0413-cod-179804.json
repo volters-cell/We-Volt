@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Monitoring framework for resilient European forests",
-  "subtitle": "2023/0413(COD) — vote in plenary",
+  "subtitle": "A10-0176/2025 – Emma Wiesner, Eric Sargiacomo – Proposal for rejection — vote in plenary",
   "date": "2025-10-21",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Environment"
-  ],
-  "votedOn": "Proposition de rejet"
+  ]
 }

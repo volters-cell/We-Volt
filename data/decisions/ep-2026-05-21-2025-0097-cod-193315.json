@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Periodic roadworthiness tests and technical roadside inspection (Roadworthiness package)",
-  "subtitle": "2025/0097(COD) — vote in plenary",
+  "subtitle": "A10-0139/2026 – Jens Gieseke – Decision to enter into interinstitutional negotiations — vote in plenary",
   "date": "2026-05-21",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2917,6 +2917,5 @@
     "code": "TRAN",
     "label": "Transport and Tourism",
     "short": "Transport"
-  },
-  "votedOn": "Décision d'engager des négociations interinstitutionnelles"
+  }
 }

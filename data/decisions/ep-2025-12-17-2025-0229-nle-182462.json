@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "European High Performance Computing Joint Undertaking (EuroHPC)",
-  "subtitle": "2025/0229(NLE) — vote in plenary",
+  "subtitle": "A10-0241/2025 – Borys Budka – Commission proposal to the Council — vote in plenary",
   "date": "2025-12-17",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Proposition de la Commission au Conseil"
+  "countries": {}
 }

@@ -6,14 +6,13 @@
  *   node scripts/retitle.mjs --from 2020-01-01 --until 2024-07-15
  *   node scripts/retitle.mjs --minutes 90
  *
- * A vote takes its title from the Parliament's vote item, which often carries
- * the short name in French alone — "Conclusion de l'accord de libre-échange
- * entre l'Union européenne et le Viêt Nam" — while the document behind it
- * carries a full one in English. The importer took the first title it found
- * rather than the best English one, and 1,088 votes of 3,570 ended up in a
- * language this site is not written in.
+ * A vote is imported on the day it is taken, and that day the Parliament has
+ * its names in French: "Conclusion de l'accord de libre-échange entre l'Union
+ * européenne et le Viêt Nam". The English ones follow within the week. So
+ * every sitting of the window is asked again what its votes are called
+ * (scripts/lib/published.mjs), and where that gives nothing in English, which
+ * is the rule before 2024, the document voted on is asked for its title.
  *
- * So for those, and only those, the document is asked for its English title.
  * Everything else is settled from what is already on file, by the same code
  * the importer uses (scripts/lib/naming.mjs), a day at a time: a title written
  * in three languages gives up its English third, a filing number is looked up
@@ -29,7 +28,8 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { documentTitle, documentPath } from './lib/portal.mjs';
 import { looksEnglish, looksVerbStripped } from './lib/titles.mjs';
-import { nameVotes, subjectsByCode, codesOf, englishName } from './lib/naming.mjs';
+import { nameVotes, subjectsByCode, codesOf, englishName, shortName } from './lib/naming.mjs';
+import { publishedNames } from './lib/published.mjs';
 import { splitLabel } from './lib/headlines.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -99,10 +99,31 @@ for (const name of names) {
   days.get(record.date).push(record);
 }
 
+const newestFirst = [...days.keys()].sort().reverse();
+
+/* What the Parliament calls these votes today. A day it does not answer for,
+   or that the clock leaves unread, is not touched at all: it was named from
+   its own answer once, and half an answer must not change that. */
+const called = new Map();
+let silent = 0;
+if (!OFFLINE) {
+  for (const date of newestFirst) {
+    if (Date.now() > DEADLINE) { days.delete(date); silent += 1; continue; }
+    try {
+      (await publishedNames(date, days.get(date), codesOf)).forEach(function (given, id) { called.set(id, given); });
+    } catch (error) {
+      console.warn(`${date}: ${error.message}. Its votes keep the names they have.`);
+      days.delete(date);
+      silent += 1;
+    }
+  }
+  console.log(`${days.size} sittings asked what their votes are called today: ${called.size} names.`);
+}
+
 /* What each filing number is, wherever on file a vote says so. Read from the
    whole archive, not from the days asked for: the vote that names
    C9-0352/2020 was taken three days before the one that only cites it. */
-const known = subjectsByCode(archive);
+const known = subjectsByCode(archive, called);
 
 let looked = 0;
 let rewritten = 0;
@@ -121,6 +142,7 @@ function documentsOf(record) {
 }
 
 async function readTitle(record) {
+  let other = null;
   for (const reference of documentsOf(record)) {
     looked += 1;
     const answer = await englishTitleFor(reference);
@@ -131,19 +153,23 @@ async function readTitle(record) {
       record.document = answer.document;
       linked += 1;
     }
-    if (answer.title && looksEnglish(answer.title)) return answer.title;
+    if (!answer.title) continue;
+    if (looksEnglish(answer.title)) return answer.title;
+    other = other || answer.title;
   }
-  return null;
+  // Two motions of 2020 exist in French alone, and their votes are labelled by
+  // number: any title says more than that (scripts/lib/naming.mjs).
+  return other;
 }
 
-for (const date of [...days.keys()].sort().reverse()) {
+for (const date of newestFirst.filter(function (day) { return days.has(day); })) {
   const records = days.get(date);
   const found = new Map();
   const documents = new Map(records.map(function (record) { return [record, record.document || null]; }));
 
   for (const record of records) {
     const subject = splitLabel(record.officialTitle || record.title).title;
-    const named = englishName(record, subject, known);
+    const named = shortName(record, called.get(String(record.sourceId))) || englishName(record, subject, known);
     if (named && !looksVerbStripped(named)) continue;
     if (OFFLINE || outOfTime || Date.now() > DEADLINE) {
       outOfTime = outOfTime || !OFFLINE;
@@ -152,11 +178,11 @@ for (const date of [...days.keys()].sort().reverse()) {
     }
     const title = await readTitle(record);
     if (title) found.set(String(record.sourceId), title);
-    else if (!named) stillOther += 1;
+    if (!named && !looksEnglish(title)) stillOther += 1;
     if (looked % 25 === 0 && looked) console.log(`  ${looked} documents read (${date})`);
   }
 
-  const renamed = new Set(nameVotes(records, { found: found, known: known }));
+  const renamed = new Set(nameVotes(records, { found: found, known: known, names: called }));
   rewritten += renamed.size;
   if (DRY) continue;
   for (const record of records) {
@@ -171,6 +197,7 @@ console.log(`${files.size} records: ${looked} documents asked for an English tit
 if (OFFLINE && leftForNextTime) {
   console.log(`${leftForNextTime} have no English title on file; run without --offline to ask the portal.`);
 }
+if (silent) console.log(`${silent} sittings gave no answer and were left as they are.`);
 if (outOfTime) {
   console.log(`Stopped on the clock after ${MINUTES} minutes with ${leftForNextTime} ` +
     'records unread. What is written here is kept; run the pass again to go on.');

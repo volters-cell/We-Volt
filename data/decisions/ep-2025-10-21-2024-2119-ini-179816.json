@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "A new legislative framework for products that is fit for the digital and sustainable transition",
-  "subtitle": "2024/2119(INI) — vote in plenary",
+  "subtitle": "A10-0189/2025 – David Cormand – Motion for a resolution — vote in plenary",
   "date": "2025-10-21",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Digital and tech"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

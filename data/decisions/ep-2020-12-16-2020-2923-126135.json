@@ -5,7 +5,8 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "CFP, état de droit, conditionnalité et ressources propres",
+  "title": "Multiannual Financial Framework 2021-2027, the InterInstitutional Agreement, the EU Recovery Instrument and the Rule of Law Regulation",
+  "officialTitle": "MOTION FOR A RESOLUTION on the Multiannual Financial Framework 2021-2027, the InterInstitutional Agreement, the EU Recovery Instrument and the Rule of Law Regulation",
   "subtitle": "B9-0428/2020 - Resolution — vote in plenary",
   "date": "2020-12-16",
   "voteRule": "simple-majority",
@@ -2822,6 +2823,6 @@
   ],
   "countries": {},
   "topics": [
-    "The EU budget"
+    "Rule of law"
   ]
 }

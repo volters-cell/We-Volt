@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Draft amending budget No 3/2025: adjustment in payment appropriations, update of revenues and other technical updates",
-  "subtitle": "2025/0319(BUD) — vote in plenary",
+  "subtitle": "A10-0237/2025 – Victor Negrescu – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-11-26",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "The EU budget"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Conviction and imminent sentencing of Jimmy Lai in Hong Kong",
-  "subtitle": "2026/2573(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0068/2026 – Motion for a resolution — vote in plenary",
   "date": "2026-01-22",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "China"
-  ],
-  "votedOn": "Proposition de résolution"
+  ]
 }

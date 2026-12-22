@@ -296,9 +296,9 @@ export function documentPath(reference) {
    language this site is not written in. */
 export function englishOnly(value) {
   if (!value) return '';
-  if (typeof value === 'string') return value;
+  if (typeof value === 'string') return absent(value) ? '' : value;
   const found = value.en;
-  return typeof found === 'string' ? found.trim() : '';
+  return typeof found === 'string' && !absent(found) ? found.trim() : '';
 }
 
 export async function documentTitle(reference) {

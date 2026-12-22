@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Mass kidnapping of children in Nigeria, including from St Mary’s Catholic School in Papiri",
-  "subtitle": "2025/3029(RSP) — vote in plenary",
+  "subtitle": "RC-B10-0577/2025 – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-12-18",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2923,6 +2923,5 @@
   "countries": {},
   "topics": [
     "Nigeria"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }

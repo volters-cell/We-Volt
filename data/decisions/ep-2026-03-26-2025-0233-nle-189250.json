@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "United Nations Convention on the International Effects of Judicial Sales of Ships",
-  "subtitle": "2025/0233(NLE) — vote in plenary",
+  "subtitle": "A10-0049/2026 – Ton Diepeveen – Draft Council decision — vote in plenary",
   "date": "2026-03-26",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2921,6 +2921,5 @@
     "code": "JURI",
     "label": "Legal Affairs",
     "short": "Legal Affairs"
-  },
-  "votedOn": "Projet de décision du Conseil"
+  }
 }

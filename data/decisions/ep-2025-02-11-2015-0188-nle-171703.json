@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Conclusion of an agreement between the European Union and the government of the People's Republic of Bangladesh on certain aspects of air services",
-  "subtitle": "2015/0188(NLE) — vote in plenary",
+  "subtitle": "A10-0005/2025 – Tomas Tobé – Draft Council decision — vote in plenary",
   "date": "2025-02-11",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2921,5 +2921,7 @@
     }
   ],
   "countries": {},
-  "votedOn": "Projet de décision du Conseil"
+  "topics": [
+    "Transport"
+  ]
 }

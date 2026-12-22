@@ -6,6 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Maximum residue limit for imidacloprid",
+  "officialTitle": "Objection pursuant to Rule 112(2) and (3): Maximum residue limit for imidacloprid",
   "subtitle": "Objection pursuant to Rule 112(2) and (3): Maximum residue limit for imidacloprid - B9-0313/2021 - Motion for a resolution — vote in plenary",
   "date": "2021-06-09",
   "voteRule": "simple-majority",
@@ -2809,7 +2810,9 @@
     }
   ],
   "countries": {},
-  "topics": [],
+  "topics": [
+    "How Parliament works"
+  ],
   "whatItMeansFrom": {
     "reference": "B9-0313/2021",
     "url": "https://www.europarl.europa.eu/doceo/document/B-9-2021-0313_EN.html"

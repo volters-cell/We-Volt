@@ -5,7 +5,9 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Discharge in respect of the implementation of the budget of the European Asylum Support Office (now European Union Agency for Asylum) for the financial year 2020",
+  "title": "Discharge 2020: European Asylum Support Office",
+  "officialTitle": "Discharge in respect of the implementation of the budget of the European Asylum Support Office (now European Union Agency for Asylum) for the financial year 2020",
+  "shortTitle": "Discharge 2020: European Asylum Support Office",
   "subtitle": "Discharge 2020: European Asylum Support Office - A9-0107/2022 - Tomáš Zdechovský - Motion for a resolution (text as a whole) — vote in plenary",
   "date": "2022-05-04",
   "voteRule": "simple-majority",
@@ -2616,7 +2618,7 @@
   ],
   "countries": {},
   "topics": [
-    "Migration"
+    "The EU budget"
   ],
   "whatItMeans": [
     "Welcomes the fact that an effective policy for managing rented premises and related services, which the Court has been calling for, was established in 11 June 2021 and fully applied from 1 January 2022",

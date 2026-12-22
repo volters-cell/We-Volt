@@ -6,7 +6,7 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Control of the financial activities of the European Investment Bank – annual report 2023",
-  "subtitle": "2024/2052(INI) — vote in plenary",
+  "subtitle": "A10-0068/2025 – Ondřej Knotek – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2025-05-06",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2920,6 +2920,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  "countries": {}
 }

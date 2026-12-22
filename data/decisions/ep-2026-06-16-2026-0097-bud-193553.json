@@ -5,8 +5,9 @@
   "dataNote": "Vote of the European Parliament. The record is the annex to the minutes of the sitting, which names every member and how they voted. The summary is editorial and left empty.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Mobilisation of the European Globalisation Adjustment Fund for Displaced Workers following an application from Belgium",
-  "subtitle": "2026/0097(BUD) — vote in plenary",
+  "title": "Mobilisation of the European Globalisation Adjustment Fund: Soliver – Belgium",
+  "officialTitle": "Mobilisation of the European Globalisation Adjustment Fund for Displaced Workers following an application from Belgium – EGF/2025/009 BE/Soliver",
+  "subtitle": "A10-0149/2026 – Bogdan Rzońca – Motion for a resolution (as a whole) — vote in plenary",
   "date": "2026-06-16",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
@@ -2924,6 +2925,5 @@
   },
   "topics": [
     "The EU budget"
-  ],
-  "votedOn": "Proposition de résolution (ensemble du texte)"
+  ]
 }
