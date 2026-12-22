@@ -619,11 +619,10 @@ main {
   min-width: 0;
 }
 
-/* The country comes first, always: its record when one is open, and the
-   invitation to pick one when none is. Either way the map's answer sits at the
-   top of the reading column rather than below the plenary sessions and a
-   roll-call of seven hundred names. */
-.rail #country-panel { order: -1; }
+/* The country comes first, always, and in the page itself: its record when one
+   is open, and the invitation to pick one when none is. Either way the map's
+   answer sits at the top of the reading column rather than below the plenary
+   sessions and a roll-call of seven hundred names. */
 
 /* A grid item will not shrink below its content unless told to. Without this a
    five-column table inside the panel makes a 320-pixel phone scroll sideways. */
@@ -711,7 +710,7 @@ main {
 }
 .chip-sample { background: color-mix(in srgb, var(--eu-gold) 22%, var(--surface)); border-color: var(--eu-gold); color: var(--ink); }
 
-#decision-title {
+#decision-title, .opening-title {
   font-family: var(--serif);
   font-size: clamp(1.5rem, 2.6vw, 2rem);
   line-height: 1.15;
@@ -721,6 +720,7 @@ main {
 }
 .decision-subtitle { margin: 0 0 .9rem; color: var(--ink-soft); font-size: 1.02rem; }
 .decision-summary { margin: 0 0 1.2rem; max-width: 64ch; }
+.decision-summary:empty { display: none; }
 
 .decision-detail { margin-top: 1.1rem; border-top: 1px solid var(--line); padding-top: .9rem; }
 .decision-detail summary { cursor: pointer; font-weight: 600; color: var(--ink-soft); font-size: .9rem; }
@@ -832,13 +832,16 @@ main {
   margin-inline: auto;
   touch-action: manipulation;
 }
-@media (max-width: 62rem) { .eu-map { max-height: none; } }
+/* Before the map has been drawn: the same box, in the shape the map is drawn
+   to (WIDTH and HEIGHT in map.js), so nothing under it moves when it comes. */
+.map:empty { width: 100%; aspect-ratio: 760 / 700; max-height: min(78vh, 880px); }
+@media (max-width: 62rem) { .eu-map, .map:empty { max-height: none; } }
 /* Where the map is pinned it has to leave room for its own chrome — tabs,
    hint and legend, which together run to about fifteen rems — so the pinned
    card never grows taller than the screen it is pinned to. The map shrinks to
    fit a short window rather than the pin switching itself off. */
 @media (min-width: 62.0625rem) and (min-height: 30rem) {
-  .eu-map { max-height: min(calc(100svh - 15rem), 720px); }
+  .eu-map, .map:empty { max-height: min(calc(100svh - 15rem), 720px); }
 }
 
 /* The neighbours. Present enough to place the Union, quiet enough that the
@@ -968,6 +971,7 @@ main {
 .map-tip strong { display: block; }
 
 .legend { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .9rem; }
+.legend:empty { display: none; }
 
 .legend ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .35rem 1rem; font-size: .82rem; color: var(--ink-soft); }
 .legend li { display: flex; align-items: center; gap: .4rem; }
@@ -1097,6 +1101,60 @@ tbody tr.is-dimmed { opacity: .35; }
 
 .panel-empty h2 { margin-top: 0; font-family: var(--serif); }
 .panel-empty p { color: var(--ink-soft); }
+/* With a vote open, one line: "Pick a country on the map to see how its own
+   members voted." On one column it would stand under the roll-call, far from
+   the map it speaks of, so there it is left out. */
+.panel.is-invite, [data-opening="vote"] #country-panel { padding-block: .7rem; }
+.is-invite .panel-empty { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 .35rem; }
+.panel.is-invite .panel-empty h2 { margin: 0; font: inherit; font-size: .9rem; font-weight: 650; }
+.is-invite .panel-empty p { margin: 0; font-size: .9rem; }
+@media (max-width: 62rem) { .panel.is-invite { display: none; } }
+
+/* ------------------------------------------------------- a place kept
+
+   What a link opens is a few seconds away on a slow phone. Until then the page
+   already has its final shape: a card where the vote will be, saying what it
+   can (its title, if the link brought one along), and nothing of the start
+   page, which is not what was asked for. index.html sets data-opening before
+   anything paints; app.js takes it off as it fills the card's place. */
+.opening { display: none; }
+[data-opening] .opening { display: block; }
+[data-opening="vote"] .opening-pair, [data-opening="compare"] .opening-vote { display: none; }
+[data-opening] .intro { display: none; }
+[data-opening="vote"] .layer-tabs[hidden] { display: flex !important; }
+[data-opening="vote"] .map-hint { display: none; }
+[data-opening="compare"] .map-hint, [data-opening] .legend,
+[data-opening="vote"] .panel-empty { visibility: hidden; }
+[data-opening="vote"] .panel-empty > :not(h2) { display: none; }
+[data-opening="vote"] .panel-empty h2 { margin: 0; font: inherit; font-size: .9rem; }
+[data-opening="compare"] #country-panel { display: none; }
+.opening-title { font-weight: 700; }
+.opening .back-to-votes { text-decoration: none; }
+[data-opening="compare"] .opening .decision-meta { min-height: 2.75rem; margin: 0; }
+.opening-title:empty, .opening-line, .opening-block, .opening-faces span {
+  background: var(--surface-sunken);
+  border-radius: 8px;
+}
+.opening-title:empty { height: 2.3em; margin-bottom: .6rem; }
+.opening-line { height: 1.1rem; width: 70%; margin: .7rem 0 1.1rem; border-radius: 6px; }
+.opening-block { height: 11rem; margin: 0; }
+.opening-faces { display: flex; justify-content: space-around; margin: 1.2rem 0; }
+[data-opening="vote"] .opening-faces { display: none; }
+.opening-faces span { width: 4.5rem; height: 4.5rem; border-radius: 50%; }
+@media (max-width: 62rem) {
+  /* First on the page, as the vote is, and tall enough that what is under it
+     is off the screen when the real one pushes it further down. */
+  .opening { order: 1; min-height: calc(100svh - 7rem); }
+  [data-opening="vote"] #country-panel { display: none; }
+}
+
+/* The same for the few lines the start page is still waiting for: as tall as
+   they will be, two rows of figures where the column is narrow and one where
+   it is wide. */
+#header-plenary:empty::before, .intro-stats:empty::before { content: "\00a0"; }
+@media (max-width: 40rem) { #header-plenary:empty { min-width: 8.25rem; } }
+.latest:empty { min-height: 5.9rem; }
+@media (min-width: 40rem) and (max-width: 62rem), (min-width: 86rem) { .latest:empty { min-height: 3.86rem; } }
 
 .panel-head { border-bottom: 1px solid var(--line); padding-bottom: .9rem; margin-bottom: 1rem; }
 .panel-eyebrow { margin: 0; font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-faint); }
@@ -3798,7 +3856,7 @@ button,
 /* ------------------------------------------------------------ the sea, the grid
    The map sits on water rather than on paper, with a faint graticule every ten
    degrees: the difference between a picture of shapes and a map. */
-.eu-map { background: var(--sea); border-radius: 10px; }
+.eu-map, .map:empty { background: var(--sea); border-radius: 10px; }
 .graticule path { fill: none; stroke: var(--graticule); stroke-width: 1; vector-effect: non-scaling-stroke; }
 @media print { .eu-map { background: none; } .graticule { display: none; } }
 

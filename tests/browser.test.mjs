@@ -325,6 +325,64 @@ check('a link to a vote', async function () {
   await page.close();
 });
 
+/* Nothing moves while the page loads: whatever comes later goes where a place
+   was kept for it, and no record is asked for twice. The records are slowed
+   down, because a fast connection hides what a slow one shows. 0.1 is where a
+   browser stops calling it good; before places were kept, a link to a vote
+   came to 1.07 on a phone. */
+for (const width of [390, 1280]) check('loading without a jump at ' + width, async function () {
+  const newestRecord = '/data/decisions/' + newest.id + '.json';
+  for (const [what, address, ready] of [
+    ['the start page', '/index.html', '.decision-card'],
+    ['a link to a vote', '/index.html#/' + newestKey, '.roll-member'],
+    ['a link to a comparison', '/index.html#/compare/256990/197439', '.compare-vote']
+  ]) {
+    const page = await open(width, false);
+    const asked = {};
+    page.on('request', function (request) {
+      const file = new URL(request.url()).pathname;
+      if (file.startsWith('/data/')) asked[file] = (asked[file] || 0) + 1;
+    });
+    await page.addInitScript(function () {
+      window.__moved = 0;
+      new PerformanceObserver(function (list) {
+        list.getEntries().forEach(function (entry) { if (!entry.hadRecentInput) window.__moved += entry.value; });
+      }).observe({ type: 'layout-shift', buffered: true });
+    });
+    await page.route('**/data/**', async function (route) {
+      await new Promise((resolve) => setTimeout(resolve, 250));
+      await route.continue().catch(() => {});
+    });
+    // The link's own page left the title: it is there before the record is.
+    const title = 'The title the link left';
+    await page.route('**' + newestRecord, async function (route) {
+      await new Promise((resolve) => setTimeout(resolve, 1500));
+      await route.continue().catch(() => {});
+    });
+    if (what === 'a link to a vote') {
+      await page.addInitScript(function (note) {
+        sessionStorage.setItem('eu-tracker-opening', JSON.stringify(note));
+      }, { id: newestKey, title: title, day: '1 January 2026', kind: 'Motion for a resolution',
+        needs: [newestRecord.slice(1)] });
+    }
+    await page.goto(base + address, { waitUntil: 'commit' });
+    if (what === 'a link to a vote') {
+      await page.waitForSelector('#opening-title', { timeout: 5000 });
+      const first = await page.locator('#opening-title').textContent();
+      if (first !== title) problems.push(`${width}: a shared vote opened without its title ("${first}")`);
+      if (await page.locator('.intro').isVisible()) problems.push(`${width}: a shared vote opened on the start page`);
+    }
+    await page.waitForSelector(ready, { timeout: 20000 });
+    await page.waitForTimeout(900);
+    const moved = await page.evaluate(() => window.__moved);
+    if (moved > 0.05) problems.push(`${width}: ${what} jumps while it loads (${moved.toFixed(3)})`);
+    if (await page.locator('#opening').isVisible()) problems.push(`${width}: ${what} is there, and so is the place kept for it`);
+    const twice = Object.keys(asked).filter((file) => asked[file] > 1);
+    if (twice.length) problems.push(`${width}: ${what} asked twice for ${twice.join(', ')}`);
+    await page.close();
+  }
+});
+
 /* What somebody types, and what they are shown for it. */
 const seen = (page) => page.evaluate(() => {
   const text = (query) => [...document.querySelectorAll(query)]

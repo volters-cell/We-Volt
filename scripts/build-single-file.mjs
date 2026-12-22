@@ -78,7 +78,9 @@ async function collectData() {
 
 const html = await read('index.html');
 const title = html.match(/<title>([^<]*)<\/title>/)[1];
-let body = html.slice(html.indexOf('<body>') + '<body>'.length, html.lastIndexOf('</body>'));
+// Whatever the tag carries: the page's has a class, and looking for a bare
+// "<body>" found nothing, so the copy opened on the words "type html>".
+let body = html.slice(html.search(/<body[\s>]/), html.lastIndexOf('</body>')).replace(/^<body[^>]*>/, '');
 
 // Relative links to the repository's own docs have nowhere to point once the
 // page is a single file, so send them to the repository instead.

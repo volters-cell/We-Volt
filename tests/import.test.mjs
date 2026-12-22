@@ -6,7 +6,7 @@
 */
 
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import zlib from 'node:zlib';
 import {
@@ -25,6 +25,7 @@ import { topicsFor } from '../scripts/lib/topics.mjs';
 import { compareWords } from '../scripts/lib/compare-pages.mjs';
 import { compareFacts } from '../scripts/lib/compare-cards.mjs';
 import { smallPng, readPng } from '../scripts/lib/small-png.mjs';
+import { scriptWithoutNotes, styleWithoutNotes, pageWithoutNotes } from '../scripts/lib/plain-code.mjs';
 import { opensOnOeil } from '../scripts/lib/ep-sources.mjs';
 import { bulletsFrom, operativeParagraphs, isProcedural } from '../scripts/lib/operative.mjs';
 import { voteType, NOT_THE_TEXT, MEANING } from '../scripts/lib/vote-types.mjs';
@@ -954,6 +955,75 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   // Not a picture it knows: handed back untouched.
   const other = Buffer.from('not a picture at all, and long enough to look at');
   assert.equal(smallPng(other), other);
+}
+
+/* The published code is this code without its notes, and with nothing else
+   gone: what only looks like a note stays, and a file that cannot be read with
+   certainty is published as it is. */
+{
+  assert.equal(scriptWithoutNotes([
+    '/* a note */ const a = 1;',
+    "  const url = 'https://example.org/*';   // beside code: it stays",
+    '  // gone',
+    '  const slashes = /\\/\\/[*]/;',
+    '  /* over',
+    '     two lines */',
+    "  const b = 'not // a note';",
+    ''
+  ].join('\n')), [
+    'const a = 1;',
+    "const url = 'https://example.org/*';   // beside code: it stays",
+    'const slashes = /\\/\\/[*]/;',
+    "const b = 'not // a note';",
+    ''
+  ].join('\n'));
+  for (const unsure of ['const text = `\n// part of the text\n`;\n', "const text = 'one \\\n// two';\n",
+    '// a note\nthis is not a script\n', '/* never closed\nconst a = 1;\n']) {
+    assert.equal(scriptWithoutNotes(unsure), unsure);
+  }
+
+  assert.equal(styleWithoutNotes('/* note */\na { content: "/* kept */"; }\n\n  b { background: url(x/*y*/z.png); }\n'),
+    'a { content: "/* kept */"; }\nb { background: url(x/*y*/z.png); }\n');
+
+  assert.equal(pageWithoutNotes('<p>One</p>\n<!-- note\n over lines -->\n<pre>a\n\n<!-- b --></pre>\n' +
+    '<script>\n  // note\n  var a = 1;\n</script>\n<script type="application/ld+json">{ "a": "//b" }</script>\n'),
+    '<p>One</p>\n<pre>a\n\n<!-- b --></pre>\n<script>\nvar a = 1;\n</script>\n' +
+    '<script type="application/ld+json">{ "a": "//b" }</script>\n');
+
+  const site = path.join(here, '..');
+  let long = 0;
+  let short = 0;
+  for (const name of (await readdir(path.join(site, 'assets/js'))).filter((file) => file.endsWith('.js'))) {
+    const source = await readFile(path.join(site, 'assets/js', name), 'utf8');
+    const plain = scriptWithoutNotes(source);
+    long += source.length;
+    short += plain.length;
+    // The strings a reader sees are all still there.
+    const said = (text) => (text.match(/'(?:[^'\\\n]|\\.)*'/g) || []).filter((words) => / /.test(words)).length;
+    if (plain !== source) assert.ok(said(plain) > 0 || said(source) === 0, name);
+  }
+  assert.ok(short < long * 0.75, `the scripts are published with their notes: ${short} of ${long} characters`);
+}
+
+/* The head of the page asks for the records the app starts with before the app
+   is there to ask. A name in it that the app does not use would be downloaded
+   for nothing, and one that moved would not be found. */
+{
+  const site = path.join(here, '..');
+  const page = await readFile(path.join(site, 'index.html'), 'utf8');
+  const app = await readFile(path.join(site, 'assets/js/app.js'), 'utf8');
+  const early = page.slice(page.indexOf('window.__EU_TRACKER_ASKED__ ='), page.indexOf('<meta name="viewport"'));
+  const named = [...early.matchAll(/'(data\/[^']+\.json)'/g)].map((match) => match[1]);
+  assert.ok(named.length >= 8, 'the head of index.html no longer asks for the records early');
+  for (const file of named) {
+    assert.ok(app.includes(`getJSON('${file}')`), `index.html asks for ${file}, which the app does not`);
+    await readFile(path.join(site, file));
+  }
+  // And the ones it starts with are all asked for.
+  const start = app.slice(app.indexOf('async function start()'), app.indexOf('calendar = plenary'));
+  for (const [, file] of start.matchAll(/getJSON\('([^']+)'\)/g)) {
+    assert.ok(named.includes(file), `the app starts with ${file}, which index.html does not ask for early`);
+  }
 }
 
 console.log('import.test.mjs: ok');

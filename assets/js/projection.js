@@ -58,19 +58,28 @@
     return winding !== 0;
   }
 
-  function distanceToRing(x, y, ring) {
+  /* How far a point is from the outline. `floor`, where given, is the best
+     distance found so far: a point nearer the outline than that has lost, and
+     is given up at the first stretch of coast that says so. The search below
+     asks this of thousands of points, and a phone was half a second at it. */
+  function distanceToRing(x, y, ring, floor) {
+    const lost = floor > 0 ? floor * floor : -1;
     let best = Infinity;
     for (let i = 0; i < ring.length - 1; i++) {
-      const ax = ring[i][0], ay = ring[i][1];
-      const bx = ring[i + 1][0], by = ring[i + 1][1];
-      const dx = bx - ax, dy = by - ay;
+      const a = ring[i], b = ring[i + 1];
+      const dx = b[0] - a[0], dy = b[1] - a[1];
       const lengthSquared = dx * dx + dy * dy;
-      let t = lengthSquared ? ((x - ax) * dx + (y - ay) * dy) / lengthSquared : 0;
-      t = Math.max(0, Math.min(1, t));
-      const distance = Math.hypot(x - (ax + t * dx), y - (ay + t * dy));
-      if (distance < best) best = distance;
+      let t = lengthSquared ? ((x - a[0]) * dx + (y - a[1]) * dy) / lengthSquared : 0;
+      if (t < 0) t = 0;
+      else if (t > 1) t = 1;
+      const px = x - (a[0] + t * dx), py = y - (a[1] + t * dy);
+      const squared = px * px + py * py;
+      if (squared < best) {
+        best = squared;
+        if (best <= lost) break;
+      }
     }
-    return best;
+    return Math.sqrt(best);
   }
 
   /* The centre of area of a ring — where the shape balances. It reads as the
@@ -132,7 +141,7 @@
       for (let x = fromX; x <= toX; x += stepX) {
         for (let y = fromY; y <= toY; y += stepY) {
           if (!pointInRing(x, y, ring)) continue;
-          const distance = distanceToRing(x, y, ring);
+          const distance = distanceToRing(x, y, ring, bestDistance);
           if (distance > bestDistance) {
             bestDistance = distance;
             best = [x, y];
@@ -226,12 +235,17 @@
   /* options.insets: draw the features that ask for an inset. Off unless asked
      for, so the story card and the preview pictures — each laid out by hand
      against the map as it was — are drawn exactly as they were. Only the map
-     a reader explores has room for a box of somewhere else. */
+     a reader explores has room for a box of somewhere else.
+
+     options.insets === 'only': those and nothing else, for moving one without
+     laying out the whole of Europe again to do it. */
   function layout(collection, width, height, padding, options) {
     const withInsets = !!(options && options.insets);
+    const alone = withInsets && options.insets === 'only';
     const wide = !!(options && options.wide);
     const features = collection.features.filter(function (feature) {
-      return withInsets || !(feature.properties && feature.properties.inset);
+      const inset = Boolean(feature.properties && feature.properties.inset);
+      return inset ? withInsets : !alone;
     });
     const projected = features.map(function (feature) {
       if (feature.properties && feature.properties.inset) {

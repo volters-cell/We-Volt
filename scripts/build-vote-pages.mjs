@@ -14,9 +14,15 @@
  * be served a real answer.
  *
  * Each page carries that vote's own preview picture and a plain summary of it,
- * then hands the reader to the app. The summary is not decoration: a crawler
- * does not run scripts, and neither does a reader whose scripts have failed,
+ * and hands the reader to the app. The summary is not decoration: a crawler
+ * does not run scripts, and neither does a reader who has turned them off,
  * and both should still be told how the vote went and where to check it.
+ *
+ * Everybody else is sent on by the first lines of the page, before it asks for
+ * a stylesheet or a picture that would never be seen: a link opened on a phone
+ * is waited for. On the way it leaves a note, so the app can show the vote's
+ * title at once and ask for the right records first (the head of index.html
+ * reads it).
  *
  * Built at publish time and not committed — they are derived from the records,
  * and a copy of derived data in a repository is a copy that goes stale.
@@ -94,6 +100,22 @@ function previewFor(id) {
     : { url: `${BASE}assets/social-card.png`, src: `../../assets/social-card.png`, own: false };
 }
 
+/* An earlier Parliament's votes are listed in a file of their own. */
+const termFile = new Map((index.terms || []).filter((row) => row.file)
+  .map((row) => [Number(row.term), row.file]));
+
+/* The note left for the app, as a string inside a script inside a page: "<"
+   is spelled out, so nothing in a title can end the script. */
+function noteFor(record, entry, kind, aside, day) {
+  const needs = [entry.file || 'data/decisions/' + entry.id + '.json'];
+  const list = termFile.get(termOf(record.date));
+  if (list) needs.unshift(list);
+  const note = { id: String(record.sourceId), title: record.title, day, needs };
+  if (kind) note.kind = kind;
+  if (kind && aside) note.aside = true;
+  return JSON.stringify(JSON.stringify(note)).replace(/</g, '\\u003c');
+}
+
 for (const entry of everyDecision) {
   const record = JSON.parse(readFileSync(path.join(ROOT, 'data/decisions', entry.id + '.json'), 'utf8'));
   const totals = { for: 0, against: 0, abstain: 0 };
@@ -135,22 +157,11 @@ for (const entry of everyDecision) {
 <head>
 <meta charset="utf-8">
 <script>
-  /* Light before anything paints, and on a phone light whatever is saved —
-     the same rule, and the same 40rem, as every other page of the site. */
-  (function () {
-    var theme = 'light';
-    var phone = false;
-    try {
-      phone = window.matchMedia('(max-width: 40rem)').matches;
-    } catch (error) { phone = window.innerWidth <= 640; }
-    if (!phone) {
-      try {
-        var saved = localStorage.getItem('eu-tracker-theme');
-        if (saved === 'light' || saved === 'dark' || saved === 'system') theme = saved;
-      } catch (error) { /* storage refused */ }
-    }
-    if (theme !== 'system') document.documentElement.setAttribute('data-theme', theme);
-  }());
+  /* A country travels on the end as a hash (v/195719/#DE): the preview belongs
+     to the vote, and the panel to the reader. */
+  document.documentElement.style.display = 'none';
+  try { sessionStorage.setItem('eu-tracker-opening', ${noteFor(record, entry, kind, aside, day)}); } catch (error) { /* refused */ }
+  location.replace('../../#/${id}' + (location.hash ? '/' + location.hash.slice(1) : ''));
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(record.title)} — ${esc(verdict)} — EU Tracker</title>
@@ -186,6 +197,7 @@ for (const entry of everyDecision) {
 <meta name="apple-mobile-web-app-title" content="EU Tracker">
 <meta name="application-name" content="EU Tracker">
 
+<noscript>
 <link rel="stylesheet" href="../../assets/fonts/fonts.css">
 <link rel="stylesheet" href="../../assets/css/style.css">
 <style>
@@ -207,19 +219,13 @@ for (const entry of everyDecision) {
   .vote-shell .vote-asks li { margin: 0 0 .5rem; }
   .vote-shell .vote-asks-note { font-size: .85rem; color: var(--ink-faint); margin: 0 0 1.6rem; }
 </style>
+</noscript>
 </head>
 <body>
-<!-- A reader with scripts goes straight into the tracker; this page is what a
-     crawler, a preview card and a reader without scripts get to see. -->
-<script>
-  /* A country travels on the end as a hash — v/195719/#DE — because the
-     preview belongs to the vote and the panel belongs to the reader. */
-  var where = location.hash ? '/' + location.hash.slice(1) : '';
-  location.replace('../../#/${id}' + where);
-</script>
+<!-- What a crawler, a preview card and a reader without scripts get to see. -->
 <main class="vote-shell">
-  ${preview.own ? `<img src="${preview.src}" width="1200" height="630"
-       alt="${esc(record.title)}: ${esc(verdict)}, ${totals.for} in favour, ${totals.against} against, ${totals.abstain} abstained.">` : ''}
+  ${preview.own ? `<noscript><img src="${preview.src}" width="1200" height="630"
+       alt="${esc(record.title)}: ${esc(verdict)}, ${totals.for} in favour, ${totals.against} against, ${totals.abstain} abstained."></noscript>` : ''}
   <p class="vote-day">European Parliament · ${esc(day)}</p>
   <h1>${esc(record.title)}</h1>
   ${aside ? `<p class="vote-day">${esc(kind)}</p>

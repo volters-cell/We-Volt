@@ -22,16 +22,22 @@
  *
  * Run it after the single-file bundle, which reads these same tags.
  *
- * It is the last thing a build does to the files, so it also takes the spaces
- * out of the records. In the repository each field has its own line, and a
- * change to a record reads as that change. The published copy is read by
- * programs, and there the spaces were 60 of its 95 megabytes: more to store,
- * and more to send every time the site is deployed.
+ * It is the last thing a build does to the files, so it also leaves out what
+ * only somebody working on them needs:
+ *
+ * - the notes in the scripts, the stylesheet and the pages. They were two
+ *   fifths of what a phone downloaded before it could show anything
+ *   (scripts/lib/plain-code.mjs).
+ * - the spaces in the records. In the repository each field has its own line,
+ *   and a change to a record reads as that change. The published copy is read
+ *   by programs, and there the spaces were 60 of its 95 megabytes: more to
+ *   store, and more to send every time the site is deployed.
  */
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { execSync } from 'node:child_process';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { scriptWithoutNotes, styleWithoutNotes, pageWithoutNotes } from './lib/plain-code.mjs';
 
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CHECK = process.argv.includes('--check');
@@ -77,10 +83,32 @@ for (const name of files) {
 
   total += count;
   console.log(name.padEnd(14), count, 'reference' + (count === 1 ? '' : 's'));
-  if (!CHECK && count) await writeFile(file, after);
+  // Only a page of the site has any. A search engine's verification file is
+  // plain text under the same ending, and is published as it was given.
+  if (!CHECK && count) await writeFile(file, pageWithoutNotes(after));
 }
 
 console.log((CHECK ? 'would stamp ' : 'stamped ') + total + ' references as v=' + stamp);
+
+/* The code, without the notes that explain it. The fonts' stylesheet keeps
+   its own: it says whose they are. */
+const kilobytes = (n) => Math.round(n / 1024) + ' KB';
+for (const [folder, ending, plain] of [
+  ['assets/js', '.js', scriptWithoutNotes],
+  ['assets/css', '.css', styleWithoutNotes]
+]) {
+  let long = 0;
+  let short = 0;
+  for (const name of (await readdir(path.join(ROOT, folder))).filter((n) => n.endsWith(ending))) {
+    const file = path.join(ROOT, folder, name);
+    const text = await readFile(file, 'utf8');
+    const without = plain(text);
+    long += text.length;
+    short += without.length;
+    if (!CHECK && without !== text) await writeFile(file, without);
+  }
+  console.log(`${folder}: ${kilobytes(long)}, ${kilobytes(short)} without the notes`);
+}
 
 /* Every .json under data/, on one line. Same words, same numbers. */
 async function jsonUnder(directory) {

@@ -208,8 +208,11 @@ address it has never seen.
 The same stamp is written into each page as `<meta name="build">`, so *view source* on
 the live site says which commit you are looking at.
 
-The same step writes the records without their line breaks and spaces, on that checkout
-only: half of what `data/` weighs, and nothing a reader or a program misses.
+The same step writes the records without their line breaks and spaces, and the scripts,
+the stylesheet and the pages without the notes that explain them
+(`scripts/lib/plain-code.mjs`), on that checkout only: half of what `data/` weighs and
+two fifths of what a phone downloads before it shows anything. This repository keeps
+every word.
 
 [about.html](about.html) documents the sources: where each vote comes from, what
 processing is applied to it, what the dataset does and does not cover, and the licence

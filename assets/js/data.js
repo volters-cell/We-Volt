@@ -77,7 +77,14 @@
     const bundled = global.__EU_TRACKER_DATA__;
     if (bundled && bundled[path]) return bundled[path];
 
-    const response = await fetch(path, { cache: 'no-cache' });
+    // The first few were asked for in the head of index.html, before this
+    // script had arrived. An answer can be read once, so it is taken; one that
+    // failed is asked for a second time here.
+    const asked = global.__EU_TRACKER_ASKED__ || {};
+    const early = asked[path];
+    delete asked[path];
+    let response = early ? await early.catch(function () { return null; }) : null;
+    if (!response || !response.ok) response = await fetch(path, { cache: 'no-cache' });
     if (!response.ok) {
       throw new Error('Could not load ' + path + ' (' + response.status + ')');
     }
@@ -213,13 +220,17 @@
     return sign + Math.abs(value).toFixed(Math.abs(value) < 10 ? 1 : 0) + ' ' + (unit || '');
   }
 
+  /* Kept, not made again for each date: making one is the slow part, and a
+     page of votes has a hundred dates on it. */
+  const LONG_DATE = new Intl.DateTimeFormat('en-GB', {
+    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'
+  });
+
   function formatDate(iso) {
     if (!iso) return '';
     const date = new Date(iso + 'T00:00:00Z');
     if (Number.isNaN(date.getTime())) return iso;
-    return date.toLocaleDateString('en-GB', {
-      day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'
-    });
+    return LONG_DATE.format(date);
   }
 
   global.Data = {

@@ -35,6 +35,47 @@
     if (theme !== 'system') document.documentElement.setAttribute('data-theme', theme);
   }());
 </script>
+<script>
+  /* What this visit opens, known before anything paints, and the records it
+     needs, asked for before the scripts that read them have arrived.
+
+     A shared link used to draw the start page first, empty, and swap it for
+     the vote some seconds later. On a slow phone that was most of what a
+     reader saw of a link they had just tapped. So the root says what is being
+     opened, the stylesheet keeps its place, and app.js takes the mark off when
+     it is there. The page behind a shared vote leaves a note with its title
+     and where its records are (scripts/build-vote-pages.mjs).
+
+     data.js picks the answers up. A copy opened from a folder has no server
+     to ask. */
+  (function () {
+    var at = location.hash.replace(/^#\/?/, '').split('/');
+    var pair = at[0] === 'compare' && /^\d{1,9}$/.test(at[1]) && /^\d{1,9}$/.test(at[2]);
+    var vote = /^(\d+|ep-.+)$/.test(at[0]);
+    var note = null;
+    if (pair || vote) {
+      document.documentElement.setAttribute('data-opening', pair ? 'compare' : 'vote');
+      try {
+        note = JSON.parse(sessionStorage.getItem('eu-tracker-opening'));
+      } catch (error) { /* no note: the title comes with the record */ }
+      if (note && note.id !== at[0]) note = null;
+    }
+    window.__EU_TRACKER_OPENING__ = note;
+
+    if (!window.fetch || location.protocol === 'file:') return;
+    var asked = window.__EU_TRACKER_ASKED__ = {};
+    ['data/reference/member-states.json', 'data/eu-countries.geo.json',
+      'data/decisions/index.json', 'data/reference/plenary-calendar.json',
+      'data/reference/neighbours.json', 'data/reference/delegations.json']
+      .concat(pair || vote ? ['data/reference/meps.json', 'data/meps/index.json'] : [])
+      .concat(pair ? ['data/meps/' + at[1] + '.json', 'data/meps/' + at[2] + '.json'] : [])
+      .concat((note && note.needs) || [])
+      .forEach(function (path) {
+        asked[path] = fetch(path, { cache: 'no-cache' });
+        asked[path].catch(function () { /* data.js asks a second time */ });
+      });
+  }());
+</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>EU Tracker — every vote of the European Parliament, member by member</title>
   <meta name="description" content="Every main vote of the European Parliament, member by member: search a vote, see how each country and each political group split, and follow any MEP across every vote. Built from the Parliament’s own open data.">
@@ -185,12 +226,28 @@
 
       <div class="map-wrap">
         <div id="map" class="map" aria-label="Map of the European Union"></div>
-        <div id="legend" class="legend" role="group" aria-label="What the colours mean"></div>
+        <!-- What the start page's map means. app.js keeps these words and puts
+             them back whenever nothing is open. -->
+        <div id="legend" class="legend" role="group" aria-label="What the colours mean"><ul>
+          <li><span class="swatch layer-neutral"></span>Member state of the European Union</li>
+          <li><span class="swatch swatch-context"></span>Europe outside the Union</li>
+        </ul><p class="legend-hint">Pick a vote to colour the map by how each member state voted, or click a country for its own record.</p></div>
       </div>
     </section>
 
-    <!-- Right: what is being tracked, then the decision, then the country. -->
+    <!-- Right: the country, then the search and the list, then what is open.
+         In the order it is read, so that nothing drawn first is pushed down by
+         what the browser reads after it. -->
     <div class="rail">
+      <section id="country-panel" class="panel" aria-live="polite" aria-labelledby="panel-empty-title">
+        <div class="panel-empty" id="panel-empty">
+          <h2 id="panel-empty-title">The latest plenary</h2>
+          <div class="latest" id="latest-plenary"></div>
+          <p id="panel-invite" hidden>on the map to see how its own members voted.</p>
+        </div>
+        <div class="panel-body" id="panel-body" hidden></div>
+      </section>
+
       <section id="tracker" class="tracker" aria-labelledby="tracker-heading">
         <h2 id="tracker-heading" class="visually-hidden">Search the votes</h2>
 
@@ -279,7 +336,8 @@
           </form>
         </dialog>
 
-        <div class="tracker-filters" role="group" aria-label="Filter by institution">
+        <!-- Shown once there is more than one institution to choose between. -->
+        <div class="tracker-filters" role="group" aria-label="Filter by institution" hidden>
           <button type="button" data-filter="all" aria-pressed="true">All</button>
           <button type="button" data-filter="parliament" aria-pressed="false">Parliament</button>
           <button type="button" data-filter="council" aria-pressed="false">Council</button>
@@ -293,6 +351,36 @@
         <p id="search-status" class="search-status" role="status" hidden></p>
         <div id="session-list" class="session-list"></div>
       </section>
+
+      <!-- The place kept for what a shared link opens, until it is there: the
+           stylesheet shows it while the root says data-opening. -->
+      <div class="decision opening" id="opening">
+        <p class="decision-meta">
+          <a class="back-to-votes" href="./">← All votes</a>
+          <span class="badge badge-parliament opening-vote">European Parliament</span>
+          <span id="opening-day"></span>
+          <span id="opening-kind" class="chip chip-type" hidden></span>
+          <span class="opening-pair">Votes compared</span>
+        </p>
+        <p class="opening-title opening-vote" id="opening-title"></p>
+        <div aria-hidden="true">
+          <p class="opening-line opening-vote"></p>
+          <p class="opening-faces opening-pair"><span></span><span></span></p>
+          <p class="opening-block"></p>
+        </div>
+      </div>
+      <script>
+        (function () {
+          var note = window.__EU_TRACKER_OPENING__;
+          if (!note) return;
+          var kind = document.getElementById('opening-kind');
+          document.getElementById('opening-title').textContent = note.title || '';
+          document.getElementById('opening-day').textContent = note.day || '';
+          kind.textContent = note.kind || '';
+          kind.className += note.aside ? ' chip-aside' : '';
+          kind.hidden = !note.kind;
+        }());
+      </script>
 
       <section class="decision" id="decision-section" aria-labelledby="decision-title" hidden>
         <!-- What the vote was and how it went. Its own block, so that on one
@@ -421,15 +509,6 @@
           <div class="compare-columns" id="compare-columns" aria-hidden="true"></div>
           <ul id="compare-votes" class="compare-votes"></ul>
         </div>
-      </section>
-
-      <section id="country-panel" class="panel" aria-live="polite" aria-labelledby="panel-empty-title">
-        <div class="panel-empty" id="panel-empty">
-          <h2 id="panel-empty-title">Pick a country</h2>
-          <div class="latest" id="latest-plenary" hidden></div>
-          <p>Every member state holds the same answer for this vote: how its own members voted, by name and by political group.</p>
-        </div>
-        <div class="panel-body" id="panel-body" hidden></div>
       </section>
     </div>
 

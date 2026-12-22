@@ -463,7 +463,9 @@
   EUMap.prototype.placeInsets = function () {
     const self = this;
     this.clipToView();
-    const fresh = Projection.layout(this.geo, WIDTH, HEIGHT, 12, this.insetOptions());
+    const options = this.insetOptions();
+    options.insets = 'only';
+    const fresh = Projection.layout(this.geo, WIDTH, HEIGHT, 12, options);
     fresh.shapes.forEach(function (shape) {
       if (!shape.inset) return;
       const entry = self.shapes[shape.code];

@@ -55,6 +55,7 @@ jobs:
             data/decisions/index.json
             data/meps/index.json
             assets/js/*.js
+            scripts/lib/plain-code.mjs
           sparse-checkout-cone-mode: false
       - id: check
         run: |
@@ -95,8 +96,17 @@ jobs:
               # The code too: a copy with this week's votes and an older app is
               # not this site, and sending people there would take away what
               # was added since. Every script the page here loads has to be
-              # there, byte for byte (publishing rewrites only the pages).
+              # there, byte for byte: as it is here, or as publishing leaves
+              # it, which is the same code without its notes.
               code=true
+              node --input-type=module -e '
+                import fs from "node:fs";
+                import { scriptWithoutNotes } from "./scripts/lib/plain-code.mjs";
+                fs.mkdirSync("published", { recursive: true });
+                for (const f of fs.readdirSync("assets/js")) {
+                  fs.writeFileSync("published/" + f, scriptWithoutNotes(fs.readFileSync("assets/js/" + f, "utf8")));
+                }
+              '
               # The page itself: it must load the same scripts as the one here.
               if [ "$(grep -o 'src="assets/js/[^"?]*' front.html | sort)" = "$(grep -o 'src="assets/js/[^"?]*' index.html | sort)" ]; then
                 echo "front page: loads the same scripts as here"
@@ -126,7 +136,7 @@ jobs:
               grep -i '^cache-control:\|^expires:' headers.txt | sed 's/^/front page /' || true
               for js in $(grep -o 'src="assets/js/[^"?]*' index.html | cut -c6-); do
                 got=$(curl -sSL --max-time 20 -o served.js -w '%{http_code}' "${site%/}/$js" || echo 000)
-                if [ "$got" = 200 ] && cmp -s served.js "$js"; then
+                if [ "$got" = 200 ] && { cmp -s served.js "$js" || cmp -s served.js "published/${js##*/}"; }; then
                   echo "$js: the same as here"
                 elif [ "$got" = 200 ]; then
                   echo "$js: an older or different version"; code=false

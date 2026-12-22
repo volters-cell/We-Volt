@@ -43,10 +43,19 @@ export function buildComparePages(ROOT, BASE) {
       ? { url: `${BASE}assets/og/c/${m.id}.jpg`, type: 'image/jpeg' }
       : { url: `${BASE}assets/social-card.png`, type: 'image/png' };
     const words = compareWords(m);
+    // A reader with scripts goes on to the two members by the first lines,
+    // before the page asks for a stylesheet or a picture nobody will see.
     const page = `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+  (function () {
+    var other = (/[?&]with=(\\d{1,9})(?:&|$)/.exec(location.search) || [])[1];
+    document.documentElement.style.display = 'none';
+    location.replace('../../' + (other && other !== '${m.id}' ? '#/compare/${m.id}/' + other : ''));
+  }());
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(m.name)} — votes compared — EU Tracker</title>
 <meta name="description" content="${esc(words.description)}">
@@ -70,6 +79,7 @@ export function buildComparePages(ROOT, BASE) {
 <meta name="twitter:image" content="${picture.url}">
 <meta name="theme-color" content="#0b3a8f">
 <link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<noscript>
 <link rel="stylesheet" href="../../assets/fonts/fonts.css">
 <link rel="stylesheet" href="../../assets/css/style.css">
 <style>
@@ -81,18 +91,12 @@ export function buildComparePages(ROOT, BASE) {
   .compare-shell a.compare-go { display: inline-block; font-weight: 600; padding: .7rem 1.2rem;
     border-radius: 10px; background: var(--eu-blue); color: #fff; text-decoration: none; }
 </style>
+</noscript>
 </head>
 <body>
-<!-- A reader with scripts goes straight to the two members side by side; this
-     page is what a link preview and a reader without scripts see. -->
-<script>
-  (function () {
-    var other = (/[?&]with=(\\d{1,9})(?:&|$)/.exec(location.search) || [])[1];
-    location.replace('../../' + (other && other !== '${m.id}' ? '#/compare/${m.id}/' + other : ''));
-  }());
-</script>
+<!-- What a link preview and a reader without scripts get to see. -->
 <main class="compare-shell">
-  <img src="${own ? `../../assets/og/c/${m.id}.jpg` : '../../assets/social-card.png'}" width="1200" height="630" alt="${esc(words.alt)}">
+  <noscript><img src="${own ? `../../assets/og/c/${m.id}.jpg` : '../../assets/social-card.png'}" width="1200" height="630" alt="${esc(words.alt)}"></noscript>
   <h1>${esc(m.name)}, vote by vote</h1>
   <p>${esc(words.description)}</p>
   <p><a class="compare-go" href="../../">Open EU Tracker</a></p>

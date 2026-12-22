@@ -290,6 +290,10 @@
     dom[id] = document.getElementById(id);
   });
 
+  // What the map means with nothing open. The words are in index.html, so they
+  // are on screen from the first moment, and come back from here.
+  const START_LEGEND = dom.legend.innerHTML;
+
   /* On one column, sharing comes after the map rather than before it.
 
      The brief sits above the map on a phone, and the share card — picture,
@@ -838,6 +842,7 @@
     dom['compare-section'].hidden = true;
     document.querySelector('.layer-tabs').hidden = true;
     dom['member-section'].hidden = false;
+    arrived();
     closeComparePicker();
     // One subject at a time: the country panel belongs to a vote, not a person.
     document.getElementById('country-panel').hidden = true;
@@ -1126,6 +1131,7 @@
     document.querySelector('.layer-tabs').hidden = true;
     document.getElementById('country-panel').hidden = true;
     dom['compare-section'].hidden = false;
+    arrived();
     dom['compare-filter'].value = keep.filter || '';
 
     renderCompare();
@@ -1560,16 +1566,7 @@
   }
 
   function sessionLabel(session, terse) {
-    const start = new Date(session.start + 'T00:00:00Z');
-    const end = new Date(session.end + 'T00:00:00Z');
-    const sameMonth = session.start.slice(0, 7) === session.end.slice(0, 7);
-    const startText = start.toLocaleDateString('en-GB', {
-      day: 'numeric', month: sameMonth ? undefined : 'short', timeZone: 'UTC'
-    });
-    const endText = end.toLocaleDateString('en-GB', {
-      day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
-    });
-    return startText + '–' + endText +
+    return sessionRange(session) +
       (session.location && !terse ? ', ' + session.location : '');
   }
 
@@ -1624,15 +1621,18 @@
     return date.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
   }
 
+  // Made once: making one is slow, and every fold of the list has its dates.
+  const DAY = new Intl.DateTimeFormat('en-GB', { day: 'numeric', timeZone: 'UTC' });
+  const DAY_MONTH = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
+  const DAY_MONTH_YEAR = new Intl.DateTimeFormat('en-GB', {
+    day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
+  });
+
   function sessionRange(session) {
     const start = new Date(session.start + 'T00:00:00Z');
     const end = new Date(session.end + 'T00:00:00Z');
     const sameMonth = session.start.slice(0, 7) === session.end.slice(0, 7);
-    return start.toLocaleDateString('en-GB', {
-      day: 'numeric', month: sameMonth ? undefined : 'short', timeZone: 'UTC'
-    }) + '–' + end.toLocaleDateString('en-GB', {
-      day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
-    });
+    return (sameMonth ? DAY : DAY_MONTH).format(start) + '–' + DAY_MONTH_YEAR.format(end);
   }
 
   function renderFeed() {
@@ -2465,11 +2465,7 @@
     let html = '';
 
     if (!decision) {
-      dom.legend.innerHTML = '<ul>' +
-        legendRow('layer-neutral', 'Member state of the European Union') +
-        '<li><span class="swatch swatch-context"></span>Europe outside the Union</li>' +
-        '</ul><p class="legend-hint">Pick a vote to colour the map by how each member ' +
-        'state voted, or click a country for its own record.</p>';
+      dom.legend.innerHTML = START_LEGEND;
       return;
     }
 
@@ -2613,7 +2609,9 @@
       loadedTerms.add(term);
       loadingTerms.delete(term);
       if (!quiet) unfoldedSessions.add('term-' + term);
-      renderFeed();
+      // Not while a link is still being opened: the list belongs to the start
+      // page, and this was fetched to find the vote the link names.
+      if (!ROOT.hasAttribute('data-opening')) renderFeed();
       if (state.query) renderMepResults();
       // Whoever is open may have voted on them.
       if (state.compare) renderCompare();
@@ -3806,6 +3804,7 @@
     dom['panel-empty'].hidden = true;
     dom['panel-body'].hidden = false;
     document.getElementById('country-panel').hidden = false;
+    document.getElementById('country-panel').classList.remove('is-invite');
     Panel.renderOutside(dom['panel-body'], code, country);
     bringPanelIntoView();
   }
@@ -3875,16 +3874,15 @@
       setRoll({ country: state.country || '', tab: state.country ? 'members' : roll.tab });
     }
 
+    // With a vote open and no country picked, one line and not a card: it
+    // stood between the reader and the vote.
+    document.getElementById('country-panel').classList
+      .toggle('is-invite', Boolean(state.decision && !state.country));
     if (!state.country) {
       dom['panel-body'].hidden = true;
       dom['panel-empty'].hidden = false;
       panelLabelled('panel-empty-title');
-      const hint = dom['panel-empty'].querySelector(':scope > p');
-      hint.textContent = state.decision
-        ? 'Every member state holds the same answers for this vote: how it voted, and how ' +
-          'its own members voted.'
-        : '';
-      hint.hidden = !state.decision;
+      document.getElementById('panel-invite').hidden = !state.decision;
       // On landing, the latest plenary leads; once a vote is open the panel
       // is about that vote and goes back to its plain heading.
       const latest = document.getElementById('latest-plenary');
@@ -3918,6 +3916,7 @@
 
   function renderDecision() {
     const decision = state.decision;
+    arrived();
 
     dom['decision-body'].textContent = decision.bodyLabel;
     dom['decision-body'].className = 'badge badge-' + decision.body;
@@ -4058,8 +4057,17 @@
     greetHome();
   }
 
+  /* What a link opens has a place kept for it until it is there (the head of
+     index.html, and .opening in the stylesheet). Given up as it is filled, or
+     when it turns out there is nothing to fill it with. */
+  const ROOT = document.documentElement;
+  function arrived() {
+    ROOT.removeAttribute('data-opening');
+  }
+
   /* Nothing open: the map is the Union, the list is the way in. */
   function clearDecision(options) {
+    arrived();
     asked += 1;   // whatever is still on its way is no longer wanted
     if (map) map.stop();
     state.decision = null;
@@ -4175,15 +4183,15 @@
 
     // On one column the vote opens above the map, which is above the list the
     // reader just tapped: without this they would be left looking at the list
-    // with the answer off the top of the screen.
+    // with the answer off the top of the screen. On two columns too, when it
+    // was opened from further down the page (a member's list of votes, a
+    // comparison): the vote starts at its title, as a member and a comparison
+    // start at theirs. Opened by a link it is under the site's name already,
+    // and nothing moves.
     const brief = document.querySelector('.decision-brief');
     if (changed && !fromHistory && brief) {
-      if (window.matchMedia('(max-width: 62rem)').matches) {
-        brief.scrollIntoView({ behavior: REDUCED.matches ? 'auto' : 'smooth', block: 'start' });
-      } else if (brief.getBoundingClientRect().top < 0) {
-        // On two columns too, when it was opened from further down the page
-        // (a member's list of votes, a comparison): the vote starts at its
-        // title, as a member and a comparison start at theirs.
+      const top = brief.getBoundingClientRect().top;
+      if (top < 0 || (ONE_COLUMN.matches && top > window.innerHeight * 0.6)) {
         brief.scrollIntoView({ behavior: REDUCED.matches ? 'auto' : 'smooth', block: 'start' });
       }
     }
@@ -4297,7 +4305,6 @@
       });
 
       renderPlenary();
-      renderFeed();
 
       geoData = geo;
       map = new EUMap(dom.map, geo, {
@@ -4725,6 +4732,7 @@
         stripHash();
       });
     } catch (error) {
+      arrived();
       document.body.classList.remove('is-loading');
       document.body.classList.add('has-failed');
       const local = location.protocol === 'file:';
