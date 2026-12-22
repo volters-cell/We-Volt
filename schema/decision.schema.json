@@ -62,12 +62,18 @@
       "enum": [
         "qualified-majority",
         "simple-majority",
+        "absolute-majority",
+        "two-thirds",
         "unanimity",
         "not-a-vote"
       ]
     },
     "voteRuleLabel": {
       "type": "string"
+    },
+    "votesNeeded": {
+      "type": "integer",
+      "description": "How many votes in favour it took, where more in favour than against is not enough: more than half of all members on that day. Absent for every other vote."
     },
     "procedure": {
       "type": "object",

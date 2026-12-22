@@ -2,7 +2,7 @@
   "id": "ep-2024-04-24-2024-2006-168799",
   "sourceId": 168799,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Amendments to Parliament’s Rules of Procedure concerning the training on preventing conflict and harassment in the workplace and on good office management",
@@ -10,6 +10,7 @@
   "date": "2024-04-24",
   "voteRule": "absolute-majority",
   "voteRuleLabel": "Majority of Parliament's component members",
+  "votesNeeded": 353,
   "procedure": {
     "reference": "2024/2006",
     "url": null

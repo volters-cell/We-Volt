@@ -394,14 +394,17 @@
             <span id="decision-status" class="chip chip-sample" hidden>Sample record</span>
           </p>
           <h2 id="decision-title"></h2>
-          <p id="decision-subtitle" class="decision-subtitle"></p>
+          <!-- The part of the text that was voted, who leads on it and the
+               document, out of the Parliament's own label: voted.js. -->
+          <div id="decision-subtitle" class="decision-subtitle"></div>
           <p id="decision-summary" class="decision-summary"></p>
           <!-- What the Parliament asks for, quoted from its own text. Never
                written here: see scripts/lib/operative.mjs. -->
           <div id="decision-asks" class="decision-asks" hidden></div>
-          <p id="vote-links" class="vote-links"></p>
-
+          <!-- The result before the paperwork: on a laptop the links to the
+               Parliament stood in front of it and pushed it off the screen. -->
           <div id="outcome" class="outcome"></div>
+          <div id="vote-links" class="vote-links"></div>
 
           <!-- Sharing this one vote: the address, the picture, the places.
                Last on the brief, because it is what you do once you have read
@@ -630,6 +633,7 @@
   <script src="assets/js/panel.js"></script>
   <script src="assets/js/compare.js"></script>
   <script src="assets/js/search.js"></script>
+  <script src="assets/js/voted.js"></script>
   <script src="assets/js/theme.js"></script>
   <script src="assets/js/share.js"></script>
   <script src="assets/js/qr.js"></script>

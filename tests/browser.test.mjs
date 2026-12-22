@@ -592,6 +592,43 @@ check('back on a slow connection', async function () {
   await page.close();
 });
 
+/* More in favour than against, and rejected: without the reason that reads as
+   a mistake. And on a vote whose label names who leads on the text, the name
+   opens that member, whose list says what each vote was on. */
+check('what a vote was on and what it took', async function () {
+  const page = await open(390, false);
+  const say = (what, got) => problems.push(`what a vote was on: ${what} — ${JSON.stringify(got).slice(0, 200)}`);
+  await page.goto(base + '/#/198176', { waitUntil: 'load' });
+  await page.locator('.roll-member').first().waitFor();
+  const outcome = await page.locator('#outcome').innerText();
+  if (!/Rejected — 291 in favour, 276 against/.test(outcome) || !/It needed 361 votes in favour/.test(outcome)) {
+    say('198176 does not say why it failed', outcome);
+  }
+  const above = await page.evaluate(() => document.getElementById('outcome').getBoundingClientRect().top <
+    document.getElementById('vote-links').getBoundingClientRect().top);
+  if (!above) say('the links stand above the result', above);
+
+  await page.goto('about:blank');
+  await page.goto(base + '/#/201823', { waitUntil: 'load' });
+  const lead = page.locator('#decision-subtitle [data-member]').first();
+  await lead.waitFor();
+  const name = await lead.textContent();
+  await lead.click();
+  await page.locator('#member-votes .vote-pill').first().waitFor();
+  const opened = await page.locator('#member-name').textContent();
+  if (opened.toLowerCase() !== name.toLowerCase()) say('the lead MEP opened somebody else', { name, opened });
+  if (!await page.locator('#member-votes .voted-on').count()) say('the member’s list does not say what was voted on', 0);
+
+  await page.goto('about:blank');
+  await page.goto(base + '/', { waitUntil: 'load' });
+  await page.locator('.decision-card').first().waitFor();
+  await page.fill('#search-input', 'monacolins');
+  await page.locator('.decision-card', { hasText: 'Monacolins' }).first().waitFor();
+  const card = await page.locator('.decision-card', { hasText: 'Monacolins' }).first().innerText();
+  if (!/361 votes needed/.test(card)) say('the card does not say what it took', card);
+  await page.close();
+});
+
 const only = (process.env.ONLY || '').split(',').filter(Boolean);
 const queue = checks.filter((entry) => !only.length || only.some((word) => entry.name.includes(word)));
 await Promise.all([0, 1, 2].map(async function () {

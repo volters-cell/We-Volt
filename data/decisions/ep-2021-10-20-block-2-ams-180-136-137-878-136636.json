@@ -2,14 +2,15 @@
   "id": "ep-2021-10-20-block-2-ams-180-136-137-878-136636",
   "sourceId": 136636,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Draft EU budget for 2022 – block 2 of amendments",
   "subtitle": "Block 2 - Ams 180, 136, 137, 878 — vote in plenary",
   "date": "2021-10-20",
-  "voteRule": "simple-majority",
-  "voteRuleLabel": "Majority of votes cast",
+  "voteRule": "absolute-majority",
+  "voteRuleLabel": "Majority of Parliament's component members",
+  "votesNeeded": 353,
   "procedure": {
     "reference": null,
     "url": null

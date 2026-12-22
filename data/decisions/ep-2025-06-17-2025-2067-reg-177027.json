@@ -8,8 +8,9 @@
   "title": "Amendments to Parliament’s Rules of Procedure concerning the declaration of input (Article 8 of Annex I to the Rules of Procedure)",
   "subtitle": "A10-0086/2025 – Sven Simon – Proposal for a decision — vote in plenary",
   "date": "2025-06-17",
-  "voteRule": "simple-majority",
-  "voteRuleLabel": "Majority of votes cast",
+  "voteRule": "absolute-majority",
+  "voteRuleLabel": "Majority of Parliament's component members",
+  "votesNeeded": 361,
   "procedure": {
     "reference": "2025/2067(REG)",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2067(REG)"

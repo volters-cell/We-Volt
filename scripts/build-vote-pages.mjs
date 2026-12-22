@@ -32,6 +32,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node
 import path from 'node:path';
 import { voteType, NOT_THE_TEXT, MEANING } from './lib/vote-types.mjs';
 import { termOf } from './lib/terms.mjs';
+import { shortOf } from './lib/majority.mjs';
 import { buildComparePages } from './lib/compare-pages.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -144,10 +145,13 @@ for (const entry of everyDecision) {
   const asks = record.whatItMeans || [];
   const lead = asks.length ? '\u201c' + asks[0] + '.\u201d' : '';
 
+  /* "Rejected", with more in favour than against, is only understood with what
+     it took (scripts/lib/majority.mjs). */
+  const needed = shortOf(record);
   const summary = (aside ? kind + ', ' + word.toLowerCase() : word) +
     ' by the European Parliament on ' + day + ' — ' +
     totals.for + ' in favour, ' + totals.against + ' against, ' + totals.abstain +
-    ' abstained. ' + (lead || ((houseOf(record.date) === null
+    ' abstained' + (needed ? '; ' + needed + ' in favour were needed' : '') + '. ' + (lead || ((houseOf(record.date) === null
       ? cast + ' members voted.'
       : cast + ' of ' + houseOf(record.date) + ' members voted.') + ' See how every country ' +
     'and every MEP split.'));
@@ -235,7 +239,8 @@ for (const entry of everyDecision) {
      ${totals.abstain} abstained. ${houseOf(record.date) === null
        ? `${cast} members voted.`
        : `${cast} of ${houseOf(record.date)} members voted; ${houseOf(record.date) - cast} did not.`}</p>
-${asks.length ? `  <h2>What it asks for, in the Parliament’s words</h2>
+${needed ? `  <p class="vote-numbers">It needed ${needed} votes in favour: more than half of all members, not only of those who voted.</p>
+` : ''}${asks.length ? `  <h2>What ${aside ? 'the whole text' : 'it'} asks for, in the Parliament’s words</h2>
   <ul class="vote-asks">
 ${asks.map((line) => `    <li>${esc(line)}</li>`).join('\n')}
   </ul>

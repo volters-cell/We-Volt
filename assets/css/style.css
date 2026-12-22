@@ -663,13 +663,7 @@ main {
   }
   #decision-section > .roll { margin-top: 0; }
 
-  /* Inside the brief, the result comes before the paperwork: on a phone the
-     source links and the share row were filling the screen the outcome should
-     have been on. */
   .decision-brief { display: flex; flex-direction: column; }
-  .decision-brief #outcome { order: 1; }
-  .decision-brief #vote-links { order: 2; }
-  .decision-brief #vote-share { order: 3; }
 
   .decision-brief, #member-section { order: 1; }
   .map-section { order: 2; }
@@ -719,6 +713,39 @@ main {
   text-wrap: balance;
 }
 .decision-subtitle { margin: 0 0 .9rem; color: var(--ink-soft); font-size: 1.02rem; }
+/* What exactly was voted: which paragraph, who leads on the text, which
+   document (votedBlock in app.js). */
+.decision-subtitle:empty { display: none; }
+.decision-subtitle > * { margin: 0; }
+.decision-subtitle > * + * { margin-top: .35rem; }
+.voted-place { font-weight: 600; color: var(--ink); }
+
+/* Short facts in a row, with a dot between two on one line and none left
+   hanging where the line breaks: every fact has its dot before it, and the
+   first of each line has it outside the box, cut off. */
+.facts { display: flex; flex-wrap: wrap; gap: .1rem 0; font-size: .92rem; clip-path: inset(-.3rem -.3rem -.3rem -.25rem); }
+.facts > * { position: relative; min-width: 0; margin-left: -1.15rem; padding-left: 1.15rem; margin-right: 1.15rem; }
+.facts > *::before { content: '·'; position: absolute; left: .42rem; color: var(--ink-faint); }
+
+.voted-who {
+  font: inherit;
+  font-weight: 600;
+  color: var(--focus);
+  background: none;
+  border: 0;
+  padding: 0;
+  text-align: left;
+  cursor: pointer;
+}
+.voted-who:hover { text-decoration: underline; text-underline-offset: .18em; }
+.voted-who:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+
+.formal-title { font-size: .88rem; }
+.formal-title summary { width: fit-content; cursor: pointer; font-weight: 600; color: var(--ink-faint); }
+.formal-title summary:hover { color: var(--ink-soft); }
+.formal-title summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
+.formal-title p { margin: .3rem 0 0; line-height: 1.5; }
+
 .decision-summary { margin: 0 0 1.2rem; max-width: 64ch; }
 .decision-summary:empty { display: none; }
 
@@ -1334,7 +1361,7 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
 
 .vote-pill {
   display: inline-block; font-size: .72rem; font-weight: 650;
-  padding: .12rem .5rem; border-radius: 999px;
+  padding: .12rem .5rem; border-radius: 999px; white-space: nowrap;
   background: var(--surface-sunken); color: var(--ink-soft); border: 1px solid var(--line);
 }
 .vote-pill.vote-for { background: color-mix(in srgb, var(--vote-for) 16%, transparent); color: var(--ink-for); border-color: color-mix(in srgb, var(--vote-for) 40%, transparent); }
@@ -1727,6 +1754,8 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
 .member-vote:hover { background: var(--surface-sunken); border-color: var(--line); }
 .member-vote .mv-title { font-size: .88rem; font-weight: 500; }
 .member-vote .mv-date { font-size: .76rem; color: var(--ink-faint); font-variant-numeric: tabular-nums; }
+/* What they voted on, where it was not the text the row names. */
+.voted-on { font-weight: 600; color: var(--ink-soft); }
 .member-hit .mep-meta { flex: none; }
 
 /* ---------------------------------------------------------------- roll-call */
@@ -2480,6 +2509,7 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
   color: var(--ink-faint);
 }
 .source-link:hover .source-label { text-decoration: underline; text-underline-offset: .18em; }
+.sources-note { margin: .6rem 0 0; font-size: .78rem; line-height: 1.4; color: var(--ink-faint); }
 .vote-source {
   font-size: .82rem;
   font-weight: 500;
@@ -2721,7 +2751,7 @@ button.permalink {
 /* What a vote asks for, quoted from the text that was voted. Set apart from
    the site's own writing, because these are not the site's words. */
 .decision-asks {
-  margin: .9rem 0 0;
+  margin: .2rem 0 1rem;
   padding: .85rem 1rem;
   border-left: 3px solid var(--eu-blue);
   background: color-mix(in srgb, var(--eu-blue) 5%, var(--surface));

@@ -27,7 +27,7 @@
       "decision_method": "def/ep-decision-methods/VOTE_ELECTRONIC_ROLLCALL",
       "decisionAboutId": "16",
       "notation_votingId": "195790",
-      "had_decision_outcome": "def/ep-decision-outcomes/REJECTED",
+      "decision_outcome": "def/ep-statuses/REJECTED",
       "number_of_votes_favor": 1,
       "number_of_votes_against": 3,
       "number_of_votes_abstention": 1,

@@ -1,5 +1,5 @@
-/* What the Parliament calls each vote of a sitting, in English, today.
- *
+/* What the Parliament says of each vote of a sitting today: what it is called,
+ * in English, and how it ended.
  *
  * On the day of a vote the portal publishes both of its names in French, and
  * the English ones follow within the week: every vote since January 2024 has
@@ -17,8 +17,12 @@
  *           Łukacijewska – Motion for a resolution".
  *
  * What becomes of them is decided in scripts/lib/naming.mjs.
+ *
+ *   outcome  of the roll-call: adopted or rejected, in the Parliament's own
+ *            word. It gives one for the votes of recent years and none for the
+ *            older ones, where scripts/lib/majority.mjs works it out.
  */
-import { getAll, englishOnly, lastSegment, isRollCall } from './portal.mjs';
+import { getAll, englishOnly, lastSegment, isRollCall, tallyOf } from './portal.mjs';
 
 /* A link, a list of links or a list of things with an id, as their ids. */
 export function idsOf(value) {
@@ -60,6 +64,16 @@ export function itemFinder(items) {
   };
 }
 
+/* How a vote ended, where the Parliament says: "def/ep-statuses/ADOPTED". The
+   importer looked for it under another name until December 2026, found nothing,
+   and worked out for itself what the Parliament had been saying all along. */
+const ENDINGS = { ADOPTED: 'adopted', REJECTED: 'rejected', LAPSED: 'lapsed', WITHDRAWN: 'withdrawn' };
+
+export function outcomeOf(decision) {
+  const word = (decision && (decision.decision_outcome || decision.had_decision_outcome)) || '';
+  return ENDINGS[lastSegment(String(word)).toUpperCase()] || null;
+}
+
 export function namesOf(decision, item) {
   return {
     name: englishOnly(item && item.activity_label),
@@ -67,7 +81,8 @@ export function namesOf(decision, item) {
   };
 }
 
-/* The names of the votes on file for one day, by voting number. `codesOf`
+/* The names of the votes on file for one day, by voting number, each with the
+   result where the Parliament states one and its own count beside it. `codesOf`
    gives the documents a record is about.
 
    A day whose roll-calls the portal will not serve throws: without them the
@@ -88,8 +103,11 @@ export async function publishedNames(date, records, codesOf) {
   records.forEach(function (record) {
     const id = String(record.sourceId);
     const decision = byVote.get(id);
+    if (!decision) return;
     const given = namesOf(decision, itemOf(decision, codesOf(record)));
-    if (given.name || given.label) names.set(id, given);
+    given.outcome = outcomeOf(decision);
+    if (given.outcome) given.counted = tallyOf(decision);
+    if (given.name || given.label || given.outcome) names.set(id, given);
   });
   return names;
 }

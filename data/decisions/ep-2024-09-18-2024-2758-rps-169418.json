@@ -8,8 +8,9 @@
   "title": "Objection pursuant to Rule 115(2) and (3), and Rule 115(4)(c): Maximum residue levels for carbendazim and thiophanate-methyl",
   "subtitle": "2024/2758(RPS) — vote in plenary",
   "date": "2024-09-18",
-  "voteRule": "simple-majority",
-  "voteRuleLabel": "Majority of votes cast",
+  "voteRule": "absolute-majority",
+  "voteRuleLabel": "Majority of Parliament's component members",
+  "votesNeeded": 361,
   "procedure": {
     "reference": "2024/2758(RPS)",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2024/2758(RPS)"

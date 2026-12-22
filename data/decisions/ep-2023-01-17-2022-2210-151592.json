@@ -2,14 +2,15 @@
   "id": "ep-2023-01-17-2022-2210-151592",
   "sourceId": 151592,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Amendments to Parliament’s Rules of Procedure concerning Rule 7 on defence of privileges and immunity and Rule 9 on procedures on immunity",
   "subtitle": "Amendments to Parliament’s Rules of Procedure concerning Rule 7 on defence of privileges and immunity and Rule 9 on procedures on immunity - A9-0001/2023 - Gabriele Bischoff - Proposal for a decision — vote in plenary",
   "date": "2023-01-17",
-  "voteRule": "simple-majority",
-  "voteRuleLabel": "Majority of votes cast",
+  "voteRule": "absolute-majority",
+  "voteRuleLabel": "Majority of Parliament's component members",
+  "votesNeeded": 353,
   "procedure": {
     "reference": "2022/2210",
     "url": null

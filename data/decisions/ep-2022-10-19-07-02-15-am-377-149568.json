@@ -2,14 +2,15 @@
   "id": "ep-2022-10-19-07-02-15-am-377-149568",
   "sourceId": 149568,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Draft EU budget for 2023 – budget line 07 02 15, amendment 377",
   "subtitle": "07 02 15 - Am 377 — vote in plenary",
   "date": "2022-10-19",
-  "voteRule": "simple-majority",
-  "voteRuleLabel": "Majority of votes cast",
+  "voteRule": "absolute-majority",
+  "voteRuleLabel": "Majority of Parliament's component members",
+  "votesNeeded": 353,
   "procedure": {
     "reference": null,
     "url": null

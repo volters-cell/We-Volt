@@ -2,15 +2,16 @@
   "id": "ep-2023-12-14-2023-2945-162715",
   "sourceId": 162715,
   "status": "verified",
-  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
+  "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals and from the number of votes in favour it needed, which is in votesNeeded.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Objection: Maximum residue levels for fipronil",
   "officialTitle": "Objection pursuant to Rule 112(2) and (3), and (4)(c): Maximum residue levels for fipronil",
   "subtitle": "Objection pursuant to Rule 112(2) and (3), and (4)(c): Maximum residue levels for fipronil – B9-0488/2023 – Motion for a resolution (text as a whole) — vote in plenary",
   "date": "2023-12-14",
-  "voteRule": "simple-majority",
-  "voteRuleLabel": "Majority of votes cast",
+  "voteRule": "absolute-majority",
+  "voteRuleLabel": "Majority of Parliament's component members",
+  "votesNeeded": 353,
   "procedure": {
     "reference": "2023/2945",
     "url": null
@@ -18,8 +19,8 @@
   "document": "B9-0488/2023",
   "summary": "",
   "outcome": {
-    "result": "adopted",
-    "headline": "Adopted — 317 in favour, 148 against, 77 abstained. Result derived from the totals."
+    "result": "rejected",
+    "headline": "Rejected — 317 in favour, 148 against, 77 abstained. Result derived from the totals."
   },
   "committee": {
     "code": "ENVI",

@@ -8,8 +8,8 @@
   "title": "Psychosocial risks, stress and mental health at work",
   "subtitle": "A10-0225/2026 – Estelle Ceulemans – Annex, recommendation 16/3 — vote in plenary",
   "date": "2026-10-06",
-  "voteRule": "absolute-majority",
-  "voteRuleLabel": "Majority of Parliament's component members",
+  "voteRule": "simple-majority",
+  "voteRuleLabel": "Majority of votes cast",
   "procedure": {
     "reference": "2026/2023",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2023"

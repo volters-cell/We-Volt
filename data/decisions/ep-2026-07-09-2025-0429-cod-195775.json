@@ -8,8 +8,9 @@
   "title": "Temporary derogation from the ePrivacy directive",
   "subtitle": "C10-0178/2026 – Proposal for rejection – Am 1= 2= 7= — vote in plenary",
   "date": "2026-07-09",
-  "voteRule": "simple-majority",
-  "voteRuleLabel": "Majority of votes cast",
+  "voteRule": "absolute-majority",
+  "voteRuleLabel": "Majority of Parliament's component members",
+  "votesNeeded": 361,
   "procedure": {
     "reference": "2025/0429(COD)",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0429(COD)"

@@ -79,7 +79,15 @@ jobs:
           node scripts/audit-sources.mjs --write \
             ${{ inputs.since && format('--since {0}', inputs.since) || '' }}
 
-      - name: Commit the report and any votes imported
+      # The audit also puts a result the Parliament states, and that is not the
+      # one on file, in its place, and the lists carry it.
+      - name: Carry the results to the lists
+        run: |
+          node scripts/build-index.mjs
+          node tests/import.test.mjs
+          node scripts/validate-data.mjs
+
+      - name: Commit the report, the results and any votes imported
         id: commit
         env:
           REBUILD: node scripts/tag-topics.mjs && node scripts/build-index.mjs && node scripts/build-members.mjs && node scripts/validate-data.mjs
@@ -89,7 +97,8 @@ jobs:
           Automated by .github/workflows/audit-sources.yml: every sitting of the
           term at the Parliament's open data portal, compared vote by vote with
           the records on file; any final vote held there and not here is
-          imported as its own record." data/
+          imported as its own record, and a result stated there replaces
+          one worked out from the totals." data/
 
       - name: Fail if anything is still missing
         if: steps.first.outcome == 'failure' && steps.second.outcome != 'success'

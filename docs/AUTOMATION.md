@@ -77,8 +77,8 @@ start a scheduled run some minutes late.
 | `plenary-sync.yml` | Mondays, 04:00 | Refreshes the plenary calendar and the member directory, and adds a new Parliament after an election (see below) |
 | `profiles-sync.yml` | The 2nd of each month, 04:20 | Reads members' portraits and national parties |
 | `faces-mirror.yml` | The 3rd, 04:40 | Mirrors the portraits onto the site |
-| `audit-sources.yml` | The 5th, 05:00 | Compares every sitting with what is on file, imports any vote found missing, audits again |
-| `retitle.yml` | Saturdays, 03:47 | Asks the Parliament again what each vote of the last four months is called, and gives it that name in English |
+| `audit-sources.yml` | The 5th, 05:00 | Compares every sitting with what is on file, imports any vote found missing, audits again, and takes over any result the Parliament states that is not the one here |
+| `retitle.yml` | Saturdays, 03:47 | Asks the Parliament again what each vote of the last four months is called and how it ended, and gives it that name in English and that result |
 | `summaries.yml` | Sundays, 03:17 | Quotes what each vote of the last four months asks for, once its text is published |
 | `keep-schedules-alive.yml` | The 15th, 06:11 | Switches every schedule above back on, in case GitHub turned it off (see below) |
 

@@ -9,8 +9,9 @@
   "officialTitle": "Objection pursuant to Rule 114(3): amending Delegated Regulation (EU) 2020/1818 as regards the definition of prohibited weapons",
   "subtitle": "B10-0499/2025 – Motion for a resolution — vote in plenary",
   "date": "2025-11-26",
-  "voteRule": "simple-majority",
-  "voteRuleLabel": "Majority of votes cast",
+  "voteRule": "absolute-majority",
+  "voteRuleLabel": "Majority of Parliament's component members",
+  "votesNeeded": 361,
   "procedure": {
     "reference": "2025/2847(DEA)",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2847(DEA)"

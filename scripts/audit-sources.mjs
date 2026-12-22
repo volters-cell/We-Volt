@@ -14,6 +14,11 @@
  *   - a tally here that disagrees with the Parliament's own figures
  *   - a ballot naming somebody the member directory cannot identify
  *
+ * And the results. Where the Parliament states how a vote ended, that is the
+ * result here; where it does not, it is worked out from the totals. With
+ * --write, a stated result that is not on file, or not the same, is put there,
+ * and one that says otherwise is printed.
+ *
  * Votes are matched on the Parliament's own voting id, which each record keeps
  * as sourceId. That is also what makes the older archive checkable: it was
  * seeded before this importer existed, and either its ids are the Parliament's
@@ -28,6 +33,8 @@ import { readFile, writeFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { getAll, isRollCall, ballotsOf, tallyOf } from './lib/portal.mjs';
 import { isFinalVote } from './fetch-plenary.mjs';
+import { outcomeOf } from './lib/published.mjs';
+import { settle, derived } from './lib/majority.mjs';
 import { currentTerm } from './lib/terms.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -62,7 +69,9 @@ async function localRecords() {
       file: name,
       date: record.date,
       cast: cast,
-      headline: record.outcome && record.outcome.headline
+      headline: record.outcome && record.outcome.headline,
+      result: record.outcome && record.outcome.result,
+      derived: derived(record)
     });
   }
   return byId;
@@ -105,6 +114,8 @@ async function main() {
   const strangers = new Map();
   const seen = new Set();
   const amendments = new Set();
+  const stated = [];
+  const silent = [];
   let rollCallsSeen = 0;
   let finalVotesSeen = 0;
   let matched = 0;
@@ -114,9 +125,21 @@ async function main() {
     rollCallsSeen += decisions.length;
     const finals = decisions.filter(isFinalVote);
     finalVotesSeen += finals.length;
-    decisions.forEach(function (decision) {
-      if (!isFinalVote(decision)) amendments.add(String(decision.notation_votingId || ''));
-    });
+    for (const decision of decisions) {
+      const id = String(decision.notation_votingId || '');
+      if (!isFinalVote(decision)) amendments.add(id);
+      // Whichever vote stands for the text here, an amendment included.
+      const record = held.get(id);
+      const result = outcomeOf(decision);
+      if (record && !result) silent.push(date);
+      if (!record || !result || (result === record.result && !record.derived)) continue;
+      stated.push({ date: date, votingId: id, file: record.file, here: record.result, there: result });
+      if (!args.write) continue;
+      const file = path.join(ROOT, 'data/decisions', record.file);
+      const whole = JSON.parse(await readFile(file, 'utf8'));
+      settle(whole, result, tallyOf(decision));
+      await writeFile(file, JSON.stringify(whole, null, 2) + '\n', 'utf8');
+    }
 
     let here = 0;
     for (const decision of finals) {
@@ -180,6 +203,7 @@ async function main() {
     }
   }
 
+  const corrected = stated.filter(function (item) { return item.here !== item.there; });
   const report = {
     checked: new Date().toISOString().slice(0, 10),
     window: { from: from, until: until },
@@ -194,6 +218,9 @@ async function main() {
     unpublished: unpublished,
     disagreeing: disagreeing,
     unknownVoters: [...strangers.keys()],
+    resultsTaken: stated.length,
+    resultsCorrected: corrected,
+    resultsNotStated: silent.length,
     hereOnly: orphans,
     days: days
   };
@@ -209,6 +236,11 @@ async function main() {
   console.log(`disagreeing              ${disagreeing.length}`);
   console.log(`ballots naming an unknown member  ${strangers.size}`);
   console.log(`absences held here that the portal does not publish  ${absences}`);
+  console.log(`results taken from the Parliament  ${stated.length}, ` +
+    `${corrected.length} of them other than the one here`);
+  console.log(`votes here it states no result for  ${silent.length}` +
+    (silent.length ? `, the last on ${silent[silent.length - 1]}` : ''));
+  corrected.forEach(function (item) { console.log('  result   ', JSON.stringify(item)); });
 
   missing.slice(0, 20).forEach(function (item) {
     console.log(`  missing  ${item.date}  ${item.votingId}  ${String(item.title || '').slice(0, 70)}`);
@@ -217,7 +249,10 @@ async function main() {
   disagreeing.slice(0, 20).forEach(function (item) { console.log('  disagrees', JSON.stringify(item)); });
   orphans.slice(0, 10).forEach(function (item) { console.log('  here only', JSON.stringify(item)); });
 
-  if (args.write) {
+  // The report is about the term, whole: the About page quotes it as that.
+  if (args.write && from !== TERM_START) {
+    console.log(`\nNot the whole term, so ${REPORT} stays as it is.`);
+  } else if (args.write) {
     await writeFile(path.join(ROOT, REPORT), JSON.stringify(report, null, 2) + '\n', 'utf8');
     console.log(`\n${REPORT} written.`);
   }

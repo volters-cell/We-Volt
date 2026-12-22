@@ -28,6 +28,7 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { termOf } from './lib/terms.mjs';
+import { shortOf } from './lib/majority.mjs';
 import { drawCompareCards } from './lib/compare-cards.mjs';
 import { smallPng } from './lib/small-png.mjs';
 
@@ -208,9 +209,9 @@ const html = `<!doctype html><html><head><meta charset="utf-8">
       '<span style="color:#136a54">' + vote.totals.for + '</span><i>for</i><em>·</em>' +
       '<span style="color:#a73429">' + vote.totals.against + '</span><i>against</i><em>·</em>' +
       '<span style="color:#835a0c">' + vote.totals.abstain + '</span><i>abstained</i>';
-    document.getElementById('seats').textContent = vote.seats
-      ? cast + ' of ' + vote.seats + ' members voted · ' + (vote.seats - cast) + ' did not'
-      : cast + ' members voted';
+    document.getElementById('seats').textContent = (vote.seats ? cast + ' of ' + vote.seats : cast) +
+      ' members voted' + (vote.needed ? ' · ' + vote.needed + ' in favour were needed'
+        : vote.seats ? ' · ' + (vote.seats - cast) + ' did not' : '');
 
     Object.keys(paths).forEach(function (code) {
       const fill = VOTE[vote.positions[code]] || VOTE.unknown;
@@ -261,6 +262,8 @@ for (let i = 0; i < wanted.length; i++) {
     // Null for a term whose seat count this reference does not describe; the
     // card drops the line rather than printing a denominator that is not its.
     totals, seats: termOf(record.date) === SEATS_TERM ? SEATS : null,
+    // Rejected with more for than against: what it took (scripts/lib/majority.mjs).
+    needed: shortOf(record),
     positions: countryPositions(record)
   });
   const shot = smallPng(await page.screenshot());

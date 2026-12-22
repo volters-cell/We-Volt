@@ -41,10 +41,11 @@ import { committeeName, committeeShort } from './lib/committees.mjs';
 import { looksEnglish, shorten, englishPart, officialFor } from './lib/titles.mjs';
 import { splitLabel, budgetLabel, plainCharacters, plainTitle } from './lib/headlines.mjs';
 import { nameVotes, subjectsByCode, setAfterTitle } from './lib/naming.mjs';
-import { idsOf, documentReference, votingIdOf, itemFinder, namesOf } from './lib/published.mjs';
+import { idsOf, documentReference, votingIdOf, itemFinder, namesOf, outcomeOf } from './lib/published.mjs';
 import { currentTerm } from './lib/terms.mjs';
+import { voteRuleOf, settle } from './lib/majority.mjs';
 
-export { plainTitle, documentReference, votingIdOf };
+export { plainTitle, documentReference, votingIdOf, voteRuleOf, outcomeOf };
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 // The Parliament sitting now, from data/reference/terms.json, which
@@ -148,27 +149,6 @@ export function plainSubject(title) {
 
 /* The portal returns a link either as a bare string or as an object with an
    id. Both mean the same thing. */
-/* The vote item's structured label states the majority a text needed. */
-export function voteRuleOf(label) {
-  const text = String(label || '');
-  if (/component Members|composantes|Mitglieder des Parlaments/i.test(text)) {
-    return { rule: 'absolute-majority', label: 'Majority of Parliament\'s component members' };
-  }
-  if (/two-thirds|deux tiers/i.test(text)) {
-    return { rule: 'two-thirds', label: 'Two-thirds of the votes cast' };
-  }
-  return { rule: 'simple-majority', label: 'Majority of votes cast' };
-}
-
-export function outcomeOf(decision) {
-  const stated = String(decision.had_decision_outcome || '').toUpperCase();
-  if (stated.indexOf('ADOPT') !== -1) return 'adopted';
-  if (stated.indexOf('REJECT') !== -1) return 'rejected';
-  if (stated.indexOf('LAPSE') !== -1) return 'lapsed';
-  if (stated.indexOf('WITHDRAW') !== -1) return 'withdrawn';
-  return null;
-}
-
 /* ---------------------------------------------------------- the directory */
 
 async function loadMembers(args) {
@@ -255,7 +235,6 @@ export async function sittingDates(from, until) {
 
 export function buildRecord(decision, item, members, date, subject, code, rollCalls, committee) {
   const ballots = ballotsOf(decision);
-  const totals = tallyOf(decision);
 
   const itemTitle = plainTitle(english(item && item.activity_label).replace(/\s+/g, ' '));
   const decisionTitle = plainTitle(english(decision.activity_label).replace(/\s+/g, ' '));
@@ -279,8 +258,8 @@ export function buildRecord(decision, item, members, date, subject, code, rollCa
   const labelled = plainCharacters(decisionTitle);
   const detail = title !== labelled ? (budgetLabel(labelled) || labelled) : '';
 
-  const structured = english(item && item.structuredLabel);
-  const rule = voteRuleOf(structured);
+  // What the item's own label says of the majority, before settle() below.
+  const rule = voteRuleOf(english(item && item.structuredLabel));
   // The report, from the item where there is one and otherwise from the code
   // the decision's own label opens with. This is what gives a ninth-term vote
   // a procedure link at all.
@@ -288,23 +267,15 @@ export function buildRecord(decision, item, members, date, subject, code, rollCa
     code || null;
   const procedure = idsOf(item && item.inverse_consists_of).map(procedureReference).find(Boolean) || null;
 
-  const stated = outcomeOf(decision);
-  const adopted = stated ? stated === 'adopted' : totals.for > totals.against;
   const votingId = votingIdOf(decision);
 
   const counted = ballots.filter(function (ballot) { return members[String(ballot[0])]; }).length;
 
-  return {
+  const record = {
     id: `ep-${date}-${slug(procedure || report || title) || 'vote'}-${votingId}`,
     sourceId: Number(votingId) || votingId,
     status: 'verified',
-    dataNote: stated
-      ? 'Vote of the European Parliament, imported from its open data portal. ' +
-        'The portal records how each member voted and states whether the text carried.'
-      : 'Vote of the European Parliament, imported from its open data portal. ' +
-        'The portal records how each member voted; it does not state whether this text ' +
-        'carried, so the result below follows from the totals — more in favour than ' +
-        'against. Votes needing an absolute majority are the exception.',
+    dataNote: '',
     body: 'parliament',
     bodyLabel: 'European Parliament',
     title: title,
@@ -326,14 +297,7 @@ export function buildRecord(decision, item, members, date, subject, code, rollCa
     document: report || null,
     summary: '',
     whatItMeans: [],
-    outcome: {
-      result: stated && stated !== 'adopted' && stated !== 'rejected'
-        ? stated
-        : (adopted ? 'adopted' : 'rejected'),
-      headline: `${adopted ? 'Adopted' : 'Rejected'} — ${totals.for} in favour, ` +
-        `${totals.against} against, ${totals.abstain} abstained.` +
-        (stated ? '' : ' Result derived from the totals.')
-    },
+    outcome: {},
     // The committee that wrote the text, where the document names one. Which
     // committee is the Parliament's own record; the readable name is a caption,
     // because the portal's label for ENVI is "ENVI" and it publishes no
@@ -355,6 +319,9 @@ export function buildRecord(decision, item, members, date, subject, code, rollCa
     countries: {},
     _counted: counted
   };
+  // The majority it needed, the result and where that comes from.
+  settle(record, outcomeOf(decision), tallyOf(decision));
+  return record;
 }
 
 /* A vote on the text as a whole, rather than on one amendment to it. The portal
@@ -674,6 +641,8 @@ async function main() {
         return [votingIdOf(one.vote.decision), namesOf(one.vote.decision, one.vote.item)];
       }))
     });
+    // The name can say what the label did not: "Objection pursuant to Rule 114(3)".
+    built.forEach(function (one) { settle(one.record); });
 
     for (const { vote, record, counted, held: onFile } of built) {
       if (!record.ballots.length) continue;

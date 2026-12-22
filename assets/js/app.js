@@ -923,6 +923,14 @@
     return true;
   }
 
+  /* In a member's list and in a comparison: what they voted on, where it was
+     not the text itself. "Against" under a law's name, for a motion to throw
+     that law out, said the opposite of what they did. */
+  function votedOn(record) {
+    const words = Voted.words(record);
+    return words ? '<span class="voted-on">' + esc(words) + '</span> · ' : '';
+  }
+
   /* A member's votes come a page at a time, like a comparison's: the most
      recent first, then "Show 300 more" for as long as there are more. */
   const MEMBER_PAGE = 300;
@@ -949,7 +957,7 @@
       return '<li><button type="button" class="member-vote" data-id="' + esc(row.record.id) + '">' +
         '<span class="mv-title">' + esc(row.record.title) + '</span>' +
         '<span class="vote-pill vote-' + key + '">' + esc(Panel.VOTE_LABEL[key]) + '</span>' +
-        '<span class="mv-date">' + esc(Data.formatDate(row.record.date)) + '</span>' +
+        '<span class="mv-date">' + votedOn(row.record) + esc(Data.formatDate(row.record.date)) + '</span>' +
         '<span class="result result-' + esc(row.record.result) + '">' +
         esc(RESULT_LABEL[row.record.result] || row.record.result) + '</span>' +
         '</button></li>';
@@ -1338,7 +1346,7 @@
       return '<li><button type="button" class="compare-vote cv-' + row.kind + '" data-id="' +
         esc(record.id) + '">' +
         '<span class="cv-title">' + esc(record.title) + '</span>' +
-        '<span class="cv-meta">' + esc(Data.formatDate(record.date)) + ' · ' +
+        '<span class="cv-meta">' + votedOn(record) + esc(Data.formatDate(record.date)) + ' · ' +
           '<span class="result result-' + esc(record.result) + '">' +
           esc(RESULT_LABEL[record.result] || record.result) + '</span></span>' +
         pill(row.a, a) + pill(row.b, b) +
@@ -1955,20 +1963,11 @@
     return !!(here && (here.meps || []).length);
   }
 
-  /* The majority a vote needed, but only where it was not the usual one.
-
-     "Majority of votes cast" is how 3,736 of the 3,752 votes here were
-     decided: it is the rule unless a Treaty article says otherwise, so
-     printing it on a card says no more than printing "European Parliament"
-     did. The other sixteen needed a majority of all members whether they
-     turned up or not, which is a real fact about a real vote and the reason
-     the field is worth keeping at all. */
-  const USUAL_RULE = 'Majority of votes cast';
-
-  function unusualRule(item) {
-    const rule = item.voteRuleLabel || '';
-    if (!rule || rule === USUAL_RULE) return '';
-    return '<span class="card-rule">' + esc(rule) + '</span>';
+  /* What it took, where more in favour than against was not enough. Most votes
+     are won by whoever has more of the votes cast and their cards say nothing
+     of it; "Rejected" beside 291 for and 276 against needs explaining. */
+  function neededOn(item) {
+    return item.needs ? '<span class="card-rule">' + esc(item.needs) + ' needed</span>' : '';
   }
 
   /* What the vote asks for, in the Parliament's own sentences.
@@ -1990,7 +1989,10 @@
       ? '<a href="' + esc(from.url) + '" rel="noopener noreferrer">' +
           esc(from.reference || 'the text') + '</a>'
       : esc(from.reference || 'the text');
-    return '<p class="asks-head">What it asks for, in the Parliament’s words</p>' +
+    // The quotes are from the text. Where the vote was on one amendment to it,
+    // or on putting it off, "it" would be something else.
+    return '<p class="asks-head">' + (decision.aside ? 'What the whole text asks for' : 'What it asks for') +
+        ', in the Parliament’s words</p>' +
       '<ul class="asks-list">' +
         asks.map(function (line) { return '<li>' + esc(line) + '</li>'; }).join('') +
       '</ul>' +
@@ -2084,13 +2086,13 @@
           cardChips(item) +
           // What was voted, where the result is not the text's own fate or
           // where another card that day has the same title.
-          (item.voteType && (item.aside || item.twin)
+          (Voted.words(item)
             ? '<span class="chip chip-type' + (item.aside ? ' chip-aside' : '') + '">' +
-                esc(item.voteType) + '</span>'
+                esc(Voted.words(item)) + '</span>'
             : '') +
           '<span class="chip chip-result chip-' + esc(item.result) + '">' +
             esc(RESULT_LABEL[item.result] || item.result) + '</span>' +
-          unusualRule(item) +
+          neededOn(item) +
           (withDate
             ? '<time class="card-when" datetime="' + esc(item.date) + '">' +
                 esc(Data.formatDate(item.date)) + '</time>'
@@ -3108,7 +3110,45 @@
           '<span class="source-out" aria-hidden="true">\u2197</span></span>' +
           (note ? '<span class="source-note">' + esc(note) + '</span>' : '') +
           '</a></li>';
-      }).join('') + '</ul></section>';
+      }).join('') + '</ul>' +
+      (DERIVED.test((decision.outcome || {}).headline || '')
+        ? '<p class="sources-note">For this vote the Parliament’s data gives the votes, not the ' +
+          'result: whether it was adopted is worked out from the totals.</p>' : '') +
+      '</section>';
+  }
+
+  /* Under the title: the part of the text that was voted, who leads on it and
+     the document, out of the label the Parliament gave the vote (voted.js). A
+     name opens that member's own record, like every other name here. The law's
+     full name is a line longer than anybody reads, so it is folded away: there
+     for whoever needs to know which law exactly. */
+  let numberOf = null;   // a member's number by the name in a label; made once
+  function votedBlock(decision) {
+    if (!numberOf && directory) {
+      numberOf = Voted.finder(Object.keys(directory).map(function (id) {
+        return { id: id, name: directory[id].name };
+      }));
+    }
+    const found = Voted.read(decision, numberOf);
+    const facts = [];
+    if (found.people.length) {
+      facts.push((found.people.length > 1 ? 'Lead MEPs (rapporteurs): ' : 'Lead MEP (rapporteur): ') +
+        found.people.map(function (one) {
+          return one.id
+            ? '<button type="button" class="voted-who" data-member="' + esc(one.id) + '">' + esc(one.name) + '</button>'
+            : esc(one.name);
+        }).join(', '));
+    }
+    if (found.rest) facts.push(esc(found.rest));
+    if (found.code || found.tabled) {
+      const paper = [found.code && 'Document ' + found.code, found.tabled].filter(Boolean).join(', ');
+      facts.push(esc(paper.charAt(0).toUpperCase() + paper.slice(1)));
+    }
+    const formal = decision.officialTitle;
+    return (found.place ? '<p class="voted-place">' + esc(found.place) + '</p>' : '') +
+      (facts.length ? '<p class="facts"><span>' + facts.join('</span><span>') + '</span></p>' : '') +
+      (formal && formal !== decision.title
+        ? '<details class="formal-title"><summary>Full title</summary><p>' + esc(formal) + '</p></details>' : '');
   }
 
   const DELEGATION_WORD = { for: 'in favour', against: 'against', abstain: 'abstained' };
@@ -3122,12 +3162,26 @@
     return type && kinds[type] ? kinds[type] : '';
   }
 
+  /* Said at the end of the records' own headline where the portal gave the
+     votes and not the result. True, and worth saying, but not in bold beside
+     the word everybody came for: it stands with the sources instead. */
+  const DERIVED = /\s*Result derived from the totals\.$/;
+
+  /* Under the result, where it does not follow from who had more. */
+  function neededNote(decision) {
+    if (!decision.votesNeeded) return '';
+    return '<p class="outcome-note vote-kind">' + (decision.voteRule === 'two-thirds'
+      ? 'It needed two-thirds of the votes cast, and at least ' + decision.votesNeeded + ' votes in favour.'
+      : 'It needed ' + decision.votesNeeded + ' votes in favour: more than half of all members, ' +
+        'not only of those who voted.') + '</p>';
+  }
+
   function renderOutcome() {
     const decision = state.decision;
     const result = decision.outcome || {};
     let html =
       '<p class="outcome-result outcome-' + esc(result.result || 'unknown') + '">' +
-      esc(result.headline || result.result || '') + '</p>';
+      esc((result.headline || result.result || '').replace(DERIVED, '')) + '</p>';
 
     if (decision.body === 'council' && decision.voteRule === 'unanimity') {
       // Unanimity is a different arithmetic: population does not enter it, the
@@ -3168,6 +3222,7 @@
       // The stacked bar below carries the numbers; repeating them here twice
       // over would just be furniture. What it was a vote on is not furniture
       // when it was not the text itself.
+      html += neededNote(decision);
       if (kindNote(decision.voteType)) {
         html += '<p class="outcome-note vote-kind">' + esc(kindNote(decision.voteType)) + '</p>';
       }
@@ -3534,6 +3589,9 @@
       result: (decision.outcome && decision.outcome.result) || 'recorded',
       totals: counted.totals,
       seats: counted.seats,
+      // Rejected with more for than against: the picture says what it took.
+      needed: decision.votesNeeded && (decision.outcome || {}).result === 'rejected' &&
+        counted.totals.for > counted.totals.against ? decision.votesNeeded : null,
       url: url,
       geo: geoData,
       positions: positions
@@ -3923,7 +3981,7 @@
     dom['decision-date'].textContent = Data.formatDate(decision.date);
     dom['decision-date'].setAttribute('datetime', decision.date);
     dom['decision-title'].textContent = decision.title;
-    dom['decision-subtitle'].textContent = decision.subtitle || '';
+    dom['decision-subtitle'].innerHTML = votedBlock(decision);
     dom['decision-type'].textContent = decision.voteType || '';
     dom['decision-type'].className = 'chip chip-type' + (decision.aside ? ' chip-aside' : '');
     dom['decision-type'].hidden = !decision.voteType;
@@ -4504,11 +4562,13 @@
         else bringPanelIntoView();
       });
 
-      // A delegation's members open their own record, like every other name
-      // on the page.
-      dom.outcome.addEventListener('click', function (event) {
-        const person = event.target.closest('[data-member]');
-        if (person) showMember(person.getAttribute('data-member'));
+      // A delegation's members open their own record, and so does the member
+      // who leads on the text, like every other name on the page.
+      [dom.outcome, dom['decision-subtitle']].forEach(function (part) {
+        part.addEventListener('click', function (event) {
+          const person = event.target.closest('[data-member]');
+          if (person) showMember(person.getAttribute('data-member'));
+        });
       });
 
       dom['member-votes'].addEventListener('click', function (event) {

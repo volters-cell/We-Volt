@@ -332,7 +332,7 @@
     const VERDICT = LEAD + VERDICT_TOP + 30;
     const BAR = 38 + 50;
     const NUMBERS = 52;      // the three counts, in one line
-    const SEATS = vote.seats ? 38 : 0;
+    const SEATS = vote.seats || vote.needed ? 38 : 0;
     const CODE = 164;        // the square beside the link, big enough to scan
     const FOOT = CODE + 20;
 
@@ -459,11 +459,11 @@
     });
     y += NUMBERS;
 
-    if (vote.seats) {
+    if (SEATS) {
       ctx.fillStyle = INK.faint;
       ctx.font = font(400, 28);
-      ctx.fillText(cast + ' of ' + vote.seats + ' members voted · ' +
-        totals.absent + ' did not', pad, y);
+      ctx.fillText((vote.seats ? cast + ' of ' + vote.seats : cast) + ' members voted · ' +
+        (vote.needed ? vote.needed + ' in favour were needed' : totals.absent + ' did not'), pad, y);
       y += SEATS;
     }
 

@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 /*
- * Put a readable English title on every vote on file.
+ * Put a readable English title on every vote on file, and the result the
+ * Parliament states for it.
  *
  *   node scripts/retitle.mjs --offline --dry-run
  *   node scripts/retitle.mjs --from 2020-01-01 --until 2024-07-15
@@ -20,6 +21,9 @@
  * brought down to the words that say what the vote was about. --offline does
  * that part alone, in a minute, for both Parliaments.
  *
+ * The same answer says how each vote ended, and that word goes in the place of
+ * a result worked out from the totals (scripts/lib/majority.mjs).
+ *
  * Nothing is translated and nothing is invented: a vote whose document has no
  * English title either keeps what the Parliament published, because a French
  * title is worth more than no title.
@@ -31,6 +35,7 @@ import { looksEnglish, looksVerbStripped } from './lib/titles.mjs';
 import { nameVotes, subjectsByCode, codesOf, englishName, shortName } from './lib/naming.mjs';
 import { publishedNames } from './lib/published.mjs';
 import { splitLabel } from './lib/headlines.mjs';
+import { settle, derived } from './lib/majority.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const DIR = 'data/decisions';
@@ -127,6 +132,8 @@ const known = subjectsByCode(archive, called);
 
 let looked = 0;
 let rewritten = 0;
+let stated = 0;
+let turned = 0;
 let stillOther = 0;
 let linked = 0;
 let leftForNextTime = 0;
@@ -184,6 +191,18 @@ for (const date of newestFirst.filter(function (day) { return days.has(day); }))
 
   const renamed = new Set(nameVotes(records, { found: found, known: known, names: called }));
   rewritten += renamed.size;
+  // How it ended, in the Parliament's word where it gives one. Where it does
+  // not, a name in English can say which majority the vote needed.
+  records.forEach(function (record) {
+    const given = called.get(String(record.sourceId)) || {};
+    const before = { result: record.outcome && record.outcome.result, derived: derived(record) };
+    if (!settle(record, given.outcome || undefined, given.counted)) return;
+    renamed.add(record);
+    if (before.derived && !derived(record)) stated += 1;
+    if (before.result === record.outcome.result) return;
+    turned += 1;
+    console.log(`  ${record.sourceId} ${record.date}: ${before.result} here, now ${record.outcome.headline} ${record.title}`);
+  });
   if (DRY) continue;
   for (const record of records) {
     if (!renamed.has(record) && (record.document || null) === documents.get(record)) continue;
@@ -194,6 +213,8 @@ for (const date of newestFirst.filter(function (day) { return days.has(day); }))
 console.log(`${files.size} records: ${looked} documents asked for an English title, ` +
   `${rewritten} votes renamed, ${stillOther} the Parliament publishes in no English at all. ` +
   `${linked} gained a link to the document they are named after.`);
+console.log(`${stated} results worked out from the totals replaced by the Parliament's own, ` +
+  `${turned} votes with another result than before.`);
 if (OFFLINE && leftForNextTime) {
   console.log(`${leftForNextTime} have no English title on file; run without --offline to ask the portal.`);
 }

@@ -8,8 +8,9 @@
   "title": "Motion of censure on the Commission",
   "subtitle": "B10-0400/2025 – Motion for a resolution — vote in plenary",
   "date": "2025-10-09",
-  "voteRule": "simple-majority",
-  "voteRuleLabel": "Majority of votes cast",
+  "voteRule": "two-thirds",
+  "voteRuleLabel": "Two-thirds of the votes cast",
+  "votesNeeded": 361,
   "procedure": {
     "reference": "2025/2174(INS)",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/2174(INS)"

@@ -16,7 +16,7 @@ publish a record; `npm run validate` will tell you what is missing.
   "title": "CO₂ standards for new heavy goods vehicles",
   "subtitle": "Final adoption by qualified majority",
   "date": "2026-05-27",                     // YYYY-MM-DD, the day of the decision
-  "voteRule": "qualified-majority",         // qualified-majority | simple-majority | unanimity | not-a-vote
+  "voteRule": "qualified-majority",         // qualified-majority | simple-majority | absolute-majority | two-thirds | unanimity | not-a-vote
   "voteRuleLabel": "Qualified majority (55% of states, 65% of population)",
   "procedure": { "reference": "2025/0211(COD)", "url": null },
   "summary": "Two or three sentences in plain language.",
@@ -46,6 +46,23 @@ beside it only where they say something it does not:
 The Parliament writes these names in French on the day of the vote and in English within
 the week. `scripts/fetch-plenary.mjs` and `scripts/retitle.mjs` ask for them again until
 they are in English; nothing is translated here.
+
+### Whether it passed
+
+Most votes of the Parliament are won by whoever has more of the votes cast. Some take
+more than half of all the members there are, whether they vote or not: an objection to a
+delegated act, rejecting or changing what the Council has agreed at second reading,
+changing the draft budget or the Parliament's own rules. On 8 October 2026 an objection
+had 291 in favour and 276 against, and failed, because it took 361.
+
+- `voteRule` says which it was, and `votesNeeded` the number, where there is one.
+- `outcome.result` is what the Parliament states (`decision_outcome` at the portal). For
+  the older votes it states nothing; there the result is worked out from the totals by
+  that rule, and `outcome.headline` ends in "Result derived from the totals."
+
+`scripts/lib/majority.mjs` holds the rules, the importer applies them, `npm run validate`
+refuses a record that does not follow them, and `node scripts/settle-results.mjs` puts
+every record on file right when they change.
 
 `status` is the honesty switch. `sample` puts a banner across the page and a chip on
 every figure; `verified` removes them. There is no third state: a record is either

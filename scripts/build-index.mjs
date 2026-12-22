@@ -16,6 +16,7 @@
 
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
+import vm from 'node:vm';
 import { PLACE_NAMES } from './lib/topics.mjs';
 import { voteType, NOT_THE_TEXT, MEANING } from './lib/vote-types.mjs';
 import { allTerms, termOf as termNumberOf, labelOf, spanOf } from './lib/terms.mjs';
@@ -39,6 +40,20 @@ function tallyOf(decision) {
   return counts[0] + counts[1] + counts[2] ? counts : null;
 }
 
+/* The words of a text's formal title that nothing else on its entry has. A
+   vote is called what people call it — "Air passenger rights" — and the law's
+   own name, with "denied boarding" in it, is on its page. Somebody looking for
+   those words should still find the vote. */
+const SMALL_WORDS = new Set(('the of and to in on for a an by as with from at or its this that be is are was were ' +
+  'under into between within eu european union parliament council commission regards other which their it s').split(' '));
+const wordsOf = (text) => String(text || '').toLowerCase().split(/[^\p{L}\p{N}/’'-]+/u).filter(Boolean);
+function formalWords(decision, rest) {
+  if (!decision.officialTitle) return '';
+  const have = new Set(wordsOf([decision.title, decision.subtitle, rest].join(' ')));
+  return [...new Set(wordsOf(decision.officialTitle))]
+    .filter((word) => word.length > 2 && !SMALL_WORDS.has(word) && !have.has(word)).join(' ');
+}
+
 const decisions = [];
 for (const name of files) {
   const decision = JSON.parse(await readFile(path.join(ROOT, DIR, name), 'utf8'));
@@ -52,11 +67,12 @@ for (const name of files) {
   // fields of their own, and repeating them here was a quarter of the whole
   // index — 113 KB of the 535 a phone downloads before it can show a vote.
   // The page puts the three together once when it loads.
-  const keywords = [
+  const said = [
     decision.summary,
     (decision.procedure && decision.procedure.reference) || '',
     ...(decision.whatItMeans || [])
   ].join(' ').replace(/\s+/g, ' ').trim().toLowerCase();
+  const keywords = (said + ' ' + formalWords(decision, said)).trim();
 
   decisions.push({
     id: decision.id,
@@ -66,11 +82,10 @@ for (const name of files) {
     date: decision.date,
     body: decision.body,
     bodyLabel: decision.bodyLabel,
-    // Only where it is not the usual rule. "Majority of votes cast" decided
-    // 3,736 of the 3,752 votes and the card no longer prints it; the sixteen
-    // that needed a majority of all members still carry it.
-    ...(decision.voteRuleLabel && decision.voteRuleLabel !== 'Majority of votes cast'
-      ? { voteRuleLabel: decision.voteRuleLabel } : {}),
+    // Only where more in favour than against was not enough: what it took, in
+    // the card's words (scripts/lib/majority.mjs).
+    ...(decision.votesNeeded
+      ? { needs: decision.voteRule === 'two-thirds' ? 'two-thirds' : decision.votesNeeded + ' votes' } : {}),
     // The chips on the card: what the vote is about, read from its title,
     // and the committee that wrote the text where the portal gave one.
     topics: decision.topics || [],
@@ -100,15 +115,21 @@ decisions.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.id.loca
 
 /* Two cards on one day under one title — the resolution and a vote on one of
    its recitals, a discharge decision and the resolution beside it — are told
-   apart only by what was voted. The card names it for those. */
-const sameDay = new Map();
-decisions.forEach((decision) => {
-  const key = decision.date + '\n' + decision.title;
-  sameDay.set(key, (sameDay.get(key) || 0) + 1);
-});
-decisions.forEach((decision) => {
-  if (sameDay.get(decision.date + '\n' + decision.title) > 1) decision.twin = true;
-});
+   apart only by what was voted. The card names it for those, in the page's own
+   words (assets/js/voted.js). Where the words are the same too — four motions
+   on one subject, one after the other — the document's number is all that is
+   left to tell them by, and `twin` says so. */
+const page = { self: {} };
+vm.runInNewContext(await readFile(path.join(ROOT, 'assets/js/voted.js'), 'utf8'), page);
+const shared = (keyOf) => {
+  const seen = new Map();
+  decisions.forEach((decision) => seen.set(keyOf(decision), (seen.get(keyOf(decision)) || 0) + 1));
+  return (decision) => seen.get(keyOf(decision)) > 1;
+};
+const sameDay = shared((decision) => decision.date + '\n' + decision.title);
+decisions.forEach((decision) => { if (sameDay(decision)) decision.twin = true; });
+const sameWords = shared((decision) => decision.date + '\n' + decision.title + '\n' + page.self.Voted.words(decision));
+decisions.forEach((decision) => { if (decision.twin && sameWords(decision)) decision.twin = 'document'; });
 
 /* One index per Parliament, not one for all of them.
 

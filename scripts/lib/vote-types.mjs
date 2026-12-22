@@ -22,16 +22,18 @@
 // Order matters: the first that matches wins, so the specific comes before
 // the general ("Commission proposal and amendments" is the proposal).
 const SPECIFIC = [
-  ['Motion to reject', /\bproposition de rejet\b|\bproposal (?:for rejection|to reject)\b|\bmotion to reject\b|\brejection of the council'?s position\b/i],
+  // "Rejection – Am 3" is the same motion, tabled as an amendment.
+  ['Motion to reject', /\bproposition de rejet\b|\bproposal (?:for rejection|to reject)\b|\bmotion to reject\b|\brejection of the council'?s position\b|^rejection$/i],
   ['Provisional agreement', /\baccord provisoire\b|\bprovisional agreement\b/i],
   ['Mandate for negotiations', /\binterinstitutional negotiations\b|\bnégociations interinstitutionnelles\b/i],
-  ['Referral back to committee', /\breferr?al\b|\bdemande de renvoi\b/i],
-  ['Request to vote on amendments', /\bvote on (?:the )?amendments\b|\bmettre aux voix les amendements\b/i],
-  ['Adjournment request', /\badjournment\b|\bajournement\b|\bpostponement of the vote\b/i],
+  ['Referral back to committee', /\breferr?al\b|\brefer back\b|\bdemande de renvoi\b|^renvoi\b/i],
+  ['Request to vote on amendments', /\bvote on (?:the )?amendments\b|\bmettre aux voix les amendements\b|\bvote sur les amendements\b|^request for the amendments\b.*\bput to the vote\b/i],
+  ['Adjournment request', /\badjournment\b|\bajournement\b|\bpostponement of the vote\b|\bvote to be adjourned\b/i],
   ['Urgent procedure request', /\burgent (?:procedure|decision)\b|\bdécision d'urgence\b/i],
   ['Inadmissibility motion', /\binadmissible\b/i],
   ['Agenda request', /^(?:antrag der|request (?:from|by) |demande du groupe)/i],
-  ['Commission proposal', /\bproposition de la commission\b|\bcommiss?ion proposal\b/i],
+  // As typed: "Commision", "Commisson", "Commisssion".
+  ['Commission proposal', /\bproposition de la commis+i?on\b|\bcommis+i?on proposal\b/i],
   ['Joint text', /\bprojet commun\b|\bjoint (?:text|proposal)\b/i],
   ['Draft Council act', /\bprojet (?:de (?:décision|règlement) )?du conseil\b|\bdraft council\b|\bproposal for a council\b|\bcouncil draft\b/i]
 ];
@@ -42,7 +44,7 @@ const SPECIFIC = [
 const GENERAL = [
   ['Consent', /\bconsent\b|\bapproval procedure\b|\bprocédure d'approbation\b/i],
   ['Single vote', /\bsingle vote\b|\bvote unique\b|\bvote final\b|\bfinal vote\b/i],
-  ['Proposal for a decision', /\bproposals? for (?:a )?decisions?\b|\bproposition de décision\b|\bmotion for a decision\b|\brecommendation for a decision\b|\bdraft decision\b|^decision\b/i],
+  ['Proposal for a decision', /\bproposals? for (?:a )?decisions?\b|\bpropositions? de décision\b|\bmotion for a decision\b|\brecommendation for a decision\b|\bdraft decision\b|^decision\b/i],
   ['Recommendation', /\brecomm[ae]nd(?:ation)?\b/i],
   ['Motion for a resolution', /\bresolution\b|\brésolution\b/i]
 ];
@@ -89,11 +91,18 @@ export function voteType(record) {
   const parts = label.split(SPLIT).map(function (part) { return part.trim(); }).filter(Boolean);
   const last = parts[parts.length - 1] || '';
 
-  for (const [name, pattern] of SPECIFIC.concat(GENERAL)) {
+  // The specific ones first; then a piece of the text, before the words that
+  // turn up inside one: "Annex, recommendation 16/3" is a part of an annex.
+  for (const [name, pattern] of SPECIFIC) {
     if (pattern.test(last)) return name;
   }
   const piece = SEVERAL.test(last) ? 'Amendments'
     : AMENDMENT.test(last) ? 'Amendment' : PART.test(last) ? 'Part of the text' : null;
+  if (!piece) {
+    for (const [name, pattern] of GENERAL) {
+      if (pattern.test(last)) return name;
+    }
+  }
   if (piece) {
     // "Provisional agreement – Am 2": the agreement is tabled as an
     // amendment, and the vote is on the agreement. The same for a motion to

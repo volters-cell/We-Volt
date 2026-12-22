@@ -8,6 +8,7 @@
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
+import vm from 'node:vm';
 import zlib from 'node:zlib';
 import {
   normaliseGroup, countryCode, lastSegment, english, isRollCall, ballotsOf, tallyOf
@@ -29,6 +30,7 @@ import { scriptWithoutNotes, styleWithoutNotes, pageWithoutNotes } from '../scri
 import { opensOnOeil } from '../scripts/lib/ep-sources.mjs';
 import { bulletsFrom, operativeParagraphs, isProcedural } from '../scripts/lib/operative.mjs';
 import { voteType, NOT_THE_TEXT, MEANING } from '../scripts/lib/vote-types.mjs';
+import { seatsOn, majorityOfAll, ruleOf, carried, settle, shortOf, derived } from '../scripts/lib/majority.mjs';
 import { figures, stamp } from '../scripts/stamp-coverage.mjs';
 import { restamp, toGitLab } from '../scripts/stamp-repo.mjs';
 import { termOf as termAt, currentTerm, spanOf, labelOf, newTerms, allTerms } from '../scripts/lib/terms.mjs';
@@ -98,6 +100,9 @@ assert.equal(voteRuleOf('(Majority of Parliament\'s component Members)').rule, '
 
 assert.equal(outcomeOf(amendment), 'rejected', 'the portal stated this one');
 assert.equal(outcomeOf(finalVote), null, 'and did not state this one');
+assert.equal(outcomeOf({ decision_outcome: 'def/ep-statuses/ADOPTED' }), 'adopted');
+assert.equal(outcomeOf({ had_decision_outcome: 'def/ep-decision-outcomes/ADOPTED' }), 'adopted', 'under its other name too');
+assert.equal(outcomeOf({ decision_outcome: 'def/ep-statuses/NOT_ADOPTED' }), null, 'a word nobody here knows decides nothing');
 
 /* --------------------------------------------------------------- a record */
 
@@ -1024,6 +1029,175 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   for (const [, file] of start.matchAll(/getJSON\('([^']+)'\)/g)) {
     assert.ok(named.includes(file), `the app starts with ${file}, which index.html does not ask for early`);
   }
+}
+
+/* ------------------------------------------------------ how many votes it took */
+
+/* On 8 October 2026 an objection had 291 in favour and 276 against, and failed:
+   it took more than half of all 720 members. The site said "Adopted". */
+{
+  assert.deepEqual(['2019-07-15', '2020-01-31', '2020-02-01', '2024-04-25', '2024-07-16', '2026-12-17'].map(seatsOn),
+    [751, 751, 705, 705, 720, 720]);
+  assert.deepEqual(['2019-10-23', '2023-12-14', '2026-10-08'].map(majorityOfAll), [376, 353, 361]);
+
+  assert.equal(carried({ for: 291, against: 276 }, 'simple-majority', '2026-10-08'), true);
+  assert.equal(carried({ for: 291, against: 276 }, 'absolute-majority', '2026-10-08'), false);
+  assert.equal(carried({ for: 361, against: 300 }, 'absolute-majority', '2026-10-08'), true);
+  assert.equal(carried({ for: 200, against: 200 }, 'simple-majority', '2026-10-08'), false, 'a tie is not a majority');
+  assert.equal(carried({ for: 390, against: 260 }, 'two-thirds', '2026-10-08'), false, 'enough members, not two thirds');
+  assert.equal(carried({ for: 300, against: 100 }, 'two-thirds', '2026-10-08'), false, 'two thirds, not enough members');
+  assert.equal(carried({ for: 400, against: 200 }, 'two-thirds', '2026-10-08'), true);
+
+  // The Parliament's label, in the languages it comes in.
+  assert.equal(voteRuleOf('(Majorité des membres qui composent le Parlement requise pour l’adoption)').rule, 'absolute-majority');
+  assert.equal(voteRuleOf('(Two-thirds majority of the votes cast, representing a majority of the component Members)').rule, 'two-thirds');
+  assert.equal(voteRuleOf('').rule, 'simple-majority');
+
+  // What the name of the vote says, where the label did not.
+  const vote = (title, more) => Object.assign({
+    title, subtitle: 'vote in plenary', date: '2026-10-08', voteRule: 'simple-majority'
+  }, more);
+  const rule = (record, given) => ruleOf(record, { for: 291, against: 276, abstain: 13 }, given);
+  assert.equal(rule(vote('Objection pursuant to Rule 114(3): origin labelling for fruit')), 'absolute-majority');
+  assert.equal(rule(vote('Objection under Rule 111(3): Determining cases where identity data')), 'absolute-majority');
+  assert.equal(rule(vote('Objection pursuant to Rule 112(2) and (3), and (4)(c): Maximum residue levels')), 'absolute-majority');
+  assert.equal(rule(vote('Objection pursuant to Rule 115(2) and (3): Genetically modified maize')), 'simple-majority',
+    'an objection to an ordinary implementing act has no such rule');
+  assert.equal(rule(vote('Objection: Maximum residue levels', {
+    officialTitle: 'Objection pursuant to Rule 115(2), (3) and (4)(c): Maximum residue levels'
+  })), 'absolute-majority', 'the full name is read too');
+  assert.equal(rule(vote('Amendments to Parliament’s Rules of Procedure concerning question time')), 'absolute-majority');
+  assert.equal(rule(vote('Motion of censure on the Commission')), 'two-thirds');
+  assert.equal(rule(vote('Draft EU budget for 2021 – amendment 225', {
+    subtitle: '07 02 04 - Am 225 — vote in plenary'
+  })), 'absolute-majority');
+  assert.equal(rule(vote('Specific rules for posting drivers', {
+    officialTitle: 'Recommendation for second reading on the Council position at first reading',
+    subtitle: 'A9-0114/2020 - Proposal for rejection — vote in plenary'
+  })), 'absolute-majority', 'throwing out what the Council agreed');
+  assert.equal(rule(vote('Batteries', { subtitle: 'A9-0031/2022 – Proposal for rejection — vote in plenary' })),
+    'simple-majority', 'a motion to reject at first reading is an ordinary one');
+  // One paragraph of a resolution goes by the votes cast, whatever the whole takes.
+  assert.equal(rule(vote('Psychosocial risks at work', {
+    subtitle: 'A10-0225/2026 – Estelle Ceulemans – Annex, recommendation 16/3 — vote in plenary',
+    voteRule: 'absolute-majority', document: 'A10-0225/2026', procedure: { reference: '2026/2023(INL)' }
+  })), 'simple-majority');
+  // An amendment at second reading does not.
+  assert.equal(rule(vote('Compulsory licensing of patents', {
+    subtitle: 'A10-0240/2025 – Am 5 — vote in plenary',
+    voteRule: 'absolute-majority', document: 'A10-0240/2025', procedure: { reference: '2023/0129(COD)' }
+  })), 'absolute-majority');
+  // And what the Parliament states settles it either way.
+  assert.equal(rule(vote('A measure'), 'rejected'), 'absolute-majority');
+  assert.equal(rule(vote('Objection under Rule 111(3): A measure'), 'adopted'), 'simple-majority');
+
+  // A record put right, and only what was worked out here.
+  const onFile = (headline, more) => vote('Objection pursuant to Rule 114(3): A measure', Object.assign({
+    body: 'parliament', voteRuleLabel: 'Majority of votes cast', document: null, ballots: [[1, 0]],
+    outcome: { result: headline.split(' ')[0].toLowerCase(), headline }
+  }, more));
+  const wrong = onFile('Adopted — 291 in favour, 276 against, 13 abstained. Result derived from the totals.');
+  assert.ok(derived(wrong));
+  assert.equal(settle(wrong), true);
+  assert.deepEqual(wrong.outcome, {
+    result: 'rejected',
+    headline: 'Rejected — 291 in favour, 276 against, 13 abstained. Result derived from the totals.'
+  });
+  assert.equal(wrong.votesNeeded, 361);
+  const fields = Object.keys(wrong);
+  assert.equal(fields[fields.indexOf('voteRuleLabel') + 1], 'votesNeeded', 'side by side in the file');
+  assert.equal(shortOf(wrong), 361);
+  assert.equal(settle(wrong), false, 'nothing left to do');
+  assert.match(wrong.dataNote, /votesNeeded/, 'and the note says what the result follows from');
+  // The Parliament states it after all: its word replaces ours.
+  assert.equal(settle(wrong, 'rejected'), true);
+  assert.equal(derived(wrong), false);
+  assert.match(wrong.dataNote, /states whether the text carried/);
+  // The votes of the first archive have theirs from the minutes, and say so.
+  const minutes = onFile('Rejected — 276 in favour, 291 against, 13 abstained.', {
+    dataNote: 'The record is the annex to the minutes.'
+  });
+  settle(minutes);
+  assert.equal(settle(minutes, 'rejected'), false, 'the same result from the portal changes nothing');
+  assert.match(minutes.dataNote, /annex to the minutes/);
+  const theirs = onFile('Adopted — 291 in favour, 276 against, 13 abstained.');
+  settle(theirs);
+  assert.equal(theirs.outcome.result, 'adopted', 'a stated result is never argued with');
+  assert.equal(theirs.votesNeeded, undefined);
+  // It counted 593 against an amendment and named 591 of them: the count stands.
+  const counted = onFile('Rejected — 75 in favour, 593 against, 21 abstained. Result derived from the totals.');
+  settle(counted);
+  assert.match(counted.outcome.headline, /593 against/);
+  assert.equal(shortOf(counted), null, 'fewer in favour than against explains itself');
+
+  // And a new vote arrives right: three for, one against, and it took 361.
+  const strict = buildRecord(finalVote, Object.assign({}, item, {
+    structuredLabel: { en: '(Majority of Parliament’s component Members required)' }
+  }), members, '2026-07-09');
+  assert.equal(strict.outcome.result, 'rejected');
+  assert.equal(strict.votesNeeded, 361);
+  assert.equal(record.votesNeeded, undefined, 'most votes need no more than a majority of the votes cast');
+}
+
+/* ------------------------------------------- the label of a vote, in words */
+
+/* "A10-0307/2026 – Željana Zovko – Motion for a resolution (as a whole)" stood
+   under the title of every vote. assets/js/voted.js takes it apart. */
+{
+  const page = { self: {} };
+  vm.runInNewContext(await readFile(path.join(here, '../assets/js/voted.js'), 'utf8'), page);
+  const Voted = page.self.Voted;
+  const find = Voted.finder([
+    { id: '1', name: 'Željana ZOVKO' }, { id: '2', name: 'Kim VAN SPARRENTAK' },
+    { id: '3', name: 'Isabel CARVALHAIS' }, { id: '4', name: 'Maria da Graça CARVALHO' },
+    { id: '5', name: 'Anna SMITH' }, { id: '6', name: 'Anna SMITH-JONES' }
+  ]);
+  const read = (subtitle, more) => {
+    const found = Voted.read(Object.assign({ title: 'A text', subtitle: subtitle + ' — vote in plenary' }, more), find);
+    return JSON.parse(JSON.stringify(found));
+  };
+  const whole = read('A10-0307/2026 – Željana Zovko – Motion for a resolution (as a whole)', { voteType: 'Motion for a resolution' });
+  assert.deepEqual(whole, { code: 'A10-0307/2026', people: [{ name: 'Željana Zovko', id: '1' }], place: '', tabled: '', rest: '' });
+  assert.equal(read('RC-B10-0468/2026 – After § 14 – Am 33', { voteType: 'Amendment' }).place, 'After paragraph 14, amendment 33');
+  assert.equal(read('B9-0239/2019 – § 11/2', { voteType: 'Part of the text' }).place, 'Paragraph 11, part 2');
+  assert.equal(read('A9-0001/2020 – Considérant F', { voteType: 'Part of the text' }).place, 'Recital F');
+  assert.equal(read('A9-0001/2020 – Ams 837, 838, 839', { voteType: 'Amendments' }).place, 'Amendments 837, 838 and 839');
+  assert.equal(read('A9-0001/2020 – Am 1= 2= 7=', { voteType: 'Amendment' }).place, 'Amendments 1, 2 and 7 (identical)');
+  // A deal struck with the Council is tabled as an amendment, but is no change.
+  const deal = read('A10-0097/2025 – Kim Van Sparrentak – Provisional agreement – Am 190', { voteType: 'Provisional agreement' });
+  assert.equal(deal.place, '');
+  assert.equal(deal.tabled, 'tabled as amendment 190');
+  assert.equal(deal.people[0].id, '2');
+  // Two who lead on a text together, one of them by the surname alone.
+  assert.deepEqual(read('A9-0002/2021 – CARVALHAIS, Maria da Graça Carvalho – Vote final', { voteType: 'Single vote' })
+    .people.map((one) => one.id), ['3', '4']);
+  // A name that is nobody's here is shown and not linked; one that could be two is not guessed.
+  assert.deepEqual(read('A9-0002/2021 – Jane Doe – Resolution', { voteType: 'Motion for a resolution' }).people, [{ name: 'Jane Doe', id: null }]);
+  assert.equal(find('Anna Smith'), '5', 'the exact name first');
+  assert.equal(find('Smith'), null);
+  // What it does not understand is handed back as it was written, and the title is not said twice.
+  assert.equal(read('A9-0002/2021 – Something new entirely; as such', { voteType: 'Single vote' }).rest, 'Something new entirely; as such');
+  assert.equal(read('A9-0002/2021 – A text', {}).rest, '');
+  assert.equal(Voted.labelOf({ subtitle: 'vote in plenary' }), '');
+
+  // In a list: only where the title does not say it all.
+  const words = (more) => Voted.words(Object.assign({ title: 'A text' }, more));
+  assert.equal(words({ subtitle: 'RC-B10-0468/2026 – After § 14 – Am 33 — vote in plenary', voteType: 'Amendment', aside: true }), 'After paragraph 14, amendment 33');
+  assert.equal(words({ subtitle: 'B9-0239/2019 – § 30/2 — vote in plenary', voteType: 'Part of the text', aside: true }), 'Part of the text: paragraph 30, part 2');
+  assert.equal(words({ subtitle: 'A9-0114/2020 – Rejection – Am 3 — vote in plenary', voteType: 'Motion to reject', aside: true }), 'Motion to reject');
+  assert.equal(words({ subtitle: 'B10-0311/2025 – Motion for a resolution — vote in plenary', voteType: 'Motion for a resolution', twin: 'document' }), 'Motion for a resolution, B10-0311/2025');
+  assert.equal(words({ subtitle: 'B10-0311/2025 – Motion for a resolution — vote in plenary', voteType: 'Motion for a resolution' }), '', 'one vote on one text needs no more than its title');
+  assert.equal(words({ subtitle: 'C10-0178/2026 – Proposal for rejection – Am 1= 2= 7= — vote in plenary', voteType: 'Motion to reject', aside: true, twin: 'document' }), 'Motion to reject, tabled as amendments 1, 2 and 7 (identical)');
+  assert.equal(words({ subtitle: 'C10-0178/2026 – Proposal for rejection — vote in plenary', voteType: 'Motion to reject', aside: true, twin: 'document' }), 'Motion to reject, C10-0178/2026');
+  assert.equal(words({ subtitle: 'A10-0065/2025 – Erik Marquardt – Proposal for a decision on discharge (Frontex) — vote in plenary', voteType: 'Proposal for a decision', twin: 'document' }), 'Proposal for a decision, Frontex');
+
+  // The kinds of vote its rules lean on.
+  const kind = (label) => voteType({ title: 'A text', subtitle: label + ' — vote in plenary' });
+  assert.equal(kind('A9-0114/2020 – Rejection – Am 3'), 'Motion to reject');
+  assert.equal(kind('Request for the amendments to be put to the vote'), 'Request to vote on amendments');
+  assert.equal(kind('A9-0001/2020 – Renvoi en commission'), 'Referral back to committee');
+  assert.equal(kind('A10-0225/2026 – Estelle Ceulemans – Annex, recommendation 16/3'), 'Part of the text');
+  assert.equal(kind('A10-0225/2026 – Estelle Ceulemans – Recommendation'), 'Recommendation');
 }
 
 console.log('import.test.mjs: ok');

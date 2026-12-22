@@ -10,6 +10,7 @@
 
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { settle } from './lib/majority.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 
@@ -108,6 +109,12 @@ function checkDecision(file, decision, states) {
   }
   if (!Array.isArray(decision.sources) || !decision.sources.length) {
     fail(file, 'every decision needs at least one source');
+  }
+  // "Adopted" stood on votes that had more in favour than against and had
+  // failed, because they took more than half of all members. Tried on a copy.
+  if (settle(Object.assign({}, decision))) {
+    fail(file, 'the majority it needed, or the result worked out from it, is not what ' +
+      'scripts/lib/majority.mjs makes it — run node scripts/settle-results.mjs');
   }
 
   const countries = decision.countries || {};
@@ -223,7 +230,13 @@ const index = await readJSON('data/decisions/index.json');
    what happened when records written by different importers met. */
 const bySource = new Map();
 
-for (const entry of index.decisions) {
+// The votes of the earlier Parliaments are listed in files of their own.
+const everyEntry = index.decisions.slice();
+for (const term of (index.terms || []).filter((row) => row.file)) {
+  everyEntry.push(...(await readJSON(term.file)).decisions);
+}
+
+for (const entry of everyEntry) {
   // The index no longer carries the path; every record lives at its id.
   entry.file = entry.file || `data/decisions/${entry.id}.json`;
   const decision = await readJSON(entry.file);
@@ -241,10 +254,19 @@ for (const entry of index.decisions) {
   }
 }
 
-notes.forEach((message) => console.log(`note  ${message}`));
+// What is said of a thousand records is said once, with how many.
+const said = new Map();
+notes.forEach(function (message) {
+  const [, file, text] = /^([^:]*): ([\s\S]*)$/.exec(message);
+  said.set(text, (said.get(text) || []).concat(file));
+});
+said.forEach(function (files, text) {
+  if (files.length > 3) console.log(`note  ${files.length} records: ${text}`);
+  else files.forEach((file) => console.log(`note  ${file}: ${text}`));
+});
 if (problems.length) {
   problems.forEach((message) => console.error(`FAIL  ${message}`));
   console.error(`\n${problems.length} problem${problems.length === 1 ? '' : 's'} found.`);
   process.exit(1);
 }
-console.log(`OK — ${index.decisions.length} decisions, ${states.length} member states, ${totalSeats} seats.`);
+console.log(`OK — ${everyEntry.length} decisions, ${states.length} member states, ${totalSeats} seats.`);
