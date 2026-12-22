@@ -18458,7 +18458,7 @@
       "id": "ep-2023-06-15-b9-0664-2022-156258",
       "sourceId": 156258,
       "title": "Investigation of the use of Pegasus and equivalent surveillance spyware (recommendation)",
-      "subtitle": "B9-0664/2022 – Motion for a resolution (text as a whole) — vote in plenary",
+      "subtitle": "B9-0260/2023 – Motion for a resolution (text as a whole) — vote in plenary",
       "date": "2023-06-15",
       "body": "parliament",
       "bodyLabel": "European Parliament",
@@ -18474,7 +18474,7 @@
         37
       ],
       "mepCount": 545,
-      "keywords": "b9-0664/2022"
+      "keywords": "b9-0260/2023"
     },
     {
       "id": "ep-2023-06-15-rc-b9-0268-2023-156428",
@@ -52032,14 +52032,12 @@
     {
       "id": "ep-2021-04-28-a9-0149-2021-130719",
       "sourceId": 130719,
-      "title": "Digital future of Europe: digital single market and use of AI for European consumers",
-      "subtitle": "Plan pluriannuel de gestion du thon rouge dans l’Atlantique Est et la mer Méditerranée - A9-0149/2021 - Giuseppe Ferrandino - Proposition de la Commission — vote in plenary",
+      "title": "Multiannual management plan for bluefin tuna in the eastern Atlantic and the Mediterranean",
+      "subtitle": "Plan pluriannuel de gestion du thon rouge dans l’Atlantique Est et la mer Méditerranée - A9-0149/2020 - Giuseppe Ferrandino - Proposition de la Commission — vote in plenary",
       "date": "2021-04-28",
       "body": "parliament",
       "bodyLabel": "European Parliament",
-      "topics": [
-        "Digital and tech"
-      ],
+      "topics": [],
       "voteType": "Commission proposal",
       "committee": null,
       "rollCalls": 1,
@@ -52051,7 +52049,7 @@
         47
       ],
       "mepCount": 701,
-      "keywords": "a9-0149/2021 calls for a mandatory information provision to indicate whether consumers are interacting with ai systems calls on the commission and the member states to ensure close cooperation when enforcing the regulatory framework in order to prevent a fragmented single market calls on the commission and the member states to continuously improve the part of the public administration that will be responsible for implementing future legislation on ai shaping removing barriers functioning improving"
+      "keywords": "a9-0149/2020"
     },
     {
       "id": "ep-2021-04-28-b9-0221-2021-130720",
@@ -56333,7 +56331,7 @@
     {
       "id": "ep-2021-01-21-rc-b9-0077-2021-127184",
       "sourceId": 127184,
-      "title": "Human rights situation in Vietnam, in particular the case of human rights journalists Pham Chi Dung, Nguyen Tuong Thuy et Le Huu Minh Tuan",
+      "title": "Human rights situation in Vietnam, in particular the case of human rights journalists Pham Chi Dung, Nguyen Tuong Thuy and Le Huu Minh Tuan",
       "subtitle": "RC-B9-0077/2021 - Motion for a resolution — vote in plenary",
       "date": "2021-01-21",
       "body": "parliament",
@@ -57854,12 +57852,14 @@
     {
       "id": "ep-2020-12-16-a9-0621-2020-125904",
       "sourceId": 125904,
-      "title": "A9-0621/2020 - Esteban González Pons - Decision",
-      "subtitle": "A9-0621/2020 - Esteban González Pons - Decision — vote in plenary",
+      "title": "Interinstitutional Agreement on budgetary discipline, on cooperation in budgetary matters and on sound financial management, as well as on new own resources, including a roadmap towards the introduction of new own resources",
+      "subtitle": "A9-0261/2020 - Esteban González Pons - Decision — vote in plenary",
       "date": "2020-12-16",
       "body": "parliament",
       "bodyLabel": "European Parliament",
-      "topics": [],
+      "topics": [
+        "The EU budget"
+      ],
       "voteType": "Proposal for a decision",
       "committee": null,
       "rollCalls": 1,
@@ -57871,7 +57871,7 @@
         73
       ],
       "mepCount": 695,
-      "keywords": "a9-0621/2020"
+      "keywords": "a9-0261/2020 conclusion"
     },
     {
       "id": "ep-2020-12-16-b9-0400-2020-125846",
@@ -58551,7 +58551,7 @@
     {
       "id": "ep-2020-11-26-rc-b9-0375-2020-125476",
       "sourceId": 125476,
-      "title": "Détérioriation de la situation des droits de l'homme en Algérie, en particulier le cas du journaliste Khaled Drareni",
+      "title": "Deteriorating situation of human rights in Algeria, in particular the case of journalist Khaled Drareni",
       "subtitle": "RC-B9-0375/2020 - Resolution — vote in plenary",
       "date": "2020-11-26",
       "body": "parliament",
@@ -58570,7 +58570,7 @@
         22
       ],
       "mepCount": 694,
-      "keywords": "rc-b9-0375/2020 urges the algerian authorities to allow international human rights organisations and un special procedures access to the country notes that, since parliament adopted its resolution of 28 november 2019, some political activists have been provisionally released, such as the opposition figure karim tabbou, mustapha bendjema, and khaled tazaghart"
+      "keywords": "rc-b9-0375/2020 urges the algerian authorities to allow international human rights organisations and un special procedures access to the country notes that, since parliament adopted its resolution of 28 november 2019, some political activists have been provisionally released, such as the opposition figure karim tabbou, mustapha bendjema, and khaled tazaghart joint motion"
     },
     {
       "id": "ep-2020-11-26-rc-b9-0383-2020-125477",
@@ -62928,8 +62928,7 @@
       "body": "parliament",
       "bodyLabel": "European Parliament",
       "topics": [],
-      "voteType": "Part of the text",
-      "aside": true,
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -62953,6 +62952,7 @@
       "topics": [
         "Education and culture"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 9,
       "result": "adopted",
@@ -64450,13 +64450,13 @@
     {
       "id": "ep-2020-09-17-c9-0290-2020-117280",
       "sourceId": 117280,
-      "title": "C9-0290/2020 - Single Vote",
+      "title": "Draft amending budget No 8: Increase of payment appropriations for the Emergency Support Instrument to finance the COVID-19 vaccines strategy and for the impact of the Corona Response Investment Initiative Plus",
       "subtitle": "C9-0290/2020 - Single Vote — vote in plenary",
       "date": "2020-09-17",
       "body": "parliament",
       "bodyLabel": "European Parliament",
       "topics": [
-        "How Parliament works"
+        "Public health"
       ],
       "voteType": "Single vote",
       "committee": null,
@@ -67795,6 +67795,7 @@
       "topics": [
         "Public health"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 4,
       "result": "adopted",
@@ -67818,6 +67819,7 @@
       "topics": [
         "Transport"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 9,
       "result": "adopted",
@@ -67841,6 +67843,7 @@
       "topics": [
         "Transport"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 11,
       "result": "adopted",
@@ -67864,6 +67867,7 @@
       "topics": [
         "Transport"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 12,
       "result": "adopted",
@@ -67885,6 +67889,7 @@
       "body": "parliament",
       "bodyLabel": "European Parliament",
       "topics": [],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 6,
       "result": "adopted",
@@ -69201,6 +69206,7 @@
       "body": "parliament",
       "bodyLabel": "European Parliament",
       "topics": [],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70911,6 +70917,7 @@
       "topics": [
         "Migration"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -70934,6 +70941,7 @@
       "topics": [
         "Fisheries"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 17,
       "result": "adopted",
@@ -70957,6 +70965,7 @@
       "topics": [
         "Public health"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 5,
       "result": "adopted",
@@ -70980,6 +70989,7 @@
       "topics": [
         "Public health"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 4,
       "result": "adopted",
@@ -71003,6 +71013,7 @@
       "topics": [
         "Public health"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71026,6 +71037,7 @@
       "topics": [
         "Public health"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71049,6 +71061,7 @@
       "topics": [
         "Public health"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 5,
       "result": "adopted",
@@ -71073,6 +71086,7 @@
         "Western Balkans",
         "Migration"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71096,6 +71110,7 @@
       "topics": [
         "Public health"
       ],
+      "voteType": "Single vote",
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -71111,13 +71126,13 @@
     {
       "id": "ep-2020-04-17-rc-b9-0143-2020-113315",
       "sourceId": 113315,
-      "title": "Final vote",
+      "title": "EU coordinated action to combat the COVID-19 pandemic and its consequences",
       "subtitle": "Final vote: RC-B9-0143/2020 — vote in plenary",
       "date": "2020-04-17",
       "body": "parliament",
       "bodyLabel": "European Parliament",
       "topics": [
-        "How Parliament works"
+        "Public health"
       ],
       "voteType": "Single vote",
       "committee": null,
@@ -71441,6 +71456,8 @@
       "topics": [
         "Transport"
       ],
+      "voteType": "Urgent procedure request",
+      "aside": true,
       "committee": null,
       "rollCalls": 1,
       "result": "adopted",
@@ -74985,7 +75002,7 @@
     {
       "id": "ep-2019-10-22-c9-0108-2019-108942",
       "sourceId": 108942,
-      "title": "Proposition de règlement",
+      "title": "Periods of application of Regulation (EU) 2019/501 and Regulation (EU) 2019/502",
       "subtitle": "Proposition de règlement (COM(2019)0396 - C9-0108/2019- 2019/0179(COD)) — vote in plenary",
       "date": "2019-10-22",
       "body": "parliament",

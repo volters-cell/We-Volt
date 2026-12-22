@@ -13,16 +13,20 @@
  * "Psychosocial risks, stress and mental health at work" adopted, and beside
  * it recommendation 16, part 3 of its annex, one of seventeen, adopted too.
  *
- * The importer would not make the second one today, so it goes, and the number
- * of roll-calls it counted passes to the text's own vote. Nothing is lost that
- * the portal does not hold: --ids imports any roll-call by its number.
+ * The importer would not make the second one today, so it goes. Nothing is lost
+ * that the portal does not hold: --ids imports any roll-call by its number.
+ *
+ * And the number of roll-calls the text took that day belongs to the one vote
+ * that stands for it (standsFor, vote-types.mjs): to the adoption of a law, not
+ * to the request made before it.
  */
 import { readdir, readFile, writeFile, unlink } from 'node:fs/promises';
 import path from 'node:path';
 import { textOf } from './lib/voted-text.mjs';
-import { isPiece, voteLabel } from './lib/vote-types.mjs';
+import { isPiece, standsFor, voteLabel } from './lib/vote-types.mjs';
 
-/* Which records go, and what their text's own votes then count. */
+/* Which records go, and how many roll-calls the ones that stay then count,
+   where that is another number than before. */
 export function folded(records) {
   const byText = new Map();
   records.forEach(function (record) {
@@ -35,14 +39,19 @@ export function folded(records) {
   const away = [];
   const counted = new Map();
   byText.forEach(function (members) {
-    const pieces = members.filter(function (record) { return isPiece(voteLabel(record) || record.title); });
+    const said = function (record) { return voteLabel(record) || record.title; };
+    const pieces = members.filter(function (record) { return isPiece(said(record)); });
     const whole = members.filter(function (record) { return !pieces.includes(record); });
-    if (!pieces.length || !whole.length) return;
+    if (members.length < 2 || !whole.length) return;
     away.push(...pieces);
     const many = Math.max(...members.map(function (record) { return Number(record.rollCalls) || 1; }));
-    // On the last of them, which is the one the importer counts on.
-    const last = whole.sort(function (a, b) { return Number(a.sourceId) - Number(b.sourceId); })[whole.length - 1];
-    if (many > (Number(last.rollCalls) || 1)) counted.set(last, many);
+    const one = standsFor(whole.map(function (record) {
+      return { label: said(record), number: record.sourceId, record: record };
+    })).record;
+    whole.forEach(function (record) {
+      const count = record === one ? many : 1;
+      if (count !== (Number(record.rollCalls) || 1)) counted.set(record, count);
+    });
   });
   return { away, counted };
 }
@@ -67,7 +76,8 @@ async function main() {
     record.rollCalls = many;
     await writeFile(path.join(DIR, files.get(record)), JSON.stringify(record, null, 2) + '\n', 'utf8');
   }
-  console.log(`${files.size} votes on file, ${away.length} on a piece of a text whose own vote of that day is there too.`);
+  console.log(`${files.size} votes on file, ${away.length} on a piece of a text whose own vote of that day is there too; ` +
+    `${counted.size} with another number of roll-calls.`);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

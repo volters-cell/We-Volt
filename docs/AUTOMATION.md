@@ -44,6 +44,12 @@ Four things follow from how the Parliament publishes:
   and by the audit alike: of the Migration and Asylum Pact the site had the refused
   requests to vote on its amendments. Now the label decides (`isPiece`,
   `scripts/lib/vote-types.mjs`).
+- **A label can name the wrong text.** Which text a vote was on is read off its label,
+  and the Parliament has mistyped a few in seven years: the plan for bluefin tuna of
+  28 April 2021 carries the number of a report on artificial intelligence. Each one
+  known is put right in `scripts/lib/published.mjs`, with what the minutes say. The audit
+  prints the labels that do not agree with what stands around them, for somebody to look
+  up (`scripts/lib/odd-labels.mjs`).
 
 ## Running it by hand
 
@@ -70,7 +76,10 @@ paragraph — importing them all would bury the decisions that matter. `isFinalV
 `scripts/fetch-plenary.mjs` tells them apart, for the importer and the audit. Where a
 text had no other roll-call on a day, the last of them stands for it (`oneVotePerText`),
 marked as what it is, until the text's own vote comes on file: then
-`scripts/fold-pieces.mjs` takes it away again. `--all` imports everything.
+`scripts/fold-pieces.mjs` takes it away again. `--all` imports everything. Where a text
+was voted on as a whole more than once in a day, each vote is a record, and how many
+roll-calls the text took is said on the one that settled it (`standsFor`,
+`scripts/lib/vote-types.mjs`).
 
 ## Running it on a schedule
 
@@ -169,8 +178,11 @@ Two differences are counted rather than flagged, because they are not errors:
 `data/reference/coverage.json`, which is what the About page's completeness table quotes.
 Any vote it finds missing — usually one that shared a text with another decision and was
 folded into it — it imports as a record of its own (`fetch-plenary.mjs --ids`), then
-audits again; it fails only if something is still missing after that. Started by hand it
-takes an earlier first day (`since`) and can be told only to look (`look`).
+audits again; it fails only if something is still missing after that. It does the same for
+a text that was only voted on in parts and has no card, and counts every text's roll-calls
+again. A card too many it prints, and leaves for somebody to look at. Started by hand it
+takes an earlier first day (`since`) and can be told only to look (`look`): then it says
+what it would import, and under which name.
 
 ## Verify a real run before trusting the schedule
 

@@ -15,7 +15,8 @@
 # By hand it can start earlier than this term: since 2019-07-02 is everything
 # the site covers, some four hundred sittings and ten minutes. The report the
 # About page quotes is about this term, and is written only by a run over it.
-# "look" prints the list of what is missing and imports nothing.
+# "look" prints the list of what is missing, and what would be written for it,
+# and imports nothing.
 
 name: Audit the sources
 
@@ -28,7 +29,7 @@ on:
         description: "Audit from this date (YYYY-MM-DD). Default: the whole term."
         required: false
       look:
-        description: "Only say what is missing; import nothing"
+        description: "Only say what is missing and what would be imported; change nothing"
         type: boolean
         default: false
 
@@ -62,16 +63,20 @@ jobs:
 
       # A day at a time: every vote missing from it is read from one answer. The
       # days before this term lie below the importer's floor, which --from sets.
+      # Looking only, it says what it would write, and under which name.
       - name: Import what the audit found missing
-        if: steps.first.outcome == 'failure' && !inputs.look
+        if: steps.first.outcome == 'failure'
+        env:
+          DRY: ${{ inputs.look && '--dry-run' || '' }}
         run: |
           set -euo pipefail
           touch "$RUNNER_TEMP/missing.txt"
           echo "Missing on $(wc -l < "$RUNNER_TEMP/missing.txt") days."
           while IFS=: read -r date ids; do
             [[ "$date" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ && "$ids" =~ ^[0-9,]+$ ]] || continue
-            node scripts/fetch-plenary.mjs --from "$date" --date "$date" --ids "$ids"
+            node scripts/fetch-plenary.mjs --from "$date" --date "$date" --ids "$ids" $DRY
           done < "$RUNNER_TEMP/missing.txt"
+          if [ -n "$DRY" ]; then exit 0; fi
           node scripts/fold-pieces.mjs
           node scripts/tag-topics.mjs
           node scripts/build-index.mjs

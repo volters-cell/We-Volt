@@ -109,7 +109,7 @@ export function shortName(record, given) {
 
 /* A vote to hurry a text along names the text behind this. On the text's own
    vote it would be the wrong one. */
-const URGENT = /^request\s+for\s+(?:an\s+)?urgent\s+procedure\s*:\s*/i;
+export const URGENT = /^request\s+for\s+(?:an\s+)?urgen(?:t|cy)\s+procedure\s*:\s*/i;
 
 /* "Draft Commission implementing decision authorising genetically modified
    maize MZHG0JG (SYN-ØØØJG-2)", with 426 votes for: they were for a resolution

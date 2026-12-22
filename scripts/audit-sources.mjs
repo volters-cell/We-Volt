@@ -15,6 +15,12 @@
  *   - a record here with no matching vote at the Parliament
  *   - a tally here that disagrees with the Parliament's own figures
  *   - a ballot naming somebody the member directory cannot identify
+ *   - a day's cards that are not the ones the importer would make of it: a text
+ *     without its card, or a card too many
+ *
+ * With --write, the number of roll-calls a card says its text took is put right
+ * as well. And labels that may name the wrong text are printed, for somebody to
+ * look up in the minutes (lib/odd-labels.mjs).
  *
  * And the results. Where the Parliament states how a vote ended, that is the
  * result here; where it does not, it is worked out from the totals. With
@@ -33,9 +39,10 @@
 
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
-import { getAll, isRollCall, ballotsOf, tallyOf, english } from './lib/portal.mjs';
-import { isFinalVote, sittingDates } from './fetch-plenary.mjs';
-import { outcomeOf } from './lib/published.mjs';
+import { ballotsOf, tallyOf } from './lib/portal.mjs';
+import { sittingDates, sittingRollCalls, oneVotePerText } from './fetch-plenary.mjs';
+import { outcomeOf, votingIdOf } from './lib/published.mjs';
+import { oddOnTheDay, twoRapporteurs } from './lib/odd-labels.mjs';
 import { settle, derived } from './lib/majority.mjs';
 import { currentTerm } from './lib/terms.mjs';
 
@@ -70,6 +77,8 @@ async function localRecords() {
     byId.set(String(record.sourceId), {
       file: name,
       date: record.date,
+      title: record.title,
+      rollCalls: Number(record.rollCalls) || 1,
       cast: cast,
       headline: record.outcome && record.outcome.headline,
       result: record.outcome && record.outcome.result,
@@ -106,6 +115,11 @@ async function main() {
   const strangers = new Map();
   const seen = new Set();
   const amendments = new Set();
+  const cardless = [];
+  const spare = [];
+  const recounted = [];
+  const odd = [];
+  const labels = [];
   const stated = [];
   const silent = [];
   let rollCallsSeen = 0;
@@ -113,13 +127,47 @@ async function main() {
   let matched = 0;
 
   for (const date of dates) {
-    const decisions = (await getAll(`/meetings/MTG-PL-${date}/decisions`, {}, 500)).filter(isRollCall);
+    const votes = await sittingRollCalls(date, true) || [];
+    const decisions = votes.map(function (vote) { return vote.decision; });
+    const saidIn = new Map(votes.map(function (vote) { return [vote.decision, vote.label]; }));
     rollCallsSeen += decisions.length;
-    const finals = decisions.filter(isFinalVote);
+    const finals = votes.filter(function (vote) { return !vote.part; }).map(function (vote) { return vote.decision; });
     finalVotesSeen += finals.length;
+    odd.push(...oddOnTheDay(votes, date));
+    votes.forEach(function (vote) {
+      labels.push({ date: date, votingId: votingIdOf(vote.decision), code: vote.code, label: vote.label });
+      if (vote.part) amendments.add(votingIdOf(vote.decision));
+    });
+
+    // The cards the importer would make of this day, against the ones here.
+    const cards = new Map(oneVotePerText(votes).filter(function (vote) {
+      return ballotsOf(vote.decision).length;
+    }).map(function (vote) { return [votingIdOf(vote.decision), vote]; }));
+    cards.forEach(function (vote, id) {
+      const record = held.get(id);
+      const many = Number(vote.rollCalls) || 1;
+      if (!record) {
+        if (vote.part) cardless.push({ date: date, votingId: id, title: vote.label || null, ballots: ballotsOf(vote.decision).length });
+      } else if (record.rollCalls !== many) {
+        recounted.push({ date: date, votingId: id, file: record.file, here: record.rollCalls, there: many });
+      }
+    });
+    if (votes.length) {
+      held.forEach(function (record, id) {
+        if (record.date === date && !cards.has(id)) spare.push({ date: date, votingId: id, file: record.file, title: record.title, rollCalls: record.rollCalls });
+      });
+    }
+    if (args.write) {
+      for (const one of recounted.filter(function (item) { return item.date === date; })) {
+        const file = path.join(ROOT, 'data/decisions', one.file);
+        const whole = JSON.parse(await readFile(file, 'utf8'));
+        whole.rollCalls = one.there;
+        await writeFile(file, JSON.stringify(whole, null, 2) + '\n', 'utf8');
+      }
+    }
+
     for (const decision of decisions) {
-      const id = String(decision.notation_votingId || '');
-      if (!isFinalVote(decision)) amendments.add(id);
+      const id = votingIdOf(decision);
       // Whichever vote stands for the text here, an amendment included.
       const record = held.get(id);
       const result = outcomeOf(decision);
@@ -135,7 +183,7 @@ async function main() {
 
     let here = 0;
     for (const decision of finals) {
-      const id = String(decision.notation_votingId || '');
+      const id = votingIdOf(decision);
       const record = held.get(id);
       if (!record) {
         // A vote the Parliament records as a roll call but publishes no
@@ -144,7 +192,7 @@ async function main() {
         const where = list.length ? missing : unpublished;
         where.push({
           date: date, votingId: id,
-          title: english(decision.activity_label) || null,
+          title: saidIn.get(decision) || null,
           ballots: list.length
         });
         continue;
@@ -207,6 +255,7 @@ async function main() {
     absencesHeldHere: absences,
     recordsHere: held.size,
     missing: missing,
+    textsWithoutCard: cardless,
     unpublished: unpublished,
     disagreeing: disagreeing,
     unknownVoters: [...strangers.keys()],
@@ -225,6 +274,9 @@ async function main() {
   console.log(`  no ballots published    ${unpublished.length}`);
   console.log(`records on file          ${held.size}`);
   console.log(`missing                  ${missing.length}`);
+  console.log(`texts without a card     ${cardless.length}`);
+  console.log(`cards too many           ${spare.length}`);
+  console.log(`cards with another number of roll-calls  ${recounted.length}`);
   console.log(`disagreeing              ${disagreeing.length}`);
   console.log(`ballots naming an unknown member  ${strangers.size}`);
   console.log(`absences held here that the portal does not publish  ${absences}`);
@@ -235,10 +287,24 @@ async function main() {
   corrected.forEach(function (item) { console.log('  result   ', JSON.stringify(item)); });
 
   missing.forEach(function (item) {
-    console.log(`  missing  ${item.date}  ${item.votingId}  ${String(item.title || '').slice(0, 150)}`);
+    console.log(`  missing  ${item.date}  ${item.votingId}  ${item.title || ''}`);
   });
+  cardless.forEach(function (item) { console.log(`  no card  ${item.date}  ${item.votingId}  ${item.title || ''}`); });
+  spare.forEach(function (item) { console.log(`  too many ${item.date}  ${item.votingId}  ${item.rollCalls}  ${item.title}`); });
+  recounted.forEach(function (item) { console.log(`  counted  ${item.date}  ${item.votingId}  ${item.here} here, ${item.there} there`); });
   disagreeing.slice(0, 20).forEach(function (item) { console.log('  disagrees', JSON.stringify(item)); });
   orphans.slice(0, 10).forEach(function (item) { console.log('  here only', JSON.stringify(item)); });
+
+  const people = twoRapporteurs(labels);
+  if (odd.length || people.length) {
+    console.log('\n--- labels to look up in the minutes: they may name the wrong text ---');
+    odd.forEach(function (item) { console.log(`  label    ${item.date}  ${item.votingId}  ${item.why}: ${item.label}`); });
+    people.forEach(function (item) {
+      console.log(`  report   ${item.text}  ` + item.people.map(function (person) {
+        return `${person.name} (${person.votes}: ${person.first.join(', ')})`;
+      }).join('  or  '));
+    });
+  }
 
   // The report is about the term, whole: the About page quotes it as that.
   if (args.write && from !== TERM_START) {
@@ -250,11 +316,11 @@ async function main() {
 
   if (typeof args.missing === 'string') {
     const byDay = new Map();
-    missing.forEach(function (item) { byDay.set(item.date, (byDay.get(item.date) || []).concat(item.votingId)); });
+    missing.concat(cardless).forEach(function (item) { byDay.set(item.date, (byDay.get(item.date) || []).concat(item.votingId)); });
     await writeFile(args.missing, [...byDay].map(([date, ids]) => `${date}:${ids.join(',')}\n`).join(''), 'utf8');
   }
 
-  const wrong = missing.length + disagreeing.length + strangers.size;
+  const wrong = missing.length + cardless.length + disagreeing.length + strangers.size;
   if (wrong) {
     console.log('\nThe site does not hold everything the Parliament recorded.');
     process.exit(1);

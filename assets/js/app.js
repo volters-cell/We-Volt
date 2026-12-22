@@ -3294,8 +3294,16 @@
     // "tabled as amendment 84" belongs to whoever tabled it, where that is known.
     const by = Voted.tabler(decision);
     if (by) facts.push(esc('Tabled by ' + by + found.tabled.replace(/^tabled/, '')));
-    const paper = [found.code && 'Document ' + found.code, !by && found.tabled].filter(Boolean).join(', ');
-    if (paper) facts.push(esc(paper.charAt(0).toUpperCase() + paper.slice(1)));
+    if (found.code) {
+      const at = Voted.addressOf(found.code);
+      const name = 'Document ' + esc(found.code);
+      facts.push((at ? '<a class="voted-who" href="' + esc(at) + '" rel="noopener noreferrer" ' +
+          'title="Read the text at the European Parliament">' + name +
+          '<span class="source-out" aria-hidden="true">\u2197</span></a>' : name) +
+        (!by && found.tabled ? ', ' + esc(found.tabled) : ''));
+    } else if (!by && found.tabled) {
+      facts.push(esc(found.tabled.charAt(0).toUpperCase() + found.tabled.slice(1)));
+    }
     const formal = decision.officialTitle;
     return (found.place ? '<p class="voted-place">' + esc(found.place) + '</p>' : '') +
       (facts.length ? '<p class="facts"><span>' + facts.join('</span><span>') + '</span></p>' : '') +

@@ -14,7 +14,7 @@
  */
 import { plainCharacters } from './headlines.mjs';
 import { CODES, tidyCode } from './naming.mjs';
-import { opensOnOeil, procedureUrl, sourcesFor } from './ep-sources.mjs';
+import { opensOnOeil, procedureUrl, sourcesFor, STAMPED } from './ep-sources.mjs';
 
 /* A report, a motion, a joint motion, or a proposal referred to a committee.
 
@@ -33,10 +33,18 @@ function spelled(text) {
     .replace(/\/s(?=\d{4}\b)/g, '/');
 }
 
+/* "RC-B9-0505/2022 - B9-0497/2022": the joint motion the House went on to
+   adopt, and after it the one it was voting on, a group's own. The last number
+   is the text where nothing is said behind it. */
+const ALONE = /\s[–—-]\s+((?:RC-)?[ABC]\d{1,2}-\d{3,4}\/\d{4})$/;
+
 export function votedText(label, date) {
-  return (spelled(label).match(CODES) || [])
+  const text = spelled(label).replace(STAMPED, '').replace(/\s*—\s*vote in plenary\s*$/, '').trim();
+  const codes = (text.match(CODES) || [])
     .map(function (code) { return tidyCode(code, date); })
-    .find(function (code) { return code && TEXT.test(code); }) || null;
+    .filter(function (code) { return code && TEXT.test(code); });
+  const alone = codes.length > 1 && ALONE.exec(text);
+  return (alone && tidyCode(alone[1], date)) || codes[0] || null;
 }
 
 /* The same for a vote on file. The label is in its subtitle, or beside it where

@@ -6,15 +6,15 @@
   "body": "parliament",
   "bodyLabel": "European Parliament",
   "title": "Investigation of the use of Pegasus and equivalent surveillance spyware (recommendation)",
-  "subtitle": "B9-0664/2022 – Motion for a resolution (text as a whole) — vote in plenary",
+  "subtitle": "B9-0260/2023 – Motion for a resolution (text as a whole) — vote in plenary",
   "date": "2023-06-15",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
   "procedure": {
-    "reference": "B9-0664/2022",
-    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0664/2022"
+    "reference": "B9-0260/2023",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0260/2023"
   },
-  "document": "B9-0664/2022",
+  "document": "B9-0260/2023",
   "summary": "",
   "whatItMeans": [],
   "outcome": {
@@ -2227,8 +2227,8 @@
       "role": "minutes"
     },
     {
-      "label": "Procedure file B9-0664/2022",
-      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0664/2022",
+      "label": "Procedure file for B9-0260/2023",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0260/2023",
       "role": "procedure"
     },
     {

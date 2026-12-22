@@ -28,10 +28,10 @@
  */
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { get, getAll, english, lastSegment, isRollCall } from './lib/portal.mjs';
+import { get, getAll, lastSegment, isRollCall } from './lib/portal.mjs';
 import { documentPath } from './lib/portal.mjs';
 import { committeeOf, committeeName, committeeOn } from './lib/committees.mjs';
-import { documentReference } from './lib/published.mjs';
+import { documentReference, votingIdOf, saidOf } from './lib/published.mjs';
 import { textOf, votedText } from './lib/voted-text.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -102,8 +102,8 @@ async function documentsOf(date) {
     });
 
     decisions.forEach(function (decision) {
-      const key = String(decision.notation_votingId || lastSegment(decision.activity_id));
-      const fromLabel = votedText(english(decision.activity_label), date);
+      const key = votingIdOf(decision);
+      const fromLabel = votedText(saidOf(decision), date);
       if (fromLabel) { found.set(key, fromLabel); return; }
 
       const item = [].concat(decision.inverse_consists_of || [])

@@ -665,6 +665,8 @@ check('what a vote was on and what it took', async function () {
   const lead = page.locator('#decision-subtitle [data-member]').first();
   await lead.waitFor();
   const name = await lead.textContent();
+  const paper = await page.locator('#decision-subtitle a[href*="/doceo/document/"]').first().getAttribute('href').catch(() => '');
+  if (!/\/(?:A|B|RC)-\d+-\d{4}-\d{4}_EN\.html$/.test(paper)) say('the document it was on is not a link to the text', paper);
   await lead.click();
   await page.locator('#member-votes .vote-pill').first().waitFor();
   const opened = await page.locator('#member-name').textContent();

@@ -13,9 +13,10 @@
 #
 # So: push; if refused, fetch, replay this commit on top, and try again, up to
 # five times with a growing pause. A conflict inside the generated data is
-# settled in favour of this job's own files — it has just read them from the
-# source — and REBUILD, if given, then regenerates whatever is derived from
-# both sides (the index, the member files) so neither job's work is lost. A
+# settled field by field (scripts/merge-records.mjs): what this job changed is
+# this job's, which has just read it from the source, and the rest is what the
+# branch says. REBUILD, if given, then regenerates whatever is derived from
+# both sides (the index, the member files), so neither job's work is lost. A
 # conflict anywhere else stops the job rather than guess.
 #
 # Writes changed=true|false to $GITHUB_OUTPUT, for a publish job to read.
@@ -53,9 +54,7 @@ for attempt in 1 2 3 4 5; do
       git rebase --abort
       exit 1
     fi
-    # In a rebase, "theirs" is the commit being replayed: this job's own files.
-    echo "$conflicted" | xargs git checkout --theirs --
-    echo "$conflicted" | xargs git add --
+    echo "$conflicted" | node scripts/merge-records.mjs
     GIT_EDITOR=true git rebase --continue
   fi
   if [ -n "${REBUILD:-}" ]; then

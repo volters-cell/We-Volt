@@ -31,7 +31,7 @@ const SPECIFIC = [
   ['Referral back to committee', /\breferr?al\b|\brefer back\b|\bdemande de renvoi\b|^renvoi\b/i],
   ['Request to vote on amendments', /\bvote on (?:the )?amendments\b|\bmettre aux voix les amendements\b|\bvote sur les amendements\b|^request for the amendments\b.*\bput to the vote\b/i],
   ['Adjournment request', /\badjournment\b|\bajournement\b|\bpostponement of the vote\b|\bvote to be adjourned\b/i],
-  ['Urgent procedure request', /\burgent (?:procedure|decision)\b|\bdécision d'urgence\b/i],
+  ['Urgent procedure request', /\burgen(?:t|cy) (?:procedure|decision)\b|\bdécision d'urgence\b|\bprocédure d['’]urgence\b/i],
   ['Inadmissibility motion', /\binadmissible\b/i],
   ['Agenda request', /^(?:antrag der|request (?:from|by) |demande du groupe)/i],
   // As typed: "Commision", "Commisson", "Commisssion".
@@ -54,7 +54,7 @@ const GENERAL = [
 // What the last part of a label says when the roll-call was on a piece of the
 // text: "A9-0161/2023 – Jan Huitema – Am 10", "B9-0239/2019 – § 11/2".
 const AMENDMENT = /^(?:ams?\b|am\s*\d|am\/|amendments?\s+\d)/i;
-const PART = /^(?:§|after §|title before|paragraph\b|recital\b|consid(?:é|e)rant\b|visa\b|citation\b|point\b|annex\b|article\b|block\b|bloc\b|vote en bloc\b|original text\b|directive\b.*\barticle\b)/i;
+const PART = /^(?:§|(?:after|before) §|title before|sub-?title\b|paragraph\b|recital\b|consid(?:é|e)rant\b|visa\b|citation\b|point\b|annex\b|article\b|block\b|bloc\b|vote en bloc\b|original text\b|directive\b.*\barticle\b)/i;
 
 // The parts of a label: "A9-0228/2020 - Ondřej Kovařík - Provisional
 // Agreement - Am 2". A hyphen inside a name has no space beside it.
@@ -76,7 +76,7 @@ const AGENDA_TITLE = /\b(?:agenda|ordre du jour|tagesordnung)\b.*\b(?:request|de
 
 // So is a vote on hurrying a text along, on the days the label is a filing
 // number alone.
-const URGENT_TITLE = /^request for (?:an )?urgent procedure\b/i;
+const URGENT_TITLE = /^request for (?:an )?urgen(?:t|cy) procedure\b/i;
 
 // Several amendments put to one vote: "Block 3 - Ams 512, 879, 946", and the
 // blocks the budget is voted in.
@@ -98,7 +98,11 @@ export function voteType(record) {
   for (const [name, pattern] of SPECIFIC) {
     if (pattern.test(last)) return name;
   }
-  const piece = SEVERAL.test(last) ? 'Amendments'
+  // "Final votes - Third voting session - Visa reciprocity (B9-0339/2020)": said
+  // first, and then whatever comes last is what the text is about. A "visa" is a
+  // citation in the French labels.
+  const final = /^final votes?\s*[:–—-]/i.test(label);
+  const piece = final ? null : SEVERAL.test(last) ? 'Amendments'
     : AMENDMENT.test(last) ? 'Amendment' : PART.test(last) ? 'Part of the text' : null;
   if (!piece) {
     for (const [name, pattern] of GENERAL) {
@@ -121,6 +125,10 @@ export function voteType(record) {
   for (const [name, pattern] of SPECIFIC) {
     if (pattern.test(label)) return name;
   }
+  if (final) return 'Single vote';
+  // "RC-B9-0505/2022 - B9-0497/2022": a group's motion, put to the vote before
+  // the joint one.
+  if (/\bRC-?\s?B\d+-\d{4}\/\d{4}\s*[–—-]\s*B\d+-\d{4}\/\d{4}$/.test(label)) return 'Motion for a resolution';
   return null;
 }
 
@@ -140,6 +148,21 @@ export const NOT_THE_TEXT = new Set([
   'Inadmissibility motion',
   'Agenda request'
 ]);
+
+/* Of several votes on one text as a whole, on one day, the one that stands for
+   it: the last on its own fate, so its adoption and not the request to vote on
+   the amendments first. It is the one that says how many roll-calls the text
+   took. Each is { label, number }, and the last is the one with the highest
+   voting number, so that the importer, which has the day's roll-calls, and
+   fold-pieces.mjs, which has the records, name the same one. */
+export function standsFor(votes) {
+  const own = votes.filter(function (vote) {
+    return !NOT_THE_TEXT.has(voteType({ title: vote.label, subtitle: vote.label }));
+  });
+  return (own.length ? own : votes).reduce(function (last, vote) {
+    return Number(vote.number) > Number(last.number) ? vote : last;
+  });
+}
 
 /* Is this roll-call on one amendment or one part of a text, and not on the
    text? The label says, and says it better than the number of an amendment in

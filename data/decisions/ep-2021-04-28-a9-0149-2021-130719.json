@@ -5,23 +5,17 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Digital future of Europe: digital single market and use of AI for European consumers",
-  "officialTitle": "Shaping the digital future of Europe: removing barriers to the functioning of the digital single market and improving the use of AI for European consumers",
-  "shortTitle": "Digital future of Europe: digital single market and use of AI for European consumers",
-  "subtitle": "Plan pluriannuel de gestion du thon rouge dans l’Atlantique Est et la mer Méditerranée - A9-0149/2021 - Giuseppe Ferrandino - Proposition de la Commission — vote in plenary",
+  "title": "Multiannual management plan for bluefin tuna in the eastern Atlantic and the Mediterranean",
+  "subtitle": "Plan pluriannuel de gestion du thon rouge dans l’Atlantique Est et la mer Méditerranée - A9-0149/2020 - Giuseppe Ferrandino - Proposition de la Commission — vote in plenary",
   "date": "2021-04-28",
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
   "procedure": {
-    "reference": "A9-0149/2021",
-    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A9-0149/2021"
+    "reference": "A9-0149/2020",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A9-0149/2020"
   },
   "summary": "",
-  "whatItMeans": [
-    "Calls for a mandatory information provision to indicate whether consumers are interacting with AI systems",
-    "Calls on the Commission and the Member States to ensure close cooperation when enforcing the regulatory framework in order to prevent a fragmented Single Market",
-    "Calls on the Commission and the Member States to continuously improve the part of the public administration that will be responsible for implementing future legislation on AI"
-  ],
+  "whatItMeans": [],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 643 in favour, 11 against, 47 abstained. Result derived from the totals."
@@ -2845,8 +2839,8 @@
       "role": "minutes"
     },
     {
-      "label": "Procedure file A9-0149/2021",
-      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A9-0149/2021",
+      "label": "Procedure file for A9-0149/2020",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=A9-0149/2020",
       "role": "procedure"
     },
     {
@@ -2855,17 +2849,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "topics": [
-    "Digital and tech"
-  ],
-  "whatItMeansFrom": {
-    "reference": "A9-0149/2021",
-    "url": "https://www.europarl.europa.eu/doceo/document/A-9-2021-0149_EN.html",
-    "paragraphs": [
-      50,
-      45,
-      40
-    ]
-  }
+  "countries": {}
 }

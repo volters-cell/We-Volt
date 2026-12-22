@@ -5,7 +5,7 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "C9-0290/2020 - Single Vote",
+  "title": "Draft amending budget No 8: Increase of payment appropriations for the Emergency Support Instrument to finance the COVID-19 vaccines strategy and for the impact of the Corona Response Investment Initiative Plus",
   "subtitle": "C9-0290/2020 - Single Vote — vote in plenary",
   "date": "2020-09-17",
   "voteRule": "simple-majority",
@@ -2805,6 +2805,6 @@
   ],
   "countries": {},
   "topics": [
-    "How Parliament works"
+    "Public health"
   ]
 }

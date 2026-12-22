@@ -85,6 +85,17 @@
 
   function capital(text) { return text.charAt(0).toUpperCase() + text.slice(1); }
 
+  /* Where the Parliament keeps the text itself: A10-0307/2026 is at
+     A-10-2026-0307, the joint motion RC-B10-0570/2026 at RC-10-2026-0570. The
+     job that reads the texts for what they ask found every one of 2,648 there
+     but two, and those two numbers were typing errors. What another
+     institution sent, a C number, is not there. */
+  function addressOf(code) {
+    const parts = /^(RC-)?([AB])(\d{1,2})-(\d{4})\/(\d{4})$/.exec(code || '');
+    return parts ? 'https://www.europarl.europa.eu/doceo/document/' +
+      [parts[1] ? 'RC' : parts[2], parts[3], parts[5], parts[4]].join('-') + '_EN.html' : '';
+  }
+
   /* Who had put it forward, in words: the political groups by their names, a
      committee by its subject where the record has it. Empty where the
      Parliament's data does not say, which is the rule before 2024. */
@@ -245,5 +256,7 @@
     };
   }
 
-  root.Voted = { read: read, words: words, tabler: tabler, finder: finder, labelOf: labelOf, quoted: quoted };
+  root.Voted = {
+    read: read, words: words, tabler: tabler, finder: finder, labelOf: labelOf, quoted: quoted, addressOf: addressOf
+  };
 }(typeof self !== 'undefined' ? self : this));

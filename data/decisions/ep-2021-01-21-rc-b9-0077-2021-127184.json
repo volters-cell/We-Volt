@@ -5,7 +5,7 @@
   "dataNote": "Vote of the European Parliament, imported from its open data portal. The portal records how each member voted; it does not state whether this text carried, so the result below follows from the totals — more in favour than against. Votes needing an absolute majority are the exception.",
   "body": "parliament",
   "bodyLabel": "European Parliament",
-  "title": "Human rights situation in Vietnam, in particular the case of human rights journalists Pham Chi Dung, Nguyen Tuong Thuy et Le Huu Minh Tuan",
+  "title": "Human rights situation in Vietnam, in particular the case of human rights journalists Pham Chi Dung, Nguyen Tuong Thuy and Le Huu Minh Tuan",
   "subtitle": "RC-B9-0077/2021 - Motion for a resolution — vote in plenary",
   "date": "2021-01-21",
   "voteRule": "simple-majority",
@@ -2779,10 +2779,6 @@
     }
   ],
   "countries": {},
-  "topics": [
-    "Vietnam",
-    "Human rights"
-  ],
   "whatItMeansFrom": {
     "reference": "RC-B9-0077/2021",
     "url": "https://www.europarl.europa.eu/doceo/document/RC-9-2021-0077_EN.html",
@@ -2791,5 +2787,9 @@
       10,
       12
     ]
-  }
+  },
+  "topics": [
+    "Vietnam",
+    "Human rights"
+  ]
 }

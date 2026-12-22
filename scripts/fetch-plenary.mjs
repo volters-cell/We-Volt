@@ -37,13 +37,13 @@ import {
   documentTitle, documentCommittee, englishOnly, isRollCall, ballotsOf, tallyOf
 } from './lib/portal.mjs';
 import { sourcesFor, procedureUrl } from './lib/ep-sources.mjs';
-import { voteType, isPiece, NOT_THE_TEXT } from './lib/vote-types.mjs';
+import { isPiece, standsFor } from './lib/vote-types.mjs';
 import { committeeOn } from './lib/committees.mjs';
 import { looksEnglish, shorten, englishPart, officialFor } from './lib/titles.mjs';
 import { splitLabel, budgetLabel, plainCharacters, plainTitle } from './lib/headlines.mjs';
-import { nameVotes, subjectsByCode, setAfterTitle } from './lib/naming.mjs';
+import { nameVotes, subjectsByCode, setAfterTitle, URGENT } from './lib/naming.mjs';
 import {
-  idsOf, documentReference, votingIdOf, itemFinder, namesOf, outcomeOf, authorsOf, correctionsOf, rightText
+  idsOf, documentReference, votingIdOf, saidOf, itemFinder, namesOf, outcomeOf, authorsOf, correctionsOf
 } from './lib/published.mjs';
 import { currentTerm } from './lib/terms.mjs';
 import { voteRuleOf, settle } from './lib/majority.mjs';
@@ -212,7 +212,7 @@ export function buildRecord(decision, item, members, date, subject, code, rollCa
   const ballots = ballotsOf(decision);
 
   const itemTitle = plainTitle(english(item && item.activity_label).replace(/\s+/g, ' '));
-  const decisionTitle = plainTitle(rightText(votingIdOf(decision), english(decision.activity_label)).replace(/\s+/g, ' '));
+  const decisionTitle = plainTitle(saidOf(decision).replace(/\s+/g, ' '));
   // The report's own title, where the sitting's items reach neither this
   // decision nor its report. It is the last thing that names a subject, and
   // without it a ninth-term vote is titled by its filing reference.
@@ -307,7 +307,7 @@ export function buildRecord(decision, item, members, date, subject, code, rollCa
    importer folds them into the text's own card, and the audit, which uses this
    same rule, does not count them. */
 export function isFinalVote(decision) {
-  return !isPiece(english(decision.activity_label), decision.decisionAboutId);
+  return !isPiece(saidOf(decision), decision.decisionAboutId);
 }
 
 /* One card per text, which is what a sitting actually decided.
@@ -360,22 +360,20 @@ export function oneVotePerText(rollCalls) {
 
   const chosen = [];
   groups.forEach(function (members) {
-    // The vote on the text as a whole, where the sitting held one, and on its
-    // own fate before one on how to handle it: its adoption, not the request to
-    // vote on the amendments first. Otherwise the last roll-call on it, which is
-    // as close as the day came to deciding.
+    // The vote on the text as a whole, where the sitting held one (standsFor,
+    // vote-types.mjs, says which of several); otherwise the last roll-call on
+    // it, which is as close as the day came to deciding.
     const whole = members.filter(function (vote) { return !vote.part; });
-    const fate = whole.filter(function (vote) {
-      return !NOT_THE_TEXT.has(voteType({ title: vote.label, subtitle: vote.label }));
-    });
-    const among = [fate, whole, members].find(function (list) { return list.length; });
-    const pick = among[among.length - 1];
+    const pick = whole.length
+      ? standsFor(whole.map(function (vote) { return { label: vote.label, number: votingIdOf(vote.decision), vote: vote }; })).vote
+      : members[members.length - 1];
 
     // The subject may be written on any of the sibling roll-calls: the label
     // that opens "Sustainable carbon cycles – A9-0066/2023 – …" names the text
     // that "A9-0066/2023 – Alexander Bernhuber – Motion for a resolution"
-    // leaves unnamed. They are the same file, so either may speak for it.
-    const named = members.map(function (vote) { return vote.subject; }).find(Boolean) || '';
+    // leaves unnamed. They are the same file, so either may speak for it. Of
+    // "Request for urgent procedure: …" it is what comes behind that.
+    const named = (members.map(function (vote) { return vote.subject; }).find(Boolean) || '').replace(URGENT, '');
 
     chosen.push(Object.assign({}, pick, {
       subject: pick.subject || named,
@@ -399,14 +397,18 @@ export function oneVotePerText(rollCalls) {
   return chosen;
 }
 
-/* `only`, when given, is a set of voting ids: those roll-calls and nothing
-   else, each as a record of its own. It is for the votes the audit finds
-   missing because they shared a text with another decision — the election
-   of the Commission shares its agenda item with two motions on it, and one
-   card per text kept a motion and dropped the election. */
-export async function sittingVotes(date, everyRollCall, only) {
+/* The roll-calls of a sitting, each with the item it belongs to, the text it
+   is on, what the label says it was about, and whether it is on a part of the
+   text only. Null for a day on which none was held. The audit reads a sitting
+   through this as well, so the two agree about what a day's cards are.
+
+   `tiedOnly` leaves the items out where no roll-call points at one. Before
+   2024 none does, and an item is then good for a name and nothing else, which
+   the audit has no use for. */
+export async function sittingRollCalls(date, tiedOnly) {
   const decisions = await getAll(`/meetings/MTG-PL-${date}/decisions`, {}, 500);
   if (!decisions.length) return null;
+  const tied = decisions.some(function (decision) { return idsOf(decision.inverse_consists_of).length > 0; });
 
   /* The vote-result items are worth having and not worth losing a year over.
      They carry a subject where the decision's label carries a filing code, but
@@ -419,15 +421,15 @@ export async function sittingVotes(date, everyRollCall, only) {
      re-read, look like a day the Parliament did not vote. */
   let items = [];
   try {
-    items = await getAll(`/meetings/MTG-PL-${date}/vote-results`, {}, 500);
+    if (tied || !tiedOnly) items = await getAll(`/meetings/MTG-PL-${date}/vote-results`, {}, 500);
   } catch (error) {
     console.warn(`${date}: the portal would not serve the vote items ` +
       `(${error.message}). Titles for this sitting come from the reports instead.`);
   }
   const itemOf = itemFinder(items);
 
-  const rollCalls = decisions.filter(isRollCall).map(function (decision) {
-    const label = rightText(votingIdOf(decision), english(decision.activity_label));
+  return decisions.filter(isRollCall).map(function (decision) {
+    const label = saidOf(decision);
     const code = votedText(label, date);
     return {
       decision: decision,
@@ -438,13 +440,25 @@ export async function sittingVotes(date, everyRollCall, only) {
       part: !isFinalVote(decision)
     };
   });
+}
 
-  const picked = only
-    ? rollCalls.filter(function (vote) { return only.has(votingIdOf(vote.decision)); })
-    : rollCalls;
+/* `only`, when given, is a set of voting ids: those roll-calls and nothing
+   else, each as a record of its own. It is for the votes the audit finds
+   missing because they shared a text with another decision — the election
+   of the Commission shares its agenda item with two motions on it, and one
+   card per text kept a motion and dropped the election. */
+export async function sittingVotes(date, everyRollCall, only) {
+  const rollCalls = await sittingRollCalls(date);
+  if (!rollCalls) return null;
+
+  // Asked for by number, a vote is the card it would have been on the day, with
+  // the roll-calls its text took, or, an amendment, one of its own.
+  const cards = everyRollCall ? [] : oneVotePerText(rollCalls);
   const votes = everyRollCall || only
-    ? picked.map(function (vote) { return Object.assign({}, vote, { rollCalls: 1 }); })
-    : oneVotePerText(picked);
+    ? rollCalls.filter(function (vote) { return !only || only.has(votingIdOf(vote.decision)); }).map(function (vote) {
+      return cards.find(function (card) { return card.decision === vote.decision; }) || Object.assign({}, vote, { rollCalls: 1 });
+    })
+    : cards;
 
   /* Where neither route reaches a usable title, the report itself still has
      one, and a sitting turns on a handful of reports between a hundred votes —
@@ -651,11 +665,11 @@ async function main() {
       const totals = tallyOf(vote.decision);
       const tally = `${record.outcome.result} ${totals.for}/${totals.against}/${totals.abstain}`;
       if (args['dry-run']) {
-        console.log(`would write ${shown} — ${tally}`);
+        console.log(`would write ${shown} — ${tally} — ${record.title}`);
       } else {
         await mkdir(directory, { recursive: true });
         await writeFile(file, JSON.stringify(record, null, 2) + '\n', 'utf8');
-        console.log(`${shown} — ${tally}`);
+        console.log(`${shown} — ${tally} — ${record.title}`);
       }
       held.set(String(record.sourceId), `${record.id}.json`);
       written.push(record.id);

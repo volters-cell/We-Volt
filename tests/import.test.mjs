@@ -16,9 +16,10 @@ import {
 } from '../scripts/lib/portal.mjs';
 import {
   buildRecord, isFinalVote, procedureReference, documentReference, voteRuleOf, outcomeOf, slug,
-  plainTitle
+  plainTitle, subjectFromLabel
 } from '../scripts/fetch-plenary.mjs';
-import { authorsOf, correctionsOf, unknownAuthors, rightText } from '../scripts/lib/published.mjs';
+import { authorsOf, correctionsOf, unknownAuthors, rightText, saidOf } from '../scripts/lib/published.mjs';
+import { oddOnTheDay, twoRapporteurs, rapporteurIn, sameName } from '../scripts/lib/odd-labels.mjs';
 import { setAfter } from '../scripts/lib/record.mjs';
 import { committeeOn } from '../scripts/lib/committees.mjs';
 import { foldSessions, locationOf, termNumber } from '../scripts/fetch-sessions.mjs';
@@ -36,8 +37,9 @@ import { opensOnOeil } from '../scripts/lib/ep-sources.mjs';
 import { bulletsFrom, quotesFrom, operativeParagraphs, isProcedural } from '../scripts/lib/operative.mjs';
 import { votedText, textOf, settleText } from '../scripts/lib/voted-text.mjs';
 import { placeOn, groupOn, linesOf } from '../scripts/lib/group-lines.mjs';
-import { voteType, isPiece, NOT_THE_TEXT, MEANING } from '../scripts/lib/vote-types.mjs';
+import { voteType, isPiece, standsFor, NOT_THE_TEXT, MEANING } from '../scripts/lib/vote-types.mjs';
 import { folded } from '../scripts/fold-pieces.mjs';
+import { merged } from '../scripts/merge-records.mjs';
 import { seatsOn, majorityOfAll, ruleOf, carried, settle, shortOf, derived } from '../scripts/lib/majority.mjs';
 import { figures, stamp } from '../scripts/stamp-coverage.mjs';
 import { restamp, toGitLab } from '../scripts/stamp-repo.mjs';
@@ -800,6 +802,106 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
 
   assert.equal(rightText(126314, 'B9-0425/2020 - Recital N'), 'RC-B9-0426/2020 - Recital N', 'the label had the wrong text');
   assert.equal(rightText(126203, 'B9-0425/2020 - Resolution'), 'B9-0425/2020 - Resolution');
+  assert.equal(rightText('125904', 'A9-0621/2020 - Esteban González Pons - Decision'), 'A9-0261/2020 - Esteban González Pons - Decision');
+  assert.equal(rightText(130719, 'Plan pluriannuel - A9-0149/2021 - Giuseppe Ferrandino'), 'Plan pluriannuel - A9-0149/2020 - Giuseppe Ferrandino',
+    'the plan for bluefin tuna, and not the report on artificial intelligence a year later');
+
+  /* 26 March 2020, as the portal has it: the English labels of two requests
+     stand on two votes on another law. */
+  const crossed = (id, en, fr) => ({ notation_votingId: id, activity_label: { ...(en ? { en } : {}), fr } });
+  const slots = [
+    crossed('112986', 'Request for urgency procedure: Common rules for the allocation of slots at Community airports - C9-0082/2020 26/03/2020 11:00:00.000', 'Demande - C9-0082/2020'),
+    crossed('112987', '', 'Demande d’application de la procédure d’urgence: Mesures spécifiques - C9-0083/2020'),
+    crossed('112990', 'Request for urgency procedure: Specific measures - C9-0083/2020 26/03/2020 11:00:00.100', 'C9-0082/2020 - Am 1'),
+    crossed('112991', 'Request for urgency procedure: Financial assistance - C9-0084/2020 26/03/2020 11:00:00.300', 'C9-0082/2020 - Vote final')
+  ].map((decision) => ({ decision, label: saidOf(decision), code: votedText(saidOf(decision), '2020-03-26'),
+    subject: subjectFromLabel(saidOf(decision)), part: !isFinalVote(decision) }));
+  assert.deepEqual(slots.map((v) => [v.code, voteType({ subtitle: v.label }), v.part]), [
+    ['C9-0082/2020', 'Urgent procedure request', false], ['C9-0083/2020', 'Urgent procedure request', false],
+    ['C9-0082/2020', 'Amendment', true], ['C9-0082/2020', 'Single vote', false]
+  ], 'the last is the law on the slots');
+  assert.deepEqual(oneVotePerText(slots).map((v) => [v.decision.notation_votingId, v.rollCalls]).sort(),
+    [['112986', 1], ['112987', 1], ['112991', 3]], 'the law carries the three roll-calls it took');
+  assert.equal(oneVotePerText(slots).find((v) => v.decision.notation_votingId === '112991').subject,
+    'Common rules for the allocation of slots at Community airports', 'and is not called a request');
+  assert.deepEqual(oddOnTheDay(slots, '2020-03-26'), [], 'what has been looked up is not pointed at again');
+}
+
+/* Labels that do not agree with what stands around them are pointed at, for
+   somebody to look up. */
+{
+  const vote = (id, label, more) => {
+    const decision = { notation_votingId: id, activity_label: { en: label }, ...(more || {}) };
+    return { decision, label, code: votedText(label, '2021-04-28'), item: more && more.item };
+  };
+  const day = [
+    vote('1', 'A9-0044/2021 - Petri Sarvamaa - § 126/2'), vote('2', 'A9-0056/2021 - Petri Sarvamaa - § 127/1'),
+    vote('3', 'A9-0044/2021 - Petri Sarvamaa - § 127/2'), vote('4', 'RC-B9-0505/2022 - § 4'),
+    vote('5', 'RC-B9-0505/2022 - B9-0497/2022'), vote('6', 'RC-B9-0505/2022 - § 6')
+  ];
+  assert.deepEqual(oddOnTheDay(day, '2021-04-28').map((o) => [o.votingId, o.why]), [['2', 'alone among the votes on A9-0044/2021']],
+    'but not a group’s motion among the votes on the joint one');
+  const twice = vote('7', 'Request: Specific measures - C9-0083/2020');
+  twice.decision.activity_label.fr = 'C9-0082/2020 - Am 1';
+  assert.match(oddOnTheDay([twice], '2021-04-28')[0].why, /^named C9-0083\/2020 and C9-0082\/2020/);
+  const tied = vote('8', 'A10-0001/2026 – Somebody Else – Commission proposal', { inverse_consists_of: ['eli/x'],
+    item: { based_on_a_realization_of: ['eli/dl/doc/A-10-2026-0002'] } });
+  assert.match(oddOnTheDay([tied], '2026-01-20')[0].why, /its item is about A10-0002\/2026/);
+
+  assert.equal(rapporteurIn('Digital future - A9-0149/2021 - Deirdre Clune - § 70/2'), 'Deirdre Clune');
+  assert.equal(rapporteurIn('A9-0088/2021 - Proposals for decision'), '');
+  assert.ok(sameName('Lina Gálvez Muñoz', 'GALVEZ MUÑOZ') && sameName('Maria Grapini', 'Marie Grapini') && !sameName('Petri Sarvamaa', 'Pascal Durand'));
+  const said = day.concat(vote('9', 'A9-0056/2021 - Pascal Durand - § 19 - Am 6'), vote('10', 'A9-0056/2021 - Pascal Durand - § 25'))
+    .map((v) => ({ date: '2021-04-28', votingId: v.decision.notation_votingId, code: v.code, label: v.label }));
+  assert.deepEqual(twoRapporteurs(said).map((r) => [r.text, r.people.map((p) => p.name + ' ' + p.votes)]),
+    [['A9-0056/2021', ['Pascal Durand 2', 'Petri Sarvamaa 1']]]);
+}
+
+/* A group's own motion is put to the vote before the joint one, and carries
+   both numbers. */
+assert.equal(votedText('Human rights situation in Egypt - RC-B9-0505/2022 - B9-0496/2022', '2022-11-24'), 'B9-0496/2022');
+assert.equal(textOf({ subtitle: 'RC-B9-0505/2022 - B9-0497/2022 — vote in plenary', date: '2022-11-24' }), 'B9-0497/2022');
+assert.equal(voteType({ subtitle: 'RC-B9-0505/2022 - B9-0497/2022 — vote in plenary' }), 'Motion for a resolution');
+assert.equal(votedText('RC-B9-0505/2022 - B9-0497/2022 - Am 3', '2022-11-24'), 'RC-B9-0505/2022', 'something is said behind it');
+assert.ok(isPiece('A9-0354/2021 - David McAllister - Before § 17, Sub-title 2/1'));
+assert.equal(voteType({ subtitle: 'Final vote - European citizens’ initiative: temporary measures - C9-0142/2020 — vote in plenary' }), 'Single vote');
+assert.equal(voteType({ subtitle: 'Final votes - Third voting session - Visa reciprocity (B9-0339/2020) — vote in plenary' }), 'Single vote',
+  'a subject, and not the French word for a citation');
+assert.equal(voteType({ subtitle: 'B9-0221/2021 - Visa 3 — vote in plenary' }), 'Part of the text');
+
+/* Which of several votes on a text stands for it, and says how many roll-calls
+   it took: its adoption, and not the request to vote on the amendments first,
+   nor the referral after it. */
+{
+  const of = (number, label) => ({ number, label });
+  const pact = [of('167530', 'A9-0152/2023 – Tomas Tobé – Request to vote on the amendments'), of('167531', 'A9-0152/2023 – Tomas Tobé – Provisional agreement – Am 473')];
+  assert.equal(standsFor(pact).number, '167531');
+  assert.equal(standsFor([of('144284', 'A9-0162/2022 – Peter Liese – Referral back (Rule 59(4))'), of('144283', 'A9-0162/2022 – Peter Liese – Commission proposal'),
+    of('145256', 'A9-0162/2022 – Peter Liese – Proposal to reject the Commission proposal – Am 268')]).number, '144283');
+  assert.equal(standsFor([of('9', 'A – Request to vote on the amendments'), of('10', 'A – Proposal for rejection – Am 1')]).number, '10', 'numbers, not words');
+
+  const filed = (id, label, rollCalls) => ({ sourceId: id, date: '2024-04-10', subtitle: label + ' — vote in plenary', rollCalls });
+  const asked = filed(167682, 'A8-0316/2017 – Malin Björk – Request to vote on the amendments', 5);
+  const taken = filed(167683, 'A8-0316/2017 – Malin Björk – Provisional agreement – Am 121CP1', 1);
+  const thrown = filed(167681, 'A8-0316/2017 – Malin Björk – Rejection – Am 122', 1);
+  const { away, counted } = folded([asked, taken, thrown]);
+  assert.deepEqual(away, []);
+  assert.deepEqual([...counted], [[asked, 1], [taken, 5]], 'the count moves to the adoption');
+}
+
+/* Two jobs, one record: the one that ran for two hours added quotes, and one
+   that came and went meanwhile put the title into English. */
+{
+  const before = { id: 'v', title: 'Situation en Algérie', whatItMeans: [], ballots: [[1, 0], [2, 1]], rollCalls: 1, votedOn: 'x' };
+  const branch = { id: 'v', title: 'Situation in Algeria', shortTitle: 'Algeria', whatItMeans: [], document: 'RC-B9-0375/2020', ballots: [[1, 0], [2, 1]], rollCalls: 1 };
+  const job = { id: 'v', title: 'Situation en Algérie', whatItMeans: ['Calls on …'], whatItMeansFrom: { paragraphs: [1] }, ballots: [[1, 0], [2, 2]], rollCalls: 1, votedOn: 'x' };
+  const one = merged(before, branch, job);
+  assert.deepEqual(one, { id: 'v', title: 'Situation in Algeria', shortTitle: 'Algeria', whatItMeans: ['Calls on …'],
+    whatItMeansFrom: { paragraphs: [1] }, document: 'RC-B9-0375/2020', ballots: [[1, 0], [2, 2]], rollCalls: 1 }, 'each keeps what it did');
+  assert.deepEqual(Object.keys(one).slice(3, 5), ['whatItMeans', 'whatItMeansFrom'], 'in the place it was given');
+  assert.deepEqual(merged({ a: { x: 1, y: 1 } }, { a: { x: 2, y: 1 } }, { a: { x: 1, y: 3 } }), { a: { x: 2, y: 3 } }, 'and inside a field');
+  assert.deepEqual(merged({ a: 1, b: 2 }, { a: 1, b: 2 }, { a: 1 }), { a: 1 }, 'a field this job took off is off');
+  assert.deepEqual(merged({ a: 1 }, { a: 2 }, { a: 3 }), { a: 3 }, 'both changed it: this job read it last');
 }
 
 // package.json must stay valid JSON: the publish step runs npm, and on
@@ -1503,6 +1605,14 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   assert.equal(read('A9-0002/2021 – Something new entirely; as such', { voteType: 'Single vote' }).rest, 'Something new entirely; as such');
   assert.equal(read('A9-0002/2021 – A text', {}).rest, '');
   assert.equal(Voted.labelOf({ subtitle: 'vote in plenary' }), '');
+
+  // The text itself, at the Parliament.
+  const doceo = 'https://www.europarl.europa.eu/doceo/document/';
+  assert.equal(Voted.addressOf('A10-0307/2026'), doceo + 'A-10-2026-0307_EN.html');
+  assert.equal(Voted.addressOf('B9-0154/2019'), doceo + 'B-9-2019-0154_EN.html');
+  assert.equal(Voted.addressOf('RC-B10-0570/2026'), doceo + 'RC-10-2026-0570_EN.html');
+  assert.equal(Voted.addressOf('C9-0083/2020'), '', 'a text another institution sent is not kept there');
+  assert.equal(Voted.addressOf(''), '');
 
   // In a list: only where the title does not say it all.
   const words = (more) => Voted.words(Object.assign({ title: 'A text' }, more));

@@ -42,17 +42,60 @@ export function documentReference(uri) {
   return match ? `${match[1]}${match[2]}-${match[4]}/${match[3]}` : null;
 }
 
-/* Roll-calls whose label names the wrong text, as the Parliament's own minutes
+/* Roll-calls whose label names the wrong text, as the Parliament's own pages
    show. Each has the number it carries and the one it should.
 
    18 December 2020, "B9-0425/2020 - Recital N", 665 for, 7 against and 13
    abstentions: that motion on Egypt had been voted down the day before, and
-   the recital is one of the joint motion's (results of votes, item 41). */
+   the recital is one of the joint motion's (results of votes, item 41).
+
+   16 December 2020, "A9-0621/2020 - Esteban González Pons - Decision": there
+   is no such report, and theirs of that day is A9-0261/2020.
+
+   April 2021, the discharges: § 127 is of the report on the Parliament's own
+   accounts, by Petri Sarvamaa, and not of the one on the Council's (results of
+   votes of 28 April, item 49), and Joachim Brudziński's report on Eurofound is
+   A9-0094/2021, not the one on the satellite agency.
+
+   28 April 2021, the plan for bluefin tuna, 643 for, 11 against and 47
+   abstentions: Giuseppe Ferrandino's report is of 2020 (item 26). The same
+   number of 2021 is a report on artificial intelligence.
+
+   15 June 2023, the recommendation on Pegasus: P9_TA(2023)0244 says it is
+   B9-0260/2023, and there is no B9-0664/2022. */
 const MISLABELLED = new Map([
-  ['126314', ['B9-0425/2020', 'RC-B9-0426/2020']]
+  ['126314', ['B9-0425/2020', 'RC-B9-0426/2020']],
+  ['125904', ['A9-0621/2020', 'A9-0261/2020']],
+  ['130123', ['A9-0056/2021', 'A9-0044/2021']],
+  ['130628', ['A9-0074/2021', 'A9-0094/2021']],
+  ['130862', ['A9-0074/2021', 'A9-0094/2021']],
+  ['130719', ['A9-0149/2021', 'A9-0149/2020']],
+  ['156258', ['B9-0664/2022', 'B9-0260/2023']]
 ]);
 
+/* And those that carry another vote's label. On 26 March 2020 the House voted
+   on hurrying three laws along and then on the laws. The English labels of the
+   second and the third request stand on the two votes on the airport slots; the
+   French ones are where they belong, and the minutes give the same figures: 686
+   for and 2 abstentions is the law (results of votes, item 3). */
+const RELABELLED = new Map([
+  ['112987', 'Request for urgency procedure: Specific measures to mobilise investments in the health care ' +
+    'systems of the Member States and in other sectors of their economies in response to the COVID-19 ' +
+    'outbreak (Coronavirus Response Investment Initiative) - C9-0083/2020'],
+  ['112989', 'Request for urgency procedure: Financial assistance to Member States and countries ' +
+    'negotiating their accession to the Union that are seriously affected by a major public health ' +
+    'emergency - C9-0084/2020'],
+  ['112990', 'C9-0082/2020 - Am 1'],
+  ['112991', 'C9-0082/2020 - Final vote']
+]);
+
+/* Whether a vote's label has been looked up and put right here. */
+export function isCorrected(id) {
+  return RELABELLED.has(String(id)) || MISLABELLED.has(String(id));
+}
+
 export function rightText(id, label) {
+  if (RELABELLED.has(String(id))) return RELABELLED.get(String(id));
   const [wrong, right] = MISLABELLED.get(String(id)) || [];
   return wrong ? String(label).replace(wrong, right) : label;
 }
@@ -61,6 +104,12 @@ export function rightText(id, label) {
    and what the audit names a missing vote by. */
 export function votingIdOf(decision) {
   return String(decision.notation_votingId || lastSegment(decision.activity_id));
+}
+
+/* What a roll-call is called: in English where there is English, and with the
+   text it was really on. */
+export function saidOf(decision) {
+  return rightText(votingIdOf(decision), english(decision.activity_label));
 }
 
 /* Which item of the voting list a roll-call belongs to: the one it points at,
@@ -160,7 +209,7 @@ export function correctionsOf(decision) {
 export function namesOf(decision, item) {
   return {
     name: englishOnly(item && item.activity_label),
-    label: rightText(decision && votingIdOf(decision), englishOnly(decision && decision.activity_label))
+    label: decision ? rightText(votingIdOf(decision), englishOnly(decision.activity_label)) : ''
   };
 }
 

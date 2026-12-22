@@ -739,6 +739,7 @@ main {
   border: 0;
   padding: 0;
   text-align: left;
+  text-decoration: none;
   cursor: pointer;
 }
 .voted-who:hover { text-decoration: underline; text-underline-offset: .18em; }
