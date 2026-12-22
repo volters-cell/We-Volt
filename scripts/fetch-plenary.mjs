@@ -124,6 +124,32 @@ export function plainSubject(title) {
    id. Both mean the same thing. */
 /* ---------------------------------------------------------- the directory */
 
+/* What the portal says of the members today, laid over what was known.
+
+   It adds and corrects, and never removes: fetchMembers builds its answer from
+   the sitting members plus the term it was asked for, so a tenth-term member
+   who has since left may not be in it, and every ballot that names them would
+   be a number with no name.
+
+   Nor does it know the portrait, the short name of a party or a member's own
+   site. fetch-profiles.mjs reads those once a month, and until 22 December 2026
+   every night's import threw them away again. The short name goes with the
+   party it is short for. */
+export function mergedMembers(known, fetched) {
+  const merged = Object.assign({}, known);
+  Object.keys(fetched).forEach(function (id) {
+    const before = known[id] || {};
+    const now = Object.assign({}, fetched[id]);
+    ['photo', 'partyShort', 'homepage'].forEach(function (field) {
+      if (!(field in before) || field in now) return;
+      if (field === 'partyShort' && before.party !== now.party) return;
+      now[field] = before[field];
+    });
+    merged[id] = now;
+  });
+  return merged;
+}
+
 async function loadMembers(args) {
   const cachePath = path.join(ROOT, MEP_CACHE);
   let cached = null;
@@ -147,13 +173,7 @@ async function loadMembers(args) {
     return known;
   }
 
-  /* Merged into what was already known, not written over it.
-
-     fetchMembers builds its answer from the sitting members plus the term it
-     was asked for. Asked for the ninth, it does not return a tenth-term member
-     who has since left — and every ballot that names one would become a number
-     with no name. So the fetch adds and corrects; it never removes. */
-  const merged = Object.assign({}, known, members);
+  const merged = mergedMembers(known, members);
   const added = Object.keys(merged).length - Object.keys(known).length;
   /* Which terms this directory covers. Seeded from the single "term" the file
      used to carry as well as the list, or the first merge would claim the file

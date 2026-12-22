@@ -16,7 +16,7 @@ import {
 } from '../scripts/lib/portal.mjs';
 import {
   buildRecord, isFinalVote, procedureReference, documentReference, voteRuleOf, outcomeOf, slug,
-  plainTitle, subjectFromLabel, oneVotePerText
+  plainTitle, subjectFromLabel, oneVotePerText, mergedMembers
 } from '../scripts/fetch-plenary.mjs';
 import { authorsOf, correctionsOf, unknownAuthors, rightText, saidOf } from '../scripts/lib/published.mjs';
 import { oddOnTheDay, twoRapporteurs, rapporteurIn, sameName, rapporteursOn, anothersReport } from '../scripts/lib/odd-labels.mjs';
@@ -838,6 +838,18 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   const cards = parts.map(([id, label]) => ({ sourceId: Number(id), date: '2026-10-08', subtitle: label + ' — vote in plenary', rollCalls: 14 }));
   const { away, counted } = folded(cards);
   assert.deepEqual([away.map((r) => r.sourceId), counted.size], [[197899, 197893], 0]);
+}
+
+/* The nightly import reads the members again, and leaves what it does not read. */
+{
+  const known = {
+    1: { name: 'A', party: 'Parti Socialiste', partyShort: 'PS', photo: 'p.jpg', homepage: 'https://a.eu/' },
+    2: { name: 'B', party: 'Old', partyShort: 'O', photo: 'b.jpg', former: true }, 3: { name: 'C', former: true }
+  };
+  assert.deepEqual(mergedMembers(known, { 1: { name: 'A', party: 'Parti Socialiste', group: 'S&D' }, 2: { name: 'B', party: 'New' }, 4: { name: 'D' } }), {
+    1: { name: 'A', party: 'Parti Socialiste', group: 'S&D', photo: 'p.jpg', partyShort: 'PS', homepage: 'https://a.eu/' },
+    2: { name: 'B', party: 'New', photo: 'b.jpg' }, 3: { name: 'C', former: true }, 4: { name: 'D' }
+  });
 }
 
 /* Labels that do not agree with what stands around them are pointed at, for
