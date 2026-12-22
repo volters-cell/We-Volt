@@ -23089,7 +23089,7 @@
         "label": "Women's Rights and Gender Equality",
         "short": "Gender Equality"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -23279,7 +23279,7 @@
       "aside": true,
       "text": "A9-0056/2022",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -55680,8 +55680,7 @@
         8
       ],
       "mepCount": 695,
-      "keywords": "a9-0014/2021 calls for a cross-cutting, comprehensive review of union law and policy to ensure their full compliance with the uncrpd calls on the commission and the member states to guarantee that eu funds are not spent on segregated employment schemes for pwd with no prospect of finding non-sheltered employment calls on the commission and the member states to guarantee that inclusion policies pursued at sectoral and company level are established in consultation with workers’ representatives implementation directive 2000/78/ec establishing general framework",
-      "twin": true
+      "keywords": "a9-0014/2021 calls for a cross-cutting, comprehensive review of union law and policy to ensure their full compliance with the uncrpd calls on the commission and the member states to guarantee that eu funds are not spent on segregated employment schemes for pwd with no prospect of finding non-sheltered employment calls on the commission and the member states to guarantee that inclusion policies pursued at sectoral and company level are established in consultation with workers’ representatives implementation directive 2000/78/ec establishing general framework"
     },
     {
       "id": "ep-2021-03-09-a9-0015-2021-128577",
@@ -55782,33 +55781,6 @@
       ],
       "mepCount": 697,
       "keywords": "a9-0203/2020"
-    },
-    {
-      "id": "ep-2021-03-09-equal-treatment-in-employment-and-occupation-in-light-of-t-128002",
-      "sourceId": 128002,
-      "title": "Equal treatment in employment and occupation in light of the UNCRPD",
-      "subtitle": "Equal treatment in employment and occupation in light of the UNCRPD - A9-0014/2021 - Katrin Langensiepen - Am 1 — vote in plenary",
-      "date": "2021-03-09",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Gender equality"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "A9-0014/2021",
-      "committee": null,
-      "rollCalls": 1,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        137,
-        554,
-        4
-      ],
-      "mepCount": 695,
-      "keywords": "calls for a cross-cutting, comprehensive review of union law and policy to ensure their full compliance with the uncrpd calls on the commission and the member states to guarantee that eu funds are not spent on segregated employment schemes for pwd with no prospect of finding non-sheltered employment calls on the commission and the member states to guarantee that inclusion policies pursued at sectoral and company level are established in consultation with workers’ representatives",
-      "twin": true
     },
     {
       "id": "ep-2021-03-08-a9-0203-2020-128606",

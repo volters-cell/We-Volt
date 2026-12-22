@@ -16,7 +16,7 @@ import {
 } from '../scripts/lib/portal.mjs';
 import {
   buildRecord, isFinalVote, procedureReference, documentReference, voteRuleOf, outcomeOf, slug,
-  plainTitle, subjectFromLabel
+  plainTitle, subjectFromLabel, oneVotePerText
 } from '../scripts/fetch-plenary.mjs';
 import { authorsOf, correctionsOf, unknownAuthors, rightText, saidOf } from '../scripts/lib/published.mjs';
 import { oddOnTheDay, twoRapporteurs, rapporteurIn, sameName, rapporteursOn, anothersReport } from '../scripts/lib/odd-labels.mjs';
@@ -732,7 +732,7 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
 // One card per text for its amendments, but every vote on a text as a whole
 // is a card of its own, as the audit expects.
 {
-  const { oneVotePerText } = await import('../scripts/fetch-plenary.mjs');
+
   const vote = (id, label, extra) => Object.assign({
     decision: Object.assign({ notation_votingId: id, activity_label: { en: label } }, extra || {}),
     item: { activity_id: 'item-2877' }, code: null, label: label, subject: '', part: false
@@ -825,6 +825,19 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   assert.equal(oneVotePerText(slots).find((v) => v.decision.notation_votingId === '112991').subject,
     'Common rules for the allocation of slots at Community airports', 'and is not called a request');
   assert.deepEqual(oddOnTheDay(slots, '2020-03-26'), [], 'what has been looked up is not pointed at again');
+}
+
+/* A text with votes on its parts alone: one card, for the one with the highest
+   number, in whatever order the portal lists them that night. */
+{
+  const parts = [['197899', 'B10-0423/2026 – After § 34 – Am 14'], ['197902', 'B10-0423/2026 – After recital F – Am 1'], ['197893', 'B10-0423/2026 – § 24']];
+  const votes = parts.map(([id, label]) => ({ decision: { notation_votingId: id, activity_label: { en: label } }, label, code: 'B10-0423/2026', part: true }));
+  for (const list of [votes, votes.slice().reverse()]) {
+    assert.deepEqual(oneVotePerText(list).map((v) => [v.decision.notation_votingId, v.rollCalls]), [['197902', 3]]);
+  }
+  const cards = parts.map(([id, label]) => ({ sourceId: Number(id), date: '2026-10-08', subtitle: label + ' — vote in plenary', rollCalls: 14 }));
+  const { away, counted } = folded(cards);
+  assert.deepEqual([away.map((r) => r.sourceId), counted.size], [[197899, 197893], 0]);
 }
 
 /* Labels that do not agree with what stands around them are pointed at, for

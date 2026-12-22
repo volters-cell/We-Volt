@@ -362,11 +362,13 @@ export function oneVotePerText(rollCalls) {
   groups.forEach(function (members) {
     // The vote on the text as a whole, where the sitting held one (standsFor,
     // vote-types.mjs, says which of several); otherwise the last roll-call on
-    // it, which is as close as the day came to deciding.
+    // it, which is as close as the day came to deciding. The last by its
+    // number: the portal lists them in another order from one night to the next,
+    // and each time the site got one more card for the same text.
     const whole = members.filter(function (vote) { return !vote.part; });
-    const pick = whole.length
-      ? standsFor(whole.map(function (vote) { return { label: vote.label, number: votingIdOf(vote.decision), vote: vote }; })).vote
-      : members[members.length - 1];
+    const pick = standsFor((whole.length ? whole : members).map(function (vote) {
+      return { label: vote.label, number: votingIdOf(vote.decision), vote: vote };
+    })).vote;
 
     // The subject may be written on any of the sibling roll-calls: the label
     // that opens "Sustainable carbon cycles – A9-0066/2023 – …" names the text

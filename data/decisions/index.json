@@ -64,7 +64,7 @@
       "label": "This Parliament",
       "span": "2024–2029",
       "start": "2024-07-16",
-      "votes": 952,
+      "votes": 933,
       "from": "2024-07-17",
       "until": "2026-12-17",
       "file": null
@@ -74,7 +74,7 @@
       "label": "Previous Parliament",
       "span": "2019–2024",
       "start": "2019-07-02",
-      "votes": 2975,
+      "votes": 2974,
       "from": "2019-07-15",
       "until": "2024-04-25",
       "file": "data/decisions/term-9.json"
@@ -1259,7 +1259,7 @@
         "label": "Public Health",
         "short": "Public Health"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -2403,235 +2403,6 @@
       "by": "the committee responsible"
     },
     {
-      "id": "ep-2026-10-22-2026-2666-199350",
-      "sourceId": 199350,
-      "title": "UN Climate Change Conference 2026 in Antalya, Türkiye (COP31)",
-      "subtitle": "B10-0468/2026 – After § 14 – Am 33 — vote in plenary",
-      "date": "2026-10-22",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Türkiye",
-        "Climate"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "B10-0468/2026",
-      "committee": {
-        "code": "ENVI",
-        "label": "Environment, Climate and Food Safety",
-        "short": "Environment"
-      },
-      "rollCalls": 8,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        301,
-        199,
-        60
-      ],
-      "mepCount": 560,
-      "keywords": "2026/2666 calls on the commission to provide data regarding the expected decrease of eu fossil fuel demand and imports over the coming decades, in order to provide greater predictability calls for the eu to lead with good example and to set up a timeline, targets and a strategy for a cross-sectoral and economy-wide phase out of fossil fuels, complementing existing policies welcomes the eu’s and a number of eu member states’ exit from the energy charter treaty; calls on the member states who have not yet done so to move forward with their individual withdrawals",
-      "twin": true,
-      "by": "Greens/EFA and The Left"
-    },
-    {
-      "id": "ep-2026-10-22-2026-2666-199351",
-      "sourceId": 199351,
-      "title": "UN Climate Change Conference 2026 in Antalya, Türkiye (COP31)",
-      "subtitle": "B10-0468/2026 – After § 43 – Am 5 — vote in plenary",
-      "date": "2026-10-22",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Türkiye",
-        "Climate"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "B10-0468/2026",
-      "committee": {
-        "code": "ENVI",
-        "label": "Environment, Climate and Food Safety",
-        "short": "Environment"
-      },
-      "rollCalls": 8,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        448,
-        56,
-        51
-      ],
-      "mepCount": 555,
-      "keywords": "2026/2666 calls on the commission to provide data regarding the expected decrease of eu fossil fuel demand and imports over the coming decades, in order to provide greater predictability calls for the eu to lead with good example and to set up a timeline, targets and a strategy for a cross-sectoral and economy-wide phase out of fossil fuels, complementing existing policies welcomes the eu’s and a number of eu member states’ exit from the energy charter treaty; calls on the member states who have not yet done so to move forward with their individual withdrawals",
-      "twin": true,
-      "by": "ECR"
-    },
-    {
-      "id": "ep-2026-10-22-2026-2666-199353",
-      "sourceId": 199353,
-      "title": "UN Climate Change Conference 2026 in Antalya, Türkiye (COP31)",
-      "subtitle": "B10-0468/2026 – § 54 – Am 19 — vote in plenary",
-      "date": "2026-10-22",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Türkiye",
-        "Climate"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "B10-0468/2026",
-      "committee": {
-        "code": "ENVI",
-        "label": "Environment, Climate and Food Safety",
-        "short": "Environment"
-      },
-      "rollCalls": 8,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        217,
-        338,
-        10
-      ],
-      "mepCount": 565,
-      "keywords": "2026/2666 calls on the commission to provide data regarding the expected decrease of eu fossil fuel demand and imports over the coming decades, in order to provide greater predictability calls for the eu to lead with good example and to set up a timeline, targets and a strategy for a cross-sectoral and economy-wide phase out of fossil fuels, complementing existing policies welcomes the eu’s and a number of eu member states’ exit from the energy charter treaty; calls on the member states who have not yet done so to move forward with their individual withdrawals",
-      "twin": true,
-      "by": "ECR"
-    },
-    {
-      "id": "ep-2026-10-22-2026-2939-199475",
-      "sourceId": 199475,
-      "title": "Escalation of Houthi attacks and implications for regional security",
-      "subtitle": "RC-B10-0482/2026 – § 1 – Am 1 — vote in plenary",
-      "date": "2026-10-22",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "RC-B10-0482/2026",
-      "committee": null,
-      "rollCalls": 9,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        287,
-        253,
-        22
-      ],
-      "mepCount": 562,
-      "keywords": "2026/2939 calls on the vp/hr, the council and the member states to commit to a diplomatic initiative to establish a negotiated maritime safety arrangement for the red sea condemns the systematic violations of women’s rights in yemen, including restrictions on freedom of movement and gender-based violence regrets the delay in the presentation of a comprehensive eu middle east strategy and calls on the commission and the vp/hr to present it urgently, with the full involvement of parliament",
-      "twin": true,
-      "by": "PfE"
-    },
-    {
-      "id": "ep-2026-10-22-2026-2939-199478",
-      "sourceId": 199478,
-      "title": "Escalation of Houthi attacks and implications for regional security",
-      "subtitle": "RC-B10-0482/2026 – After § 1 – Am 4/2 — vote in plenary",
-      "date": "2026-10-22",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "RC-B10-0482/2026",
-      "committee": null,
-      "rollCalls": 9,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        106,
-        400,
-        56
-      ],
-      "mepCount": 562,
-      "keywords": "2026/2939 calls on the vp/hr, the council and the member states to commit to a diplomatic initiative to establish a negotiated maritime safety arrangement for the red sea condemns the systematic violations of women’s rights in yemen, including restrictions on freedom of movement and gender-based violence regrets the delay in the presentation of a comprehensive eu middle east strategy and calls on the commission and the vp/hr to present it urgently, with the full involvement of parliament",
-      "twin": true,
-      "by": "The Left"
-    },
-    {
-      "id": "ep-2026-10-22-2026-2939-199479",
-      "sourceId": 199479,
-      "title": "Escalation of Houthi attacks and implications for regional security",
-      "subtitle": "RC-B10-0482/2026 – After § 9 – Am 6 — vote in plenary",
-      "date": "2026-10-22",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "RC-B10-0482/2026",
-      "committee": null,
-      "rollCalls": 9,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        57,
-        459,
-        58
-      ],
-      "mepCount": 574,
-      "keywords": "2026/2939 calls on the vp/hr, the council and the member states to commit to a diplomatic initiative to establish a negotiated maritime safety arrangement for the red sea condemns the systematic violations of women’s rights in yemen, including restrictions on freedom of movement and gender-based violence regrets the delay in the presentation of a comprehensive eu middle east strategy and calls on the commission and the vp/hr to present it urgently, with the full involvement of parliament",
-      "twin": true,
-      "by": "The Left"
-    },
-    {
-      "id": "ep-2026-10-22-2026-2939-199480",
-      "sourceId": 199480,
-      "title": "Escalation of Houthi attacks and implications for regional security",
-      "subtitle": "RC-B10-0482/2026 – After § 9 – Am 7 — vote in plenary",
-      "date": "2026-10-22",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "RC-B10-0482/2026",
-      "committee": null,
-      "rollCalls": 9,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        178,
-        313,
-        81
-      ],
-      "mepCount": 572,
-      "keywords": "2026/2939 calls on the vp/hr, the council and the member states to commit to a diplomatic initiative to establish a negotiated maritime safety arrangement for the red sea condemns the systematic violations of women’s rights in yemen, including restrictions on freedom of movement and gender-based violence regrets the delay in the presentation of a comprehensive eu middle east strategy and calls on the commission and the vp/hr to present it urgently, with the full involvement of parliament",
-      "twin": true,
-      "by": "The Left"
-    },
-    {
-      "id": "ep-2026-10-22-2026-2939-199483",
-      "sourceId": 199483,
-      "title": "Escalation of Houthi attacks and implications for regional security",
-      "subtitle": "RC-B10-0482/2026 – After § 25 – Am 2/2 — vote in plenary",
-      "date": "2026-10-22",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "RC-B10-0482/2026",
-      "committee": null,
-      "rollCalls": 9,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        175,
-        390,
-        9
-      ],
-      "mepCount": 574,
-      "keywords": "2026/2939 calls on the vp/hr, the council and the member states to commit to a diplomatic initiative to establish a negotiated maritime safety arrangement for the red sea condemns the systematic violations of women’s rights in yemen, including restrictions on freedom of movement and gender-based violence regrets the delay in the presentation of a comprehensive eu middle east strategy and calls on the commission and the vp/hr to present it urgently, with the full involvement of parliament",
-      "twin": true,
-      "by": "PfE"
-    },
-    {
       "id": "ep-2026-10-22-a10-0104-2026-199380",
       "sourceId": 199380,
       "title": "Simplification of certain requirements and procedures for chemical products",
@@ -2650,7 +2421,7 @@
         "label": "Internal Market and Consumer Protection",
         "short": "Single Market"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -2758,7 +2529,6 @@
       ],
       "voteType": "Amendment",
       "aside": true,
-      "text": "B10-0468/2026",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Climate and Food Safety",
@@ -2774,7 +2544,6 @@
       ],
       "mepCount": 546,
       "keywords": "b10-0468/2026 calls on the commission to provide data regarding the expected decrease of eu fossil fuel demand and imports over the coming decades, in order to provide greater predictability calls for the eu to lead with good example and to set up a timeline, targets and a strategy for a cross-sectoral and economy-wide phase out of fossil fuels, complementing existing policies welcomes the eu’s and a number of eu member states’ exit from the energy charter treaty; calls on the member states who have not yet done so to move forward with their individual withdrawals",
-      "twin": true,
       "by": "ECR"
     },
     {
@@ -2838,7 +2607,6 @@
       "topics": [],
       "voteType": "Amendment",
       "aside": true,
-      "text": "RC-B10-0482/2026",
       "committee": null,
       "rollCalls": 9,
       "result": "rejected",
@@ -2850,7 +2618,6 @@
       ],
       "mepCount": 563,
       "keywords": "rc-b10-0482/2026 calls on the vp/hr, the council and the member states to commit to a diplomatic initiative to establish a negotiated maritime safety arrangement for the red sea condemns the systematic violations of women’s rights in yemen, including restrictions on freedom of movement and gender-based violence regrets the delay in the presentation of a comprehensive eu middle east strategy and calls on the commission and the vp/hr to present it urgently, with the full involvement of parliament",
-      "twin": true,
       "by": "The Left"
     },
     {
@@ -3505,323 +3272,6 @@
       "keywords": ""
     },
     {
-      "id": "ep-2026-10-08-2026-2624-198183",
-      "sourceId": 198183,
-      "title": "State of play of advancing EU-Africa trade and investment relations",
-      "subtitle": "B10-0435/2026 – After § 25 – Am 11 — vote in plenary",
-      "date": "2026-10-08",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Trade"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "B10-0435/2026",
-      "committee": {
-        "code": "INTA",
-        "label": "International Trade",
-        "short": "Trade"
-      },
-      "rollCalls": 10,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        109,
-        387,
-        92
-      ],
-      "mepCount": 588,
-      "keywords": "2026/2624 stresses that long-term, stable trade and investment relations must be mutually beneficial and constitute a win-win for all parties involved recalls that the eu has been a reliable partner that adheres to the international rules-based order, providing stability and predictability, which create a competitive advantage for its trade partners notes that several epas remain non-operational or only partially applied; calls on the commission to intensify political dialogue aimed at concluding mutually beneficial agreements and ensuring their swift implementation",
-      "twin": true,
-      "by": "The Left"
-    },
-    {
-      "id": "ep-2026-10-08-2026-2624-198184",
-      "sourceId": 198184,
-      "title": "State of play of advancing EU-Africa trade and investment relations",
-      "subtitle": "B10-0435/2026 – After § 29 – Am 8 — vote in plenary",
-      "date": "2026-10-08",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Trade"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "B10-0435/2026",
-      "committee": {
-        "code": "INTA",
-        "label": "International Trade",
-        "short": "Trade"
-      },
-      "rollCalls": 10,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        187,
-        386,
-        7
-      ],
-      "mepCount": 580,
-      "keywords": "2026/2624 stresses that long-term, stable trade and investment relations must be mutually beneficial and constitute a win-win for all parties involved recalls that the eu has been a reliable partner that adheres to the international rules-based order, providing stability and predictability, which create a competitive advantage for its trade partners notes that several epas remain non-operational or only partially applied; calls on the commission to intensify political dialogue aimed at concluding mutually beneficial agreements and ensuring their swift implementation",
-      "twin": true,
-      "by": "PfE"
-    },
-    {
-      "id": "ep-2026-10-08-2026-2624-198187",
-      "sourceId": 198187,
-      "title": "State of play of advancing EU-Africa trade and investment relations",
-      "subtitle": "B10-0435/2026 – § 30/2 — vote in plenary",
-      "date": "2026-10-08",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Trade"
-      ],
-      "voteType": "Part of the text",
-      "aside": true,
-      "text": "B10-0435/2026",
-      "committee": {
-        "code": "INTA",
-        "label": "International Trade",
-        "short": "Trade"
-      },
-      "rollCalls": 10,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        399,
-        150,
-        34
-      ],
-      "mepCount": 583,
-      "keywords": "2026/2624 stresses that long-term, stable trade and investment relations must be mutually beneficial and constitute a win-win for all parties involved recalls that the eu has been a reliable partner that adheres to the international rules-based order, providing stability and predictability, which create a competitive advantage for its trade partners notes that several epas remain non-operational or only partially applied; calls on the commission to intensify political dialogue aimed at concluding mutually beneficial agreements and ensuring their swift implementation",
-      "twin": true
-    },
-    {
-      "id": "ep-2026-10-08-2026-2624-198188",
-      "sourceId": 198188,
-      "title": "State of play of advancing EU-Africa trade and investment relations",
-      "subtitle": "B10-0435/2026 – After recital D – Am 1 — vote in plenary",
-      "date": "2026-10-08",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Trade"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "B10-0435/2026",
-      "committee": {
-        "code": "INTA",
-        "label": "International Trade",
-        "short": "Trade"
-      },
-      "rollCalls": 10,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        198,
-        367,
-        18
-      ],
-      "mepCount": 583,
-      "keywords": "2026/2624 stresses that long-term, stable trade and investment relations must be mutually beneficial and constitute a win-win for all parties involved recalls that the eu has been a reliable partner that adheres to the international rules-based order, providing stability and predictability, which create a competitive advantage for its trade partners notes that several epas remain non-operational or only partially applied; calls on the commission to intensify political dialogue aimed at concluding mutually beneficial agreements and ensuring their swift implementation",
-      "twin": true,
-      "by": "ECR"
-    },
-    {
-      "id": "ep-2026-10-08-2026-2790-197876",
-      "sourceId": 197876,
-      "title": "Upcoming EU anti-corruption strategy",
-      "subtitle": "B10-0423/2026 – § 7 – Am 9 — vote in plenary",
-      "date": "2026-10-08",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Rule of law"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "B10-0423/2026",
-      "committee": {
-        "code": "LIBE",
-        "label": "Civil Liberties, Justice and Home Affairs",
-        "short": "Civil Liberties"
-      },
-      "rollCalls": 14,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        83,
-        427,
-        71
-      ],
-      "mepCount": 581,
-      "keywords": "2026/2790 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls for additional resources for, and the general reinforcement of, the eppo to better address serious cross-border corruption affecting eu interests",
-      "twin": true,
-      "by": "The Left"
-    },
-    {
-      "id": "ep-2026-10-08-2026-2790-197877",
-      "sourceId": 197877,
-      "title": "Upcoming EU anti-corruption strategy",
-      "subtitle": "B10-0423/2026 – After § 7 – Am 10 — vote in plenary",
-      "date": "2026-10-08",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Rule of law"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "B10-0423/2026",
-      "committee": {
-        "code": "LIBE",
-        "label": "Civil Liberties, Justice and Home Affairs",
-        "short": "Civil Liberties"
-      },
-      "rollCalls": 14,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        163,
-        239,
-        185
-      ],
-      "mepCount": 587,
-      "keywords": "2026/2790 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls for additional resources for, and the general reinforcement of, the eppo to better address serious cross-border corruption affecting eu interests",
-      "twin": true,
-      "by": "The Left"
-    },
-    {
-      "id": "ep-2026-10-08-2026-2790-197887",
-      "sourceId": 197887,
-      "title": "Upcoming EU anti-corruption strategy",
-      "subtitle": "B10-0423/2026 – After § 19 – Am 4 — vote in plenary",
-      "date": "2026-10-08",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Rule of law"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "B10-0423/2026",
-      "committee": {
-        "code": "LIBE",
-        "label": "Civil Liberties, Justice and Home Affairs",
-        "short": "Civil Liberties"
-      },
-      "rollCalls": 14,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        198,
-        378,
-        12
-      ],
-      "mepCount": 588,
-      "keywords": "2026/2790 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls for additional resources for, and the general reinforcement of, the eppo to better address serious cross-border corruption affecting eu interests",
-      "twin": true,
-      "by": "PfE"
-    },
-    {
-      "id": "ep-2026-10-08-2026-2790-197891",
-      "sourceId": 197891,
-      "title": "Upcoming EU anti-corruption strategy",
-      "subtitle": "B10-0423/2026 – § 22/3 — vote in plenary",
-      "date": "2026-10-08",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Rule of law"
-      ],
-      "voteType": "Part of the text",
-      "aside": true,
-      "text": "B10-0423/2026",
-      "committee": {
-        "code": "LIBE",
-        "label": "Civil Liberties, Justice and Home Affairs",
-        "short": "Civil Liberties"
-      },
-      "rollCalls": 14,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        462,
-        115,
-        11
-      ],
-      "mepCount": 588,
-      "keywords": "2026/2790 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls for additional resources for, and the general reinforcement of, the eppo to better address serious cross-border corruption affecting eu interests",
-      "twin": true
-    },
-    {
-      "id": "ep-2026-10-08-2026-2790-197893",
-      "sourceId": 197893,
-      "title": "Upcoming EU anti-corruption strategy",
-      "subtitle": "B10-0423/2026 – § 24 — vote in plenary",
-      "date": "2026-10-08",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Rule of law"
-      ],
-      "voteType": "Part of the text",
-      "aside": true,
-      "text": "B10-0423/2026",
-      "committee": {
-        "code": "LIBE",
-        "label": "Civil Liberties, Justice and Home Affairs",
-        "short": "Civil Liberties"
-      },
-      "rollCalls": 14,
-      "result": "adopted",
-      "status": "verified",
-      "tally": [
-        407,
-        146,
-        36
-      ],
-      "mepCount": 589,
-      "keywords": "2026/2790 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls for additional resources for, and the general reinforcement of, the eppo to better address serious cross-border corruption affecting eu interests",
-      "twin": true
-    },
-    {
-      "id": "ep-2026-10-08-2026-2790-197895",
-      "sourceId": 197895,
-      "title": "Upcoming EU anti-corruption strategy",
-      "subtitle": "B10-0423/2026 – After § 27 – Am 13 — vote in plenary",
-      "date": "2026-10-08",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Rule of law"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "B10-0423/2026",
-      "committee": {
-        "code": "LIBE",
-        "label": "Civil Liberties, Justice and Home Affairs",
-        "short": "Civil Liberties"
-      },
-      "rollCalls": 14,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        57,
-        311,
-        216
-      ],
-      "mepCount": 584,
-      "keywords": "2026/2790 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls for additional resources for, and the general reinforcement of, the eppo to better address serious cross-border corruption affecting eu interests",
-      "twin": true,
-      "by": "The Left"
-    },
-    {
       "id": "ep-2026-10-08-2026-2790-197902",
       "sourceId": 197902,
       "title": "Upcoming EU anti-corruption strategy",
@@ -3834,7 +3284,6 @@
       ],
       "voteType": "Amendment",
       "aside": true,
-      "text": "B10-0423/2026",
       "committee": {
         "code": "LIBE",
         "label": "Civil Liberties, Justice and Home Affairs",
@@ -3850,40 +3299,7 @@
       ],
       "mepCount": 588,
       "keywords": "2026/2790 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls for additional resources for, and the general reinforcement of, the eppo to better address serious cross-border corruption affecting eu interests",
-      "twin": true,
       "by": "PfE"
-    },
-    {
-      "id": "ep-2026-10-08-b10-0423-2026-197899",
-      "sourceId": 197899,
-      "title": "Upcoming EU anti-corruption strategy",
-      "subtitle": "B10-0423/2026 – After § 34 – Am 14 — vote in plenary",
-      "date": "2026-10-08",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Rule of law"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "text": "B10-0423/2026",
-      "committee": {
-        "code": "LIBE",
-        "label": "Civil Liberties, Justice and Home Affairs",
-        "short": "Civil Liberties"
-      },
-      "rollCalls": 14,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        121,
-        261,
-        205
-      ],
-      "mepCount": 587,
-      "keywords": "b10-0423/2026 calls on the member states that have yet to join the eppo to do so without further delay urges the development of guidelines for efficient anti-corruption schemes in both the private and public sectors calls for additional resources for, and the general reinforcement of, the eppo to better address serious cross-border corruption affecting eu interests",
-      "twin": true,
-      "by": "The Left"
     },
     {
       "id": "ep-2026-10-08-b10-0424-2026-198051",
@@ -3972,7 +3388,6 @@
       ],
       "voteType": "Amendment",
       "aside": true,
-      "text": "B10-0435/2026",
       "committee": {
         "code": "INTA",
         "label": "International Trade",
@@ -3988,7 +3403,6 @@
       ],
       "mepCount": 582,
       "keywords": "b10-0435/2026 stresses that long-term, stable trade and investment relations must be mutually beneficial and constitute a win-win for all parties involved recalls that the eu has been a reliable partner that adheres to the international rules-based order, providing stability and predictability, which create a competitive advantage for its trade partners notes that several epas remain non-operational or only partially applied; calls on the commission to intensify political dialogue aimed at concluding mutually beneficial agreements and ensuring their swift implementation",
-      "twin": true,
       "by": "PfE"
     },
     {
@@ -4946,7 +4360,7 @@
         "label": "Internal Market and Consumer Protection",
         "short": "Single Market"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -5009,7 +4423,7 @@
         "label": "Security and Defence",
         "short": "Security and Defence"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -7174,7 +6588,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 3,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -7203,7 +6617,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7698,7 +7112,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7729,7 +7143,7 @@
         "label": "Internal Market and Consumer Protection",
         "short": "Single Market"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -7919,7 +7333,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -7951,7 +7365,7 @@
         "label": "Internal Market and Consumer Protection",
         "short": "Single Market"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -9247,7 +8661,7 @@
         "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
-      "rollCalls": 12,
+      "rollCalls": 1,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -9277,7 +8691,7 @@
         "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
-      "rollCalls": 1,
+      "rollCalls": 12,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -10386,7 +9800,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -10417,7 +9831,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -10651,7 +10065,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 17,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -10681,7 +10095,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 1,
+      "rollCalls": 17,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11549,7 +10963,7 @@
         "label": "Legal Affairs",
         "short": "Legal Affairs"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -11578,7 +10992,7 @@
         "label": "Legal Affairs",
         "short": "Legal Affairs"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -11608,7 +11022,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 3,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -11667,7 +11081,7 @@
         "label": "Civil Liberties, Justice and Home Affairs",
         "short": "Civil Liberties"
       },
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -12591,7 +12005,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -12622,7 +12036,7 @@
         "label": "International Trade",
         "short": "Trade"
       },
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -14034,7 +13448,7 @@
         "label": "Legal Affairs",
         "short": "Legal Affairs"
       },
-      "rollCalls": 3,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -14059,7 +13473,7 @@
       "voteType": "Provisional agreement",
       "text": "A10-0197/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15117,7 +14531,7 @@
         "label": "Industry, Research and Energy",
         "short": "Industry and Energy"
       },
-      "rollCalls": 3,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -15144,7 +14558,7 @@
       "voteType": "Provisional agreement",
       "text": "A10-0084/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 3,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15893,7 +15307,7 @@
         "label": "Environment, Climate and Food Safety",
         "short": "Environment"
       },
-      "rollCalls": 40,
+      "rollCalls": 1,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -15919,7 +15333,7 @@
       "voteType": "Commission proposal",
       "text": "A10-0223/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 40,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16446,7 +15860,7 @@
         "label": "Agriculture and Rural Development",
         "short": "Agriculture"
       },
-      "rollCalls": 5,
+      "rollCalls": 1,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -16472,7 +15886,7 @@
       "voteType": "Commission proposal",
       "text": "A10-0175/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 5,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18783,7 +18197,7 @@
         "label": "Industry, Research and Energy",
         "short": "Industry and Energy"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -18810,7 +18224,7 @@
       "voteType": "Provisional agreement",
       "text": "A10-0079/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -18842,7 +18256,7 @@
         "label": "Economic and Monetary Affairs",
         "short": "Economy"
       },
-      "rollCalls": 2,
+      "rollCalls": 1,
       "result": "rejected",
       "status": "verified",
       "tally": [
@@ -18868,7 +18282,7 @@
       "voteType": "Commission proposal",
       "text": "A10-0113/2025",
       "committee": null,
-      "rollCalls": 1,
+      "rollCalls": 2,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20621,7 +20035,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 16,
+      "rollCalls": 1,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -20651,7 +20065,7 @@
         "label": "Budgetary Control",
         "short": "Budget Control"
       },
-      "rollCalls": 1,
+      "rollCalls": 16,
       "result": "adopted",
       "status": "verified",
       "tally": [

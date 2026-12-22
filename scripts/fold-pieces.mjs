@@ -13,7 +13,8 @@
  * "Psychosocial risks, stress and mental health at work" adopted, and beside
  * it recommendation 16, part 3 of its annex, one of seventeen, adopted too.
  *
- * The importer would not make the second one today, so it goes. Nothing is lost
+ * The importer would not make the second one today, so it goes. The same where a
+ * text has nothing but pieces: one card, for the last of them. Nothing is lost
  * that the portal does not hold: --ids imports any roll-call by its number.
  *
  * And the number of roll-calls the text took that day belongs to the one vote
@@ -42,13 +43,17 @@ export function folded(records) {
     const said = function (record) { return voteLabel(record) || record.title; };
     const pieces = members.filter(function (record) { return isPiece(said(record)); });
     const whole = members.filter(function (record) { return !pieces.includes(record); });
-    if (members.length < 2 || !whole.length) return;
-    away.push(...pieces);
+    if (members.length < 2) return;
+    // Nothing but pieces: the last of them stands for the text, and once.
+    const stay = whole.length ? whole : [standsFor(pieces.map(function (record) {
+      return { label: said(record), number: record.sourceId, record: record };
+    })).record];
+    away.push(...pieces.filter(function (record) { return !stay.includes(record); }));
     const many = Math.max(...members.map(function (record) { return Number(record.rollCalls) || 1; }));
-    const one = standsFor(whole.map(function (record) {
+    const one = standsFor(stay.map(function (record) {
       return { label: said(record), number: record.sourceId, record: record };
     })).record;
-    whole.forEach(function (record) {
+    stay.forEach(function (record) {
       const count = record === one ? many : 1;
       if (count !== (Number(record.rollCalls) || 1)) counted.set(record, count);
     });
@@ -76,7 +81,7 @@ async function main() {
     record.rollCalls = many;
     await writeFile(path.join(DIR, files.get(record)), JSON.stringify(record, null, 2) + '\n', 'utf8');
   }
-  console.log(`${files.size} votes on file, ${away.length} on a piece of a text whose own vote of that day is there too; ` +
+  console.log(`${files.size} votes on file, ${away.length} on a piece of a text that has another card that day; ` +
     `${counted.size} with another number of roll-calls.`);
 }
 
