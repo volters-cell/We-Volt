@@ -76,7 +76,8 @@ paragraph — importing them all would bury the decisions that matter. `isFinalV
 `scripts/fetch-plenary.mjs` tells them apart, for the importer and the audit. Where a
 text had no other roll-call on a day, the last of them stands for it (`oneVotePerText`),
 marked as what it is, until the text's own vote comes on file: then
-`scripts/fold-pieces.mjs` takes it away again. `--all` imports everything. Where a text
+`scripts/fold-pieces.mjs` takes it away again, and writes to `data/reference/moved.json`
+which vote its old link leads to. `--all` imports everything. Where a text
 was voted on as a whole more than once in a day, each vote is a record, and how many
 roll-calls the text took is said on the one that settled it (`standsFor`,
 `scripts/lib/vote-types.mjs`).
