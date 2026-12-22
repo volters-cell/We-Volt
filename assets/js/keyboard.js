@@ -73,6 +73,7 @@
         e.preventDefault();
         if (searchInput) {
           searchInput.focus();
+          searchInput.select();
         }
         break;
       case 't':

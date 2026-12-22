@@ -11,10 +11,10 @@
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
   "procedure": {
-    "reference": "B9-0264/2022",
-    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0264/2022"
+    "reference": "B9-0263/2022",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0263/2022"
   },
-  "document": "B9-0264/2022",
+  "document": "B9-0263/2022",
   "summary": "",
   "outcome": {
     "result": "adopted",
@@ -2434,8 +2434,8 @@
       "role": "minutes"
     },
     {
-      "label": "Procedure file B9-0264/2022",
-      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0264/2022",
+      "label": "Procedure file for B9-0263/2022",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0263/2022",
       "role": "procedure"
     },
     {
@@ -2448,12 +2448,5 @@
   "topics": [
     "Hungary",
     "Rule of law"
-  ],
-  "whatItMeans": [
-    "Reiterates that the Member States are and remain the masters of the Treaties; calls for a reform of the EU towards a Europe that upholds the sovereignty and identity of our European nations and peoples"
-  ],
-  "whatItMeansFrom": {
-    "reference": "B9-0264/2022",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2022-0264_EN.html"
-  }
+  ]
 }

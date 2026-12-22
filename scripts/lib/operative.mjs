@@ -1,4 +1,4 @@
-/* What a resolution actually asks for, in the Parliament's own words.
+/* What a resolution actually asks for, in its own words.
  *
  *
  * A motion for a resolution is built of numbered operative paragraphs, each
@@ -17,9 +17,25 @@
 /* The verbs, strongest first. A resolution opens on throat-clearing —
    "Welcomes the Commission proposal", "Notes that" — and buries the demand
    at paragraph 9. Ranking by the verb rather than by position puts what the
-   Parliament asks for above what it observes, and it is a rule anybody can
-   apply to the same document and get the same three back. */
-const DEMANDS = ['Calls on', 'Urges', 'Demands', 'Requests', 'Insists', 'Instructs'];
+   text asks for above what it observes, and it is a rule anybody can apply to
+   the same document and get the same three back.
+
+   "Calls on" comes with words in the middle as well: "Calls, in this context,
+   on the Commission", "Calls once again for". "Calls attention to" is another
+   verb. */
+const VERBS = [
+  /^(?:calls(?!\s+(?:attention|into\s+question|to\s+mind)\b)(?:,?\s[^;:.]{1,40}?,?)?\s(?:on|upon|for)|urges|demands|requests|insists|instructs)\b/i,
+  /^(?:asks|invites|encourages|recommends|expects)\b/i,
+  /^(?:condemns|denounces|deplores|regrets|rejects|opposes|welcomes|supports|commends|expresses)\b/i,
+  /^(?:stresses|underlines|underscores|emphasises|highlights|notes|takes\s+note|recalls|considers|points\s+out|reiterates|reaffirms|believes|recognises|acknowledges)\b/i
+];
+/* "Strongly condemns", "Further calls on": the verb is the second word. */
+const HOW = /^(?:strongly|firmly|deeply|highly|fully|utterly|resolutely|unequivocally|categorically|vehemently|warmly|urgently|once\s+again|once\s+more|again|also|further|furthermore|moreover|additionally|likewise|equally|therefore|particularly|especially),?\s+/i;
+
+function rankOf(body) {
+  const text = body.replace(HOW, '');
+  return VERBS.findIndex(function (verbs) { return verbs.test(text); });
+}
 
 /* The formulas every resolution ends on, which say what the Parliament does
    with a text rather than what it wants done in the world. "Instructs its
@@ -48,22 +64,6 @@ const PROCEDURAL = [
 export function isProcedural(text) {
   return PROCEDURAL.some(function (pattern) { return pattern.test(String(text || '').trim()); });
 }
-const POSITIONS = ['Condemns', 'Deplores', 'Regrets', 'Welcomes', 'Supports', 'Rejects'];
-const OBSERVATIONS = ['Stresses', 'Underlines', 'Emphasises', 'Notes', 'Recalls',
-  'Considers', 'Points out', 'Takes note', 'Reiterates', 'Believes'];
-
-const ALL = [].concat(DEMANDS, POSITIONS, OBSERVATIONS);
-const OPENS = new RegExp('^(\\d{1,3})\\.\\s+(' + ALL.join('|') + ')\\b', 'i');
-
-function rank(text) {
-  const verb = (OPENS.exec(text) || [])[2] || '';
-  const found = function (list) {
-    return list.some(function (word) { return word.toLowerCase() === verb.toLowerCase(); });
-  };
-  if (found(DEMANDS)) return 0;
-  if (found(POSITIONS)) return 1;
-  return 2;
-}
 
 /* A bullet has to be readable at a glance, so a paragraph running to a
    half-page of conditions is not one. The Parliament writes plenty of those
@@ -83,24 +83,59 @@ export function isDangling(text) {
   return /:$/.test(body) || /\b(namely|as follows|the following)$/i.test(body);
 }
 
+/* And one that leans on the paragraph before it says nothing on its own
+   either: "Requests that the above prerequisites also apply to all new MPAs",
+   "Urges them to stop this practice". */
+const LEANS = /\b(?:the\s+above|above-?\s?mentioned|afore-?\s?mentioned|the\s+foregoing|the\s+said)\b/i;
+const SOMEBODY = /^\S+(?:\s+(?:on|upon|for))?\s+(?:it|them|him|her|this|these|those|such|the\s+latter|both)\b/i;
+
+export function leansOnAnother(text) {
+  const body = String(text || '').trim().replace(HOW, '');
+  return LEANS.test(body) || SOMEBODY.test(body);
+}
+
+/* Where the text that was voted begins and ends in its document.
+
+   A committee's report is the motion, then an explanatory statement, then the
+   opinions of other committees, and an opinion is numbered paragraphs opening
+   on the very same verbs. "Requests that the above prerequisites also apply to
+   all new MPAs" stood first under the vote on the EU's biodiversity strategy:
+   paragraph 21 of what the Committee on Fisheries would have liked to see in
+   it. The headings are in capitals, and listed once at the top as well.
+
+   A motion a group has tabled is all text and has none of them. */
+const BEGINS = /^(?:\d{1,2}\.\s*)?(?:(?:JOINT )?MOTION FOR A\b|DRAFT EUROPEAN PARLIAMENT\b|PROPOSAL FOR A EUROPEAN PARLIAMENT\b)/;
+const ENDS = /^(?:EXPLANATORY STATEMENT|SUMMARY OF FACTS|JUSTIFICATION|(?:DRAFT )?OPINION\b|POSITION IN THE FORM|AMENDMENTS? (?:OF|BY) THE COMMITTEE|LETTER\b|ANNEX\b|MINORITY\b|INFORMATION ON ADOPTION|FINAL VOTE|SUGGESTIONS\b|PROCEDURE\b)/;
+const NUMBERED = /^(\d{1,3})\.\s+(?=\S)/;
+
 export function operativeParagraphs(text) {
-  const lines = String(text || '').split('\n');
   const found = [];
   const seen = new Set();
-  lines.forEach(function (line) {
+  let inside = true;
+  let last = 0;
+  String(text || '').split('\n').forEach(function (line) {
     const trimmed = line.replace(/\s+/g, ' ').trim();
-    if (trimmed.length < SHORTEST || trimmed.length > LONGEST) return;
-    if (!OPENS.test(trimmed)) return;
-    const number = Number((OPENS.exec(trimmed) || [])[1]);
+    if (BEGINS.test(trimmed)) { inside = true; last = 0; return; }
+    if (ENDS.test(trimmed)) { inside = false; return; }
+    const numbered = NUMBERED.exec(trimmed);
+    if (!numbered) return;
+    // Counting from one again is another list, whatever stands over it.
+    const number = Number(numbered[1]);
+    if (number === 1 && last > 1) inside = false;
+    last = number;
+    if (!inside || trimmed.length < SHORTEST || trimmed.length > LONGEST) return;
+
     // Strip the paragraph number and the semicolon that ends it.
-    const body = trimmed.replace(/^\d{1,3}\.\s+/, '').replace(/\s*[;,.]\s*$/, '').trim();
-    if (!body || seen.has(body)) return;
+    const body = trimmed.replace(NUMBERED, '').replace(/\s*[;,.]\s*$/, '').trim();
+    const rank = rankOf(body);
+    if (rank < 0 || seen.has(body)) return;
     // What the Parliament does with the paper is not what the vote asks for.
     if (isProcedural(body)) return;
-    // Nor is the opening line of a list a thing anybody can read on its own.
-    if (isDangling(body)) return;
+    // Nor is the opening line of a list, or half of the paragraph before, a
+    // thing anybody can read on its own.
+    if (isDangling(body) || leansOnAnother(body)) return;
     seen.add(body);
-    found.push({ text: body, order: number, rank: rank(trimmed) });
+    found.push({ text: body, order: number, rank: rank });
   });
   return found;
 }
@@ -112,13 +147,19 @@ export function operativeParagraphs(text) {
    says as much as the 226-character paragraph three lines below it. Ranking by
    verb and then by length puts what it asks for first and, among those, the
    sentence that can be read without stopping. Still whole paragraphs: this
-   chooses between them, it does not cut any of them down. */
-export function bulletsFrom(text, howMany) {
-  const wanted = howMany || 3;
+   chooses between them, it does not cut any of them down.
+
+   With the number each has in the document, which is where a reader who wants
+   to check it will look. */
+export function quotesFrom(text, howMany) {
   return operativeParagraphs(text)
     .sort(function (a, b) {
       return a.rank - b.rank || a.text.length - b.text.length || a.order - b.order;
     })
-    .slice(0, wanted)
-    .map(function (item) { return item.text; });
+    .slice(0, howMany || 3)
+    .map(function (item) { return { text: item.text, paragraph: item.order }; });
+}
+
+export function bulletsFrom(text, howMany) {
+  return quotesFrom(text, howMany).map(function (item) { return item.text; });
 }

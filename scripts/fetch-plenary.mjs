@@ -45,6 +45,7 @@ import { idsOf, documentReference, votingIdOf, itemFinder, namesOf, outcomeOf, a
 import { currentTerm } from './lib/terms.mjs';
 import { voteRuleOf, settle } from './lib/majority.mjs';
 import { setAfter } from './lib/record.mjs';
+import { votedText } from './lib/voted-text.mjs';
 
 export { plainTitle, documentReference, votingIdOf, voteRuleOf, outcomeOf };
 
@@ -90,32 +91,6 @@ export function slug(value) {
 export function procedureReference(uri) {
   const match = String(uri || '').match(/proc\/(\d{4})-(\d{4})/);
   return match ? `${match[1]}/${match[2]}` : null;
-}
-
-/* The report a decision was taken on, read off its own label.
-
-   A ninth-term decision is labelled "A9-0018/2021 - Lara Wolters - Recital O/2
-   09/03/2021 16:47:58.618". It carries no field pointing at the vote-result
-   item that names the subject, and the item carries none pointing back — every
-   string on each side was compared against the other's keys, and nothing
-   matched. What both do carry is the report: the decision opens with its code,
-   and the item names it as a document. So the code is the join.
-
-   Wherever it falls in the label, not only at its head. An earlier version of
-   this looked only at the start, on the reasoning that a code written later
-   belongs to something the vote mentions rather than to the vote. 18 April
-   2023 disproved it: "Revision of the EU Emissions Trading System –
-   A9-0162/2022 – Peter Liese – Rejection – Am 682" and "A9-0162/2022 – Peter
-   Liese – Provisional agreement – Am 680" are the same file voted on twice,
-   and reading only the head gave the first of them no code at all. They then
-   grouped as two texts, and the day showed thirteen where the Parliament
-   decided ten.
-
-   The first code in the label, because that is the file being voted on; a
-   second one, where it appears, is a text this one refers to. */
-export function documentCode(label) {
-  const match = /([A-Z]+(?:-[A-Z]+)?\d{1,2}-\d{4}\/\d{4})/.exec(String(label || ''));
-  return match ? match[1] : null;
 }
 
 /* The subject the Parliament writes before the filing code.
@@ -263,11 +238,12 @@ export function buildRecord(decision, item, members, date, subject, code, rollCa
 
   // What the item's own label says of the majority, before settle() below.
   const rule = voteRuleOf(english(item && item.structuredLabel));
-  // The report, from the item where there is one and otherwise from the code
-  // the decision's own label opens with. This is what gives a ninth-term vote
-  // a procedure link at all.
-  const report = idsOf(item && item.based_on_a_realization_of).map(documentReference).find(Boolean) ||
-    code || null;
+  // The text voted on, by the decision's own label. This is what gives a
+  // ninth-term vote a procedure link at all. The item is only asked where the
+  // label names none, and only believed where it lists one text: under a debate
+  // it lists every group's motion (scripts/lib/voted-text.mjs).
+  const listed = new Set(idsOf(item && item.based_on_a_realization_of).map(documentReference).filter(Boolean));
+  const report = code || votedText(decisionTitle, date) || (listed.size === 1 ? [...listed][0] : null);
   const procedure = idsOf(item && item.inverse_consists_of).map(procedureReference).find(Boolean) || null;
 
   const votingId = votingIdOf(decision);
@@ -453,7 +429,7 @@ export async function sittingVotes(date, everyRollCall, only) {
 
   const rollCalls = decisions.filter(isRollCall).map(function (decision) {
     const label = english(decision.activity_label);
-    const code = documentCode(label);
+    const code = votedText(label, date);
     return {
       decision: decision,
       item: itemOf(decision, code),

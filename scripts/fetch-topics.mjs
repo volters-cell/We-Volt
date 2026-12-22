@@ -31,7 +31,8 @@ import path from 'node:path';
 import { get, getAll, english, lastSegment, isRollCall } from './lib/portal.mjs';
 import { documentPath } from './lib/portal.mjs';
 import { committeeOf, committeeName, committeeOn } from './lib/committees.mjs';
-import { documentCode, documentReference } from './fetch-plenary.mjs';
+import { documentReference } from './lib/published.mjs';
+import { textOf, votedText } from './lib/voted-text.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const DIR = 'data/decisions';
@@ -102,7 +103,7 @@ async function documentsOf(date) {
 
     decisions.forEach(function (decision) {
       const key = String(decision.notation_votingId || lastSegment(decision.activity_id));
-      const fromLabel = documentCode(english(decision.activity_label));
+      const fromLabel = votedText(english(decision.activity_label), date);
       if (fromLabel) { found.set(key, fromLabel); return; }
 
       const item = [].concat(decision.inverse_consists_of || [])
@@ -160,7 +161,7 @@ for (const name of files) {
   if (record.committee && !AGAIN) { already += 1; continue; }
 
   // The record's own reference where it is a document, the sitting otherwise.
-  const stated = record.document ||
+  const stated = textOf(record) ||
     (record.procedure && record.procedure.reference);
   const fromSitting = documentPath(stated)
     ? null

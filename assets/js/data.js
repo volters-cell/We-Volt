@@ -46,9 +46,11 @@
       country.mepGroups = country.mepGroups || [];
 
       const group = placeOn(member.groups, day) || member.group || 'NI';
+      // "-" where the Parliament's record names no party for that time.
+      const party = placeOn(member.parties, day) || member.party;
       country.meps.push({
         name: member.name,
-        party: placeOn(member.parties, day) || member.party || null,
+        party: party && party !== '-' ? party : null,
         photo: member.photo || null,
         group: group,
         vote: vote,
@@ -76,7 +78,7 @@
   }
 
   /* Where a member sat on a given day, from a history such as
-     [["2019-07-02", "ID"], ["2024-07-16", "PfE"]]. Only the members who have
+     [["2019-07-15", "ID"], ["2024-07-16", "PfE"]]. Only the members who have
      changed have one; for the others there is nothing to look up. */
   function placeOn(places, day) {
     if (!Array.isArray(places) || !places.length || !day) return null;

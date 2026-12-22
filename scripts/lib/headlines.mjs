@@ -240,7 +240,7 @@ const OPENINGS = [
   [/^proposal\s+for\s+a\s+decision\s+on\s+(?:the\s+)?/i, ''],
   [/^laying\s+down\s+(?:an?\s+|the\s+)?/i, ''],
   [/^regulation\s+(?=guidelines\s+for\b)/i, ''],
-  [/^MOTION\s+FOR\s+A\s+RESOLUTION\s+(?:on\s+)?(?:[Tt]he\s+)?/, ''],
+  [/^(?:JOINT\s+)?MOTION\s+FOR\s+A\s+RESOLUTION\s+(?:on\s+)?(?:[Tt]he\s+)?/, ''],
   [/^report\s+with\s+recommendations\s+to\s+the\s+commission\s+on\s+(?:the\s+)?/i, ''],
   [/^(?:an?\s+)?european\s+parliament\s+recommendation\s+to\s+.+?\s+(?:concerning(?:\s+on)?|on)\s+(?:the\s+)?/i, ''],
   [/^interim\s+report\s+on\s+the\s+(?:proposal\s+for\s+a|draft)\s+council\s+decision\s+on\s+the\s+conclusion\s*(?:,\s*on\s+behalf\s+of\s+the\s+(?:european\s+)?union\s*,)?\s+of\s+(?:an?\s+|the\s+)?/i, 'Interim report: '],
@@ -264,6 +264,8 @@ export function plainCharacters(text) {
     .replace(/\u2011/g, '-')
     .replace(/\b(?:RC[–-])?([A-Z]{1,2}\d{1,2})[–-](\d{4}\/\d{4})\b/g, function (code) { return code.replace(/–/g, '-'); })
     .replace(/([a-z])`(s)\b/g, '$1’$2')
+    // "COVID---19".
+    .replace(/(\w)-{2,}(?=\w)/g, '$1-')
     .replace(/\s+/g, ' ').trim();
 }
 
@@ -329,7 +331,7 @@ export function headline(title, options) {
   for (const [opening, instead] of OPENINGS) {
     const rest = text.replace(opening, '');
     // "MOTION FOR A RESOLUTION on Egypt" is about Egypt.
-    if (rest === text || rest.length < (/^MOTION\b/.test(text) ? 4 : 12)) continue;
+    if (rest === text || rest.length < (/^(?:JOINT\s+)?MOTION\b/.test(text) ? 4 : 12)) continue;
     text = instead ? instead + rest : capital(rest.replace(/^on\s+/i, ''));
     if (/^report\s/i.test(title)) text = text.replace(/[’”'"]$/, '');
     break;

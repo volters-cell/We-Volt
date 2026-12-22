@@ -89,11 +89,12 @@ export function outcomeOf(decision) {
    A paragraph of the original text, voted apart, has no author of its own.
    And a name this does not know leaves the whole list out, and is remembered
    for the log: a list with somebody missing would be wrong. */
+const ORIGINAL = /^(?:original text|texte original|originaltexten|originaltext|pôvodný text|eredeti szöveg|pierwotny tekst|testo originale|texto original)$/i;
 const GROUPS = new Set(['EPP', 'S&D', 'PfE', 'ECR', 'Renew', 'Greens/EFA', 'The Left', 'ESN', 'NI', 'ID']);
 export const unknownAuthors = new Map();
 
 function author(name) {
-  if (/^(?:(?:more than |at least |plus de )?\d+ )?(?:members?|deputies|députés?)$/i.test(name)) return 'Members';
+  if (/^(?:(?:more than |at least |plus de )?\d+ )?(?:members?|meps?|deputies|députés?)$/i.test(name)) return 'Members';
   if (/^(?:(?:lead|responsible) )?(?:committee|commission)(?: responsible| compétente)?$/i.test(name)) return 'committee';
   if (/^rapporteure?s?$/i.test(name)) return 'rapporteur';
   const letters = name.replace(/\s+committee$/i, '');
@@ -107,9 +108,14 @@ export function authorsOf(decision) {
   const heading = english(decision && decision.headingLabel).replace(/\s+/g, ' ').trim();
   const motion = /^(?:(?:joint )?motion for a resolution|proposition de résolution(?: commune)?)\b.*\(([^()]+)\)$/i.exec(heading);
   const said = own || (motion ? motion[1] : '');
-  if (!said || /^(?:original text|texte original)$/i.test(said.trim())) return null;
+  if (!said || ORIGINAL.test(said.trim())) return null;
   const names = said.split(/\s*[,;\n]\s*|\s+(?:and|et)\s+/).map(function (name) { return name.replace(/[\s:.]+$/, '').trim(); }).filter(Boolean);
-  const known = names.map(author);
+  let known = names.map(author);
+  // "The Left Verts/ALE Renew", without the commas.
+  if (names.length === 1 && known[0] === null) {
+    const marks = said.match(/The Left|Verts\/ALE|Greens\/EFA|S&D|[A-Z]{2,3}\b|Renew|PfE/g) || [];
+    if (marks.join('') === said.replace(/\s+/g, ' ').split(' ').join('').replace('TheLeft', 'The Left')) known = marks.map(author);
+  }
   if (!known.length || known.includes(null)) {
     // "eredeti szöveg", where the English is missing, is the original text again.
     if (englishOnly(decision.responsible_organization_label) || motion) {

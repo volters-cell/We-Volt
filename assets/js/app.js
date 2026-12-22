@@ -281,7 +281,8 @@
    'mep-results', 'decision-section', 'back-to-votes', 'session-list',
    'roll', 'roll-bar', 'roll-summary', 'roll-count', 'roll-body', 'roll-name',
    'roll-group', 'roll-country', 'roll-position', 'roll-reset', 'member-section', 'member-name', 'member-group',
-   'member-country', 'member-summary', 'member-totals', 'member-votes', 'member-filter',
+   'member-country', 'member-summary', 'member-past', 'member-totals', 'member-votes', 'member-filter',
+   'member-link', 'member-list', 'member-show',
    'member-count', 'back-from-member', 'map-back', 'brand-home',
    'compare-open', 'compare-picker', 'compare-search', 'compare-results', 'compare-with-name',
    'compare-picker-note', 'compare-section', 'compare-title', 'compare-people', 'compare-score',
@@ -694,10 +695,10 @@
     let note = '';
     if (country && now.length > country.seats) {
       note = '<p class="seat-note">' + now.length + ' people have held ' +
-        esc(country.name) + '’s ' + country.seats + ' seats in this Parliament — a seat ' +
+        esc(Panel.ofCountry(country.name)) + ' ' + country.seats + ' seats in this Parliament — a seat ' +
         'that changes hands has more than one holder.</p>';
     } else if (country && now.length && now.length < country.seats) {
-      note = '<p class="seat-note">' + now.length + ' of ' + esc(country.name) + '’s ' +
+      note = '<p class="seat-note">' + now.length + ' of ' + esc(Panel.ofCountry(country.name)) + ' ' +
         country.seats + ' seats have a member on record here.</p>';
     }
 
@@ -818,8 +819,54 @@
   function memberKeep() {
     return state.member && {
       id: String(state.member.id), name: state.member.name,
-      limit: memberLimit, filter: dom['member-filter'].value
+      limit: memberLimit, filter: dom['member-filter'].value, show: memberShow
     };
+  }
+
+  /* A real page, m/<id>/, so a preview of the link shows who it is about
+     (scripts/lib/member-pages.mjs). "#/mep/<id>" opens too. */
+  function memberUrl(id) {
+    const path = location.pathname.replace(/index\.html$/, '');
+    return location.origin + path + 'm/' + id + '/';
+  }
+
+  // "July 2024", out of a day.
+  function monthOf(day) {
+    return Data.formatDate(day).replace(/^\d+\s+/, '');
+  }
+
+  /* How many votes, and from when to when. Votes cast: the ones a member is
+     only known to have missed are in the list and not in this number. */
+  function memberSpan(member) {
+    const totals = member.totals;
+    const cast = plural(totals.for + totals.against + totals.abstain, 'vote') + ' here';
+    if (!member.since) return cast + '.';
+    const from = monthOf(member.since);
+    if (!member.former) return cast + ' since ' + from + '.';
+    const to = monthOf(member.until);
+    return cast + (from === to ? ' in ' + from : ' from ' + from + ' to ' + to) +
+      '. No longer in the Parliament.';
+  }
+
+  /* "Identity and Democracy (ID) until July 2024, then PfE": where a member sat
+     before, for the few who changed. The month is the last one in the old
+     place. ID in full, because it has ended and no filter names it any more. */
+  function pastWords(places) {
+    const named = function (name) {
+      if (name === 'NI') return 'no group';
+      if (name === '-') return 'none named';
+      return name === 'ID' && window.Groups ? Groups.name(name) + ' (ID)' : name;
+    };
+    let before = '';
+    return places.map(function (place, at) {
+      const next = places[at + 1];
+      if (!next) return 'then ' + named(place[1]);
+      const last = monthOf(new Date(Date.parse(next[0]) - 864e5).toISOString().slice(0, 10));
+      // A day or two between two parties, and both "until November 2023".
+      if (last === before) return '';
+      before = last;
+      return named(place[1]) + ' until ' + last;
+    }).filter(Boolean).join(', ');
   }
 
   // Says whether it was shown: the reader may have gone elsewhere meanwhile.
@@ -832,6 +879,7 @@
     if (!member) return false;
     const keep = options && options.keep;
     memberLimit = (keep && keep.limit) || MEMBER_PAGE;
+    memberShow = (keep && keep.show) || 'all';
     dom['member-filter'].value = (keep && keep.filter) || '';
     state.member = member;
     state.decision = null;
@@ -868,19 +916,31 @@
     }
     if (dom['member-party']) {
       const label = member.party
-        ? member.party + (member.partyShort && member.partyShort !== member.party
+        ? member.party + (member.partyShort && !member.party.includes(member.partyShort)
             ? ' (' + member.partyShort + ')' : '')
         : '';
       dom['member-party'].textContent = label;
       dom['member-party'].hidden = !label;
     }
-    dom['member-summary'].textContent = 'Every vote this member has cast in the ' +
-      'records held here.';
+    dom['member-summary'].textContent = memberSpan(member);
+    if (dom['member-past']) {
+      const past = [['Political group', member.groups], ['National party', member.parties]]
+        .filter(function (row) { return row[1] && row[1].length > 1; });
+      dom['member-past'].innerHTML = past.map(function (row) {
+        return '<span>' + row[0] + ': ' + esc(pastWords(row[1])) + '.</span>';
+      }).join(' ');
+      dom['member-past'].hidden = !past.length;
+    }
+    if (dom['member-link']) dom['member-link'].setAttribute('data-copy', memberUrl(member.id));
 
-    dom['member-totals'].innerHTML = ['for', 'against', 'abstain', 'absent'].map(function (key) {
-      return '<div class="tally-cell tally-' + key + '">' +
+    // The three ways to vote. Not a fourth for "did not vote": who was missing
+    // is on record for some votes only, and the number would read as how often
+    // they were away.
+    dom['member-totals'].innerHTML = ['for', 'against', 'abstain'].map(function (key) {
+      return '<button type="button" class="tally-cell tally-' + key + '" data-show="' + key + '">' +
         '<span class="tally-number">' + Number(member.totals[key] || 0).toLocaleString('en-GB') + '</span>' +
-        '<span class="tally-label">' + esc(Panel.VOTE_LABEL[key]) + '</span></div>';
+        '<span class="tally-label">' + esc(Panel.VOTE_LABEL[key]) +
+        '<span class="visually-hidden">: show these votes</span></span></button>';
     }).join('');
 
     renderMemberVotes();
@@ -917,10 +977,16 @@
       });
       map.setSelected(member.country);
     }
-    dom['map-hint'].textContent = member.name + ' sits for ' + country.name + '. ' +
+    dom['map-hint'].textContent = member.name + sitsFor(member) + '. ' +
       'Click any country for its MEPs.';
     dom.legend.innerHTML = '';
     return true;
+  }
+
+  // " sits for the Netherlands", or " sat for" where they have left.
+  function sitsFor(member) {
+    const country = statesByCode[member.country] || { name: member.country };
+    return (member.former ? ' sat for ' : ' sits for ') + Panel.withArticle(country.name);
   }
 
   /* In a member's list and in a comparison: what they voted on, where it was
@@ -945,29 +1011,60 @@
   const MEMBER_PAGE = 300;
   let memberLimit = MEMBER_PAGE;
 
+  // Which of their votes the list shows, as in a comparison.
+  let memberShow = 'all';
+  const MEMBER_SHOW = [
+    ['all', 'All', ''],
+    ['for', 'In favour', ' in favour'],
+    ['against', 'Against', ' against'],
+    ['abstain', 'Abstained', ' where they abstained'],
+    ['absent', 'Did not vote', ' they did not take part in']
+  ];
+
   function renderMemberVotes() {
     const member = state.member;
     if (!member) return;
     const filter = dom['member-filter'].value.trim();
     const test = Finder.finder(filter, { strict: true });
+    let waiting = false;
 
-    const rows = member.votes.map(function (entry) {
-      return { record: bySourceId[entry[0]], position: entry[1], meant: entry[2] };
+    const base = member.votes.map(function (entry) {
+      return { record: bySourceId[entry[0]], position: POSITIONS[entry[1]], meant: POSITIONS[entry[2]] };
     }).filter(function (row) {
+      if (!row.record) waiting = true;
       return row.record && (!filter || test(searchText(row.record)));
     });
+    const shows = function (show) {
+      return show === 'all' ? base : base.filter(function (row) { return row.position === show; });
+    };
 
-    dom['member-count'].textContent = rows.length.toLocaleString('en-GB') + ' vote' + (rows.length === 1 ? '' : 's') +
-      (filter ? ' matching “' + filter + '”' : '');
+    // A way of voting they never used is not offered.
+    if (dom['member-show']) {
+      dom['member-show'].innerHTML = MEMBER_SHOW.filter(function (option) {
+        return option[0] === 'all' || member.totals[option[0]];
+      }).map(function (option) {
+        return '<button type="button" data-show="' + option[0] + '" aria-pressed="' +
+          (memberShow === option[0]) + '">' + option[1] + ' <span class="compare-show-count">' +
+          shows(option[0]).length.toLocaleString('en-GB') + '</span></button>';
+      }).join('');
+    }
+
+    const rows = shows(memberShow);
+    const said = (MEMBER_SHOW.find(function (option) { return option[0] === memberShow; }) || MEMBER_SHOW[0])[2];
+    dom['member-count'].textContent = plural(rows.length, 'vote') + said +
+      (filter ? ', matching “' + filter + '”' : '') +
+      (waiting && loadingTerms.size ? ' · loading the previous Parliament’s votes…' : '') +
+      (memberShow === 'absent' ? '. Who was missing is on record for some votes only, so this is not ' +
+        'how often they were away.' : '');
 
     const LIMIT = memberLimit;
     dom['member-votes'].innerHTML = rows.slice(0, LIMIT).map(function (row) {
-      const key = POSITIONS[row.position];
+      const key = row.position;
       return '<li><button type="button" class="member-vote" data-id="' + esc(row.record.id) + '">' +
         '<span class="mv-title">' + esc(row.record.title) + '</span>' +
         '<span class="vote-pill vote-' + key + '">' + esc(Panel.VOTE_LABEL[key]) + '</span>' +
         '<span class="mv-date">' + votedOn(row.record) + esc(Data.formatDate(row.record.date)) +
-          meantOn(key, POSITIONS[row.meant]) + '</span>' +
+          meantOn(key, row.meant) + '</span>' +
         '<span class="result result-' + esc(row.record.result) + '">' +
         esc(RESULT_LABEL[row.record.result] || row.record.result) + '</span>' +
         '</button></li>';
@@ -975,7 +1072,22 @@
       ? '<li class="compare-page"><button type="button" class="compare-more-votes">Show ' +
         Math.min(MEMBER_PAGE, rows.length - LIMIT).toLocaleString('en-GB') + ' more</button> ' +
         '<span>' + (rows.length - LIMIT).toLocaleString('en-GB') + ' older not shown yet</span></li>'
-      : '');
+      : '') + (!rows.length && !waiting ? '<li class="feed-empty">No vote here. Try “All”, or other words.</li>' : '');
+  }
+
+  // Shows one way of voting in the list, from the number above it or from the
+  // buttons over the list itself.
+  function showMemberVotes(show, fromAbove) {
+    if (!dom['member-show']) return;
+    memberShow = show;
+    memberLimit = MEMBER_PAGE;
+    renderMemberVotes();
+    dom['member-votes'].scrollTop = 0;
+    const pressed = dom['member-show'].querySelector('[aria-pressed="true"]');
+    if (pressed) pressed.focus({ preventScroll: true });
+    if (fromAbove) {
+      dom['member-list'].scrollIntoView({ block: 'start', behavior: REDUCED.matches ? 'auto' : 'smooth' });
+    }
   }
 
   /* ----------------------------------------------------------- two members
@@ -1173,9 +1285,10 @@
       });
       map.setSelected(null);
     }
-    dom['map-hint'].textContent = a.country === b.country
-      ? 'Both sit for ' + nameOf(a.country) + '.'
-      : a.name + ' sits for ' + nameOf(a.country) + ', ' + b.name + ' for ' + nameOf(b.country) + '.';
+    dom['map-hint'].textContent = a.country !== b.country
+      ? a.name + sitsFor(a) + ', ' + b.name + sitsFor(b) + '.'
+      : (a.former || b.former ? 'Both were elected in ' : 'Both sit for ') +
+        Panel.withArticle(nameOf(a.country)) + '.';
     dom['map-hint'].textContent += ' Click any country for its MEPs.';
     dom.legend.innerHTML = '';
 
@@ -1196,7 +1309,8 @@
       '</button>' +
       (member.party ? '<span class="compare-party">' + esc(member.party) + '</span>' : '') +
       '<span class="compare-group">' + (window.Groups ? Groups.swatch(member.group) : '') +
-        '<span>' + esc(member.group) + ' · ' + esc(country.name) + '</span></span>' +
+        '<span>' + esc(member.group) + '</span></span>' +
+      '<span class="compare-country">' + esc(country.name) + '</span>' +
       (side === 'b' ? '<button type="button" class="compare-change">Change</button>' : '') +
     '</div>';
   }
@@ -1391,13 +1505,6 @@
       closeScreen();
       return;
     }
-    const link = target.closest('#compare-link');
-    if (link) {
-      if (event.metaKey || event.ctrlKey || event.shiftKey) return;
-      event.preventDefault();
-      copyLink(link);
-      return;
-    }
     if (target.closest('.compare-change')) {
       changeCompare();
       return;
@@ -1502,6 +1609,16 @@
     const top = box.getBoundingClientRect().top;
     // At once: a page still gliding when the next letter comes stops halfway.
     if (top < 0 || top > 60) box.scrollIntoView({ block: 'start', behavior: 'instant' });
+  }
+
+  /* The header's own way to the box. What is open stays open, and what was
+     typed is selected, so the next word replaces it. */
+  if (document.getElementById('header-search')) {
+    document.getElementById('header-search').addEventListener('click', function () {
+      dom['search-input'].focus({ preventScroll: true });
+      dom['search-input'].select();
+      liftSearch();
+    });
   }
 
   /* ------------------------------------------------------- plenary sessions */
@@ -1897,7 +2014,8 @@
     let said;
     if (items.length) {
       said = plural(items.length, 'vote') + (items.length === 1 ? ' matches ' : ' match ') + what +
-        (also.length ? ' · also searched: ' + also.join(', ') : '') +
+        (also.length ? ' · also searched: ' + (also.length > 4
+          ? also.slice(0, 3).join(', ') + ' and ' + (also.length - 3) + ' more' : also.join(', ')) : '') +
         (found.waiting ? ' · still loading the previous Parliament’s votes…' : '');
     } else if (found.waiting) {
       said = 'Searching…';
@@ -1982,13 +2100,13 @@
     return item.needs ? '<span class="card-rule">' + esc(item.needs) + ' needed</span>' : '';
   }
 
-  /* What the vote asks for, in the Parliament's own sentences.
+  /* What the vote asks for, in the text's own sentences.
 
      Three operative paragraphs lifted whole out of the text that was voted —
      "Calls on Member States to maintain their ports open to NGO vessels" —
      with their number and closing semicolon taken off and nothing else
-     touched. The document they came from is named and linked beside them, so
-     a reader can check every word against it in one click.
+     touched. The document they came from is named and linked beside them, with
+     the numbers, so a reader can check every word against it.
 
      It says whose words they are, in the open, because a reader arriving at
      three tidy bullets under a heading has every reason to assume a person or
@@ -2001,15 +2119,13 @@
       ? '<a href="' + esc(from.url) + '" rel="noopener noreferrer">' +
           esc(from.reference || 'the text') + '</a>'
       : esc(from.reference || 'the text');
-    // The quotes are from the text. Where the vote was on one amendment to it,
-    // or on putting it off, "it" would be something else.
-    return '<p class="asks-head">' + (decision.aside ? 'What the whole text asks for' : 'What it asks for') +
-        ', in the Parliament’s words</p>' +
+    const said = Voted.quoted(asks, from, decision.aside);
+    return '<p class="asks-head">' + said.head + '</p>' +
       '<ul class="asks-list">' +
         asks.map(function (line) { return '<li>' + esc(line) + '</li>'; }).join('') +
       '</ul>' +
-      '<p class="asks-note">Quoted from ' + cite +
-        ', which says more than these lines. Each is a whole paragraph; this site does not rewrite them.</p>';
+      '<p class="asks-note">Quoted from ' + cite + (said.where ? ', ' + said.where : '') +
+        '. Each is a whole paragraph, word for word; the text says more than these lines.</p>';
   }
 
   /* The cost layer is data-driven: it appears when a decision carries sourced
@@ -3314,7 +3430,7 @@
     // would write down; the site's own share menu drops it too.
     const path = location.pathname.replace(/index\.html$/, '');
     const id = shortId(state.decision);
-    if (!id) return location.origin + path + location.search;
+    if (!id) return location.origin + path + location.search + (code ? '#/' + code : '');
     return location.origin + path + location.search + 'v/' + id + '/' + (code ? '#' + code : '');
   }
 
@@ -3852,6 +3968,14 @@
     // "#/compare/256990/197400": two members side by side.
     if (parts[0] === 'compare' && /^\d{1,9}$/.test(parts[1] || '') && /^\d{1,9}$/.test(parts[2] || '')) {
       return { compare: [parts[1], parts[2]], decisionId: null, code: null };
+    }
+    // "#/mep/197400": one member's page.
+    if (parts[0] === 'mep' && /^\d{1,9}$/.test(parts[1] || '')) {
+      return { member: parts[1], decisionId: null, code: null };
+    }
+    // "#/DE": a country, with no vote open.
+    if (/^[a-z]{2}$/i.test(parts[0] || '') && statesByCode[parts[0].toUpperCase()]) {
+      return { decisionId: null, code: parts[0].toUpperCase() };
     }
     return {
       decisionId: resolveId(parts[0]),
@@ -4433,6 +4557,8 @@
       if (route.compare) {
         await needMembers();
         await showCompare(route.compare[0], route.compare[1]);
+      } else if (route.member) {
+        await showMember(route.member);
       } else {
         await loadDecision(route.decisionId, route.code);
       }
@@ -4611,6 +4737,14 @@
       dom['member-filter'].addEventListener('input', function () {
         memberLimit = MEMBER_PAGE;
         renderMemberVotes();
+      });
+      // The numbers at the top, and the buttons over the list, choose which of
+      // their votes it shows.
+      [['member-totals', true], ['member-show', false]].forEach(function (place) {
+        if (dom[place[0]]) dom[place[0]].addEventListener('click', function (event) {
+          const button = event.target.closest('[data-show]');
+          if (button) showMemberVotes(button.getAttribute('data-show'), place[1]);
+        });
       });
 
       // Comparing two members. Guarded like the search button: an older
@@ -4802,6 +4936,8 @@
         if (next.compare) {
           await needMembers();
           await showCompare(next.compare[0], next.compare[1]);
+        } else if (next.member) {
+          await showMember(next.member);
         } else if (next.decisionId !== current) {
           await loadDecision(next.decisionId, next.code);
         } else if (next.code !== state.country) {

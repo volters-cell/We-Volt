@@ -11,10 +11,10 @@
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
   "procedure": {
-    "reference": "B9-0234/2022",
-    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0234/2022"
+    "reference": "B9-0230/2022",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0230/2022"
   },
-  "document": "B9-0234/2022",
+  "document": "B9-0230/2022",
   "summary": "",
   "whatItMeans": [],
   "outcome": {
@@ -2413,8 +2413,8 @@
       "role": "minutes"
     },
     {
-      "label": "Procedure file B9-0234/2022",
-      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0234/2022",
+      "label": "Procedure file for B9-0230/2022",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0230/2022",
       "role": "procedure"
     },
     {

@@ -554,7 +554,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* Skip link for keyboard users */
 .skip-link {
   position: absolute;
-  top: -40px;
+  top: -4rem;
   left: 0;
   background: var(--eu-blue);
   color: white;
@@ -572,6 +572,22 @@ a:hover { text-decoration-thickness: 2px; }
 /* On a phone the header ran to a third of the screen. It is two rows now: the
    brand with the two controls beside it, then the plenary dates and the About
    link along the bottom in small type. */
+/* Too narrow for one row: the name and the two controls on the first, the
+   plenary, the way to the data and the way to the search on the second. */
+@media (max-width: 62rem) {
+  .header-tools { order: 1; margin-left: auto; }
+  .header-meta {
+    order: 2;
+    width: 100%;
+    margin: 0;
+    text-align: left;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: flex-start;
+    gap: .1rem 1rem;
+  }
+}
 @media (max-width: 40rem) {
   .site-header {
     padding: .7rem 1rem;
@@ -582,19 +598,7 @@ a:hover { text-decoration-thickness: 2px; }
   .brand-mark { width: 26px; height: 26px; border-width: 2px; }
   .brand-name { font-size: 1.02rem; }
   .brand-tagline { font-size: .74rem; line-height: 1.35; }
-  .header-tools { order: 1; margin-left: auto; }
-  .header-meta {
-    order: 2;
-    width: 100%;
-    margin: 0;
-    text-align: left;
-    font-size: .73rem;
-    flex-direction: row;
-    flex-wrap: wrap;
-    align-items: baseline;
-    justify-content: flex-start;
-    gap: .1rem .7rem;
-  }
+  .header-meta { font-size: .73rem; column-gap: .7rem; }
 }
 #header-plenary { color: var(--ink-soft); font-weight: 500; }
 
@@ -704,7 +708,7 @@ main {
 }
 .chip-sample { background: color-mix(in srgb, var(--eu-gold) 22%, var(--surface)); border-color: var(--eu-gold); color: var(--ink); }
 
-#decision-title, .opening-title {
+#decision-title, .opening-title, #member-name {
   font-family: var(--serif);
   font-size: clamp(1.5rem, 2.6vw, 2rem);
   line-height: 1.15;
@@ -774,6 +778,11 @@ main {
 .tally-against { border-top-color: var(--vote-against); }
 .tally-abstain { border-top-color: var(--vote-abstain); }
 .tally-absent { border-top-color: var(--vote-absent); }
+/* A member's totals: each takes the reader to those votes in the list. */
+#member-totals { grid-template-columns: repeat(3, 1fr); margin-top: .9rem; }
+button.tally-cell { font: inherit; color: inherit; border-width: 3px 0 0; border-style: solid; cursor: pointer; }
+button.tally-cell:hover { background: var(--surface-sunken); }
+button.tally-cell:hover .tally-label { color: var(--ink); text-decoration: underline; }
 .tally-number { display: block; font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; }
 .tally-label { display: block; font-size: .72rem; color: var(--ink-faint); }
 
@@ -1146,15 +1155,18 @@ tbody tr.is-dimmed { opacity: .35; }
    anything paints; app.js takes it off as it fills the card's place. */
 .opening { display: none; }
 [data-opening] .opening { display: block; }
-[data-opening="vote"] .opening-pair, [data-opening="compare"] .opening-vote { display: none; }
+[data-opening="vote"] .opening-pair, [data-opening="vote"] .opening-one,
+[data-opening="compare"] .opening-vote, [data-opening="compare"] .opening-one,
+[data-opening="member"] .opening-vote, [data-opening="member"] .opening-pair { display: none; }
+[data-opening="member"] .opening-faces { justify-content: flex-start; }
 [data-opening] .intro { display: none; }
 [data-opening="vote"] .layer-tabs[hidden] { display: flex !important; }
 [data-opening="vote"] .map-hint { display: none; }
-[data-opening="compare"] .map-hint, [data-opening] .legend,
+[data-opening="compare"] .map-hint, [data-opening="member"] .map-hint, [data-opening] .legend,
 [data-opening="vote"] .panel-empty { visibility: hidden; }
 [data-opening="vote"] .panel-empty > :not(h2) { display: none; }
 [data-opening="vote"] .panel-empty h2 { margin: 0; font: inherit; font-size: .9rem; }
-[data-opening="compare"] #country-panel { display: none; }
+[data-opening="compare"] #country-panel, [data-opening="member"] #country-panel { display: none; }
 .opening-title { font-weight: 700; }
 .opening .back-to-votes { text-decoration: none; }
 [data-opening="compare"] .opening .decision-meta { min-height: 2.75rem; margin: 0; }
@@ -1421,6 +1433,19 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
 
 .header-about { font-weight: 600; }
 
+/* The way to the search box where the page is one column (index.html). */
+.header-search { display: none; }
+@media (max-width: 62rem) {
+  .header-search {
+    display: inline-block; margin-left: auto; padding: 0;
+    font: inherit; font-weight: 600; color: var(--focus);
+    background: none; border: 0; cursor: pointer;
+  }
+  .header-search svg { margin-right: .3rem; vertical-align: -.1em; }
+  .header-search span { text-decoration: underline; text-underline-offset: .2em; }
+}
+@media (max-width: 22rem) { .header-search svg { display: none; } }
+
 .chip-planned {
   background: transparent;
   border: 1px dashed var(--line-strong);
@@ -1545,12 +1570,23 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
 /* The top of a member's record: the face beside the name, the party under it. */
 .member-head { display: flex; gap: 1rem; align-items: flex-start; }
 .member-head-words { min-width: 0; flex: 1; }
-.member-head h2 { margin-top: 0; }
-.member-party {
-  margin: .1rem 0 .4rem;
-  font-weight: 600;
-  color: var(--ink-soft);
+/* On a phone the way back and the link share the first row, as they do in a
+   comparison; the group and the country have the second. */
+.member-meta { margin-bottom: .8rem; }
+@media (max-width: 40rem) {
+  .member-meta {
+    display: grid; gap: .1rem .5rem;
+    grid-template: "back back link" auto "group country country" auto / auto minmax(0, 1fr) auto;
+  }
+  #back-from-member { grid-area: back; justify-self: start; }
+  #member-link { grid-area: link; }
+  #member-group { grid-area: group; }
+  #member-country { grid-area: country; }
 }
+.member-party { margin: 0 0 .3rem; font-weight: 600; color: var(--ink-soft); }
+.member-summary, .member-past { margin: 0 0 .3rem; font-size: .88rem; line-height: 1.45; color: var(--ink-soft); }
+.member-past { color: var(--ink-faint); }
+.member-past span { display: block; }
 
 .mep-hit:hover { background: var(--surface-sunken); border-color: var(--line); }
 /* Wherever a face joins a hit row, the row becomes a grid: face, then the name
@@ -1753,6 +1789,7 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
 }
 .member-vote:hover { background: var(--surface-sunken); border-color: var(--line); }
 .member-vote .mv-title { font-size: .88rem; font-weight: 500; }
+.member-vote .result { font-size: .76rem; text-align: right; }
 .member-vote .mv-date { font-size: .76rem; color: var(--ink-faint); font-variant-numeric: tabular-nums; }
 /* What they voted on, where it was not the text the row names. */
 .voted-on { font-weight: 600; color: var(--ink-soft); }
@@ -1979,7 +2016,7 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
 .bd-tile-swatch.has-logo { padding: 1px; }
 
 /* The same mark inside a badge, where the line is smaller. */
-.badge-group { display: inline-flex; align-items: center; gap: .35rem; }
+.badge.badge-group { display: inline-flex; align-items: center; gap: .35rem; }
 .badge-group .bd-tile-swatch { width: 1.5rem; min-width: 1.5rem; height: 1rem; border-radius: 3px; }
 
 /* ------------------------------------------------------- a party's own line
@@ -2634,6 +2671,9 @@ button.permalink {
   overflow: hidden;
 }
 .decision-card.is-current .card-title { color: var(--eu-blue); }
+/* A phone's line holds half as many words and has no tooltip: at two lines
+   nearly every second title was cut off, at three every fifth. */
+@media (max-width: 40rem) { .card-title { -webkit-line-clamp: 3; line-clamp: 3; } }
 
 /* Everything that qualifies the title on one wrapping line: what it is about,
    who wrote it, what happened, and when. */
@@ -3288,6 +3328,7 @@ input:focus-visible {
    the share row, the header link and the roll-call filters were all built at
    mouse sizes. Nothing moves on a laptop. */
 @media (pointer: coarse) {
+  .header-search { padding-block: .6rem; }
   /* Boxed controls grow to a comfortable height. */
   .legend li button,
   .layer-tabs button,
@@ -3992,7 +4033,7 @@ button,
 .compare-results .mep-hit:focus-visible { background: var(--surface); border-color: var(--line); }
 .compare-hit.is-apart .mep-name { color: var(--ink-soft); }
 
-.compare-meta .compare-link {
+.decision-meta .compare-link {
   margin-left: auto;
   display: inline-flex; align-items: center; gap: .35rem;
   font: inherit; font-size: .8rem; font-weight: 600;
@@ -4001,7 +4042,7 @@ button,
   padding: .25rem .7rem;
   cursor: pointer;
 }
-.compare-meta .compare-link:hover { border-color: var(--focus); }
+.decision-meta .compare-link:hover { border-color: var(--focus); }
 
 .compare-people {
   display: grid;
@@ -4021,6 +4062,9 @@ button,
 .compare-name { font-family: var(--serif); font-size: 1.15rem; font-weight: 700; line-height: 1.2; overflow-wrap: anywhere; }
 .compare-party { font-size: .85rem; font-weight: 600; color: var(--ink-soft); }
 .compare-group { display: inline-flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .35rem; font-size: .78rem; color: var(--ink-faint); }
+/* On a line of its own: behind the group it fitted for one of the two and not
+   for the other. */
+.compare-country { font-size: .78rem; color: var(--ink-faint); }
 .compare-change {
   margin-top: .15rem;
   font: inherit; font-size: .78rem; font-weight: 600;
@@ -4102,7 +4146,7 @@ button,
 }
 .compare-show button:hover { border-color: var(--line-strong); color: var(--ink); }
 .compare-show button[aria-pressed="true"] { color: var(--surface); background: var(--ink); border-color: var(--ink); }
-.compare-show-count { font-weight: 500; opacity: .8; font-variant-numeric: tabular-nums; }
+.compare-show-count { font-weight: 500; opacity: .88; font-variant-numeric: tabular-nums; }
 /* The filter over a member's votes, and over two members' — it had no style
    of its own and showed as the browser's bare box. */
 .roll-call-tools { margin: .9rem 0 .2rem; }

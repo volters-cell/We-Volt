@@ -69,9 +69,14 @@ and a misspelt one is answered with the nearest that would have found something.
 was found stays: Back from a vote, a member or a comparison returns to the same place
 in the list it was opened from.
 
+Every member has a page: how many votes they cast and since when, the groups and parties
+they sat with before, and each of their votes, which the three totals narrow to those in
+favour, against or abstained. Its link is `m/<id>/`, built at publish time with their own
+preview picture; `#/mep/<id>` opens it too, as `#/DE` opens a country.
+
 Any two members can be compared. A member's record opens with *Compare with another
-MEP* already unfolded under their totals: it suggests the members of the same party, then of the same country, who sat at the same
-time, or finds anyone by name. The comparison gives the share of votes they voted the
+MEP* already unfolded under their totals: it suggests the members of the same party, then
+of the same country, who sat at the same time, or finds anyone by name. The comparison gives the share of votes they voted the
 same way, out of the votes both cast — a vote one of them missed counts for neither,
 and one abstaining while the other took a side is kept apart from opposite votes —
 then the same share subject by subject, and every vote side by side, filterable to the
@@ -176,7 +181,7 @@ npm run validate  # data validation on its own
 npm run sessions  # fetch the plenary calendar
 npm run backfill  # import every sitting since the 2024 elections
 npm run bundle    # dist/eu-tracker.html — the whole site as one file
-npm run previews  # v/<id>/ and assets/og/<id>.png — one per vote (needs playwright)
+npm run previews  # v/<id>/, m/<id>/, c/<id>/ and their pictures (needs playwright)
 ```
 
 The last one is what the publish runs. It is not needed to work on the site: clone
@@ -184,8 +189,8 @@ it, serve it, and everything works, because the tracker has always opened a vote
 `#/195719` and still does. What the build adds is the other half — a real page at
 `v/195719/` carrying that vote's own preview picture, so a link posted to Bluesky, X,
 LinkedIn, WhatsApp or Telegram shows *that vote* rather than the site's generic card.
-A checkout served without it still hands out `v/…` links, and the 404 page turns them
-back into `#/…` rather than showing anybody an error.
+A checkout served without it still hands out `v/…` and `m/…` links, and the 404 page
+turns them back into `#/…` rather than showing anybody an error.
 
 ## Publishing
 

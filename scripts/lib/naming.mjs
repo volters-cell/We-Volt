@@ -40,7 +40,7 @@ import {
 const BARE = 'vote in plenary';
 /* A label that opens on the filing number has no subject in it. */
 const CODE_FIRST = /^\(?(?:RC-)?[A-Z]{1,3}\d{0,2}-\d{3,4}\/\d{3,4}\b/;
-const CODES = /\b(?:RC-)?[A-Z]{1,3}\d{0,2}-\d{2,4}\/\d{3,4}\b/g;
+export const CODES = /\b(?:RC-)?[A-Z]{1,3}\d{0,2}-\d{2,4}\/\d{3,4}\b/g;
 
 /* A filing number as the document service knows it. Three in seven years were
    mistyped at the Parliament: "A9-057/2021" lost a zero, "A-0269/2020" the
@@ -106,18 +106,18 @@ const URGENT = /^request\s+for\s+(?:an\s+)?urgent\s+procedure\s*:\s*/i;
    that lets it, and since 2021 the Parliament's own title says so: "Objection:
    genetically modified maize …". Before that it stood in the label, in French,
    or nowhere. */
-const COMMISSION_ACT = /^(?:motion\s+for\s+a\s+resolution\s+on\s+)?(?:the\s+)?((?:draft\s+)?commission\s+(?:(?:implementing|delegated)\s+)?(?:regulation|directive|decision)\b.*)$/i;
+const COMMISSION_ACT = /^(?:(?:joint\s+)?motion\s+for\s+a\s+resolution\s+on\s+)?(?:the\s+)?((?:draft\s+)?commission\s+(?:(?:implementing|delegated)\s+)?(?:regulation|directive|decision)\b.*)$/i;
 
 function objection(record, subject) {
   const act = COMMISSION_ACT.exec(subject);
-  if (!act || !(/^motion\b/i.test(subject) || codesOf(record).some(function (code) { return /^(?:RC-)?B/.test(code); }))) return subject;
+  if (!act || !(/^(?:joint\s+)?motion\b/i.test(subject) || codesOf(record).some(function (code) { return /^(?:RC-)?B/.test(code); }))) return subject;
   return 'Objection: ' + act[1].replace(/^Draft\b/, 'draft');
 }
 
 /* Two motions of 2020 were only ever published in French, and their votes are
    labelled by number. In French they say what the vote was about. */
 function foreign(text) {
-  const said = plainCharacters(text).replace(/^proposition\s+de\s+résolution\s+(?:sur\s+(?:l[ea]s?\s+)?|la\s+)?/i, '');
+  const said = plainCharacters(text).replace(/^proposition\s+de\s+résolution\s+(?:commune\s+)?(?:sur\s+(?:l[ea]s?\s+)?|la\s+)?/i, '');
   return said.charAt(0).toUpperCase() + said.slice(1);
 }
 

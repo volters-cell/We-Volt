@@ -11,15 +11,11 @@
   "voteRule": "simple-majority",
   "voteRuleLabel": "Majority of votes cast",
   "procedure": {
-    "reference": "B9-0073/2020",
-    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0073/2020"
+    "reference": "B9-0069/2020",
+    "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0069/2020"
   },
-  "document": "B9-0073/2020",
+  "document": "B9-0069/2020",
   "summary": "",
-  "whatItMeans": [
-    "Calls on the Commission to lead by example and present a full analysis of the gender pay gap in the EU institutions on EU Equal Pay Day",
-    "Calls on the Commission to complement this initiative by introducing guidelines for gender-neutral job evaluation and classification systems and the definition of clear criteria for assessing the value of work"
-  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 78 in favour, 528 against, 50 abstained. Result derived from the totals."
@@ -2678,8 +2674,8 @@
       "role": "minutes"
     },
     {
-      "label": "Procedure file B9-0073/2020",
-      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0073/2020",
+      "label": "Procedure file for B9-0069/2020",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=B9-0069/2020",
       "role": "procedure"
     },
     {
@@ -2691,9 +2687,5 @@
   "countries": {},
   "topics": [
     "Gender equality"
-  ],
-  "whatItMeansFrom": {
-    "reference": "B9-0073/2020",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-9-2020-0073_EN.html"
-  }
+  ]
 }

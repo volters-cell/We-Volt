@@ -10,6 +10,7 @@
 
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { settleText } from './lib/voted-text.mjs';
 import { settle } from './lib/majority.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -110,6 +111,24 @@ function checkSaid(file, decision) {
   }
 }
 
+/* The document a vote stands under is the one its label names, and what is
+   quoted is quoted from that one. 54 votes once quoted another group's motion
+   on the same subject (scripts/lib/voted-text.mjs). Tried on a copy. */
+function checkText(file, decision) {
+  const { ballots, ...rest } = decision;
+  if (settleText(JSON.parse(JSON.stringify(rest)))) {
+    fail(file, 'it is filed under, or quotes, a text that was not the one voted on — run ' +
+      'node scripts/fetch-summaries.mjs --tidy');
+  }
+  const lines = decision.whatItMeans || [];
+  const from = decision.whatItMeansFrom || {};
+  if (lines.length && !(from.reference && from.url)) fail(file, 'whatItMeans is quoted from nowhere: whatItMeansFrom is missing');
+  if ('paragraphs' in from && !(Array.isArray(from.paragraphs) && from.paragraphs.length === lines.length &&
+      from.paragraphs.every((n) => Number.isInteger(n) && n > 0))) {
+    fail(file, 'whatItMeansFrom.paragraphs must give the number of each paragraph quoted');
+  }
+}
+
 function checkDecision(file, decision, states) {
   const seats = Object.fromEntries(states.map((s) => [s.code, s.seats]));
   const codes = Object.keys(seats);
@@ -131,6 +150,7 @@ function checkDecision(file, decision, states) {
     fail(file, 'every decision needs at least one source');
   }
   checkSaid(file, decision);
+  checkText(file, decision);
 
   // "Adopted" stood on votes that had more in favour than against and had
   // failed, because they took more than half of all members. Tried on a copy.

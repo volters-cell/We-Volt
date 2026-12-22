@@ -88,7 +88,7 @@
     const totals = Data.mepTotals(country);
     const derived = Data.countryPosition(decision, state.code);
 
-    let html = '<section class="card"><h3>How ' + escapeHTML(state.name) + ' voted</h3>';
+    let html = '<section class="card"><h3>How ' + escapeHTML(withArticle(state.name)) + ' voted</h3>';
 
     if (decision.body === 'council') {
       html += '<p class="position position-' + escapeHTML(derived.position) + '">' +
@@ -121,7 +121,7 @@
           ' of votes cast were in favour.') +
         '</p>' + bar(totals, state.seats) + groupRows(country) +
         '<p class="panel-actions"><button type="button" class="show-in-roll" data-country="' +
-        escapeHTML(state.code) + '">Show ' + escapeHTML(state.name) + '’s members in the vote' +
+        escapeHTML(state.code) + '">Show ' + escapeHTML(ofCountry(state.name)) + ' members in the vote' +
         '</button></p>';
     }
 
@@ -229,7 +229,7 @@
       '</header>' +
       '<section class="card">' +
         '<p class="neutral-note">Pick a vote from the list to see how ' +
-        escapeHTML(state.name) + ' voted, member by member.</p>' +
+        escapeHTML(withArticle(state.name)) + ' voted, member by member.</p>' +
         '<p class="panel-actions"><a class="permalink" href="' + escapeHTML(permalink) +
         '" data-copy="' + escapeHTML(permalink) + '">Copy link to this country</a></p>' +
       '</section>';
@@ -302,10 +302,15 @@
   }
 
   /* "The people of the United Kingdom", not "of United Kingdom". */
-  const NEEDS_THE = { 'United Kingdom': true, 'Faroe Islands': true };
+  const NEEDS_THE = { 'United Kingdom': true, 'Faroe Islands': true, 'Netherlands': true };
 
   function withArticle(name) {
     return NEEDS_THE[name] ? 'the ' + name : name;
+  }
+
+  // "Italy’s", "the Netherlands’".
+  function ofCountry(name) {
+    return withArticle(name) + (/s$/.test(name) ? '’' : '’s');
   }
 
   /* Whether this country's members voted in these records.
@@ -360,5 +365,6 @@
   }
 
   global.Panel = { render: render, renderProfile: renderProfile, renderOutside: renderOutside,
-    setStates: setStates, VOTE_LABEL: VOTE_LABEL, escapeHTML: escapeHTML };
+    setStates: setStates, VOTE_LABEL: VOTE_LABEL, escapeHTML: escapeHTML,
+    withArticle: withArticle, ofCountry: ofCountry };
 })(window);

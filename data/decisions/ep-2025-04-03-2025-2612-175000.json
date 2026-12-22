@@ -14,7 +14,7 @@
     "reference": "2025/2612",
     "url": null
   },
-  "document": "B10-0215/2025",
+  "document": "RC-B10-0211/2025",
   "tabledBy": [
     "EPP",
     "S&D",
@@ -23,9 +23,6 @@
     "Greens/EFA"
   ],
   "summary": "",
-  "whatItMeans": [
-    "Condemns in the strongest terms the terrorist attacks and targeted massacre of Christians carried out by the ADF in the eastern DRC; expresses its solidarity with the families of the victims and with Christian communities"
-  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 46 in favour, 466 against, 14 abstained."
@@ -2177,9 +2174,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "whatItMeansFrom": {
-    "reference": "B10-0215/2025",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0215_EN.html"
-  }
+  "countries": {}
 }

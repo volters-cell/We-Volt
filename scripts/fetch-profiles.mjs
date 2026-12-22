@@ -165,7 +165,13 @@ for (const id of queue) {
   }
 
   const organisation = currentParty(person);
-  const found = organisation ? await party(organisation) : null;
+  // "-" is the record's way of naming no party.
+  const listed = organisation ? await party(organisation) : null;
+  const found = listed && listed.name !== '-' ? listed : null;
+  if (listed && !found) {
+    member.party = null;
+    delete member.partyShort;
+  }
   if (found) {
     member.party = found.name;
     if (found.short) member.partyShort = found.short;

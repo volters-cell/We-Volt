@@ -224,5 +224,26 @@
     };
   }
 
-  root.Voted = { read: read, words: words, tabler: tabler, finder: finder, labelOf: labelOf };
+  /* What stands over the lines quoted from the text, and where in it they are.
+
+     "What it asks for" only where every one of them asks: the accounts of an
+     agency are discharged by a resolution that notes how the money was spent.
+     "In its own words" because they are not always the Parliament's. A group's
+     motion that was voted down says what the group wanted. And where the vote
+     was on one amendment, or on putting the text off, "it" would be something
+     else. */
+  const ASKS = new RegExp('^(?:(?:[a-z]+ly|(?:once )?again|once more|also|further|furthermore|moreover|therefore|likewise),? )?' +
+    '(?:calls(?! attention)|urges|demands|requests|insists|instructs|asks|invites|encourages|recommends|expects)\\b', 'i');
+
+  function quoted(lines, from, aside) {
+    const numbers = ((from && from.paragraphs) || []).map(String);
+    const last = numbers.pop();
+    return {
+      head: 'What ' + (aside ? 'the whole text' : 'it') +
+        ((lines || []).every(function (line) { return ASKS.test(line); }) ? ' asks for' : ' says') + ', in its own words',
+      where: !last ? '' : numbers.length ? 'paragraphs ' + numbers.join(', ') + ' and ' + last : 'paragraph ' + last
+    };
+  }
+
+  root.Voted = { read: read, words: words, tabler: tabler, finder: finder, labelOf: labelOf, quoted: quoted };
 }(typeof self !== 'undefined' ? self : this));

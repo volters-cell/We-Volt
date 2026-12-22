@@ -1,18 +1,20 @@
-# Put three of the Parliament's own sentences under every vote that has them.
+# Put three sentences of the text itself under every vote that has them.
 #
 # A motion for a resolution is numbered operative paragraphs, each a whole
-# sentence beginning with a verb the Parliament chose — "Calls on Member States
-# to maintain their ports open to NGO vessels;". Three of those say what a vote
-# was about and can be checked word for word against the document they came
-# from, which is linked beside them.
+# sentence beginning with a verb chosen on purpose — "Calls on Member States to
+# maintain their ports open to NGO vessels;". Three of those say what a vote was
+# about and can be checked word for word against the document they came from,
+# which is linked beside them with the numbers of the paragraphs.
 #
 # Nothing is written, paraphrased or condensed here. A vote whose document has
 # no operative paragraph — a legislative consent approves a text rather than
 # asking for anything — gets nothing and shows nothing.
 #
 # In a browser, because www.europarl.europa.eu answers a plain HTTP client with
-# an empty 202. On a clock, because 1,460 documents at a few seconds each
-# outlast a runner, and a run killed by the clock would commit nothing.
+# an empty 202. On a clock, because 2,600 documents at a few seconds each
+# outlast a runner, and a run killed by the clock would commit nothing. The job
+# itself may take half an hour longer than the reading: a site that has stopped
+# answering is waited for, and the commit comes last.
 
 name: Quote what each vote asks for
 
@@ -41,7 +43,7 @@ jobs:
     outputs:
       changed: ${{ steps.quote.outputs.changed }}
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 150
     permissions:
       contents: write
     steps:

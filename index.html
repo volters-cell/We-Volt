@@ -51,10 +51,11 @@
   (function () {
     var at = location.hash.replace(/^#\/?/, '').split('/');
     var pair = at[0] === 'compare' && /^\d{1,9}$/.test(at[1]) && /^\d{1,9}$/.test(at[2]);
+    var mep = at[0] === 'mep' && /^\d{1,9}$/.test(at[1]);
     var vote = /^(\d+|ep-.+)$/.test(at[0]);
     var note = null;
-    if (pair || vote) {
-      document.documentElement.setAttribute('data-opening', pair ? 'compare' : 'vote');
+    if (pair || mep || vote) {
+      document.documentElement.setAttribute('data-opening', pair ? 'compare' : mep ? 'member' : 'vote');
       try {
         note = JSON.parse(sessionStorage.getItem('eu-tracker-opening'));
       } catch (error) { /* no note: the title comes with the record */ }
@@ -67,8 +68,9 @@
     ['data/reference/member-states.json', 'data/eu-countries.geo.json',
       'data/decisions/index.json', 'data/reference/plenary-calendar.json',
       'data/reference/neighbours.json', 'data/reference/delegations.json']
-      .concat(pair || vote ? ['data/reference/meps.json', 'data/meps/index.json'] : [])
-      .concat(pair ? ['data/meps/' + at[1] + '.json', 'data/meps/' + at[2] + '.json'] : [])
+      .concat(pair || mep || vote ? ['data/reference/meps.json', 'data/meps/index.json'] : [])
+      .concat(pair || mep ? ['data/meps/' + at[1] + '.json'] : [])
+      .concat(pair ? ['data/meps/' + at[2] + '.json'] : [])
       .concat((note && note.needs) || [])
       .forEach(function (path) {
         asked[path] = fetch(path, { cache: 'no-cache' });
@@ -167,6 +169,13 @@
     <div class="header-meta">
       <span id="header-plenary"></span>
       <a href="about.html" class="header-about">About the data</a>
+      <!-- On one column only: there the search box is under the map and under
+           whatever is open, up to four screens down. -->
+      <button type="button" class="header-search" id="header-search">
+        <svg viewBox="0 0 16 16" width="12" height="12" aria-hidden="true" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <circle cx="7" cy="7" r="4.5"/><path d="M10.4 10.4 14 14"/>
+        </svg><span>Search</span></button>
     </div>
     <div class="header-tools">
       <div class="site-share" id="site-share">
@@ -361,11 +370,13 @@
           <span id="opening-day"></span>
           <span id="opening-kind" class="chip chip-type" hidden></span>
           <span class="opening-pair">Votes compared</span>
+          <span class="opening-one">Member of the European Parliament</span>
         </p>
         <p class="opening-title opening-vote" id="opening-title"></p>
         <div aria-hidden="true">
           <p class="opening-line opening-vote"></p>
           <p class="opening-faces opening-pair"><span></span><span></span></p>
+          <p class="opening-faces opening-one"><span></span></p>
           <p class="opening-block"></p>
         </div>
       </div>
@@ -441,20 +452,29 @@
       </section>
 
       <section class="decision" id="member-section" aria-labelledby="member-name" hidden>
-        <p class="decision-meta">
+        <p class="decision-meta member-meta">
           <button type="button" class="back-to-votes" id="back-from-member">← All votes</button>
           <span id="member-group" class="badge"></span>
           <span id="member-country"></span>
+          <button type="button" class="compare-link" id="member-link" data-copy="">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/>
+              <path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>
+            </svg><span>Copy link</span></button>
         </p>
         <div class="member-head">
           <div id="member-face" class="member-face"></div>
           <div class="member-head-words">
             <h2 id="member-name"></h2>
             <p id="member-party" class="member-party"></p>
-            <p id="member-summary" class="decision-subtitle"></p>
+            <p id="member-summary" class="member-summary"></p>
+            <p id="member-past" class="member-past" hidden></p>
           </div>
         </div>
-        <div id="member-totals" class="tally"></div>
+        <!-- How often they voted which way. Each is a button: it takes the
+             reader to those votes in the list below. -->
+        <div id="member-totals" class="tally" role="group" aria-label="Their votes, by how they voted"></div>
         <!-- Two members' votes side by side: open the search, pick the other
              one, and the comparison takes this section's place. -->
         <div class="compare-cta">
@@ -476,13 +496,17 @@
             <ul id="compare-results" class="compare-results"></ul>
           </div>
         </div>
-        <div class="roll-call-tools">
-          <label class="visually-hidden" for="member-filter">Filter this member’s votes</label>
-          <input id="member-filter" type="search" autocomplete="off"
-                 placeholder="Filter their votes by title or reference…">
+        <div class="compare-list" id="member-list">
+          <h3 class="compare-heading">Vote by vote</h3>
+          <div class="compare-show" id="member-show" role="group" aria-label="Show"></div>
+          <div class="roll-call-tools">
+            <label class="visually-hidden" for="member-filter">Filter this member’s votes</label>
+            <input id="member-filter" type="search" autocomplete="off"
+                   placeholder="Filter their votes by title or reference…">
+          </div>
+          <p id="member-count" class="search-status" aria-live="polite"></p>
+          <ul id="member-votes" class="member-votes"></ul>
         </div>
-        <p id="member-count" class="search-status"></p>
-        <ul id="member-votes" class="member-votes"></ul>
       </section>
 
       <section class="decision compare" id="compare-section" aria-labelledby="compare-title" hidden>
@@ -610,7 +634,7 @@
         </div>
         <div>
           <dt>Licence</dt>
-          <dd>records under the terms of their source</dd>
+          <dd>Records under the terms of their source</dd>
         </div>
       </dl>
 

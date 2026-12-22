@@ -14,15 +14,11 @@
     "reference": "2026/2997",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2997"
   },
-  "document": "B10-0525/2026",
+  "document": "RC-B10-0520/2026",
   "tabledBy": [
     "PfE"
   ],
   "summary": "",
-  "whatItMeans": [
-    "Supports Milan’s candidacy, while remaining open to other European candidacies that may emerge",
-    "Supports a new UN pillar for the independent evaluation of AI, working with verifiable ethical criteria and aiming to ensure the mutual recognition of national assessments"
-  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 184 in favour, 375 against, 20 abstained."
@@ -2370,9 +2366,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "whatItMeansFrom": {
-    "reference": "B10-0525/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0525_EN.html"
-  }
+  "countries": {}
 }

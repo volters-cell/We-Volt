@@ -1,0 +1,78 @@
+/* Which text a vote was on.
+ *
+ * The roll-call's own label says it, by its first filing number: "B9-0154/2019
+ * - Am 69/3". The item on the agenda does not. It lists every motion tabled on
+ * its subject, each group's own, in no order, and leaves out the joint motion
+ * that replaced them. The first of that list used to be taken for the text
+ * voted on, and 78 votes stood on file under a motion nobody had voted on, 54
+ * of them quoting it under "What it asks for": what one group had wanted, on
+ * the vote on what another did.
+ *
+ * So the label comes first, everywhere: in the importer, in the weekly pass
+ * over the votes on file, where the quotes are read, and in the check that
+ * keeps it that way.
+ */
+import { plainCharacters } from './headlines.mjs';
+import { CODES, tidyCode } from './naming.mjs';
+import { opensOnOeil, procedureUrl, sourcesFor } from './ep-sources.mjs';
+
+/* A report, a motion, a joint motion, or a proposal referred to a committee.
+
+   Wherever it falls in the label, not only at its head. On 18 April 2023
+   "Revision of the EU Emissions Trading System – A9-0162/2022 – Peter Liese –
+   Rejection – Am 682" and "A9-0162/2022 – Peter Liese – Provisional agreement –
+   Am 680" are one file voted on twice, and reading only the head made two texts
+   of them. The first number, because that is the text being voted on; a second
+   one is a text the first refers to. */
+const TEXT = /^(?:RC-)?[ABC]\d/;
+
+/* Two slips of the hand in seven years: "RC- B9-0169/2023", "RC-B9-0558/s2022". */
+function spelled(text) {
+  return plainCharacters(text)
+    .replace(/\bRC\s?-\s?(?=[AB]\d)/g, 'RC-')
+    .replace(/\/s(?=\d{4}\b)/g, '/');
+}
+
+export function votedText(label, date) {
+  return (spelled(label).match(CODES) || [])
+    .map(function (code) { return tidyCode(code, date); })
+    .find(function (code) { return code && TEXT.test(code); }) || null;
+}
+
+/* The same for a vote on file. The label is in its subtitle, or beside it where
+   it was in French, or it is all the vote is called. */
+export function textOf(record) {
+  return [record.subtitle, record.votedOn, record.officialTitle, record.title]
+    .map(function (label) { return votedText(label, record.date); })
+    .find(Boolean) || record.document || null;
+}
+
+/* Puts a vote on file under the text it was on, and takes off it whatever was
+   quoted from another one. Returns whether anything had to change. */
+export function settleText(record) {
+  const text = textOf(record);
+  if (!text) return false;
+  let changed = false;
+
+  const filed = record.document;
+  if (filed && filed !== text) {
+    record.document = text;
+    if (record.procedure && record.procedure.reference === filed) {
+      record.procedure = Object.assign({}, record.procedure, { reference: text, url: procedureUrl(text) });
+      const at = (record.sources || []).findIndex(function (source) { return source.role === 'procedure'; });
+      if (at >= 0) {
+        record.sources.splice(at, 1, ...(opensOnOeil(text)
+          ? sourcesFor(record.date, text).filter(function (source) { return source.role === 'procedure'; }) : []));
+      }
+    }
+    changed = true;
+  }
+
+  const from = record.whatItMeansFrom && record.whatItMeansFrom.reference;
+  if (from && from !== text) {
+    delete record.whatItMeans;
+    delete record.whatItMeansFrom;
+    changed = true;
+  }
+  return changed;
+}

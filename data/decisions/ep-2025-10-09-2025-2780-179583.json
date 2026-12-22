@@ -14,16 +14,11 @@
     "reference": "2025/2780",
     "url": null
   },
-  "document": "B10-0409/2025",
+  "document": "B10-0406/2025",
   "tabledBy": [
     "ESN"
   ],
   "summary": "",
-  "whatItMeans": [
-    "Calls on the Member States to take measures to ensure the safety of women, particularly regarding border protection",
-    "Calls on the Member States to put in place early childhood care policies to help women who wish to have children do so in good conditions",
-    "Calls on the Commission and the Council to condemn all forms of commercial exploitation of women’s bodies and motherhood, in particular surrogacy"
-  ],
   "outcome": {
     "result": "rejected",
     "headline": "Rejected — 204 in favour, 372 against, 10 abstained."
@@ -2406,9 +2401,5 @@
   "countries": {},
   "topics": [
     "Gender equality"
-  ],
-  "whatItMeansFrom": {
-    "reference": "B10-0409/2025",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2025-0409_EN.html"
-  }
+  ]
 }

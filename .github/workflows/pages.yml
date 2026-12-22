@@ -128,6 +128,7 @@ jobs:
                 pic=$(sed -n 's/.*<meta property="og:image" content="\([^"]*\)".*/\1/p' pair.html | head -n 1)
                 echo "its preview picture: ${pic:-none}"
                 [ -n "$pic" ] && curl -sSL --max-time 20 -o /dev/null -w 'that picture: HTTP %{http_code}, %{size_download} bytes\n' "$pic" || true
+                curl -sSL --max-time 20 -o /dev/null -w "a member's own page (m/$member/): HTTP %{http_code}\n" "${site%/}/m/$member/" || true
               else
                 echo "front page: an older or different page"; code=false
               fi

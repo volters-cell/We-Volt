@@ -14,14 +14,11 @@
     "reference": "2026/2939",
     "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2939"
   },
-  "document": "B10-0487/2026",
+  "document": "RC-B10-0482/2026",
   "tabledBy": [
     "PfE"
   ],
   "summary": "",
-  "whatItMeans": [
-    "Condemns the systematic violations of women’s rights in Yemen, including restrictions on freedom of movement and gender-based violence"
-  ],
   "outcome": {
     "result": "adopted",
     "headline": "Adopted — 287 in favour, 253 against, 22 abstained."
@@ -2309,9 +2306,5 @@
       "role": "data"
     }
   ],
-  "countries": {},
-  "whatItMeansFrom": {
-    "reference": "B10-0487/2026",
-    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0487_EN.html"
-  }
+  "countries": {}
 }

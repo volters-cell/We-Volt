@@ -124,27 +124,28 @@
     <p>When the Parliament takes a recorded vote, it registers who voted for, who voted
       against and who abstained, member by member, and publishes that register on its open
       data portal. That register is the source. Everything here derives from it.</p>
-    <p>Four things, all published by the Parliament at
-      <a href="https://data.europarl.europa.eu/">data.europarl.europa.eu</a>, are all this
-      project reads:</p>
+    <p>Six things are read, all published by the Parliament: the first five at
+      <a href="https://data.europarl.europa.eu/">data.europarl.europa.eu</a>, the texts at
+      <a href="https://www.europarl.europa.eu/">www.europarl.europa.eu</a>.</p>
     <table class="prose-table">
       <thead>
         <tr><th scope="col">Document</th><th scope="col">What it gives</th></tr>
       </thead>
       <tbody>
-        <tr><td>A sitting’s decisions</td><td>Every member’s vote, one by one, for every recorded vote of that day; in recent years also the result, who tabled the text, and which members corrected their vote afterwards</td></tr>
+        <tr><td>A sitting’s decisions</td><td>Every member’s vote, one by one, for every recorded vote of that day, and which members corrected theirs afterwards; since January 2024 also the result and, for many votes, who tabled the text</td></tr>
         <tr><td>The vote items behind them</td><td>What was being voted on: the title, the report, the procedure</td></tr>
         <tr><td>The list of members</td><td>Names, countries and political groups</td></tr>
         <tr><td>Each member’s own record</td><td>The political groups and national parties they have sat with, each from which day, and the address of the portrait the Parliament publishes</td></tr>
         <tr><td>The list of sittings</td><td>When each plenary sits, and whether in Strasbourg or Brussels</td></tr>
+        <tr><td>The texts put to the vote</td><td>The lines quoted under a vote</td></tr>
       </tbody>
     </table>
     <p>An automated job reads them during each sitting and again each night.</p>
 
     <h3>Adopted or rejected</h3>
-    <p>For the votes of recent years the Parliament’s data says whether the text was adopted,
-      and that is the result shown here. For the older ones it gives each member’s vote and
-      no result. There it is worked out from the totals, and the vote’s page says so.</p>
+    <p>Since January 2024 the Parliament’s data says whether a text was adopted, and that is
+      the result shown here. For the votes before that it gives each member’s vote and no
+      result. There it is worked out from the totals, and the vote’s page says so.</p>
     <p>Most votes are won by whoever has more of the votes cast. Some take more than half of
       all members, whether they vote or not: an objection to a measure the Commission takes
       on its own, a change to what the Council has agreed, to the draft budget or to the
@@ -153,6 +154,13 @@
     <p>Members can tell the Parliament afterwards that they had meant to vote otherwise. It
       publishes these corrections for information, and they do not change the result. Here
       each one stands beside the vote as it was cast.</p>
+
+    <h3>What a text asks for</h3>
+    <p>Under many votes stand up to three lines of the text itself. They are whole
+      paragraphs, word for word, with their numbers, taken from the text that was voted on:
+      the shortest of those that ask for something, and where there are too few of them, of
+      those that welcome, condemn or note something. A law amends other laws rather than
+      asking for anything, so nothing is quoted from it.</p>
 
     <h2>How complete this is</h2>
     <!-- Every figure in this section is filled from data/reference/coverage.json
@@ -188,6 +196,9 @@
       <li><strong>Only main votes are imported.</strong> A plenary produces hundreds of roll
         calls, mostly on amendments. The archive keeps the vote on each text as a whole; the
         importer can take everything with one flag.</li>
+      <li><strong>A vote belongs to its day.</strong> Members change group and party. Each vote
+        lists everybody under the group and the party they had when it was taken, so the votes
+        of the previous Parliament show the groups of that time.</li>
       <li><strong>Identities are stored once.</strong> Each vote records pairs of member id and
         position rather than repeating names, which is why a five-year term is about 100 MB of
         static files rather than 0.9 GB, and why the site costs nothing to run.</li>
@@ -258,7 +269,7 @@
       reader who clicks a country opens that vote on EU Tracker, on that country’s members.
     </p>
 
-    <pre><code>&lt;iframe
+    <pre tabindex="0" role="region" aria-label="The code to copy"><code>&lt;iframe
   src="https://we-volt.eu/embed.html?vote=VOTE_ID"
   width="100%"
   height="500"

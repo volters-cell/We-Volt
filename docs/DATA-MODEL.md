@@ -19,8 +19,10 @@ publish a record; `npm run validate` will tell you what is missing.
   "voteRule": "qualified-majority",         // qualified-majority | simple-majority | absolute-majority | two-thirds | unanimity | not-a-vote
   "voteRuleLabel": "Qualified majority (55% of states, 65% of population)",
   "procedure": { "reference": "2025/0211(COD)", "url": null },
+  "document": "A10-0104/2025",              // the text voted on — see below
   "summary": "Two or three sentences in plain language.",
-  "whatItMeans": ["One consequence per line."],
+  "whatItMeans": ["A paragraph of the text, word for word."],
+  "whatItMeansFrom": { "reference": "A10-0104/2025", "url": "https://…", "paragraphs": [83] },
   "outcome": { "result": "adopted", "headline": "One sentence a reader can quote." },
   "impactUnit": "EUR per person per year",  // the unit every impact figure uses
   "impactLabel": "Estimated transition cost",
@@ -56,9 +58,10 @@ changing the draft budget or the Parliament's own rules. On 8 October 2026 an ob
 had 291 in favour and 276 against, and failed, because it took 361.
 
 - `voteRule` says which it was, and `votesNeeded` the number, where there is one.
-- `outcome.result` is what the Parliament states (`decision_outcome` at the portal). For
-  the older votes it states nothing; there the result is worked out from the totals by
-  that rule, and `outcome.headline` ends in "Result derived from the totals."
+- `outcome.result` is what the Parliament states (`decision_outcome` at the portal), for
+  every vote since 15 January 2024. For the older ones it states nothing; there the result
+  is worked out from the totals by that rule, and `outcome.headline` ends in "Result
+  derived from the totals."
 
 `scripts/lib/majority.mjs` holds the rules, the importer applies them, `npm run validate`
 refuses a record that does not follow them, and `node scripts/settle-results.mjs` puts
@@ -66,8 +69,8 @@ every record on file right when they change.
 
 ### Who tabled it, and who corrected their vote
 
-For the votes of recent years the Parliament says two things more, and each is on the
-record only where it does:
+The Parliament says two things more, the first for many votes since January 2024, the
+second since 2019, and each is on the record only where it does:
 
 - `tabledBy` — who put the text or the amendment forward: `["ECR"]`, `["S&D",
   "Greens/EFA"]`, `["ENVI"]` for a committee, `"committee"` for the one responsible,
@@ -79,6 +82,18 @@ record only where it does:
   after the part-session. The Parliament publishes it "for information only", with "no
   effect on the result of the vote", so `ballots` stay as they were cast and the site
   shows both.
+
+### The text, and what it asks for
+
+`document` is the text that was put to the vote: the first filing number in the
+roll-call's own label. Never the one the agenda item lists, because that lists every
+group's motion on the subject. `scripts/lib/voted-text.mjs` holds the rule.
+
+`whatItMeans` is up to three paragraphs of that text and no other, quoted whole without
+their number, and `whatItMeansFrom` says where they stand in it. `scripts/fetch-summaries.mjs`
+reads them, by the rule in `scripts/lib/operative.mjs`: what asks for something before what
+takes a position, the shortest first, and nothing from the opinions of other committees
+that a report carries in its back. `npm run validate` refuses a quote from another text.
 
 `status` is the honesty switch. `sample` puts a banner across the page and a chip on
 every figure; `verified` removes them. There is no third state: a record is either
@@ -142,10 +157,16 @@ member for search; `<member-id>.json` holds one member's whole record:
 {
   "id": 197490,
   "name": "…", "country": "MT", "group": "EPP", "party": null,
+  "since": "2024-07-17", "until": "2026-12-17",   // days of the first and the last vote
   "totals": { "for": 398, "against": 75, "abstain": 5, "absent": 136 },
   "votes": [[195775, 3], [195774, 0]]      // [vote id, position], newest first
 }
 ```
+
+`groups`, `parties` and `former` stand here as in the directory below, where a member has
+them. `votes` in `index.json` is a number: the votes they cast. `absent` counts only the
+votes for which the Parliament names who was missing, which it does not for most, so it is
+no measure of attendance and the page says so.
 
 An entry with a third number, `[198194, 1, 2]`, is a vote the member corrected: cast
 against, meant as an abstention.
@@ -164,7 +185,7 @@ they were before, each place with the day it began:
 ```jsonc
 "28266": {
   "name": "Sophia IN 'T VELD", "country": "NL", "group": "Renew", "party": "Volt", "former": true,
-  "parties": [["2019-07-02", "Democraten 66"], ["2023-06-16", "Independent"], ["2024-05-15", "Volt"]]
+  "parties": [["2019-07-15", "Democraten 66"], ["2023-06-16", "Independent"], ["2024-05-15", "Volt"]]
 }
 ```
 

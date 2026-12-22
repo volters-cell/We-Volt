@@ -62,8 +62,9 @@
 
   /* The word a reader types, and the words the Parliament writes for the same
      thing: an abbreviation and what it stands for, the everyday name of a
-     thing and its name in a title. Nothing that takes a side: a campaign's
-     name for a law is not a second name for it here.
+     thing and its name in a title. The name the papers gave a law brings up
+     that law, whoever gave it first, because it is the only one most readers
+     know; the page puts the Parliament's own beside it and uses no other.
 
      Where a word has several endings, a bar marks how much of it is looked
      for: "agricultur|e" also finds "agricultural". The page shows it whole.
@@ -73,6 +74,7 @@
   const SHORT = {
     'ai': ['artificial intelligence'],
     'cap': ['common agricultural policy'],
+    'cbam': ['carbon border adjustment'],
     'cfp': ['common fisheries policy'],
     'dma': ['Digital Markets Act'],
     'dsa': ['Digital Services Act'],
@@ -83,6 +85,9 @@
     'gdpr': ['General Data Protection'],
     'gmo': ['genetically modified'],
     'gmos': ['genetically modified'],
+    'mff': ['multiannual financial framework'],
+    'sme': ['small and medium'],
+    'smes': ['small and medium'],
     'uk': ['United Kingdom'],
     'un': ['United Nations'],
     'us': ['United States'],
@@ -91,12 +96,27 @@
   };
   const SAME = {
     'abortion': ['sexual and reproductive health'],
+    'airbnb': ['short-term accommodation rental'],
+    'airlines': ['aviation', 'air passenger|s'],
+    'airports': ['aviation', 'air passenger|s'],
+    'antibiotics': ['antimicrobial|s'],
+    'bees': ['pollinator|s'],
+    'bitcoin': ['crypto'],
     'brexit': ['withdrawal of the United Kingdom'],
+    'bureaucracy': ['administrative burden', 'simplif|ication'],
     'cars': ['vehicle|s'],
+    'cigarettes': ['tobacco'],
+    'clothes': ['textile|s'],
     'corona': ['covid'],
     'coronavirus': ['covid'],
     'covid': ['coronavirus'],
     'covid19': ['covid|-19', 'coronavirus'],
+    'cryptocurrency': ['crypto'],
+    'cryptocurrencies': ['crypto'],
+    'deportation': ['return of third-country nationals', 'returning illegally staying'],
+    'diesel': ['CO2 emission'],
+    'disabled': ['disabilit|y'],
+    'doctors': ['health workforce', 'healthcare'],
     'drugs': ['medicinal product|s'],
     'elections': ['electoral'],
     'farmers': ['farm|s', 'agricultur|e'],
@@ -104,21 +124,76 @@
     'fishing': ['fisher|ies'],
     'flights': ['air passenger|s', 'aviation'],
     'gay': ['LGBT|IQ'],
+    'greenwashing': ['Green Claims', 'consumers for the green transition'],
     'guns': ['firearm|s'],
     'holland': ['Netherlands', 'Dutch'],
+    'hospitals': ['health workforce', 'healthcare'],
     'immigrants': ['migrant|s', 'migration'],
     'immigration': ['migration'],
+    'insulation': ['energy performance of buildings'],
     'lgbtq': ['LGBT|IQ'],
+    'lobbying': ['transparency register', 'interest representation'],
     'lorries': ['heavy-duty', 'heavy goods'],
     'medicine': ['medicinal product|s'],
     'medicines': ['medicinal product|s'],
+    'nurses': ['health workforce', 'healthcare'],
     'palestine': ['Palestinian', 'Gaza'],
+    'pesticides': ['plant protection product|s', 'maximum residue level|s'],
+    'petrol': ['CO2 emission'],
     'planes': ['aviation', 'aircraft'],
+    'qatargate': ['corruption from Qatar'],
     'refugees': ['asylum', 'international protection'],
     'salaries': ['wage|s', 'equal pay'],
+    'schools': ['education'],
+    'shein': ['e-commerce'],
+    'smoking': ['tobacco'],
+    'solar': ['renewable energy'],
+    'startups': ['start-up|s', 'scale-up|s', '28th regime'],
+    'teachers': ['education'],
+    'temu': ['e-commerce'],
     'trains': ['rail'],
     'trucks': ['heavy-duty', 'heavy goods', 'lorr|ies'],
+    'uber': ['platform work'],
+    'usb': ['common charger'],
+    'vaping': ['tobacco'],
     'woman': ['women']
+  };
+  /* The same for names of more than one word. All of it has to have been
+     typed, in this order. */
+  const NAMES = {
+    'air pollution': ['air quality'],
+    'big tech': ['Digital Markets Act', 'Digital Services Act'],
+    'carbon tax': ['carbon border adjustment', 'emissions trading'],
+    'chat control': ['online child sexual abuse'],
+    'clean air': ['air quality'],
+    'combustion engine': ['CO2 emission standards for cars', 'CO2 emission performance standards'],
+    'deep sea mining': ['deep-sea', 'seabed'],
+    'eu army': ['security and defence'],
+    'fake news': ['disinformation'],
+    'farm subsidies': ['common agricultural policy'],
+    'fast fashion': ['textile|s'],
+    'gene editing': ['genomic techniques'],
+    'genetic engineering': ['genetically modified', 'genomic techniques'],
+    'golden passports': ['residence by investment'],
+    'golden visas': ['residence by investment'],
+    'illegal immigration': ['staying illegally', 'illegally staying', 'irregular migration'],
+    'illegal migration': ['staying illegally', 'illegally staying', 'irregular migration'],
+    'migration pact': ['asylum and migration management', 'common procedure for international protection',
+      'reception of applicants', 'crisis and force majeure', 'Resettlement Framework',
+      'screening of third-country nationals', 'return border procedure', 'Establishment of ‘Eurodac’',
+      'standards for the qualification of third-country nationals'],
+    'next generation eu': ['NextGenerationEU', 'Recovery and Resilience Facility'],
+    'night trains': ['rail'],
+    'no confidence': ['motion of censure'],
+    'online shopping': ['e-commerce'],
+    'recovery fund': ['NextGenerationEU', 'Recovery and Resilience Facility'],
+    'red tape': ['administrative burden', 'simplif|ication'],
+    'small business': ['small and medium', 'SMEs'],
+    'small businesses': ['small and medium', 'SMEs'],
+    'supply chain law': ['sustainability due diligence', 'due diligence requirements'],
+    'treaty change': ['amendment of the Treaties', 'revision of the Treaties'],
+    'truck drivers': ['posting drivers', 'driving times'],
+    'von der leyen': ['election of the Commission', 'censure on the Commission']
   };
 
   /* What else a country is called: by its people, and by itself. */
@@ -158,11 +233,38 @@
   };
   const stem = function (word) { return fold(word.split('|')[0]); };
 
+  // What else a word is called, whether one of them was typed or several.
+  function sames(word) {
+    const found = own(SHORT, word).concat(own(SAME, word));
+    if (found.length || word.length < 3) return found;
+    return own(SAME, /s$/.test(word) ? word.slice(0, -1) : word + 's');
+  }
+
+  /* A query in the parts it is looked for by: a name of several words is one,
+     and every other word is one of its own. */
+  function partsOf(query) {
+    const words = wordsOf(query);
+    const parts = [];
+    for (let at = 0; at < words.length; at += 1) {
+      let taken = 0;
+      for (let size = Math.min(4, words.length - at); size > 1 && !taken; size -= 1) {
+        const name = words.slice(at, at + size).join(' ');
+        if (own(NAMES, name).length) {
+          parts.push({ words: words.slice(at, at + size), others: own(NAMES, name) });
+          taken = size;
+        }
+      }
+      if (taken) at += taken - 1;
+      else parts.push({ words: [words[at]], others: sames(words[at]) });
+    }
+    return parts;
+  }
+
   // The other words a query is also looked for under, as they are written.
   function also(query) {
     const said = [];
-    wordsOf(query).forEach(function (word) {
-      own(SHORT, word).concat(own(SAME, word)).forEach(function (other) {
+    partsOf(query).forEach(function (part) {
+      part.others.forEach(function (other) {
         const whole = other.replace('|', '');
         if (said.indexOf(whole) === -1) said.push(whole);
       });
@@ -209,21 +311,27 @@
        anywhere  in the middle of a word as well, for a list being narrowed */
   function finder(query, options) {
     const set = options || {};
-    const needles = wordsOf(query).map(function (word) {
-      const plain = set.plain || set.anywhere;
-      const short = !plain && own(SHORT, word).length > 0;
+    const plain = set.plain || set.anywhere;
+    const parts = plain ? wordsOf(query).map(function (word) { return { words: [word], others: [] }; })
+      : partsOf(query);
+    const needles = parts.map(function (part) {
       return {
-        word: word,
-        whole: short || Boolean(set.strict && word.length === 2),
-        others: plain ? [] : own(SHORT, word).concat(own(SAME, word)).map(stem),
-        forms: plain ? [] : forms(word)
+        words: part.words.map(function (word) {
+          return {
+            word: word,
+            whole: (!plain && own(SHORT, word).length > 0) || Boolean(set.strict && word.length === 2),
+            forms: plain ? [] : forms(word)
+          };
+        }),
+        others: part.others.map(stem)
       };
     });
     return function (text) {
       return needles.every(function (needle) {
-        if (set.anywhere ? text.indexOf(needle.word) !== -1 : has(text, needle.word, needle.whole)) return true;
-        return needle.others.some(function (other) { return has(text, other); }) ||
-          needle.forms.some(function (form) { return has(text, form, true); });
+        return needle.words.every(function (one) {
+          return (set.anywhere ? text.indexOf(one.word) !== -1 : has(text, one.word, one.whole)) ||
+            one.forms.some(function (form) { return has(text, form, true); });
+        }) || needle.others.some(function (other) { return has(text, other); });
       });
     };
   }
@@ -324,7 +432,7 @@
     let options = [{ parts: [], off: 0 }];
     let changed = false;
     typed.forEach(function (word) {
-      const known = own(SHORT, word).length || own(SAME, word).length ||
+      const known = sames(word).length ||
         keys.some(function (key) { return key.indexOf(word) === 0; });
       if (known || word.length < 5) {
         options.forEach(function (option) { option.parts.push(word); });
@@ -358,7 +466,16 @@
      that is two. `finds` says whether a corrected query would find anything. */
   function near(query, given) {
     const names = nearest(query, given.people || [], given.nameOf);
-    const words = suggest(query, given.words).filter(function (entry) { return given.finds(entry.found); });
+    // The beginning of a name of several words: "chat con", or "chat", which
+    // is no other word here.
+    const typed = wordsOf(query).join(' ');
+    const there = typed.length < 4 || (given.words && Array.from(given.words.keys())
+      .some(function (key) { return key.indexOf(typed) === 0; }));
+    const begun = there ? [] : Object.keys(NAMES).filter(function (name) {
+      return name.indexOf(typed) === 0 && name !== typed;
+    }).map(function (name) { return { found: name, off: 0 }; });
+    const words = begun.concat(suggest(query, given.words))
+      .filter(function (entry) { return given.finds(entry.found); });
     const best = Math.min(names.length ? names[0].off : Infinity, words.length ? words[0].off : Infinity);
     const close = function (entry) { return entry.off <= best + 0.5; };
     const said = [];

@@ -23,6 +23,13 @@ import path from 'node:path';
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
   'September', 'October', 'November', 'December'];
 
+// "July 2024", from a day.
+export function monthName(date) {
+  if (!date) return '';
+  const [y, m] = date.split('-');
+  return MONTHS[Number(m) - 1] + ' ' + y;
+}
+
 /* Everything a member's card and page say, from the records alone. */
 export function compareFacts(ROOT) {
   const index = JSON.parse(readFileSync(path.join(ROOT, 'data/meps/index.json'), 'utf8'));
@@ -42,12 +49,6 @@ export function compareFacts(ROOT) {
       remember(JSON.parse(readFileSync(path.join(ROOT, row.file), 'utf8')).decisions);
     }
   }
-  const month = (date) => {
-    if (!date) return '';
-    const [y, m] = date.split('-');
-    return MONTHS[Number(m) - 1] + ' ' + y;
-  };
-
   return members.map((m) => ({
     id: m.id,
     name: m.name,
@@ -55,7 +56,7 @@ export function compareFacts(ROOT) {
     group: m.group || '',
     country: country[m.country] || m.country || '',
     votes: m.votes || 0,
-    since: month(dates[m.first]),
+    since: monthName(dates[m.first]),
     face: existsSync(path.join(ROOT, 'assets/faces', m.id + '.jpg')) ? 'assets/faces/' + m.id + '.jpg' : ''
   }));
 }

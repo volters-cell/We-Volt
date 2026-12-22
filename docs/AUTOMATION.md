@@ -79,7 +79,7 @@ start a scheduled run some minutes late.
 | `faces-mirror.yml` | The 3rd, 04:40 | Mirrors the portraits onto the site |
 | `audit-sources.yml` | The 5th, 05:00 | Compares every sitting with what is on file, imports any vote found missing, audits again, and takes over any result the Parliament states that is not the one here |
 | `retitle.yml` | Saturdays, 03:47 | Asks the Parliament again about each vote of the last four months: its name in English, how it ended, who tabled the text and which members corrected their vote |
-| `summaries.yml` | Sundays, 03:17 | Quotes what each vote of the last four months asks for, once its text is published |
+| `summaries.yml` | Sundays, 03:17 | Reads the text of each vote of the last four months, once it is published, and quotes up to three of its paragraphs. By hand: the whole archive, `minutes` at a time |
 | `keep-schedules-alive.yml` | The 15th, 06:11 | Switches every schedule above back on, in case GitHub turned it off (see below) |
 
 Each job that changes something commits it through `scripts/push-changes.sh`, which

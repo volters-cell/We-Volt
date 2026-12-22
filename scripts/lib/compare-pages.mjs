@@ -5,7 +5,8 @@
  * page an address is served, and a file server serves this one whatever
  * follows the "?", so the preview names the first member and leaves the
  * second open (scripts/lib/compare-cards.mjs draws the picture). A reader with
- * scripts goes straight on to the two members side by side.
+ * scripts goes straight on to the two members side by side, or to the first
+ * one's own page where the address names nobody else.
  *
  * The "?with=" is a real part of the address, not a "#", on purpose: a server
  * that one day answers each pair with its own preview can read it, and every
@@ -53,7 +54,7 @@ export function buildComparePages(ROOT, BASE) {
   (function () {
     var other = (/[?&]with=(\\d{1,9})(?:&|$)/.exec(location.search) || [])[1];
     document.documentElement.style.display = 'none';
-    location.replace('../../' + (other && other !== '${m.id}' ? '#/compare/${m.id}/' + other : ''));
+    location.replace('../../#/' + (other && other !== '${m.id}' ? 'compare/${m.id}/' + other : 'mep/${m.id}'));
   }());
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -99,7 +100,7 @@ export function buildComparePages(ROOT, BASE) {
   <noscript><img src="${own ? `../../assets/og/c/${m.id}.jpg` : '../../assets/social-card.png'}" width="1200" height="630" alt="${esc(words.alt)}"></noscript>
   <h1>${esc(m.name)}, vote by vote</h1>
   <p>${esc(words.description)}</p>
-  <p><a class="compare-go" href="../../">Open EU Tracker</a></p>
+  <p><a class="compare-go" href="../../m/${m.id}/">See their votes</a></p>
 </main>
 </body>
 </html>

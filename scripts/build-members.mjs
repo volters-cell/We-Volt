@@ -38,12 +38,14 @@ const files = (await readdir(path.join(ROOT, 'data/decisions')))
   .filter((name) => name.endsWith('.json') && name !== 'index.json');
 
 const byMember = new Map();
+const dayOf = new Map();
 let counted = 0;
 
 for (const name of files) {
   const decision = await read(`data/decisions/${name}`);
   if (!Array.isArray(decision.ballots)) continue;
   const voteId = decision.sourceId || decision.id;
+  dayOf.set(voteId, decision.date);
   const meant = new Map(decision.corrections || []);
 
   for (const [memberId, position] of decision.ballots) {
@@ -88,6 +90,13 @@ for (const [memberId, votes] of byMember) {
     partyShort: short,
     photo: member.photo || null,
     homepage: member.homepage || null,
+    // Where they sat before, for the few who changed, and whether they still
+    // sit; and the days of the first and the last vote they were on the roll for.
+    ...(member.groups ? { groups: member.groups } : {}),
+    ...(member.parties ? { parties: member.parties } : {}),
+    ...(member.former ? { former: true } : {}),
+    since: dayOf.get(votes[votes.length - 1][0]),
+    until: dayOf.get(votes[0][0]),
     totals: totals,
     votes: votes
   }) + '\n', 'utf8');
@@ -103,7 +112,9 @@ for (const [memberId, votes] of byMember) {
     party: member.party || null,
     ...(short && short !== member.party ? { short } : {}),
     photo: member.photo || null,
-    votes: votes.length,
+    // The votes they cast. The ones they are only known to have missed are in
+    // their list, and are not votes of theirs.
+    votes: votes.length - totals.absent,
     // The first and the last vote they were on the roll for. Votes are
     // numbered in the order they were taken, so two members sat in the
     // Parliament together if these overlap: what lets the comparison suggest

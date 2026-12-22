@@ -153,7 +153,7 @@ const WRAPPERS = [
   /^(?:draft\s+)?recommendation\s+on\s+the\s+draft\s+council\s+decision\s+on\s+the\s+(?:conclusion|signing|ratification|renewal)(?:\s*,?\s*on\s+behalf\s+of\s+the\s+(?:european\s+)?union(?:\s+and\s+its\s+member\s+states)?)?\s*,?\s*of\s+/i,
   /^(?:draft\s+)?report\s+on\s+the\s+proposal\s+for\s+a[n]?\s+/i,
   /^(?:draft\s+)?recommendation\s+on\s+the\s+draft\s+council\s+decision\s+/i,
-  /^motion\s+for\s+a\s+resolution\s+on\s+/i,
+  /^(?:joint\s+)?motion\s+for\s+a\s+resolution\s+on\s+/i,
   /^(?:draft\s+)?report\s+on\s+/i,
   /^(?:draft\s+)?recommendation\s+on\s+/i,
   /^proposal\s+for\s+an?\s+[a-z ]*?\bof\s+the\s+european\s+parliament\s+and\s+of\s+the\s+council\s+(?=\b(?:on|amending|establishing)\b)/i,

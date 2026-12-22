@@ -75,21 +75,23 @@
     </a>
   </header>
 
-  <!-- A vote's address is a real page now — /v/195719/ — built at publish time
-       from the records. Two things can send someone here instead: a checkout
-       that has been served without running that build, and a vote id that no
-       longer exists. The first is not an error and should not look like one,
-       so the vote is recovered from the path and opened in the tracker, which
-       has always been able to open it. GitLab Pages, like GitHub Pages, serves
-       this file for any path it does not have, which is what makes the rescue
-       possible. -->
+  <!-- A vote, a member and a comparison have real pages — /v/195719/,
+       /m/256990/, /c/256990/?with=197439 — built at publish time from the
+       records. Two things can send someone here instead: a checkout that has
+       been served without running that build, and a number that no longer
+       exists. The first is not an error and should not look like one, so what
+       was asked for is recovered from the path and opened in the tracker, which
+       can open all three. GitLab Pages, like GitHub Pages, serves this file for
+       any path it does not have, which is what makes the rescue possible. -->
   <script>
     (function () {
-      var vote = (location.pathname.match(/\/v\/(\d+)\/?$/) || [])[1];
-      if (!vote) return;
-      var root = location.pathname.replace(/\/v\/\d+\/?$/, '/');
-      var where = location.hash ? '/' + location.hash.slice(1) : '';
-      location.replace(root + '#/' + vote + where);
+      var asked = location.pathname.match(/^(.*\/)([vmc])\/(\d+)\/?$/);
+      if (!asked) return;
+      var second = (location.search.match(/[?&]with=(\d+)/) || [])[1];
+      location.replace(asked[1] + '#/' + (
+        asked[2] === 'v' ? asked[3] + (location.hash ? '/' + location.hash.slice(1) : '')
+          : asked[2] === 'c' && second ? 'compare/' + asked[3] + '/' + second
+            : 'mep/' + asked[3]));
     }());
   </script>
 

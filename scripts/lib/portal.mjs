@@ -267,18 +267,23 @@ export async function groupName(organization) {
 
 /* Where a member has sat since July 2019, in order:
 
-     [["2019-07-02", "ID"], ["2024-07-16", "PfE"]]
+     [["2019-07-15", "ID"], ["2024-07-16", "PfE"]]
 
    A member's group and party change, and a vote belongs to the day it was
    taken: filed under today's groups, a vote of 2020 showed 32 members of a
    group founded in 2024. The person's own record has every membership with its
    dates, one per office held, so a chair who steps down is two rows of the
-   same group and one entry here.
+   same group and one entry here. So is a name that was only spelled otherwise.
 
    Null when a name cannot be read, or when there is no record: a history with
    a hole in it would put somebody in the wrong group, and what was known
-   before is better than that. */
-export const RECORDS_BEGIN = '2019-07-02';
+   before is better than that.
+
+   It begins with the first vote on file. The register was still being put
+   right in the two weeks before it, and nobody changed anything by that. */
+export const RECORDS_BEGIN = '2019-07-15';
+
+const spelled = (name) => String(name).normalize('NFD').replace(/[^\p{L}\p{N}]+/gu, '').toLowerCase();
 
 async function placesOf(person, kind, nameOf) {
   if (!person) return null;
@@ -299,7 +304,10 @@ async function placesOf(person, kind, nameOf) {
     if (!name) return null;
     const from = row.memberDuring.startDate < RECORDS_BEGIN ? RECORDS_BEGIN : row.memberDuring.startDate;
     const last = places[places.length - 1];
-    if (last && last[1] === name) continue;
+    if (last && (last[1] === name || (spelled(name) && spelled(last[1]) === spelled(name)))) {
+      last[1] = name;
+      continue;
+    }
     // Two on one day: the later row is the one that lasted.
     if (last && last[0] === from) places.pop();
     places.push([from, name]);
@@ -347,10 +355,14 @@ function pasts(member) {
 const documentTitles = new Map();
 
 export function documentPath(reference) {
-  // A joint motion is written RC-B9-0006/2019, so the kind may carry a prefix.
-  const match = /^([A-Z]+(?:-[A-Z]+)?)(\d{1,2})-(\d{4})\/(\d{4})$/
+  // A joint motion is written RC-B9-0006/2019 and filed as RC-9-2019-0006,
+  // without the letter of the motions it was put together from. Asked for as
+  // RC-B-9-2019-0006 it is not there, neither in the open data nor on the
+  // Parliament's site, and that was taken for its not being published at all:
+  // 302 votes went without a word of what they asked for.
+  const match = /^(?:(RC)-)?([A-Z]+)(\d{1,2})-(\d{4})\/(\d{4})$/
     .exec(String(reference || '').trim());
-  return match ? `${match[1]}-${match[2]}-${match[4]}-${match[3]}` : null;
+  return match ? `${match[1] || match[2]}-${match[3]}-${match[5]}-${match[4]}` : null;
 }
 
 /* English if the portal has it, and only then anything else.

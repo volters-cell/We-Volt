@@ -23,7 +23,7 @@
  
  */
 import { get, getAll, english, isRollCall } from './lib/portal.mjs';
-import { documentCode } from './fetch-plenary.mjs';
+import { votedText } from './lib/voted-text.mjs';
 
 const DAYS = ['2020-02-12', '2021-03-09', '2023-04-18', '2024-10-22', '2025-09-09'];
 
@@ -49,7 +49,7 @@ for (const date of DAYS) {
     console.log(`  ${date}: the portal would not answer`);
     continue;
   }
-  const documents = [...new Set(decisions.map((d) => documentCode(english(d.activity_label))).filter(Boolean))];
+  const documents = [...new Set(decisions.map((d) => votedText(english(d.activity_label), date)).filter(Boolean))];
   let hit = 0;
   for (const code of documents) {
     const path = code.replace(/^([A-Z]+(?:-[A-Z]+)?)(\d{1,2})-(\d{4})\/(\d{4})$/, '$1-$2-$4-$3');

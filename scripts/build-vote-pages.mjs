@@ -30,10 +30,12 @@
  */
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from 'node:fs';
 import path from 'node:path';
+import vm from 'node:vm';
 import { voteType, NOT_THE_TEXT, MEANING } from './lib/vote-types.mjs';
 import { termOf } from './lib/terms.mjs';
 import { shortOf } from './lib/majority.mjs';
 import { buildComparePages } from './lib/compare-pages.mjs';
+import { buildMemberPages } from './lib/member-pages.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const OUT = path.join(ROOT, 'v');
@@ -43,6 +45,11 @@ const SITE = (readFileSync(path.join(ROOT, 'index.html'), 'utf8')
   .match(/<meta property="og:url" content="([^"]+)"/) || [])[1] ||
   'https://we-volt.eu/';
 const BASE = SITE.replace(/\/?$/, '/');
+
+// The page and this say the same words over the same lines.
+const scripts = { self: {} };
+vm.runInNewContext(readFileSync(path.join(ROOT, 'assets/js/voted.js'), 'utf8'), scripts);
+const Voted = scripts.self.Voted;
 
 const index = JSON.parse(readFileSync(path.join(ROOT, 'data/decisions/index.json'), 'utf8'));
 const VOTE_KEYS = ['for', 'against', 'abstain', 'absent'];
@@ -141,9 +148,11 @@ for (const entry of everyDecision) {
      anything. A link preview is the one place a stranger meets this vote, and
      the tally alone says it happened without saying what it was. The quote
      comes after the result and inside quotation marks, so it reads as the
-     Parliament's words and not this site's. */
+     text's words and not this site's. Behind the result of an amendment it
+     would read as the amendment's, which it is not. */
   const asks = record.whatItMeans || [];
-  const lead = asks.length ? '\u201c' + asks[0] + '.\u201d' : '';
+  const said = Voted.quoted(asks, record.whatItMeansFrom, aside);
+  const lead = asks.length && !aside ? '\u201c' + asks[0] + '.\u201d' : '';
 
   /* "Rejected", with more in favour than against, is only understood with what
      it took (scripts/lib/majority.mjs). */
@@ -240,13 +249,13 @@ for (const entry of everyDecision) {
        ? `${cast} members voted.`
        : `${cast} of ${houseOf(record.date)} members voted; ${houseOf(record.date) - cast} did not.`}</p>
 ${needed ? `  <p class="vote-numbers">It needed ${needed} votes in favour: more than half of all members, not only of those who voted.</p>
-` : ''}${asks.length ? `  <h2>What ${aside ? 'the whole text' : 'it'} asks for, in the Parliament’s words</h2>
+` : ''}${asks.length ? `  <h2>${said.head}</h2>
   <ul class="vote-asks">
 ${asks.map((line) => `    <li>${esc(line)}</li>`).join('\n')}
   </ul>
   <p class="vote-asks-note">Quoted from ${record.whatItMeansFrom && record.whatItMeansFrom.url
     ? `<a href="${esc(record.whatItMeansFrom.url)}" rel="noopener noreferrer">${esc(record.whatItMeansFrom.reference)}</a>`
-    : 'the text that was voted'}, which says more than these lines. Each is a whole paragraph; this site does not rewrite them.</p>
+    : 'the text that was voted'}${said.where ? ', ' + said.where : ''}. Each is a whole paragraph, word for word; the text says more than these lines.</p>
 ` : ''}  <p><a class="vote-open" href="../../#/${id}">See how every country and every MEP voted</a></p>
   <h2>Check it at the European Parliament</h2>
   <ul>
@@ -267,6 +276,9 @@ ${votemap[record.sourceId] ? `  <h2>Read more</h2>
 }
 
 /* The sitemap can finally list the votes, because they are finally pages. */
+/* m/<member>/, the page behind a member's own link. */
+const people = buildMemberPages(ROOT, BASE, spoken);
+
 const today = new Date().toISOString().slice(0, 10);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <!-- Written by scripts/build-vote-pages.mjs at publish time. Every vote is a
@@ -277,11 +289,13 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
   <url><loc>${BASE}about.html</loc><lastmod>${today}</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 ${listed.map(v =>
   `  <url><loc>${BASE}v/${v.id}/</loc><lastmod>${v.date}</lastmod><priority>0.7</priority></url>`).join('\n')}
+${people.map(m =>
+  `  <url><loc>${BASE}m/${m.id}/</loc><lastmod>${m.date}</lastmod><priority>0.5</priority></url>`).join('\n')}
 </urlset>
 `;
 writeFileSync(path.join(ROOT, 'sitemap.xml'), sitemap);
 
-console.log('v/ — ' + listed.length + ' vote pages, sitemap listing ' + (listed.length + 2) + ' urls');
+console.log('v/ — ' + listed.length + ' vote pages, sitemap listing ' + (listed.length + people.length + 2) + ' urls');
 
 /* And c/<member>/, the page behind a shared comparison: scripts/lib/compare-pages.mjs. */
 buildComparePages(ROOT, BASE);

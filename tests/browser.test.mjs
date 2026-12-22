@@ -50,8 +50,9 @@ if (!base) {
       response.writeHead(200, { 'content-type': TYPES[path.extname(file)] || 'application/octet-stream' });
       response.end(body);
     } catch (error) {
-      response.writeHead(404, { 'content-type': 'text/plain' });
-      response.end('not found');
+      // As the hosts do: this page for any address there is nothing at.
+      response.writeHead(404, { 'content-type': 'text/html' });
+      response.end(await readFile(path.join(ROOT, '404.html')));
     }
   });
   await new Promise(function (resolve) { server.listen(0, resolve); });
@@ -335,7 +336,8 @@ for (const width of [390, 1280]) check('loading without a jump at ' + width, asy
   for (const [what, address, ready] of [
     ['the start page', '/index.html', '.decision-card'],
     ['a link to a vote', '/index.html#/' + newestKey, '.roll-member'],
-    ['a link to a comparison', '/index.html#/compare/256990/197439', '.compare-vote']
+    ['a link to a comparison', '/index.html#/compare/256990/197439', '.compare-vote'],
+    ['a link to a member', '/index.html#/mep/256990', '.member-vote']
   ]) {
     const page = await open(width, false);
     const asked = {};
@@ -381,6 +383,19 @@ for (const width of [390, 1280]) check('loading without a jump at ' + width, asy
     if (twice.length) problems.push(`${width}: ${what} asked twice for ${twice.join(', ')}`);
     await page.close();
   }
+});
+
+/* A shared link opens even where its page was not built. */
+check('an address that was not built', async function () {
+  const page = await browser.newPage();
+  for (const [asked, meant] of [['v/195719/', '#/195719'], ['v/195719/#DE', '#/195719/DE'], ['m/256990/', '#/mep/256990'],
+    ['c/256990/?with=197439', '#/compare/256990/197439'], ['c/256990/', '#/mep/256990'], ['x/1/', 'x/1/']]) {
+    await page.goto('about:blank');
+    await page.goto(base + '/nowhere/' + asked, { waitUntil: 'load' });
+    await page.waitForTimeout(150);
+    if (page.url() !== base + '/nowhere/' + meant) problems.push(`404: ${asked} led to ${page.url()}`);
+  }
+  await page.close();
 });
 
 /* What somebody types, and what they are shown for it. */
@@ -431,6 +446,25 @@ for (const width of [390, 1280]) check('finding what was typed at ' + width, asy
   await page.waitForTimeout(900);
   const panel = (await page.locator('#country-panel').textContent().catch(() => '')) || '';
   if (!/Netherlands/.test(panel)) wrong('dutch', 'did not open the Netherlands', panel.slice(0, 80));
+  await page.close();
+});
+
+/* The way to the box from wherever a phone has scrolled to. */
+check('the search link in the header', async function () {
+  const page = await open(390, false);
+  await page.goto(base + '/index.html', { waitUntil: 'networkidle' });
+  await page.waitForTimeout(800);
+  await page.locator('.decision-card').nth(2).click();
+  await page.waitForTimeout(1200);
+  await page.locator('#header-search').scrollIntoViewIfNeeded();
+  await page.locator('#header-search').click();
+  await page.waitForTimeout(400);
+  const got = await page.evaluate(() => ({
+    box: Math.round(document.querySelector('.search').getBoundingClientRect().top),
+    typing: document.activeElement === document.querySelector('#search-input'),
+    vote: !document.querySelector('#decision-section').hidden
+  }));
+  if (got.box < 0 || got.box > 60 || !got.typing || !got.vote) problems.push('search link 390: ' + JSON.stringify(got));
   await page.close();
 });
 
@@ -676,6 +710,97 @@ check('who tabled it, a corrected vote, and the group of the day', async functio
   await page.waitForTimeout(300);
   const list = await page.locator('#member-votes').innerText();
   if (!/Corrected afterwards: in favour/.test(list)) say('the member’s own list does not say it', list.slice(0, 300));
+  await page.close();
+});
+
+/* A member's own link, and their totals: each shows those votes in the list,
+   and Back from one of them finds the list as it was. A country has a link too. */
+check('a link to a member, and their votes by how they voted', async function () {
+  const page = await open(390, false);
+  const say = (what, got) => problems.push(`a member’s page: ${what} — ${JSON.stringify(got).slice(0, 200)}`);
+  const pressed = () => page.locator('#member-show [aria-pressed="true"]').getAttribute('data-show');
+  await page.goto(base + '/#/mep/256990', { waitUntil: 'load' });
+  await page.locator('.member-vote').first().waitFor();
+  const name = await page.locator('#member-name').textContent();
+  if (!/STROLENBERG/.test(name)) say('the link opened somebody else', name);
+  if (await page.locator('.intro').isVisible()) say('the link opened the start page as well', 0);
+  const link = await page.locator('#member-link').getAttribute('data-copy');
+  if (link !== base + '/m/256990/') say('the link to copy is', link);
+  if (!/ sits for the Netherlands\./.test(await page.locator('#map-hint').textContent())) {
+    say('the map says', await page.locator('#map-hint').textContent());
+  }
+
+  // The total, the button over the list and the list say the same number.
+  const total = page.locator('#member-totals [data-show="against"]');
+  const number = ((await total.locator('.tally-number').textContent()) || '').trim();
+  await total.click();
+  await page.waitForTimeout(700);
+  const count = await page.locator('#member-count').textContent();
+  if (await pressed() !== 'against' || count !== number + ' votes against') say('a total did not show its votes', { number, count });
+  const others = await page.locator('#member-votes .vote-pill:not(.vote-against)').count();
+  if (others) say('votes cast another way are in the list of votes against', others);
+  const box = await page.locator('#member-show').boundingBox();
+  if (!box || box.y < 0 || box.y > 700) say('the list a total leads to is out of sight', box);
+
+  const row = page.locator('#member-votes .member-vote').nth(5);
+  const id = await row.getAttribute('data-id');
+  await row.click();
+  await page.locator('#decision-section').waitFor();
+  await page.waitForTimeout(600);
+  await page.goBack();
+  await page.waitForTimeout(900);
+  const now = await spot(page);
+  if (!now.member || now.on !== id || await pressed() !== 'against') say('Back did not put the list back as it was', { now, id, show: await pressed() });
+  await page.locator('#member-show [data-show="all"]').click();
+  await page.waitForTimeout(300);
+  if (await page.locator('#member-votes .vote-pill:not(.vote-against)').count() === 0) say('“All” does not show all', 0);
+
+  // Where someone sat before is on their page, and an old vote knows it.
+  await page.goto('about:blank');
+  await page.goto(base + '/#/mep/131580', { waitUntil: 'load' });
+  await page.locator('.member-vote').first().waitFor({ timeout: 9000 }).catch(() => {});
+  const past = (await page.locator('#member-past').textContent().catch(() => '')) || '';
+  if (!/Identity and Democracy \(ID\) until July 2024, then PfE/.test(past)) say('the group they were in before is missing', past);
+  await page.goto('about:blank');
+  await page.goto(base + '/#/113030', { waitUntil: 'load' });
+  await page.locator('#group-rows, .group-row, #groups').first().waitFor({ timeout: 9000 }).catch(() => {});
+  await page.waitForTimeout(900);
+  const then = await page.locator('#decision-section').innerText();
+  if (!/\bID\b|Identity and Democracy/.test(then) || /Patriots for Europe|\bPfE\b/.test(then)) {
+    say('a vote of 2020 shows the groups of today', (then.match(/PfE|Patriots for Europe|\bID\b/) || [''])[0]);
+  }
+  await page.goto('about:blank');
+  await page.goto(base + '/#/mep/256990', { waitUntil: 'load' });
+  await page.locator('.member-vote').first().waitFor({ timeout: 9000 }).catch(() => {});
+
+  // Who was missing is on record for some votes only, and the page says so.
+  const absent = page.locator('#member-show [data-show="absent"]');
+  if (await absent.count()) {
+    await absent.click();
+    const words = await page.locator('#member-count').textContent();
+    if (!/for some votes only/.test(words)) say('the votes they missed read as how often they were away', words);
+  }
+
+  await page.locator('#back-from-member').click();
+  await page.waitForTimeout(900);
+  if (await page.locator('#member-section').isVisible()) say('Back from a linked member opened them again', 0);
+
+  // Where the pages are built (build-vote-pages.mjs), the shared link and a
+  // comparison's page without a second name lead to the same member.
+  for (const address of ['/m/256990/', '/c/256990/']) {
+    const built = await page.goto(base + address, { waitUntil: 'load' }).catch(() => null);
+    if (!built || !built.ok()) continue;
+    await page.locator('.member-vote').first().waitFor({ timeout: 9000 }).catch(() => {});
+    if (!/STROLENBERG/.test(await page.locator('#member-name').textContent())) say(address + ' did not open the member', page.url());
+  }
+
+  await page.goto('about:blank');
+  await page.goto(base + '/#/NL', { waitUntil: 'load' });
+  await page.locator('#panel-body .panel-close').waitFor({ timeout: 9000 }).catch(() => {});
+  const country = await page.locator('#panel-body').innerText();
+  if (!/Netherlands/.test(country)) say('a link to a country did not open it', country.slice(0, 80));
+  const own = await page.locator('#panel-body .permalink').getAttribute('data-copy').catch(() => null);
+  if (own !== base + '/#/NL') say('the link to a country is', own);
   await page.close();
 });
 

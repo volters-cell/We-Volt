@@ -40,6 +40,7 @@ import { setAfter } from './lib/record.mjs';
 import { committeeOn, isCommittee } from './lib/committees.mjs';
 import { splitLabel } from './lib/headlines.mjs';
 import { settle, derived } from './lib/majority.mjs';
+import { textOf } from './lib/voted-text.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const DIR = 'data/decisions';
@@ -64,17 +65,12 @@ const DEADLINE = MINUTES > 0 ? Date.now() + MINUTES * 60000 : Infinity;
 /* The title the Parliament holds for a reference, and whether that reference
    is the vote's own document.
 
-   A joint motion is filed under the motion it was built from. The portal has
-   nothing at all for RC-B-9-2020-0166 and a full English title for
-   B-9-2020-0166 — "MOTION FOR A RESOLUTION on the progressive resumption of
-   tourism services" — which is how fifty-six votes came to be looked up, answer
-   in under a second, and stay titled "RC-B9-0166/2020 - Resolution".
-
-   The subject is the same either way: a joint motion is several motions on one
-   subject merged, so the first of them names it. The document is not the same,
-   though — it is one of the parts, not the text that was voted — so a title
-   found this way is taken and the document is not recorded. A link that is
-   nearly right is worse than no link. */
+   A joint motion the portal does not hold is named after the motion it was
+   built from. The subject is the same: a joint motion is several motions on one
+   subject merged, and carries the number of the first of them. The document is
+   not the same, though — it is one of the parts, not the text that was voted —
+   so a title found this way is taken and the document is not recorded. A link
+   that is nearly right is worse than no link. */
 async function englishTitleFor(reference) {
   const direct = await within(documentTitle(reference));
   if (direct) return { title: direct, document: reference };
@@ -162,7 +158,7 @@ async function readTitle(record) {
     /* The document answered, so it exists. A vote titled by its filing
        reference usually has no document recorded either, and this is the same
        one — so the vote's page gets a source link it did not have. */
-    if (answer.document && !record.document && !/^C/.test(reference)) {
+    if (answer.document && !record.document && !/^C/.test(reference) && reference === textOf(record)) {
       record.document = answer.document;
       linked += 1;
     }

@@ -12,7 +12,7 @@ import vm from 'node:vm';
 import zlib from 'node:zlib';
 import {
   normaliseGroup, countryCode, lastSegment, english, isRollCall, ballotsOf, tallyOf,
-  groupsOf, partiesOf, setPast
+  groupsOf, partiesOf, setPast, documentPath
 } from '../scripts/lib/portal.mjs';
 import {
   buildRecord, isFinalVote, procedureReference, documentReference, voteRuleOf, outcomeOf, slug,
@@ -28,11 +28,13 @@ import { splitLabel } from '../scripts/lib/headlines.mjs';
 import { nameVotes, subjectsByCode, tidyCode } from '../scripts/lib/naming.mjs';
 import { topicsFor } from '../scripts/lib/topics.mjs';
 import { compareWords } from '../scripts/lib/compare-pages.mjs';
+import { memberWords } from '../scripts/lib/member-pages.mjs';
 import { compareFacts } from '../scripts/lib/compare-cards.mjs';
 import { smallPng, readPng } from '../scripts/lib/small-png.mjs';
 import { scriptWithoutNotes, styleWithoutNotes, pageWithoutNotes } from '../scripts/lib/plain-code.mjs';
 import { opensOnOeil } from '../scripts/lib/ep-sources.mjs';
-import { bulletsFrom, operativeParagraphs, isProcedural } from '../scripts/lib/operative.mjs';
+import { bulletsFrom, quotesFrom, operativeParagraphs, isProcedural } from '../scripts/lib/operative.mjs';
+import { votedText, textOf, settleText } from '../scripts/lib/voted-text.mjs';
 import { voteType, NOT_THE_TEXT, MEANING } from '../scripts/lib/vote-types.mjs';
 import { seatsOn, majorityOfAll, ruleOf, carried, settle, shortOf, derived } from '../scripts/lib/majority.mjs';
 import { figures, stamp } from '../scripts/stamp-coverage.mjs';
@@ -123,6 +125,9 @@ assert.equal(outcomeOf({ decision_outcome: 'def/ep-statuses/NOT_ADOPTED' }), nul
   assert.deepEqual(by('Members'), ['Members']);
   assert.deepEqual(by('ENVI Committee'), ['ENVI']);
   assert.equal(by('original text'), null, 'a paragraph voted apart was tabled by nobody');
+  assert.equal(by('eredeti szöveg'), null, 'whatever language that is said in');
+  assert.deepEqual(by('ECR, The Left, PfE, MEPs'), ['ECR', 'The Left', 'PfE', 'Members']);
+  assert.deepEqual(by('The Left Verts/ALE Renew'), ['The Left', 'Greens/EFA', 'Renew'], 'the commas forgotten');
   assert.deepEqual(motion('Motion for a resolution B10-0431/2026\n(ECR)'), ['ECR']);
   assert.deepEqual(motion('Motion for a resolution B10-0301/2026\n(LIBE, Members)'), ['LIBE', 'Members']);
   assert.deepEqual(motion('Joint motion for a resolution RC-B10-0441/2026\n(PPE, S&D, ECR, Renew, Verts/ALE, Members)'),
@@ -312,28 +317,35 @@ for (const country of Object.values(expanded.countries)) {
     sat('NATIONAL_POLITICAL_GROUP', 'org/5299', '2019-07-02', '2023-06-15'),
     sat('NATIONAL_POLITICAL_GROUP', 'org/6231', '2023-06-16', '2024-05-14')
   ] };
-  assert.deepEqual(await groupsOf(one, nameOf), [['2019-07-02', 'ID'], ['2024-07-16', 'PfE']]);
-  assert.deepEqual(await groupsOf(other, nameOf), [['2019-07-02', 'Renew']]);
+  assert.deepEqual(await groupsOf(one, nameOf), [['2019-07-15', 'ID'], ['2024-07-16', 'PfE']]);
+  assert.deepEqual(await groupsOf(other, nameOf), [['2019-07-15', 'Renew']]);
   assert.deepEqual(await partiesOf(other, nameOf),
-    [['2019-07-02', 'Democraten 66'], ['2023-06-16', 'Independent'], ['2024-05-15', 'Volt']]);
+    [['2019-07-15', 'Democraten 66'], ['2023-06-16', 'Independent'], ['2024-05-15', 'Volt']]);
   // Someone who sat before July 2019 and went on sitting is counted from then.
   assert.deepEqual(await groupsOf({ hasMembership: [sat('EU_POLITICAL_GROUP', 'org/5588', '2015-06-15')] }, nameOf),
-    [['2019-07-02', 'ID']]);
+    [['2019-07-15', 'ID']]);
+  // The register put right before the first vote, and a name spelled otherwise,
+  // are no change.
+  const parties = async (id) => ({ a: '-', b: 'Liste Renaissance', c: 'Visu Latvijai!-LNNK', d: 'Visu Latvijai! - LNNK' })[lastSegment(id)];
+  assert.deepEqual(await partiesOf({ hasMembership: [sat('NATIONAL_POLITICAL_GROUP', 'org/a', '2019-07-02', '2019-07-03'),
+    sat('NATIONAL_POLITICAL_GROUP', 'org/b', '2019-07-04')] }, parties), [['2019-07-15', 'Liste Renaissance']]);
+  assert.deepEqual(await partiesOf({ hasMembership: [sat('NATIONAL_POLITICAL_GROUP', 'org/c', '2019-07-02', '2024-07-15'),
+    sat('NATIONAL_POLITICAL_GROUP', 'org/d', '2024-07-16')] }, parties), [['2019-07-15', 'Visu Latvijai! - LNNK']]);
   // A name that cannot be read leaves the whole history out, and what was
   // known before stays; one place is not a history, and takes an old one away.
   assert.equal(await groupsOf({ hasMembership: [sat('EU_POLITICAL_GROUP', 'org/5588', '2019-07-02', '2024-07-15'),
     sat('EU_POLITICAL_GROUP', 'org/9999', '2024-07-16')] }, nameOf), null);
   assert.equal(await groupsOf(null, nameOf), null);
-  const kept = { groups: [['2019-07-02', 'ID'], ['2024-07-16', 'PfE']] };
+  const kept = { groups: [['2019-07-15', 'ID'], ['2024-07-16', 'PfE']] };
   setPast(kept, 'groups', null);
   assert.equal(kept.groups.length, 2);
-  setPast(kept, 'groups', [['2019-07-02', 'ID']]);
+  setPast(kept, 'groups', [['2019-07-15', 'ID']]);
   assert.ok(!('groups' in kept));
 
   const people = {
-    1: { name: 'One', country: 'FR', group: 'PfE', party: 'RN', groups: [['2019-07-02', 'ID'], ['2024-07-16', 'PfE']] },
+    1: { name: 'One', country: 'FR', group: 'PfE', party: 'RN', groups: [['2019-07-15', 'ID'], ['2024-07-16', 'PfE']] },
     2: { name: 'Two', country: 'NL', group: 'Renew', party: 'Volt',
-      parties: [['2019-07-02', 'Democraten 66'], ['2023-06-16', 'Independent'], ['2024-05-15', 'Volt']] },
+      parties: [['2019-07-15', 'Democraten 66'], ['2023-06-16', 'Independent'], ['2024-05-15', 'Volt']] },
     3: { name: 'Three', country: 'NL', group: 'EPP', party: 'CDA' }
   };
   const on = (date) => {
@@ -345,6 +357,9 @@ for (const country of Object.values(expanded.countries)) {
   assert.deepEqual(on('2023-06-16'), ['EPP CDA', 'ID RN', 'Renew Independent'], 'and so does the first');
   assert.deepEqual(on('2024-07-15'), ['EPP CDA', 'ID RN', 'Renew Volt']);
   assert.deepEqual(on('2024-07-16'), ['EPP CDA', 'PfE RN', 'Renew Volt']);
+  assert.deepEqual(Object.values(shim.Data.expandBallots({ date: '2026-12-01', countries: {}, ballots: [[4, 0]] },
+    { 4: { name: 'Four', country: 'HR', group: 'S&D', party: null, parties: [['2019-07-15', 'SDP'], ['2026-10-08', '-']] } })
+    .countries).map((country) => country.meps[0].party), [null], '"-" is no party');
   // The rows per group are made of the same groups.
   const old = shim.Data.expandBallots({ date: '2020-12-18', countries: {}, ballots: [[1, 0]] }, people);
   assert.deepEqual(old.countries.FR.mepGroups.map((row) => row.group), ['ID']);
@@ -461,6 +476,70 @@ assert.deepEqual(bulletsFrom(''), [], 'and neither does an empty one');
 // A paragraph the length of a page is not a bullet; it stays in the document.
 const huge = '4. Calls on the Commission ' + 'to consider every possible aspect '.repeat(20) + ';';
 assert.deepEqual(operativeParagraphs(huge), [], 'a half-page paragraph is left where it is');
+
+/* A committee's report carries the opinions of other committees behind it, and
+   those are numbered paragraphs opening on the same verbs. What the Committee
+   on Fisheries would have liked stood first under the vote on the EU's
+   biodiversity strategy. The headings are listed at the top as well. */
+const report = [
+  'MOTION FOR A EUROPEAN PARLIAMENT RESOLUTION', 'EXPLANATORY STATEMENT', 'OPINION OF THE COMMITTEE ON FISHERIES',
+  'INFORMATION ON ADOPTION IN COMMITTEE RESPONSIBLE',
+  'MOTION FOR A EUROPEAN PARLIAMENT RESOLUTION',
+  '1. Welcomes the ambition of the EU Biodiversity Strategy for 2030 and its aims;',
+  '83. Calls on the Commission to count MPAs in international targets only once they are appropriately managed;',
+  '84. Instructs its President to forward this resolution to the Council and the Commission.',
+  'EXPLANATORY STATEMENT',
+  '1. Calls on readers of this statement to bear in mind that it is not a resolution;',
+  'OPINION OF THE COMMITTEE ON FISHERIES (25.3.2021)', 'SUGGESTIONS',
+  '3. Calls on the Commission to do what the Committee on Fisheries would like;',
+  '21. Requests that the above prerequisites also apply to all new MPAs;'
+];
+assert.deepEqual(quotesFrom(report.join('\n')), [
+  { text: 'Calls on the Commission to count MPAs in international targets only once they are appropriately managed', paragraph: 83 },
+  { text: 'Welcomes the ambition of the EU Biodiversity Strategy for 2030 and its aims', paragraph: 1 }
+], 'only what was voted on, and where it stands');
+assert.deepEqual(bulletsFrom(['1. Welcomes the ambition of the strategy for 2030 and all of its aims;', '2. Regrets that it was not written very much earlier;',
+  '1. Calls on the Commission to do what another committee would like;'].join('\n')).length, 2,
+  'counting from one again is another list, whatever stands over it');
+assert.deepEqual(bulletsFrom('21. Requests that the above prerequisites also apply to all new MPAs;'), [], 'half of the paragraph before it');
+assert.deepEqual(bulletsFrom('4. Strongly urges them to put an end to this practice without any delay;'), [], 'and so is "them"');
+assert.deepEqual(bulletsFrom(['2. Notes that journalists have been arrested in Tunisia since the elections;',
+  '3. Strongly condemns the arrests of journalists in Tunisia since the elections;',
+  '4. Calls attention to the arrests of journalists in Tunisia since the elections;',
+  '5. Calls, in this context, for the immediate release of all the journalists detained in Tunisia;'].join('\n')),
+['Calls, in this context, for the immediate release of all the journalists detained in Tunisia',
+  'Strongly condemns the arrests of journalists in Tunisia since the elections',
+  'Notes that journalists have been arrested in Tunisia since the elections'], 'the verb may come second, and "Calls attention to" is another one');
+
+/* Which text a vote was on: the first number in its own label. The item on the
+   agenda lists every group's motion on the subject and not the joint one. */
+assert.equal(votedText('RC-B10-0482/2026 – After § 1 – Am 4/2', '2026-10-22'), 'RC-B10-0482/2026');
+assert.equal(votedText('Revision of the EU Emissions Trading System – A9-0162/2022 – Peter Liese – Rejection – Am 682', '2023-04-18'), 'A9-0162/2022');
+assert.equal(votedText('Cambodia: the case of opposition leader Kem Sokha - RC- B9-0169/2023 - Proposal for a resolution', '2023-03-16'), 'RC-B9-0169/2023');
+assert.equal(votedText('The case of Abdulhadi Al-Khawaja in Bahrain – RC-B9-0558/s2022 – § 5/2', '2022-12-15'), 'RC-B9-0558/2022');
+assert.equal(votedText('2024/0017(COD) – 04 02 02 – Am 386', '2024-04-24'), null);
+assert.equal(documentPath('RC-B9-0375/2020'), 'RC-9-2020-0375', 'a joint motion is filed without the letter of its parts');
+assert.equal(documentPath('B9-0154/2019'), 'B-9-2019-0154');
+assert.equal(documentPath('A10-0104/2025'), 'A-10-2025-0104');
+assert.equal(documentPath('2024/2721(RSP)'), null);
+{
+  const others = { ...item, based_on_a_realization_of: ['eli/dl/doc/B-10-2026-0487', 'eli/dl/doc/B-10-2026-0482'], inverse_consists_of: [] };
+  const joint = { ...finalVote, activity_label: { en: 'RC-B10-0482/2026 – Motion for a resolution (as a whole)' } };
+  assert.equal(buildRecord(joint, others, members, '2026-10-22').document, 'RC-B10-0482/2026', 'not the first motion on the list');
+  assert.equal(buildRecord(joint, others, members, '2026-10-22').procedure.reference, 'RC-B10-0482/2026');
+  assert.equal(buildRecord({ ...finalVote, activity_label: { en: 'Motion for a resolution' } }, others, members, '2026-10-22').document, null,
+    'and none where nothing says which');
+
+  const filed = { date: '2022-06-09', title: 'Global threats to abortion rights', subtitle: 'B9-0299/2022 – Motion for a resolution (text as a whole) — vote in plenary',
+    document: 'B9-0289/2022', procedure: { reference: 'B9-0289/2022', url: 'x' }, sources: [{ role: 'record' }, { role: 'procedure', label: 'x' }, { role: 'data' }],
+    whatItMeans: ['Calls for something else'], whatItMeansFrom: { reference: 'B9-0289/2022', url: 'x' } };
+  assert.equal(textOf(filed), 'B9-0299/2022');
+  assert.ok(settleText(filed));
+  assert.deepEqual([filed.document, filed.procedure.reference, filed.sources[1].label, filed.sources.length, 'whatItMeans' in filed, 'whatItMeansFrom' in filed],
+    ['B9-0299/2022', 'B9-0299/2022', 'Procedure file for B9-0299/2022', 3, false, false], 'the quotes of another motion go');
+  assert.ok(!settleText(filed), 'a second pass changes nothing');
+  assert.equal(textOf({ date: '2024-01-01', title: 'A vote', subtitle: 'vote in plenary', document: 'A9-0001/2024' }), 'A9-0001/2024');
+}
 
 /* What the Parliament does with the paper is not what the vote asks for.
    These formulas close almost every resolution it passes — 564 of the first
@@ -791,6 +870,17 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   assert.deepEqual(plain(Search.also('uk farmers')), ['United Kingdom', 'farms', 'agriculture'], 'the page says what else it looked for');
   assert.ok(finds('farmers', 'Agricultural products') && finds('trains', 'A sustainable rail market'));
   assert.ok(!finds('cars', 'Electric vehicles', { plain: true }), 'not in a name or a party');
+  assert.ok(finds('pesticide', 'Plant protection products') && finds('pesticides', 'Plant protection products'), 'one or many');
+
+  // A name of several words is one thing: none of them is looked for alone,
+  // and the rest of the query still has to be there.
+  assert.ok(finds('chat control', 'Combating online child sexual abuse'));
+  assert.ok(finds('chat control 2024', 'Combating online child sexual abuse 2024') &&
+    !finds('chat control 2024', 'Combating online child sexual abuse 2021'));
+  assert.ok(finds('control', 'Border control') && !finds('chat control', 'Border control') && !finds('control chat', 'Online child sexual abuse'));
+  assert.ok(finds('red tape', 'Simplification of the rules') && finds('red tape', 'Cutting red tape'));
+  assert.deepEqual(plain(Search.also('red tape for farmers')), ['administrative burden', 'simplification', 'farms', 'agriculture']);
+  assert.ok(!finds('chat control', 'Combating online child sexual abuse', { plain: true }), 'not in a name or a party');
 
   // One and many, as whole words.
   assert.ok(finds('batteries', 'Battery Regulation') && finds('wolf', 'Protection of wolves') && finds('taxes', 'A tax on profits'));
@@ -824,6 +914,8 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   assert.equal(near('enviroment'), 'environment', 'one of a family of words will do');
   assert.equal(near('qwertz'), '');
   assert.equal(near('migration'), '', 'a word that is there needs no other');
+  assert.equal(near('chat con'), 'chat control', 'a name of several words, half typed');
+  assert.equal(near('chat'), 'chat control', 'or only its first');
 }
 
 /* What a shared comparison says in a link preview: the first member, by the
@@ -841,6 +933,21 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
     const w = compareWords(m);
     assert.ok(!/undefined|null|NaN/.test(w.title + w.description + w.alt), 'no gap in the words for ' + m.id);
   }
+}
+
+/* And a member's own link: who they are, and how many of their votes, from when
+   to when. Somebody who has left "voted"; nobody is said to have cast only
+   these, for votes on single amendments are not on file. */
+{
+  const sits = { name: 'Ada EXAMPLE', party: 'A Party', group: 'EPP', country: 'Malta', votes: 1234, since: 'July 2024' };
+  const says = (change) => memberWords(Object.assign({}, sits, change));
+  assert.equal(says({}).title, 'How Ada EXAMPLE votes in the European Parliament');
+  assert.equal(says({}).description,
+    'A Party · EPP · Malta. 1,234 of their votes since July 2024, one by one, from the European Parliament’s own records.');
+  assert.equal(says({ former: true }).title, 'How Ada EXAMPLE voted in the European Parliament');
+  assert.match(says({ former: true, until: 'May 2025' }).description, / of their votes from July 2024 to May 2025, /);
+  assert.match(says({ former: true, until: 'July 2024' }).description, / of their votes in July 2024, /);
+  assert.match(says({ party: null, votes: 1 }).description, /^EPP · Malta\. One of their votes since /);
 }
 
 /* Titles a reader can read. Every one of these is on file, as the Parliament
@@ -1343,6 +1450,13 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   assert.equal(Voted.tabler({ tabledBy: ['ENVI', 'NI'] }), 'the ENVI committee and non-attached members');
   assert.equal(Voted.tabler({ tabledBy: ['committee'] }), 'the committee responsible');
   assert.equal(Voted.tabler({}), '');
+
+  const over = (lines, from, aside) => ({ ...Voted.quoted(lines, from, aside) });
+  assert.deepEqual(over(['Calls on Iran to stop', 'Strongly urges the EU to act'], { paragraphs: [3, 12] }),
+    { head: 'What it asks for, in its own words', where: 'paragraphs 3 and 12' });
+  assert.deepEqual(over(['Calls on Iran to stop', 'Notes that it has not'], { paragraphs: [3, 1, 2] }),
+    { head: 'What it says, in its own words', where: 'paragraphs 3, 1 and 2' }, 'a note asks for nothing');
+  assert.deepEqual(over(['Calls for peace'], {}, true), { head: 'What the whole text asks for, in its own words', where: '' });
 
   // The kinds of vote its rules lean on.
   const kind = (label) => voteType({ title: 'A text', subtitle: label + ' — vote in plenary' });
