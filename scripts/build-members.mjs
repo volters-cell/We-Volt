@@ -51,6 +51,15 @@ for (const name of files) {
   }
 }
 
+/* The Parliament gives a party's short name for some of its members and not for
+   others of the same party: "CDU" for one who left, nothing for one who sits.
+   What it says of one is true of all of them. */
+const shortNames = new Map();
+const partyOf = (member) => `${member.country} ${member.party}`;
+for (const member of Object.values(directory)) {
+  if (member.party && member.partyShort) shortNames.set(partyOf(member), member.partyShort);
+}
+
 await rm(path.join(ROOT, OUT), { recursive: true, force: true });
 await mkdir(path.join(ROOT, OUT), { recursive: true });
 
@@ -59,6 +68,7 @@ const index = [];
 for (const [memberId, votes] of byMember) {
   const member = directory[memberId];
   if (!member) continue;
+  const short = member.partyShort || (member.party && shortNames.get(partyOf(member))) || null;
 
   votes.sort((a, b) => b[0] - a[0]); // newest first, which is how they are read
 
@@ -71,7 +81,7 @@ for (const [memberId, votes] of byMember) {
     country: member.country,
     group: member.group,
     party: member.party || null,
-    partyShort: member.partyShort || null,
+    partyShort: short,
     photo: member.photo || null,
     homepage: member.homepage || null,
     totals: totals,
@@ -84,8 +94,10 @@ for (const [memberId, votes] of byMember) {
     country: member.country,
     group: member.group,
     // The party and the portrait travel with the index: a face in a list of
-    // seven hundred should not need seven hundred more requests to draw.
+    // seven hundred should not need seven hundred more requests to draw. The
+    // party's short name is for the search: "CDU" is what people type.
     party: member.party || null,
+    ...(short && short !== member.party ? { short } : {}),
     photo: member.photo || null,
     votes: votes.length,
     // The first and the last vote they were on the roll for. Votes are
@@ -94,10 +106,7 @@ for (const [memberId, votes] of byMember) {
     // people who have votes in common and not people who left before the
     // other arrived.
     first: votes[votes.length - 1][0],
-    last: votes[0][0],
-    // What search matches on, lowercased once here rather than on every keystroke.
-    keywords: [member.name, member.group, member.party, member.country]
-      .filter(Boolean).join(' ').toLowerCase()
+    last: votes[0][0]
   });
 }
 

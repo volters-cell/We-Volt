@@ -203,6 +203,7 @@
         <div class="search">
           <label class="visually-hidden" for="search-input">Search votes and members</label>
           <input id="search-input" type="search" autocomplete="off" spellcheck="false"
+                 autocapitalize="off" enterkeyhint="search"
                  placeholder="Search a vote, a procedure reference, an MEP…">
           <button type="button" id="search-go" class="search-go">
             <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" fill="none"
@@ -289,7 +290,7 @@
              under it: the other way round, "6 votes match" sat above a list of
              members and the votes followed with nothing to say they began. -->
         <div id="mep-results" class="mep-results" hidden></div>
-        <p id="search-status" class="search-status" hidden></p>
+        <p id="search-status" class="search-status" role="status" hidden></p>
         <div id="session-list" class="session-list"></div>
       </section>
 
@@ -549,6 +550,7 @@
   <script src="assets/js/map.js"></script>
   <script src="assets/js/panel.js"></script>
   <script src="assets/js/compare.js"></script>
+  <script src="assets/js/search.js"></script>
   <script src="assets/js/theme.js"></script>
   <script src="assets/js/share.js"></script>
   <script src="assets/js/qr.js"></script>

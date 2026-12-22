@@ -1371,7 +1371,7 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
   white-space: nowrap;
 }
 
-.search { display: flex; gap: .4rem; margin-bottom: .7rem; }
+.search { display: flex; gap: .4rem; margin-bottom: .7rem; scroll-margin-top: .75rem; }
 .search input {
   flex: 1;
   min-width: 0;
@@ -1398,7 +1398,7 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
 
 .mep-results { margin-top: .9rem; border-top: 1px solid var(--line); padding-top: .8rem; }
 .mep-results:not([hidden]) + .search-status { margin-top: .9rem; border-top: 1px solid var(--line); padding-top: .8rem; }
-.mep-results h3 { font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-faint); margin: 0 0 .5rem; }
+.mep-results h3, .feed-part { font-size: .78rem; text-transform: uppercase; letter-spacing: .07em; color: var(--ink-faint); margin: 0 0 .5rem; }
 .mep-results ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .25rem; max-height: 16rem; overflow-y: auto; }
 .mep-hit {
   width: 100%;
@@ -1480,6 +1480,22 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
 .mep-hit:has(.face) .mep-name { grid-column: 2; }
 .mep-hit:has(.face) .mep-meta { grid-column: 2; line-height: 1.3; }
 .mep-hit:has(.face) .card-rule { grid-column: 3; grid-row: span 2; }
+/* A country among the results: its letters where a member has a face. */
+.mep-hit:has(.bd-tile-country) {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 0 .6rem;
+}
+.mep-hit .bd-tile-country { grid-row: span 2; min-width: 2.6rem; }
+.mep-hit:has(.bd-tile-country) .mep-meta { grid-column: 2; line-height: 1.3; }
+.mep-more {
+  margin: .35rem 0 0; padding: .45rem .4rem;
+  font: inherit; font-size: .82rem; font-weight: 600; text-align: left;
+  color: var(--focus); background: none; border: 0; border-radius: 6px; cursor: pointer;
+}
+.mep-more:hover { text-decoration: underline; text-underline-offset: .2em; }
+.mep-more:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
 .mep-name { font-weight: 600; font-size: .88rem; }
 .mep-meta { font-size: .78rem; color: var(--ink-faint); flex: 1; }
 
@@ -2247,6 +2263,30 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
 .load-error p:last-child { margin-bottom: 0; }
 .load-error-detail { font-size: .82rem; color: var(--ink-soft); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
 
+/* One line at the foot of the screen, over whatever is there, for as long as
+   it takes to read: something pressed could not be loaded. */
+.notice {
+  position: fixed;
+  left: 50%;
+  bottom: max(1rem, env(safe-area-inset-bottom));
+  z-index: 50;
+  width: max-content;
+  max-width: min(calc(100vw - 2rem), 30rem);
+  margin: 0;
+  padding: .7rem 1rem;
+  border-radius: 10px;
+  background: var(--ink);
+  color: var(--surface);
+  font-size: .88rem;
+  line-height: 1.4;
+  box-shadow: 0 6px 24px rgb(0 0 0 / .22);
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, .5rem);
+  transition: opacity .2s ease, transform .2s ease, visibility 0s linear .2s;
+}
+.notice.is-up { opacity: 1; visibility: visible; transform: translate(-50%, 0); transition-delay: 0s; }
+
 @media (prefers-reduced-motion: reduce) {
   .is-loading .loading-thread { animation: none; }
 }
@@ -2459,7 +2499,11 @@ button.permalink {
   display: grid;
   gap: .4rem;
 }
-.feed-empty { font-size: .85rem; color: var(--ink-faint); padding: .5rem 0; }
+.feed-empty { margin: 0; font-size: .85rem; line-height: 1.5; color: var(--ink-faint); padding: .5rem 0; }
+.feed-near { font-size: .95rem; color: var(--ink-soft); }
+.feed-near .link-button { font-size: inherit; text-decoration: underline; text-underline-offset: .18em; }
+/* Votes whose title says it end here; under this, those that only mention it. */
+.feed-part { margin: 1.1rem 0 .55rem; }
 
 .decision-card {
   width: 100%;

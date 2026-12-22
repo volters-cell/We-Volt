@@ -99,7 +99,13 @@ async function blankTail(page, label) {
   if (tail > 160) problems.push(`${label}: ${tail}px of empty page below the content`);
 }
 
-for (const [width, dark] of [[390, false], [1280, true]]) {
+/* Each check has a page of its own, so they run side by side: three at a time,
+   which is what a small machine does without making any of them wait for a
+   processor. ONLY=back,search runs those whose name says so. */
+const checks = [];
+function check(name, run) { checks.push({ name: name, run: run }); }
+
+for (const [width, dark] of [[390, false], [1280, true]]) check('the start page, a vote and a search at ' + width, async function () {
   const label = width + (dark ? ' dark' : ' light');
   const page = await open(width, dark);
   await page.goto(base + '/index.html', { waitUntil: 'commit' });
@@ -146,19 +152,19 @@ for (const [width, dark] of [[390, false], [1280, true]]) {
     document.documentElement.scrollWidth > document.documentElement.clientWidth + 1);
   if (sideways) problems.push(`${label}: the page scrolls sideways`);
   await page.close();
-}
+});
 
-for (const where of ['/about.html', '/404.html', '/embed.html']) {
+for (const where of ['/about.html', '/404.html', '/embed.html']) check(where, async function () {
   const page = await open(1000, false);
   const answer = await page.goto(base + where, { waitUntil: 'commit' });
   await page.waitForTimeout(2000);
   if (!answer || answer.status() >= 400) problems.push(`${where}: HTTP ${answer && answer.status()}`);
   await page.close();
-}
+});
 
 /* The embed draws a real vote, and what the address carries is text, never
    markup. It was a placeholder that wrote ?vote= straight into the page. */
-{
+check('the embedded map', async function () {
   const page = await open(800, false);
   await page.goto(base + '/embed.html?vote=' + encodeURIComponent(newestKey), { waitUntil: 'networkidle' });
   await page.waitForTimeout(800);
@@ -170,11 +176,11 @@ for (const where of ['/about.html', '/404.html', '/embed.html']) {
   await page.waitForTimeout(500);
   if (ran || await page.locator('main img').count()) problems.push('embed: the address was written into the page as markup');
   await page.close();
-}
+});
 
 /* Two members compared: from a member's record, through the suggestions, to
    the comparison and back again through a vote opened from it. */
-{
+check('a comparison', async function () {
   const page = await open(1280, false);
   await page.goto(base + '/index.html', { waitUntil: 'networkidle' });
   await page.fill('#search-input', 'strolenberg');
@@ -238,7 +244,7 @@ for (const where of ['/about.html', '/404.html', '/embed.html']) {
     }
   }
   await page.close();
-}
+});
 
 /* A country clicked on the map, wherever the reader is, opens that country
    with its members offered; under a member's record it takes the record's
@@ -266,7 +272,7 @@ async function membersOffered(page, label) {
   }
 }
 
-{
+check('a country on the map', async function () {
   const page = await open(1280, false);
   await page.goto(base + '/index.html', { waitUntil: 'networkidle' });
   await page.waitForTimeout(3200);   // the Union drawn as one, then its members
@@ -305,10 +311,10 @@ async function membersOffered(page, label) {
   const uk = page.locator('#panel-body .seat-toggle');
   if (!(await uk.isVisible())) problems.push('the United Kingdom: its MEPs were not offered');
   await page.close();
-}
+});
 
 /* The same for a link to a vote: Back closes it. */
-{
+check('a link to a vote', async function () {
   const page = await open(1280, false);
   await page.goto(base + '/index.html#/' + encodeURIComponent(newest.id), { waitUntil: 'networkidle' });
   await page.waitForTimeout(1500);
@@ -317,7 +323,210 @@ async function membersOffered(page, label) {
   await page.waitForTimeout(1000);
   if (await page.locator('#decision-section').isVisible()) problems.push('Back from a linked vote reopened it');
   await page.close();
-}
+});
+
+/* What somebody types, and what they are shown for it. */
+const seen = (page) => page.evaluate(() => {
+  const text = (query) => [...document.querySelectorAll(query)]
+    .filter((node) => node.offsetParent !== null).map((node) => node.textContent.trim());
+  return {
+    people: text('#mep-results .mep-name'), status: text('#search-status').join(''),
+    parts: text('#mep-results h3, .feed-part'), offers: text('[data-ask]'),
+    cards: document.querySelectorAll('.decision-card').length,
+    box: Math.round(document.querySelector('.search').getBoundingClientRect().top)
+  };
+});
+
+for (const width of [390, 1280]) check('finding what was typed at ' + width, async function () {
+  const page = await open(width, false);
+  await page.goto(base + '/index.html', { waitUntil: 'networkidle' });
+  await page.waitForTimeout(800);
+  const type = async function (words) {
+    await page.fill('#search-input', '');
+    await page.locator('#search-input').pressSequentially(words, { delay: 4 });
+    await page.waitForTimeout(700);
+    return seen(page);
+  };
+  const wrong = (words, what, got) => problems.push(`search ${width}: “${words}” ${what} (${JSON.stringify(got).slice(0, 160)})`);
+
+  // The first search fetches the votes of the Parliament before as well.
+  await type('perez');
+  await page.waitForTimeout(2000);
+  let got = await seen(page);
+  if (!got.people.some((name) => /PÉREZ/.test(name))) wrong('perez', 'did not find Pérez', got);
+  if (width === 390 && !(got.box >= 0 && got.box <= 60)) wrong('perez', 'left the box out of the way of the answer', got);
+  got = await type('cdu');
+  if (got.people.length < 5) wrong('cdu', 'did not find the members of a party by its short name', got);
+  got = await type('strolemberg');
+  if (!got.people.some((name) => /STROLENBERG/.test(name)) || !/did you mean/i.test(got.parts.join())) {
+    wrong('strolemberg', 'did not offer Strolenberg', got);
+  }
+  got = await type('immigraton');
+  if (got.offers[0] !== 'immigration') wrong('immigraton', 'did not offer immigration', got);
+  await page.locator('[data-ask]').first().click().catch(() => {});
+  await page.waitForTimeout(600);
+  got = await seen(page);
+  if (await page.inputValue('#search-input') !== 'immigration' || !got.cards) wrong('immigration', 'found nothing when offered', got);
+  got = await type('dutch');
+  if (got.people[0] !== 'Netherlands') wrong('dutch', 'did not offer the Netherlands', got);
+  await page.locator('#mep-results .mep-hit').first().click().catch(() => {});
+  await page.waitForTimeout(900);
+  const panel = (await page.locator('#country-panel').textContent().catch(() => '')) || '';
+  if (!/Netherlands/.test(panel)) wrong('dutch', 'did not open the Netherlands', panel.slice(0, 80));
+  await page.close();
+});
+
+/* Back puts the reader where they were: on the row they pressed, with what
+   they had typed still in the box and its answer still under it. */
+const spot = (page) => page.evaluate(() => {
+  const at = document.activeElement;
+  return {
+    y: Math.round(window.scrollY),
+    on: (at && (at.getAttribute('data-id') || at.getAttribute('data-member'))) || '',
+    typed: document.querySelector('#search-input').value,
+    vote: !document.querySelector('#decision-section').hidden,
+    member: !document.querySelector('#member-section').hidden,
+    compare: !document.querySelector('#compare-section').hidden,
+    country: document.querySelector('#panel-body').offsetParent ? document.querySelector('#panel-body h2, #panel-body h3').textContent.trim() : ''
+  };
+});
+
+for (const width of [390, 1280]) check('back to the same place at ' + width, async function () {
+  const page = await open(width, false);
+  const say = (what, got) => problems.push(`back ${width}: ${what} ${JSON.stringify(got).slice(0, 220)}`);
+  const settled = () => page.waitForTimeout(900);
+  await page.goto(base + '/index.html', { waitUntil: 'networkidle' });
+  await page.fill('#search-input', 'ukraine');
+  await page.waitForTimeout(2200);
+
+  const card = page.locator('.decision-card').nth(9);
+  const id = await card.getAttribute('data-id');
+  await card.scrollIntoViewIfNeeded();
+  await page.waitForTimeout(300);
+  const before = await spot(page);
+  await card.click();
+  await settled();
+  let title = await page.locator('#decision-title').boundingBox();
+  if (!title || title.y < 0 || title.y > 760) say('a vote opened from a search is out of sight', title);
+  const button = page.locator('#back-to-votes');
+  if ((await button.textContent()) !== '← Search results') say('the button does not say what it goes back to:', await button.textContent());
+  await button.click();
+  await settled();
+  let now = await spot(page);
+  if (now.vote || now.typed !== 'ukraine' || now.on !== id || Math.abs(now.y - before.y) > 4) say('a search was not put back as it was', { before, now, id });
+
+  // Vote, one of its members, and back twice.
+  await page.locator('.decision-card[data-id="' + id + '"]').click();
+  await settled();
+  await page.locator('#roll-body [data-member]').nth(3).click().catch(() => {});
+  await settled();
+  now = await spot(page);
+  if (!now.member) say('a member did not open from a vote', now);
+  await page.goBack();
+  await settled();
+  now = await spot(page);
+  if (!now.vote || now.member) say('Back from a member did not return to the vote', now);
+  await page.goBack();
+  await settled();
+  now = await spot(page);
+  if (now.vote || now.typed !== 'ukraine' || Math.abs(now.y - before.y) > 4) say('Back from that vote did not return to the search', { before, now });
+
+  // A country opened on a vote: its own button closes the country, the
+  // vote's closes both.
+  await page.locator('.decision-card[data-id="' + id + '"]').click();
+  await settled();
+  await pickCountry(page, 'FR');
+  await page.locator('#panel-body .panel-close').click().catch(() => {});
+  await settled();
+  now = await spot(page);
+  if (!now.vote || now.country) say('closing a country closed the vote, or not the country', now);
+  await pickCountry(page, 'FR');
+  await page.locator('#back-to-votes').click();
+  await settled();
+  now = await spot(page);
+  if (now.vote || now.country || now.typed !== 'ukraine') say('the vote’s button did not close the vote and the country on it', now);
+
+  // A country's members, one of them, and back to the list as it was.
+  await page.locator('#search-input').fill('');
+  await page.waitForTimeout(500);
+  await pickCountry(page, 'FR');
+  await page.locator('#panel-body .seat-toggle').click();
+  await page.waitForTimeout(500);
+  const someone = page.locator('#country-meps .mep-hit').nth(20);
+  await someone.scrollIntoViewIfNeeded();
+  const who = await someone.getAttribute('data-member');
+  await someone.click();
+  await settled();
+  if ((await page.locator('#back-from-member').textContent()) !== '← France') say('a member opened from France does not go back to it:', await page.locator('#back-from-member').textContent());
+  await page.locator('#back-from-member').click();
+  await settled();
+  now = await spot(page);
+  if (now.on !== who || !(await page.locator('#country-meps').isVisible())) say('France’s list was not put back as it was', { now, who });
+  await page.close();
+});
+
+/* A slow connection, and one that drops. */
+check('back on a slow connection', async function () {
+  const page = await open(390, false);
+  const say = (what, got) => problems.push(`slow: ${what} ${JSON.stringify(got).slice(0, 200)}`);
+  await page.goto(base + '/index.html', { waitUntil: 'networkidle' });
+  await page.waitForTimeout(800);
+  let wait = 1200;
+  let broken = false;
+  await page.route('**/data/decisions/ep-*.json*', async function (route) {
+    if (broken) { await route.abort(); return; }
+    await new Promise((resolve) => setTimeout(resolve, wait));
+    await route.continue().catch(() => {});
+  });
+  const cards = page.locator('.decision-card');
+  await cards.nth(0).click();
+  await page.waitForTimeout(200);
+  await page.goBack();
+  await page.waitForTimeout(1800);
+  let now = await spot(page);
+  if (now.vote) say('a vote opened after the reader had gone back', now);
+
+  // Two rows pressed one after the other: the second is what opens, and one
+  // Back closes it.
+  const second = ((await cards.nth(2).locator('.card-title').textContent()) || '').trim();
+  await cards.nth(1).click();
+  await page.waitForTimeout(150);
+  await cards.nth(2).click();
+  await page.waitForTimeout(2200);
+  now = await spot(page);
+  const shown = ((await page.locator('#decision-title').textContent()) || '').trim();
+  if (!now.vote || shown !== second) say('of two rows pressed, the last did not open', { shown, second });
+  await page.goBack();
+  await page.waitForTimeout(700);
+  now = await spot(page);
+  if (now.vote) say('one Back did not close it', now);
+
+  broken = true;
+  const quiet = problems.length;
+  await cards.nth(4).click();
+  await page.waitForTimeout(900);
+  // The browser's own complaint about the dropped request is not a fault.
+  problems.splice(quiet, problems.length - quiet, ...problems.slice(quiet).filter((line) => !/ERR_FAILED/.test(line)));
+  now = await spot(page);
+  const told = await page.locator('#notice.is-up').textContent().catch(() => '');
+  if (now.vote || !/could not be loaded/.test(told || '')) say('a dropped connection was not said', { now, told });
+  await page.close();
+});
+
+const only = (process.env.ONLY || '').split(',').filter(Boolean);
+const queue = checks.filter((entry) => !only.length || only.some((word) => entry.name.includes(word)));
+await Promise.all([0, 1, 2].map(async function () {
+  while (queue.length) {
+    const entry = queue.shift();
+    const began = Date.now();
+    try {
+      await entry.run();
+    } catch (error) {
+      problems.push(`${entry.name}: ${String(error && error.message || error).split('\n')[0].slice(0, 200)}`);
+    }
+    if (process.env.TIMES) console.log(`${((Date.now() - began) / 1000).toFixed(1)}s  ${entry.name}`);
+  }
+}));
 
 await browser.close();
 if (server) server.close();

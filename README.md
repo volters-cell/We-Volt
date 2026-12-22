@@ -61,9 +61,13 @@ and say so.
 
 The page opens on the search box. Below it, votes are grouped into the plenary sessions
 they were taken in — "Strasbourg · 6–9 Jul 2026" — folded until you unfold one, or all
-of them at once. Searching unfolds whatever it finds. A search matches a word from a
-title, a procedure reference, or — inside an open vote — an MEP by name, party or group,
-which jumps to that member's country.
+of them at once. A search finds votes by a word from their title or a procedure
+reference, and members by name, party, group or country. Accents are not needed
+("perez" finds Pérez), an everyday word also finds the Parliament's own ("farmers",
+"UK"; `assets/js/search.js` holds the list, and the page says what else it looked for),
+and a misspelt one is answered with the nearest that would have found something. What
+was found stays: Back from a vote, a member or a comparison returns to the same place
+in the list it was opened from.
 
 Any two members can be compared. A member's record opens with *Compare with another
 MEP* already unfolded under their totals: it suggests the members of the same party, then of the same country, who sat at the same

@@ -9,7 +9,11 @@
   // an automatic default re-derives for each decision, a deliberate choice sticks.
   const state = {
     decision: null, layer: 'vote', layerChosen: false,
-    country: null, filter: 'all', isolate: null, query: '', unfolded: false, member: null,
+    country: null, filter: 'all', isolate: null, unfolded: false, member: null,
+    // What is typed in the search box, and whether its answer (or a filter's)
+    // is what the reader is looking at. Opening a vote from the answer puts it
+    // away without forgetting it: Back brings it out again.
+    query: '', asking: false,
     // Two members side by side: { a, b, show, subject } while a comparison is open.
     compare: null,
     // The filter panel's questions: when, where, about what, and by whom.
@@ -66,16 +70,84 @@
      So each thing you open pushes a history entry at the address you are
      already on: the address bar does not change, and Back has something to pop.
      Popping it undoes exactly one step, innermost first. The close buttons go
-     through the same door, so the two can never drift apart. */
+     through the same door, so the two can never drift apart.
+
+     A step also knows what lies behind it (`label`, for the button that goes
+     there) and what it opened: a vote, a member or a comparison fills the
+     screen (`screen`), and a country (`country`) opens beside one. A country
+     opened on top of a vote is a step of its own, and "All votes" has to pass
+     both. */
   const backStack = [];
 
-  function openStep(undo) {
-    backStack.push(undo);
-    try {
-      history.pushState({ euTracker: backStack.length }, '', location.href);
-    } catch (error) {
-      backStack.pop(); // a browser that will not take the entry keeps the button
+  function openStep(undo, step) {
+    const entry = Object.assign({ undo: undo, label: '', screen: false, country: false, waiting: false }, step);
+    const top = backStack[backStack.length - 1];
+    if (top && top.waiting) {
+      // Something else was pressed before the last thing had arrived. It takes
+      // its place: one thing opens, and one Back closes it.
+      asked += 1;
+      backStack[backStack.length - 1] = entry;
+    } else {
+      backStack.push(entry);
+      try {
+        history.pushState({ euTracker: backStack.length }, '', location.href);
+      } catch (error) {
+        backStack.pop(); // a browser that will not take the entry keeps the button
+      }
     }
+    labelBack();
+    return entry;
+  }
+
+  /* A vote, a member and a comparison are fetched before they are shown. The
+     step is taken as the row is pressed, so Back can take it back while the
+     answer is still on its way; and `asked` counts what the reader has asked
+     for, so that what arrives after they went back, or opened something else,
+     is not shown over it. Gives nothing where it is no longer wanted. */
+  let asked = 0;
+
+  async function bring(load, step) {
+    const entry = step && openStep(step.undo, { screen: true, label: step.label, waiting: true });
+    const turn = (asked += 1);
+    // The thread at the top of the page runs where the wait is long enough to
+    // be noticed.
+    const slow = window.setTimeout(function () { document.body.classList.add('is-loading'); }, 250);
+    let got = null;
+    try {
+      got = await load();
+    } catch (error) {
+      if (turn === asked) {
+        notice('That could not be loaded. Check your connection and try again.');
+        if (entry) history.back();
+      }
+      return null;
+    } finally {
+      window.clearTimeout(slow);
+      document.body.classList.remove('is-loading');
+    }
+    if (turn !== asked) return null;
+    if (entry) {
+      entry.waiting = false;
+      labelBack();
+    }
+    return got;
+  }
+
+  // One line at the foot of the screen, for a few seconds.
+  let noticeTimer = 0;
+  function notice(text) {
+    let box = document.getElementById('notice');
+    if (!box) {
+      box = document.createElement('p');
+      box.id = 'notice';
+      box.className = 'notice';
+      box.setAttribute('role', 'alert');
+      document.body.appendChild(box);
+    }
+    box.textContent = text;
+    box.classList.add('is-up');
+    window.clearTimeout(noticeTimer);
+    noticeTimer = window.setTimeout(function () { box.classList.remove('is-up'); }, 6000);
   }
 
   function closeStep(fallback) {
@@ -86,9 +158,118 @@
     if (fallback) fallback();
   }
 
-  function popStep() {
-    const undo = backStack.pop();
-    if (undo) undo();
+  /* A country's own close button, Escape, and a second click on the map. The
+     step on top is usually the one that opened it. Where a vote was opened
+     since, with the country carried along, it is the vote's, and going back
+     would close that instead. */
+  function closeCountry() {
+    const top = backStack[backStack.length - 1];
+    if (top && top.country) history.back();
+    else closeOutside();
+  }
+
+  // The step that opened what fills the screen now: -1 where a link did.
+  function screenStep() {
+    for (let i = backStack.length - 1; i >= 0; i -= 1) {
+      if (backStack[i].screen && !backStack[i].waiting) return i;
+    }
+    return -1;
+  }
+
+  // Close the vote, the member or the comparison, and whatever is open on it.
+  function closeScreen() {
+    const at = screenStep();
+    if (at === -1) backToVotes();
+    else history.go(at - backStack.length);
+  }
+
+  /* Undo steps until as many are left as the entry the reader has come back to
+     remembers. One, usually. More when a button passes several, or a reader
+     holds the Back button down and picks from the list; none on the way
+     forward, where there is nothing to undo. */
+  function popSteps(left) {
+    while (backStack.length > left) backStack.pop().undo();
+    labelBack();
+  }
+
+  /* The way back to what is on screen now: put together again as it is, with
+     the reader on the row they pressed. Every vote, member and comparison
+     opens with one of these behind it. */
+  function wayBack(row) {
+    const place = placeNow(row);
+    const country = state.country;
+    const asking = Boolean(state.asking && filtering());
+    const settle = function (shown) {
+      // Passed on the way further back: the last one settles.
+      if (!shown) return;
+      // The answer to a search made while this was open was on screen too.
+      if (asking) {
+        state.asking = true;
+        renderFeed();
+        renderMepResults();
+      }
+      returnTo(place);
+    };
+    if (state.compare) {
+      const kept = compareKeep();
+      return { label: 'The comparison', undo: function () {
+        showCompare(kept.a, kept.b, { fromHistory: true, keep: kept }).then(settle);
+      } };
+    }
+    if (state.member) {
+      const kept = memberKeep();
+      return { label: kept.name, undo: function () {
+        showMember(kept.id, { fromHistory: true, keep: kept }).then(settle);
+      } };
+    }
+    if (state.decision) {
+      const id = state.decision.id;
+      const kept = Object.assign({}, roll);
+      return { label: 'The vote', undo: function () {
+        loadDecision(id, country, { fromHistory: true, roll: kept }).then(settle);
+      } };
+    }
+    return {
+      label: place.members !== null && statesByCode[country] ? statesByCode[country].name
+        : filtering() ? 'Search results' : 'All votes',
+      undo: function () {
+        backToVotes({ fromHistory: true, country: country });
+        returnTo(place);
+      }
+    };
+  }
+
+  // The buttons that go back say where to.
+  function labelBack() {
+    const at = screenStep();
+    const text = '← ' + ((at !== -1 && backStack[at].label) || 'All votes');
+    ['back-to-votes', 'back-from-member', 'back-from-compare'].forEach(function (id) {
+      if (dom[id]) dom[id].textContent = text;
+    });
+  }
+
+  /* Where the reader is as something opens: how far down the page, on which
+     row, and in a country's list of members how far down that. Back puts them
+     there again, on the row they left from, instead of at the top of a list
+     they had read half of. */
+  function placeNow(row) {
+    const members = document.querySelector('#country-meps:not([hidden]) ul');
+    return { y: window.scrollY, row: row || '', members: members ? members.scrollTop : null };
+  }
+
+  function returnTo(place) {
+    if (!place) return;
+    if (place.members !== null) {
+      const button = document.querySelector('#panel-body .seat-toggle[aria-expanded="false"]');
+      if (button) toggleCountryMembers(button);
+      const members = document.querySelector('#country-meps ul');
+      if (members) members.scrollTop = place.members;
+    }
+    const row = place.row && Array.prototype.find.call(document.querySelectorAll(place.row), function (node) {
+      return node.offsetParent !== null;
+    });
+    if (row) row.focus({ preventScroll: true });
+    window.scrollTo({ top: place.y, behavior: 'instant' });
   }
 
   ['sample-banner', 'sample-banner-text', 'decision-list', 'decision-body', 'decision-status',
@@ -210,35 +391,162 @@
 
   /* ------------------------------------------------------------ search */
 
-  /* Every word has to match, and a word matches where a word starts: "ukrain"
-     finds Ukraine, but "euro" does not match every record through the middle of
-     some unrelated word. */
-  function wordTest(word) {
-    return new RegExp('\\b' + word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  /* How what somebody typed is read — without accents, from the start of a
+     word, with the Parliament's own word for an everyday one — is in search.js.
+     A browser can hold an older index.html, which has no line for that file,
+     beside this script; a plain match then stands in for it. */
+  const Finder = window.Search || plainFinder();
+
+  function plainFinder() {
+    const fold = function (text) { return String(text || '').toLowerCase(); };
+    const none = function () { return []; };
+    return {
+      fold: fold, also: none, countries: none, countryNames: none, vocabulary: none,
+      near: function () { return { people: [], words: [] }; },
+      finder: function (query) {
+        const words = fold(query).split(/\s+/).filter(Boolean);
+        return function (text) {
+          return words.every(function (word) { return text.indexOf(word) !== -1; });
+        };
+      }
+    };
   }
 
   /* What a search looks through: the title, the subtitle, and the rest the
-     index carries for it — the procedure, and the paragraphs the vote asks
-     for. Put together once per vote rather than shipped already joined. */
+     index carries for it — the procedure, the title in full, and the
+     paragraphs the vote asks for. Put together once per vote rather than
+     shipped already joined. */
   function searchText(item) {
     if (item.searchText === undefined) {
-      item.searchText = [item.title, item.subtitle, item.keywords]
-        .join(' ').replace(/\s+/g, ' ').trim().toLowerCase();
+      item.searchText = Finder.fold([item.title, item.subtitle, item.keywords].join(' '))
+        .replace(/\s+/g, ' ').trim();
     }
     return item.searchText;
+  }
+
+  function titleText(item) {
+    if (item.titleText === undefined) item.titleText = Finder.fold(item.title);
+    return item.titleText;
+  }
+
+  /* The votes a search finds: those whose title says it, then those that only
+     mention it in their text, each newest first. */
+  function votesFor(query) {
+    // Two letters are a whole word — "EU", "UK" — unless no vote has it, and
+    // then they are the start of one still being typed.
+    let test = Finder.finder(query, { strict: true });
+    let found = index.decisions.filter(function (item) { return test(searchText(item)); });
+    if (!found.length) {
+      test = Finder.finder(query);
+      found = index.decisions.filter(function (item) { return test(searchText(item)); });
+    }
+    const named = [];
+    const mentioned = [];
+    found.forEach(function (item) { (test(titleText(item)) ? named : mentioned).push(item); });
+    return { named: named, mentioned: mentioned };
+  }
+
+  /* A group's own words for itself, where they are not its short name. */
+  const GROUP_WORDS = {
+    'EPP': 'Christian Democrats', 'S&D': 'Socialists Democrats', 'PfE': 'Patriots',
+    'ECR': 'Conservatives Reformists', 'Renew': 'Liberals', 'ESN': 'Sovereign Nations',
+    'NI': 'Non-attached', 'ID': 'Identity Democracy'
+  };
+
+  // Everything a member is found by: the name, the party, the group and the
+  // country, by its other names too, so that "dutch greens" is a question.
+  function memberText(member) {
+    if (member.foundBy === undefined) {
+      const country = statesByCode[member.country];
+      member.nameText = Finder.fold(member.name);
+      member.foundBy = Finder.fold([member.name, member.party, member.short, member.group,
+        GROUP_WORDS[member.group], country && country.name]
+        .concat(Finder.countryNames(member.country)).filter(Boolean).join(' '));
+    }
+    return member.foundBy;
+  }
+
+  // Sat only in an earlier Parliament: their last vote comes before this one's
+  // first. `floor` is termFloor(), asked for once rather than per member.
+  function leftBefore(member, floor) {
+    return Boolean(floor && member.last < floor);
+  }
+
+  /* The countries and the members a search finds. Members by their name come
+     first — those who sit today, then the family name that begins with what
+     was typed — and those found by their party, group or country after them.
+     Where the search is a country's name, the answer is the country: its two
+     hundred members are a click inside it. */
+  function peopleFor(query) {
+    const found = {
+      countries: Finder.countries(query, Object.keys(statesByCode).map(function (code) {
+        return statesByCode[code];
+      })),
+      names: [], others: []
+    };
+    if (!memberIndex) return found;
+    const test = Finder.finder(query, { plain: true });
+    const first = Finder.fold(query).split(/\s+/)[0];
+    const floor = termFloor();
+    const rank = new Map();
+    memberIndex.forEach(function (member) {
+      if (!test(memberText(member))) return;
+      if (test(member.nameText)) found.names.push(member);
+      else if (!found.countries.length) found.others.push(member);
+      else return;
+      const surname = surnameKey(member.name);
+      const begins = Finder.fold(surname).split(/[\s'-]+/).some(function (part) {
+        return part.indexOf(first) === 0;
+      });
+      rank.set(member, (leftBefore(member, floor) ? '2' : '1') + (begins ? '1' : '2') + surname);
+    });
+    const order = function (a, b) { return rank.get(a).localeCompare(rank.get(b), 'en'); };
+    found.names.sort(order);
+    found.others.sort(order);
+    return found;
+  }
+
+  /* The whole answer to what is typed, worked out once for each thing typed
+     and again when more has loaded. Where nothing at all is found, it holds
+     the nearest names and words instead. */
+  let answered = { key: '' };
+  let words = null;
+
+  function answer() {
+    const waiting = loadingTerms.size > 0 || !membersKnown;
+    const key = [state.query, index.decisions.length, membersKnown, waiting].join('|');
+    if (answered.key === key) return answered;
+    const votes = votesFor(state.query);
+    const people = peopleFor(state.query);
+    answered = {
+      key: key, waiting: waiting, named: votes.named, mentioned: votes.mentioned,
+      countries: people.countries, names: people.names, others: people.others,
+      near: { people: [], words: [] }
+    };
+    answered.somebody = Boolean(people.countries.length || people.names.length || people.others.length);
+    if (waiting || answered.somebody || votes.named.length || votes.mentioned.length) return answered;
+
+    if (!words || words.of !== index.decisions.length) {
+      words = Finder.vocabulary(index.decisions.map(function (item) { return item.title; })
+        .concat(Object.keys(statesByCode).map(function (code) { return statesByCode[code].name; })));
+      words.of = index.decisions.length;
+    }
+    answered.near = Finder.near(state.query, {
+      people: memberIndex || [],
+      nameOf: function (member) { memberText(member); return member.nameText; },
+      words: words,
+      finds: function (text) {
+        const would = votesFor(text);
+        return would.named.length + would.mentioned.length > 0 || peopleFor(text).countries.length > 0;
+      }
+    });
+    return answered;
   }
 
   /* Where a vote's own record is. The same for every vote, so the index does
      not spend fifty kilobytes saying it. */
   function recordFile(entry) {
     return entry.file || 'data/decisions/' + entry.id + '.json';
-  }
-
-  function matches(item) {
-    if (!state.query) return true;
-    return state.query.split(/\s+/).every(function (word) {
-      return wordTest(word).test(searchText(item));
-    });
   }
 
   /* The filter panel, applied to the same list the search narrows, so the two
@@ -283,6 +591,7 @@
      members unfolded — and, once the page is up and idle, in the background,
      so they are usually there before anyone asks. */
   let membersLoading = null;
+  let membersKnown = false;   // asked for, and an answer came, even if it was "no"
   function needMembers() {
     if (!membersLoading) {
       membersLoading = Promise.all([
@@ -293,20 +602,13 @@
       ]).then(function (got) {
         directory = got[0] && got[0].members ? got[0].members : null;
         memberIndex = (got[1] && got[1].members) || null;
+        membersKnown = true;
         byId = null;
+        // A connection that dropped: asked again the next time they are needed.
+        if (!directory || !memberIndex) membersLoading = null;
       });
     }
     return membersLoading;
-  }
-
-  /* Members are searched across the whole term, not only inside whatever vote
-     happens to be open: following one MEP is the point of the site. */
-  function mepMatches() {
-    if (!state.query || !memberIndex) return [];
-    const tests = state.query.split(/\s+/).map(wordTest);
-    return memberIndex.filter(function (member) {
-      return tests.every(function (test) { return test.test(member.keywords); });
-    }).slice(0, 25);
   }
 
   /* "See the 81 MEPs" in a country's panel is a door. Behind it are the
@@ -440,57 +742,97 @@
     button.setAttribute('aria-expanded', 'true');
   }
 
+  // Is the answer to a search or a filter on screen, or put away behind
+  // something that was opened from it?
+  function browsing() {
+    return !(state.decision || state.member || state.compare) ||
+      Boolean(state.asking && (state.query || filtersOn()));
+  }
+
+  let everyMember = false;   // "Show all" was pressed
+
+  function memberHit(member, floor) {
+    const country = statesByCode[member.country] || { name: member.country };
+    return '<li><button type="button" class="mep-hit member-hit" data-member="' +
+      esc(member.id) + '">' +
+      (window.Faces ? Faces.avatar(member, { size: 'md' }) : '') +
+      '<span class="mep-name">' + esc(member.name) + '</span>' +
+      '<span class="mep-meta">' + esc(country.name) + ' · ' + esc(member.group) +
+        (member.party ? ' · ' + esc(member.party) : '') +
+        (leftBefore(member, floor) ? ' · in an earlier Parliament' : '') + '</span>' +
+      '<span class="card-rule">' + member.votes.toLocaleString('en-GB') + ' votes</span></button></li>';
+  }
+
+  function countryHit(country) {
+    return '<li><button type="button" class="mep-hit country-hit" data-code="' + esc(country.code) + '">' +
+      '<span class="bd-tile bd-tile-country" aria-hidden="true">' + esc(country.code) + '</span>' +
+      '<span class="mep-name">' + esc(country.name) + '</span>' +
+      '<span class="mep-meta">' + (country.seats
+        ? country.seats + ' MEPs, by name, and the country’s profile'
+        : 'Left the European Union' + (country.leftOn ? ' on ' + esc(Data.formatDate(country.leftOn)) : '')) +
+      '</span></button></li>';
+  }
+
+  /* Above the votes: the countries and the members a search found. Five
+     members at most where there are votes under them, or "green" would put a
+     hundred between the reader and the votes; the rest are one press away. */
   function renderMepResults() {
-    const found = mepMatches();
-    if (!found.length) {
-      dom['mep-results'].hidden = true;
-      dom['mep-results'].innerHTML = '';
-      return;
+    const box = dom['mep-results'];
+    const found = state.query && browsing() ? answer() : null;
+    const floor = termFloor();
+    let html = '';
+
+    if (found && found.near.people.length) {
+      html = '<h3>Did you mean</h3><ul>' +
+        found.near.people.map(function (member) { return memberHit(member, floor); }).join('') + '</ul>';
+    } else if (found && found.somebody) {
+      const everybody = found.names.concat(found.others);
+      const first = found.named.length || found.mentioned.length ? 5 : 20;
+      // Members found only by their party or group wait behind the button
+      // where there are many of them and votes to read.
+      const shown = everyMember || everybody.length <= first + 3 ? everybody
+        : (found.names.length || first > 5 ? everybody : []).slice(0, first);
+      const rows = found.countries.map(countryHit)
+        .concat(shown.map(function (member) { return memberHit(member, floor); }));
+      html = '<h3>' + [found.countries.length ? 'Countries' : '', everybody.length ? 'Members' : '']
+        .filter(Boolean).join(' and ').replace(/^Countries$/, found.countries.length === 1 ? 'Country' : 'Countries')
+        .replace('and Members', 'and members') + '</h3>' +
+        (rows.length ? '<ul>' + rows.join('') + '</ul>' : '') +
+        (everybody.length > shown.length
+          ? '<button type="button" class="mep-more" id="mep-more">Show ' +
+            (shown.length ? 'all ' : '') + plural(everybody.length, 'member') +
+            (shown.length ? '' : ' matching “' + esc(state.query) + '”') + '</button>'
+          : '');
     }
-    dom['mep-results'].hidden = false;
-    dom['mep-results'].innerHTML = '<h3>Members</h3><ul>' +
-      found.map(function (member) {
-        const country = statesByCode[member.country] || { name: member.country };
-        return '<li><button type="button" class="mep-hit member-hit" data-member="' +
-          esc(member.id) + '">' +
-          (window.Faces ? Faces.avatar(member, { size: 'md' }) : '') +
-          '<span class="mep-name">' + esc(member.name) + '</span>' +
-          '<span class="mep-meta">' + esc(country.name) + ' · ' + esc(member.group) +
-            (member.party ? ' · ' + esc(member.party) : '') + '</span>' +
-          '<span class="card-rule">' + member.votes.toLocaleString('en-GB') + ' votes</span></button></li>';
-      }).join('') + '</ul>';
+    box.hidden = !html;
+    box.innerHTML = html;
   }
 
   /* ------------------------------------------------------------- one member */
 
+  // A member's page as the reader left it, for Back to put together again.
+  function memberKeep() {
+    return state.member && {
+      id: String(state.member.id), name: state.member.name,
+      limit: memberLimit, filter: dom['member-filter'].value
+    };
+  }
+
+  // Says whether it was shown: the reader may have gone elsewhere meanwhile.
   async function showMember(id, options) {
-    if (!memberCache[id]) {
-      try {
-        memberCache[id] = await Data.getJSON('data/meps/' + id + '.json');
-      } catch (error) {
-        return;
-      }
-    }
-    const member = memberCache[id];
     // Where the reader came from, so Back puts them there. Opening a member
     // from a country's own list and landing on the vote list instead would
     // lose the place they were keeping.
-    const from = state.country;
-    // Opened from a comparison, Back returns to the comparison.
-    const fromCompare = state.compare && compareKeep();
-    if (!(options && options.fromHistory)) {
-      openStep(function () {
-        if (fromCompare) {
-          showCompare(fromCompare.a, fromCompare.b, { fromHistory: true, keep: fromCompare });
-        } else {
-          backToVotes({ fromHistory: true, country: from });
-        }
-      });
-    }
-    if (!state.member || state.member.id !== member.id) memberLimit = MEMBER_PAGE;
+    const member = await bring(function () { return memberRecord(id); },
+      options && options.fromHistory ? null : wayBack('[data-member="' + id + '"]'));
+    if (!member) return false;
+    const keep = options && options.keep;
+    memberLimit = (keep && keep.limit) || MEMBER_PAGE;
+    dom['member-filter'].value = (keep && keep.filter) || '';
     state.member = member;
     state.decision = null;
     state.compare = null;
+    state.asking = false;
 
     dom['decision-section'].hidden = true;
     dom['compare-section'].hidden = true;
@@ -538,6 +880,7 @@
 
     renderMemberVotes();
     renderFeed();
+    renderMepResults();
     // A member of the previous Parliament voted on records that sit in its
     // own file, which the page has not fetched yet: fetch it, and the list
     // fills in. Without it the list stopped at the sitting Parliament while
@@ -582,14 +925,13 @@
   function renderMemberVotes() {
     const member = state.member;
     if (!member) return;
-    const filter = dom['member-filter'].value.trim().toLowerCase();
+    const filter = dom['member-filter'].value.trim();
+    const test = Finder.finder(filter, { strict: true });
 
     const rows = member.votes.map(function (entry) {
       return { record: bySourceId[entry[0]], position: entry[1] };
     }).filter(function (row) {
-      if (!row.record) return false;
-      if (!filter) return true;
-      return searchText(row.record).indexOf(filter) !== -1;
+      return row.record && (!filter || test(searchText(row.record)));
     });
 
     dom['member-count'].textContent = rows.length.toLocaleString('en-GB') + ' vote' + (rows.length === 1 ? '' : 's') +
@@ -623,12 +965,6 @@
 
   // Set on the way back to a member's record to choose another to compare.
   let pickerAfterMember = false;
-
-  /* "Zeljana" finds Željana, and "ruzickova" Růžičková: names are matched
-     without their accents, the way people type them. */
-  function foldName(text) {
-    return String(text || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-  }
 
   // The family name, as the Parliament writes it: in capitals.
   function surnameOf(name) {
@@ -695,15 +1031,16 @@
     const together = function (x, y) {
       return (overlaps(member, y) ? 1 : 0) - (overlaps(member, x) ? 1 : 0);
     };
-    const words = foldName(query).split(/\s+/).filter(Boolean);
-    if (words.length) {
-      const tests = words.map(wordTest);
-      return others.filter(function (entry) {
-        const country = statesByCode[entry.country];
-        const haystack = foldName(entry.keywords + ' ' + entry.name + ' ' +
-          (entry.party || '') + ' ' + (country ? country.name : ''));
-        return tests.every(function (test) { return test.test(haystack); });
-      }).sort(together).slice(0, 8);
+    if (query) {
+      const test = Finder.finder(query, { plain: true });
+      const byName = function (entry) { return test(entry.nameText) ? 1 : 0; };
+      const found = others.filter(function (entry) { return test(memberText(entry)); })
+        .sort(function (x, y) { return together(x, y) || byName(y) - byName(x); }).slice(0, 8);
+      // Nobody by that name: the nearest ones, for a slip of the finger.
+      return found.length ? found : Finder.near(query, {
+        people: others, nameOf: function (entry) { memberText(entry); return entry.nameText; },
+        words: null, finds: function () { return false; }
+      }).people;
     }
     // Before anything is typed: the same party, then the same country, among
     // those who sat at the same time, the busiest voters first.
@@ -730,8 +1067,10 @@
       list.innerHTML = '';
       return;
     }
+    const test = Finder.finder(query, { plain: true });
     note.textContent = query
-      ? (found.length ? '' : 'No member matches “' + query + '”.')
+      ? (!found.length ? 'No member matches “' + query + '”.'
+        : test(memberText(found[0])) ? '' : 'No member matches “' + query + '”. Did you mean:')
       : (found.length ? 'Suggestions — or type a name:' : 'Type the name of another member.');
     list.innerHTML = found.map(function (entry) {
       const country = statesByCode[entry.country] || { name: entry.country };
@@ -750,7 +1089,8 @@
   // What a comparison needs to be put back as it was, by Back.
   function compareKeep() {
     const c = state.compare;
-    return { a: c.a.id, b: c.b.id, from: c.from, show: c.show, subject: c.subject };
+    return { a: c.a.id, b: c.b.id, from: c.from, show: c.show, subject: c.subject,
+      limit: c.limit, filter: dom['compare-filter'].value };
   }
 
   /* A real page, c/<a>/, so a link preview shows who is being compared
@@ -763,28 +1103,19 @@
 
   async function showCompare(idA, idB, options) {
     const ids = [String(idA), String(idB)];
-    if (ids[0] === ids[1]) return;
-    let pair;
-    try {
-      pair = await Promise.all(ids.map(memberRecord));
-    } catch (error) {
-      return;
-    }
+    if (ids[0] === ids[1]) return false;
     const keep = (options && options.keep) || {};
     // Back from here goes where the reader came from: the first member's
     // record, if that is where the comparison was opened.
     const from = keep.from !== undefined ? keep.from : (state.member ? String(state.member.id) : null);
-    if (!(options && options.fromHistory)) {
-      const fromCountry = state.country;
-      openStep(function () {
-        if (from) showMember(from, { fromHistory: true });
-        else backToVotes({ fromHistory: true, country: fromCountry });
-      });
-    }
+    const pair = await bring(function () { return Promise.all(ids.map(memberRecord)); },
+      options && options.fromHistory ? null : wayBack('[data-compare="' + ids[1] + '"]'));
+    if (!pair) return false;
     state.compare = {
-      a: pair[0], b: pair[1], from: from,
+      a: pair[0], b: pair[1], from: from, limit: keep.limit || null,
       show: keep.show || 'all', subject: keep.subject || null, allSubjects: false
     };
+    state.asking = false;
     state.member = null;
     state.decision = null;
     state.country = null;
@@ -794,10 +1125,11 @@
     document.querySelector('.layer-tabs').hidden = true;
     document.getElementById('country-panel').hidden = true;
     dom['compare-section'].hidden = false;
-    dom['compare-filter'].value = '';
+    dom['compare-filter'].value = keep.filter || '';
 
     renderCompare();
     renderFeed();
+    renderMepResults();
     needEveryTermFor(pair[0], pair[1]);
 
     // Both their countries on the map.
@@ -827,6 +1159,7 @@
     if (top < 0) {
       dom['compare-section'].scrollIntoView({ block: 'start', behavior: REDUCED.matches ? 'auto' : 'smooth' });
     }
+    return true;
   }
 
   function comparePerson(member, side) {
@@ -957,13 +1290,14 @@
   function renderCompareVotes() {
     const c = state.compare;
     if (!c || !c.result) return;
-    const filter = foldName(dom['compare-filter'].value.trim());
+    const filter = dom['compare-filter'].value.trim();
+    const test = Finder.finder(filter, { strict: true });
     let waiting = 0;
     const base = c.result.rows.filter(function (row) {
       const record = bySourceId[row.id];
       if (!record) { waiting += 1; return false; }
       if (c.subject && (record.topics || []).indexOf(c.subject) === -1) return false;
-      if (filter && foldName(searchText(record)).indexOf(filter) === -1) return false;
+      if (filter && !test(searchText(record))) return false;
       return true;
     });
 
@@ -979,7 +1313,7 @@
     dom['compare-count'].innerHTML = esc(plural(rows.length, 'vote') + said) +
       (c.subject ? ', on ' + esc(c.subject) +
         ' <button type="button" class="compare-clear-subject">Show every subject</button>' : '') +
-      (filter ? ', matching “' + esc(dom['compare-filter'].value.trim()) + '”' : '') +
+      (filter ? ', matching “' + esc(filter) + '”' : '') +
       (waiting && loadingTerms.size ? ' · loading the previous Parliament’s votes…' : '');
 
     const a = c.a;
@@ -1018,11 +1352,8 @@
     if (!c) return;
     const first = String(c.a.id);
     pickerAfterMember = true;
-    if (c.from === first && backStack.length) {
-      closeStep();
-    } else {
-      showMember(first);
-    }
+    if (c.from === first && backStack.length) closeScreen();
+    else showMember(first);
   }
 
   function onCompareClick(event) {
@@ -1030,7 +1361,7 @@
     if (!c) return;
     const target = event.target;
     if (target.closest('#back-from-compare')) {
-      closeStep(function () { backToVotes({ fromHistory: true }); });
+      closeScreen();
       return;
     }
     const link = target.closest('#compare-link');
@@ -1113,12 +1444,37 @@
   }
 
   function setQuery(value) {
-    state.query = String(value || '').trim().toLowerCase();
+    state.query = String(value || '').trim();
+    state.asking = filtering();
     state.shown = PAGE;
+    everyMember = false;
     if (state.query) loadEveryTerm();
     renderFeed();
     renderMepResults();
-    if (state.query && !memberIndex) needMembers().then(renderMepResults);
+    if (state.query && !membersKnown) {
+      needMembers().then(function () {
+        if (!state.query) return;
+        renderFeed();
+        renderMepResults();
+      });
+    }
+  }
+
+  // Ask for something as if it had been typed: a word the page suggested.
+  function ask(text) {
+    dom['search-input'].value = text;
+    setQuery(text);
+  }
+
+  /* On one column the search sits under the map, with what it finds under it
+     again: off the bottom of the screen, or behind the keyboard. So as
+     somebody starts to type, the box goes to the top. */
+  function liftSearch() {
+    if (!ONE_COLUMN.matches) return;
+    const box = dom['search-input'].closest('.search');
+    const top = box.getBoundingClientRect().top;
+    // At once: a page still gliding when the next letter comes stops halfway.
+    if (top < 0 || top > 60) box.scrollIntoView({ block: 'start', behavior: 'instant' });
   }
 
   /* ------------------------------------------------------- plenary sessions */
@@ -1282,62 +1638,24 @@
     // Reading one vote should not mean scrolling past every other one. The list
     // steps aside while a vote or a member is open, and comes back the moment
     // you search or ask for all votes again.
-    const browsing = Boolean(state.query) || filtersOn() ||
-      !(state.decision || state.member || state.compare);
-    dom['session-list'].hidden = !browsing;
-    document.querySelector('.tracker-filters').hidden = !browsing || !manyBodies;
-    document.getElementById('intro').hidden = !browsing;
-    if (!browsing) {
+    const listed = browsing();
+    dom['session-list'].hidden = !listed;
+    document.querySelector('.tracker-filters').hidden = !listed || !manyBodies;
+    document.getElementById('intro').hidden = Boolean(state.decision || state.member || state.compare);
+    if (!listed) {
       dom['search-status'].hidden = true;
       return;
     }
 
-    const items = index.decisions.filter(function (item) {
-      return (state.filter === 'all' || item.body === state.filter) &&
-        matches(item) && withinFilters(item);
-    });
-
-    /* Asking a question — by typing one, by ticking one, or both — deserves an
-       answer in words as well as in the list. Applying a filter used to close
-       the panel and leave the calendar looking untouched: the votes were
-       narrowed from 719 to 26, and every one of them sat folded behind a year
-       and a plenary, with nothing on screen saying anything had happened. */
-    const asked = Boolean(state.query) || filtersOn();
-    if (asked) {
-      const about = [];
-      if (state.query) about.push('“' + state.query + '”');
-      if (filtersOn()) about.push('your filters');
-      const what = about.join(' and ');
-      dom['search-status'].hidden = false;
-      dom['search-status'].textContent = items.length
-        ? items.length + ' vote' + (items.length === 1 ? ' matches ' : 's match ') + what
-        : 'No vote matches ' + what;
-    } else {
-      dom['search-status'].hidden = true;
-    }
-
-    // A question is a question, not a tour of the calendar: results come back
-    // as a flat list, newest first, rather than unfolding every session they
-    // touch.
-    if (asked) {
-      /* Fifty at a time, and a button for the next fifty. It used to stop at
-         fifty and tell the reader to narrow the search, which is a fine
-         suggestion and a poor wall: "ukraine" matches more votes than that
-         across two Parliaments, and every one of them is a real answer. */
-      const shown = items.slice(0, state.shown);
-      dom['session-list'].innerHTML = shown.length
-        ? '<ul class="decision-list">' + shown.map(function (item) {
-            return decisionCard(item, true);
-          }).join('') + '</ul>' +
-          (items.length > shown.length
-            ? '<p class="feed-more"><button type="button" id="show-more">Show ' +
-              Math.min(PAGE, items.length - shown.length) + ' more</button>' +
-              '<span>' + shown.length + ' of ' + items.length + '</span></p>'
-            : '')
-        : '<p class="feed-empty">Nothing here matches that. Try a procedure reference, ' +
-          'a word from the title, or fewer filters.</p>';
+    const inside = function (item) {
+      return (state.filter === 'all' || item.body === state.filter) && withinFilters(item);
+    };
+    if (filtering()) {
+      renderAnswer(inside);
       return;
     }
+    dom['search-status'].hidden = true;
+    const items = index.decisions.filter(inside);
 
     const groups = [];
     const byKey = {};
@@ -1352,9 +1670,7 @@
     groups.sort(function (a, b) { return a.key < b.key ? 1 : -1; });
 
     if (!groups.length) {
-      dom['session-list'].innerHTML = '<p class="feed-empty">' + (state.query
-        ? 'Nothing here matches that. Try a procedure reference, or a word from the title.'
-        : 'No votes recorded yet.') + '</p>';
+      dom['session-list'].innerHTML = '<p class="feed-empty">No votes recorded yet.</p>';
       return;
     }
 
@@ -1390,7 +1706,7 @@
        keeps it folded until they unfold it again. */
     const newestSession = index.decisions[0] ? sessionFor(index.decisions[0].date).key : null;
     const sessionHtml = function (group) {
-      const open = state.query || state.unfolded || unfoldedSessions.has(group.key) ||
+      const open = state.unfolded || unfoldedSessions.has(group.key) ||
         (group.key === newestSession && !foldedSessions.has(group.key));
       const current = state.decision && group.items.some(function (item) {
         return item.id === state.decision.id;
@@ -1449,7 +1765,7 @@
       const holds = state.decision && row.groups.some(function (group) {
         return group.items.some(function (item) { return item.id === state.decision.id; });
       });
-      const open = state.query || state.unfolded || unfoldedSessions.has(key) || holds ||
+      const open = state.unfolded || unfoldedSessions.has(key) || holds ||
         (row.year === newestYear && !foldedSessions.has(key));
       return '<details class="year" data-session="' + esc(key) + '"' +
         (open ? ' open' : '') + '>' +
@@ -1533,6 +1849,91 @@
           '<div class="term-sessions">' + inside + '</div>' +
           '</details>';
       }).join('');
+  }
+
+  /* The answer to a question, typed or ticked or both, in words as well as in
+     the list. It comes back flat rather than unfolding every session it
+     touches: votes whose title says it, then those that only mention it, the
+     newest first in each.
+
+     Fifty at a time, and a button for the next fifty. It used to stop at fifty
+     and tell the reader to narrow the search, which is a fine suggestion and a
+     poor wall: "ukraine" matches more votes than that across two Parliaments,
+     and every one of them is a real answer. */
+  function renderAnswer(inside) {
+    const found = state.query ? answer()
+      : { named: index.decisions, mentioned: [], near: { people: [], words: [] },
+          waiting: loadingTerms.size > 0 };
+    const named = found.named.filter(inside);
+    const mentioned = found.mentioned.filter(inside);
+    const items = named.concat(mentioned);
+    const without = found.named.length + found.mentioned.length - items.length;
+    const asked = state.query ? '“' + state.query + '”' : '';
+    const what = [asked, filtersOn() ? 'your filters' : ''].filter(Boolean).join(' and ');
+
+    const status = dom['search-status'];
+    const also = Finder.also(state.query);
+    let said;
+    if (items.length) {
+      said = plural(items.length, 'vote') + (items.length === 1 ? ' matches ' : ' match ') + what +
+        (also.length ? ' · also searched: ' + also.join(', ') : '') +
+        (found.waiting ? ' · still loading the previous Parliament’s votes…' : '');
+    } else if (found.waiting) {
+      said = 'Searching…';
+    } else if (found.somebody && !filtersOn()) {
+      said = 'No vote mentions ' + asked + '.';
+    } else if (without || !state.query) {
+      said = 'No vote matches ' + what + '.';
+    } else {
+      said = 'Nothing found for ' + what + '.';
+    }
+    status.hidden = false;
+    // Said again only when it changes: a screen reader reads it out.
+    if (status.textContent !== said) status.textContent = said;
+
+    if (!items.length) {
+      dom['session-list'].innerHTML = found.waiting ? '' : emptyAnswer(found, without);
+      return;
+    }
+    const cards = function (list) {
+      return list.length ? '<ul class="decision-list">' + list.map(function (item) {
+        return decisionCard(item, true);
+      }).join('') + '</ul>' : '';
+    };
+    const shown = items.slice(0, state.shown);
+    const rest = shown.slice(named.length);
+    dom['session-list'].innerHTML = cards(shown.slice(0, named.length)) +
+      (rest.length && named.length
+        ? '<h3 class="feed-part">' + mentioned.length.toLocaleString('en-GB') + ' more ' +
+          (mentioned.length === 1 ? 'mentions' : 'mention') + ' it in the text</h3>'
+        : '') +
+      cards(rest) +
+      (items.length > shown.length
+        ? '<p class="feed-more"><button type="button" id="show-more">Show ' +
+          Math.min(PAGE, items.length - shown.length) + ' more</button>' +
+          '<span>' + shown.length + ' of ' + items.length.toLocaleString('en-GB') + '</span></p>'
+        : '');
+  }
+
+  /* Nothing to list: say what would help. The filters, where they are what
+     hides it; the word that was probably meant, where one is close; and what
+     can be typed here at all. */
+  function emptyAnswer(found, without) {
+    if (without && filtersOn()) {
+      return '<p class="feed-empty">' + (state.query
+        ? plural(without, 'vote') + (without === 1 ? ' matches' : ' match') + ' without your filters. ' : '') +
+        '<button type="button" class="link-button" data-unfilter>Clear the filters</button></p>';
+    }
+    if (found.somebody) return '';
+    const words = found.near.words.map(function (word) {
+      return '<button type="button" class="link-button" data-ask="' + esc(word) + '">' + esc(word) + '</button>';
+    });
+    return (words.length
+      ? '<p class="feed-empty feed-near">Did you mean ' + words.join(words.length === 2 ? ' or ' : ', ') + '?</p>'
+      : '') +
+      (words.length || found.near.people.length ? ''
+        : '<p class="feed-empty">Try an MEP’s name, a country, a word from the title of a vote, ' +
+          'or a reference such as 2023/0212(COD).</p>');
   }
 
   /* Does this country sit in the Parliament the map describes? A former member
@@ -1801,10 +2202,10 @@
     const box = document.getElementById(wiring.list);
     if (!box) return;
 
-    const needle = String((document.getElementById(wiring.search) || {}).value || '')
-      .trim().toLowerCase();
+    const needle = String((document.getElementById(wiring.search) || {}).value || '').trim();
+    const test = Finder.finder(needle, { anywhere: true });
     const rows = facetCounts(facet).filter(function (row) {
-      return !needle || row.label.toLowerCase().indexOf(needle) !== -1;
+      return !needle || test(Finder.fold(row.label));
     });
 
     if (!rows.length) {
@@ -1876,8 +2277,10 @@
     showFilterCount();
     closeFilters();
     state.shown = PAGE;
+    state.asking = filtering();
     if (filtering()) loadEveryTerm();
     renderFeed();
+    renderMepResults();
   }
 
   function clearFilters() {
@@ -1888,6 +2291,7 @@
     state.committees = [];
     showFilterCount();
     renderFeed();
+    renderMepResults();
   }
 
   function showFilterCount() {
@@ -2178,18 +2582,22 @@
      render and then spring back open. */
   const foldedSessions = new Set();
   const loadedTerms = new Set();
-  const loadingTerms = new Set();
+  const loadingTerms = new Map();   // the promise of each one still on its way
 
   /* Fetch an earlier Parliament's votes and fold them into the index.
 
      Once only, and never on the way in: a reader who never opens the fold
      never pays for it, which is the whole reason the index was split. */
-  async function loadTerm(term, file, options) {
-    if (loadedTerms.has(term) || loadingTerms.has(term)) return;
+  function loadTerm(term, file, options) {
+    if (loadedTerms.has(term)) return Promise.resolve();
+    if (!loadingTerms.has(term)) loadingTerms.set(term, fetchTerm(term, file, options));
+    return loadingTerms.get(term);
+  }
+
+  async function fetchTerm(term, file, options) {
     // Fetched for a search, not because the reader opened that Parliament:
     // its votes join the list, but its fold stays shut.
     const quiet = !!(options && options.quiet);
-    loadingTerms.add(term);
     try {
       const older = await Data.getJSON(file);
       const seen = new Set(index.decisions.map(function (item) { return item.id; }));
@@ -2202,14 +2610,22 @@
         return a.date < b.date ? 1 : a.date > b.date ? -1 : a.id.localeCompare(b.id);
       });
       loadedTerms.add(term);
+      loadingTerms.delete(term);
       if (!quiet) unfoldedSessions.add('term-' + term);
       renderFeed();
+      if (state.query) renderMepResults();
       // Whoever is open may have voted on them.
       if (state.compare) renderCompare();
       else if (state.member) renderMemberVotes();
     } catch (error) {
       const box = document.querySelector('.term[data-term="' + term + '"] .term-loading');
       if (box) box.textContent = 'Those votes could not be loaded. Reload the page to try again.';
+      // A search waiting for them answers with what there is.
+      loadingTerms.delete(term);
+      if (filtering()) {
+        renderFeed();
+        renderMepResults();
+      }
     } finally {
       loadingTerms.delete(term);
     }
@@ -2233,7 +2649,7 @@
           party: mep.party || null,
           photo: mep.photo || null,
           position: mep.vote,
-          haystack: (mep.name + ' ' + (mep.party || '')).toLowerCase()
+          haystack: Finder.fold(mep.name + ' ' + (mep.party || ''))
         });
       });
     });
@@ -2248,11 +2664,12 @@
   }
 
   function filtered(list) {
+    const named = Finder.finder(roll.name, { anywhere: true });
     return list.filter(function (item) {
       if (roll.group && item.group !== roll.group) return false;
       if (roll.country && item.country !== roll.country) return false;
       if (roll.position && item.position !== roll.position) return false;
-      if (roll.name && item.haystack.indexOf(roll.name) === -1) return false;
+      if (roll.name && !named(item.haystack)) return false;
       return true;
     });
   }
@@ -3380,7 +3797,7 @@
     if (!country) return;
     // Opening a neighbour is a step like any other, so Back closes it.
     if (code !== state.outside && !(options && (options.fromHistory || options.replaceStep))) {
-      openStep(function () { closeOutside(); });
+      openStep(function () { closeOutside(); }, { country: true });
     }
     state.outside = code;
     if (map) map.setSelected(code);
@@ -3399,13 +3816,11 @@
      one step, the one the reader took. */
   function leaveRecord() {
     if (!state.member && !state.compare) return false;
-    const fromMember = state.member && String(state.member.id);
-    const fromCompare = state.compare && compareKeep();
+    const back = wayBack('');
     openStep(function () {
       state.outside = null;
-      if (fromCompare) showCompare(fromCompare.a, fromCompare.b, { fromHistory: true, keep: fromCompare });
-      else showMember(fromMember, { fromHistory: true });
-    });
+      back.undo();
+    }, { country: true, label: back.label });
     clearDecision();
     return true;
   }
@@ -3449,7 +3864,7 @@
     state.country = code && statesByCode[code] ? code : null;
     if (state.country || !code) state.outside = null;
     if (opening && !(options && options.replaceStep)) {
-      openStep(function () { selectCountry(null, { fromHistory: true }); });
+      openStep(function () { selectCountry(null); }, { country: true });
     }
     if (map) map.setSelected(state.country);
 
@@ -3561,19 +3976,17 @@
     renderMepResults();
   }
 
-  /* "All votes" means all of them: a search left over from finding this vote
-     would otherwise hand back an empty list. */
+  /* The list of votes, as it was: a search that found this vote is still in
+     the box, and its answer is under it again. */
   function backToVotes(options) {
-    if (!(options && options.fromHistory)) {
-      // Let Back do it, so the history and the page agree about where we are.
-      if (backStack.length) { history.back(); return; }
-    }
-    dom['search-input'].value = '';
-    state.query = '';
     // Carries options.country through, so coming back from a member returns to
     // the country whose list they were opened from.
     clearDecision(options);
-    if (!(options && options.country)) dom['search-input'].focus();
+    if (options && options.fromHistory) return;
+    // Opened by a link, so there is no place to go back to: the list starts
+    // here. Not focused on a phone, where that would raise the keyboard.
+    if (!window.matchMedia('(pointer: coarse)').matches) dom['search-input'].focus({ preventScroll: true });
+    document.getElementById('tracker').scrollIntoView({ block: 'start', behavior: REDUCED.matches ? 'auto' : 'smooth' });
   }
 
   /* Nothing open: no vote, no member, no country, no neighbour. The start
@@ -3633,8 +4046,10 @@
     dom['search-input'].value = '';
     state.query = '';
     state.country = null;
+    clearFilters();
     clearDecision();
     closeOutside();
+    labelBack();
     window.scrollTo({ top: 0, behavior: REDUCED.matches ? 'auto' : 'smooth' });
     // And the map says what the name means: for a few seconds the internal
     // frontiers go and the Union is one country, outlined in its own gold.
@@ -3644,6 +4059,7 @@
 
   /* Nothing open: the map is the Union, the list is the way in. */
   function clearDecision(options) {
+    asked += 1;   // whatever is still on its way is no longer wanted
     if (map) map.stop();
     state.decision = null;
     state.member = null;
@@ -3664,32 +4080,24 @@
     paint();
     renderFeed();
     renderMepResults();
-    selectCountry((options && options.country) || null, { scroll: false });
+    // Coming back, a country that was open is open again; its step is still
+    // there from when it was opened.
+    selectCountry((options && options.country) || null,
+      { scroll: false, replaceStep: Boolean(options && options.fromHistory) });
   }
 
   async function loadDecision(id, code, options) {
     if (!id) {
       clearDecision({ country: code });
-      return;
+      return false;
     }
     // Back has to undo the step the reader actually took. Opening a vote from
     // a member's own list is a step out of that member's record, not out of
     // the vote list: going back has to put them where they were, with the
     // country they had open if they had one.
-    if (!(options && options.fromHistory) && (!state.decision || state.decision.id !== id)) {
-      const fromMember = state.member && state.member.id;
-      const fromCompare = state.compare && compareKeep();
-      const fromCountry = state.country;
-      openStep(function () {
-        if (fromCompare) {
-          showCompare(fromCompare.a, fromCompare.b, { fromHistory: true, keep: fromCompare });
-        } else if (fromMember) {
-          showMember(fromMember, { fromHistory: true });
-        } else {
-          backToVotes({ fromHistory: true, country: fromCountry });
-        }
-      });
-    }
+    const fromHistory = Boolean(options && options.fromHistory);
+    const step = !fromHistory && (!state.decision || state.decision.id !== id)
+      ? wayBack('[data-id="' + id + '"]') : null;
     const find = function () {
       return index.decisions.find(function (item) {
         return item.id === id || String(item.sourceId) === String(id);
@@ -3705,23 +4113,37 @@
 
        So a link that names a vote this page has not got is a reason to fetch
        the rest, not a reason to give up. */
-    if (!entry) {
-      for (const row of (index.terms || [])) {
-        if (row.file) await loadTerm(Number(row.term), row.file);
+    const wanted = await bring(async function () {
+      if (!entry) {
+        const files = (index.terms || []).filter(function (row) { return row.file; });
+        for (const row of files) await loadTerm(Number(row.term), row.file);
+        entry = find();
+        if (!entry && files.some(function (row) { return !loadedTerms.has(Number(row.term)); })) {
+          throw new Error('The earlier votes could not be loaded');
+        }
       }
-      entry = find();
-    }
-    if (!entry) {
-      clearDecision({ country: code });
-      return;
-    }
-    if (!cache[entry.id]) {
-      const loaded = await Promise.all([Data.getJSON(recordFile(entry)), needMembers()]);
-      cache[entry.id] = Data.expandBallots(loaded[0], directory);
+      if (!entry) return 'nothing';
+      if (!cache[entry.id]) {
+        const loaded = await Promise.all([Data.getJSON(recordFile(entry)), needMembers()]);
+        // Without the names there is no roll-call to show, and a record kept
+        // without them would stay that way.
+        if (!directory) throw new Error('The members could not be loaded');
+        cache[entry.id] = Data.expandBallots(loaded[0], directory);
+      }
+      return 'found';
+    }, step);
+    if (!wanted) return false;
+    if (wanted === 'nothing') {
+      // A link to a vote that is not on file: the start page, with no step to
+      // undo that would lead to the same page.
+      if (step) history.back();
+      else clearDecision({ country: code });
+      return false;
     }
     const changed = !state.decision || state.decision.id !== entry.id;
     state.member = null;
     state.compare = null;
+    state.asking = false;
     dom['member-section'].hidden = true;
     dom['compare-section'].hidden = true;
     document.getElementById('country-panel').hidden = false;
@@ -3740,14 +4162,21 @@
     // standing between the reader and it.
     dom['map-hint'].classList.add('is-quiet');
     renderDecision();
-    selectCountry(code || null, { scroll: false });
-    if (changed) playReveal();
+    // As it was: the names being filtered, the tab, the country.
+    if (options && options.roll) {
+      if (dom['roll-name']) dom['roll-name'].value = options.roll.name;
+      setRoll(options.roll);
+    }
+    selectCountry(code || null, { scroll: false, replaceStep: fromHistory });
+    // The result plays on the map once, when the vote is opened.
+    if (fromHistory) animateOutcome(0);
+    else if (changed) playReveal();
 
     // On one column the vote opens above the map, which is above the list the
     // reader just tapped: without this they would be left looking at the list
     // with the answer off the top of the screen.
     const brief = document.querySelector('.decision-brief');
-    if (changed && !(options && options.fromHistory) && brief) {
+    if (changed && !fromHistory && brief) {
       if (window.matchMedia('(max-width: 62rem)').matches) {
         brief.scrollIntoView({ behavior: REDUCED.matches ? 'auto' : 'smooth', block: 'start' });
       } else if (brief.getBoundingClientRect().top < 0) {
@@ -3757,6 +4186,7 @@
         brief.scrollIntoView({ behavior: REDUCED.matches ? 'auto' : 'smooth', block: 'start' });
       }
     }
+    return true;
   }
 
   /* The outcome first — the whole Union in the colour of the result — then
@@ -3876,7 +4306,7 @@
         // click pushed, so Back and the second click end in the same place.
         onSelect: function (code) {
           if (code && code === state.country) {
-            closeStep(function () { selectCountry(null); });
+            closeCountry();
             return;
           }
           if (code && leaveRecord()) {
@@ -3886,13 +4316,12 @@
           selectCountry(code);
         },
         onDeselect: function () {
-          if (state.country) closeStep(function () { selectCountry(null); });
-          else if (state.outside) closeStep(function () { closeOutside(); });
+          if (state.country || state.outside) closeCountry();
         },
         onHover: function (code) { setHovered(code); },
         onOutside: function (code) {
           if (code && code === state.outside) {
-            closeStep(function () { closeOutside(); });
+            closeCountry();
             return;
           }
           if (code && outside && outside[code] && leaveRecord()) {
@@ -3949,6 +4378,16 @@
           if (next) next.focus();
           return;
         }
+        const word = event.target.closest('[data-ask]');
+        if (word) {
+          ask(word.getAttribute('data-ask'));
+          dom['search-input'].focus({ preventScroll: true });
+          return;
+        }
+        if (event.target.closest('[data-unfilter]')) {
+          clearFilters();
+          return;
+        }
         if (event.target.closest('#unfold-all')) {
           state.unfolded = !state.unfolded;
           unfoldedSessions.clear();
@@ -3998,12 +4437,22 @@
 
       dom['search-input'].addEventListener('input', function (event) {
         setQuery(event.target.value);
+        if (state.query) liftSearch();
       });
       dom['search-input'].addEventListener('keydown', function (event) {
         if (event.key === 'Escape' && dom['search-input'].value) {
           event.stopPropagation();
-          dom['search-input'].value = '';
-          setQuery('');
+          ask('');
+        } else if (event.key === 'Enter') {
+          event.preventDefault();
+          searchNow();
+        } else if (event.key === 'ArrowDown') {
+          // Down goes into what was found, as it does in any list of answers.
+          const first = document.querySelector('#mep-results .mep-hit, #session-list:not([hidden]) .decision-card');
+          if (first && state.query) {
+            event.preventDefault();
+            first.focus();
+          }
         }
       });
       /* Typing already searches. The button is for the reader who has typed and
@@ -4015,21 +4464,36 @@
          throw here and take the whole site down with a message about the
          records, which were fine. A missing button should cost its own
          button. */
-      if (dom['search-go']) dom['search-go'].addEventListener('click', function () {
+      if (dom['search-go']) dom['search-go'].addEventListener('click', searchNow);
+
+      function searchNow() {
         setQuery(dom['search-input'].value);
-        dom['search-input'].blur();
-        const list = dom['session-list'];
-        if (list && list.scrollIntoView) list.scrollIntoView({ block: 'nearest' });
-      });
+        if (!state.query) {
+          dom['search-input'].focus();
+          return;
+        }
+        if (ONE_COLUMN.matches) dom['search-input'].blur();
+        liftSearch();
+      }
 
       dom['mep-results'].addEventListener('click', function (event) {
+        if (event.target.closest('#mep-more')) {
+          // The button goes as the list grows: keyboard focus moves on to the
+          // first of the members it brought in.
+          const before = dom['mep-results'].querySelectorAll('.member-hit').length;
+          everyMember = true;
+          renderMepResults();
+          const next = dom['mep-results'].querySelectorAll('.member-hit')[before];
+          if (next) next.focus({ preventScroll: true });
+          return;
+        }
         const hit = event.target.closest('.mep-hit');
         if (!hit) return;
-        if (hit.hasAttribute('data-member')) {
-          showMember(hit.getAttribute('data-member'));
-        } else {
-          selectCountry(hit.getAttribute('data-code'));
-        }
+        const code = hit.getAttribute('data-code');
+        if (hit.hasAttribute('data-member')) showMember(hit.getAttribute('data-member'));
+        else if (!seated(code) && outside && outside[code]) selectOutside(code);
+        else if (code !== state.country) selectCountry(code);
+        else bringPanelIntoView();
       });
 
       // A delegation's members open their own record, like every other name
@@ -4099,20 +4563,16 @@
         });
       }
 
-      dom['back-from-member'].addEventListener('click', function () {
-        backToVotes();
-      });
+      dom['back-from-member'].addEventListener('click', closeScreen);
 
       // Escape closes the open country from anywhere on the page.
       document.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape' && state.country) {
-          closeStep(function () { selectCountry(null); });
-        }
+        if (event.key === 'Escape' && state.country) closeCountry();
       });
 
       dom['panel-body'].addEventListener('click', function (event) {
         if (event.target.closest('.panel-close')) {
-          closeStep(function () { selectCountry(null); });
+          closeCountry();
           return;
         }
         const inRoll = event.target.closest('.show-in-roll');
@@ -4195,7 +4655,7 @@
       });
 
       dom['roll-name'].addEventListener('input', function (event) {
-        setRoll({ name: event.target.value.trim().toLowerCase() });
+        setRoll({ name: event.target.value.trim() });
       });
       dom['roll-group'].addEventListener('change', function (event) {
         setRoll({ group: event.target.value });
@@ -4232,13 +4692,11 @@
       });
       dom['roll-body'].addEventListener('mouseleave', function () { setHovered(null); });
 
-      dom['back-to-votes'].addEventListener('click', function () {
-        backToVotes();
-      });
+      dom['back-to-votes'].addEventListener('click', closeScreen);
 
-      window.addEventListener('popstate', function () {
+      window.addEventListener('popstate', function (event) {
         if (goingHome) return;
-        popStep();
+        popSteps((event.state && event.state.euTracker) || 0);
         // Back can close a country and leave the vote up, which has its own
         // thing to show. Only a Back that lands on the start page is home.
         greetHome();

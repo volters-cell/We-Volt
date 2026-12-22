@@ -606,6 +606,75 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
   assert.equal(Compare.percent(0.004), '1%', 'not 0% while they agreed on a vote');
 }
 
+/* What somebody types finds what they mean: without its accents, by the
+   everyday word, and with a letter wrong. */
+{
+  const { default: vm } = await import('node:vm');
+  const context = { self: {} };
+  vm.createContext(context);
+  vm.runInContext(await readFile(new URL('../assets/js/search.js', import.meta.url), 'utf8'), context);
+  const Search = context.self.Search;
+  const plain = (value) => JSON.parse(JSON.stringify(value));
+  const finds = (query, text, options) => Search.finder(query, options)(Search.fold(text));
+
+  assert.equal(Search.fold('Iratxe GARCÍA PÉREZ'), 'iratxe garcia perez');
+  assert.equal(Search.fold('Wałęsa Søren Weiß Kovařík'), 'walesa soren weiss kovarik');
+  assert.equal(Search.fold('Ελλάδα'), 'ελλαδα');
+  assert.equal(Search.fold(null), '');
+  assert.ok(finds('perez', 'Alvise PÉREZ') && finds('pérez', 'Alvise PEREZ'), 'accents on either side');
+  assert.ok(finds('garcia perez', 'Iratxe GARCÍA PÉREZ') && finds('perez garcia', 'Iratxe GARCÍA PÉREZ'), 'in any order');
+
+  // From the start of a word, as it always was.
+  assert.ok(finds('ukrain', 'Support for Ukraine'));
+  assert.ok(!finds('raine', 'Support for Ukraine'));
+  assert.ok(finds('raine', 'Support for Ukraine', { anywhere: true }), 'a list being narrowed looks inside words too');
+  assert.ok(!finds('ukraine budget', 'Support for Ukraine'), 'every word has to be there');
+  assert.ok(finds('', 'anything'));
+  assert.ok(finds('2023/0212', 'Digital euro 2023/0212(COD)'));
+
+  // Two letters are a whole word where the page asks for that.
+  assert.ok(finds('eu', 'The EU budget', { strict: true }) && !finds('eu', 'The euro', { strict: true }));
+  // An abbreviation is one as well, always, and is what it stands for.
+  assert.ok(finds('ai', 'Artificial intelligence act') && finds('ai', 'The AI Act') && !finds('ai', 'Aid to farmers'));
+  assert.ok(finds('uk', 'Agreement with the United Kingdom') && !finds('cap', 'Capital markets'));
+  assert.deepEqual(plain(Search.also('uk farmers')), ['United Kingdom', 'farms', 'agriculture'], 'the page says what else it looked for');
+  assert.ok(finds('farmers', 'Agricultural products') && finds('trains', 'A sustainable rail market'));
+  assert.ok(!finds('cars', 'Electric vehicles', { plain: true }), 'not in a name or a party');
+
+  // One and many, as whole words.
+  assert.ok(finds('batteries', 'Battery Regulation') && finds('wolf', 'Protection of wolves') && finds('taxes', 'A tax on profits'));
+  assert.ok(!finds('taxes', 'Taxonomy Regulation'));
+
+  // A country by its people and by its own name, from three letters.
+  const states = [{ code: 'NL', name: 'Netherlands' }, { code: 'PL', name: 'Poland' }, { code: 'GB', name: 'United Kingdom' }];
+  const country = (query) => plain(Search.countries(query, states)).map((state) => state.code).join();
+  assert.equal(country('dutch'), 'NL');
+  assert.equal(country('the netherlands'), 'NL');
+  assert.equal(country('polska'), 'PL');
+  assert.equal(country('uk'), 'GB');
+  assert.equal(country('po'), '', 'two letters are not a country yet');
+  const codes = JSON.parse(await readFile(new URL('../data/reference/member-states.json', import.meta.url), 'utf8'));
+  for (const state of codes.states) assert.ok(Search.countryNames(state.code).length, state.name + ' has another name to be found by');
+
+  // Did you mean: the nearest name, or the nearest word that finds something.
+  const people = ['Anna STROLENBERG', 'Jordan BARDELLA', 'Roberta METSOLA', 'Hannah NEUMANN'].map((name) => ({ name }));
+  const words = Search.vocabulary(['Migration and asylum', 'Support for Ukraine', 'The environment', 'Environmental crime']);
+  const near = (query) => {
+    const got = plain(Search.near(query, {
+      people, nameOf: (person) => Search.fold(person.name), words, finds: () => true
+    }));
+    return got.people.map((person) => person.name).concat(got.words).join(' | ');
+  };
+  assert.equal(near('strolemberg'), 'Anna STROLENBERG');
+  assert.equal(near('bardela'), 'Jordan BARDELLA');
+  assert.equal(near('metzola'), 'Roberta METSOLA');
+  assert.equal(near('immigraton'), 'immigration');
+  assert.equal(near('ukriane'), 'Ukraine');
+  assert.equal(near('enviroment'), 'environment', 'one of a family of words will do');
+  assert.equal(near('qwertz'), '');
+  assert.equal(near('migration'), '', 'a word that is there needs no other');
+}
+
 /* What a shared comparison says in a link preview: the first member, by the
    records, and nothing about the second, which the address alone cannot tell. */
 {
