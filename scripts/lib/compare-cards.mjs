@@ -11,7 +11,8 @@
  *
  * The left half (x < 600) is the member's alone and nothing else reaches into
  * it, so a server that does know the pair can put two left halves side by
- * side (server/pair-preview.mjs).
+ * side. A small program that did so is in the history of this repository, as
+ * server/ (up to commit 21d289a); no server runs it, so it is not kept here.
  *
  * JPEG, unlike the vote cards: a photograph is most of the picture, and as PNG
  * it would weigh three times as much for no visible gain.
@@ -185,65 +186,7 @@ export async function drawCompareCards(browser, ROOT, options = {}) {
   }
   await page.close();
   rmSync(SCRATCH, { force: true });
-  await drawBadges(browser, ROOT);
   console.log('assets/og/c — ' + members.length + ' comparison cards, ' + (bytes / 1024 / 1024).toFixed(1) +
     ' MB, mean ' + Math.round(bytes / Math.max(1, members.length) / 1024) + ' KB');
   return members.length;
-}
-
-/* The pieces a server that knows the pair lays over two halves
-   (server/pair-preview.mjs): the share of votes cast the same way, 0 to 100,
-   in a disc for the middle, "VS" where the two never both voted, and the
-   site's name for the top. On white, which is what lies under them there, so
-   no transparency is needed. A few hundred bytes each. */
-export const BADGE = { size: 180, left: 510, top: 135 };
-export const BRAND = { width: 340, height: 48, left: 430, top: 16 };
-
-async function drawBadges(browser, ROOT) {
-  const OUT = path.join(ROOT, 'assets/og/c/badge');
-  mkdirSync(OUT, { recursive: true });
-  const SCRATCH = path.join(ROOT, '.compare-badges.html');
-  writeFileSync(SCRATCH, `<!doctype html><html><head><meta charset="utf-8">
-<link rel="stylesheet" href="assets/fonts/fonts.css">
-<style>
-  * { margin: 0; box-sizing: border-box; }
-  body { background: #ffffff; font-family: 'IBM Plex Sans', system-ui, sans-serif; }
-  #badge { width: ${BADGE.size}px; height: ${BADGE.size}px; display: flex; align-items: center; justify-content: center; }
-  .disc { width: 156px; height: 156px; border-radius: 50%; background: #0b3a8f; color: #fff;
-          border: 6px solid #ffffff; box-shadow: 0 0 0 2px #dfe4ee;
-          display: flex; flex-direction: column; align-items: center; justify-content: center; }
-  .disc b { font-size: 50px; line-height: 1; letter-spacing: -.02em; }
-  .disc span { font-size: 16px; font-weight: 600; margin-top: 6px; line-height: 1.15; text-align: center; }
-  .disc.vs b { font-size: 46px; }
-  #brand { width: ${BRAND.width}px; height: ${BRAND.height}px; display: flex; align-items: center; justify-content: center; }
-  .pill { display: flex; align-items: center; gap: 10px; padding: 8px 18px; border-radius: 999px;
-          border: 1px solid #e2e6ee; white-space: nowrap; }
-  .dot { width: 22px; height: 22px; border-radius: 50%; background: #0b3a8f; border: 3px dashed #f6c700; }
-  .pill b { font-size: 19px; letter-spacing: .03em; color: #131a24; }
-  .pill i { font-style: normal; font-size: 18px; color: #656c7b; }
-</style></head><body>
-  <div id="badge"><div class="disc" id="disc"></div></div>
-  <div id="brand"><div class="pill"><span class="dot"></span><b>EU TRACKER</b><i>· votes compared</i></div></div>
-</body></html>`, 'utf8');
-  const page = await browser.newPage({ viewport: { width: 400, height: 400 } });
-  await page.goto('file://' + SCRATCH, { waitUntil: 'networkidle' });
-  await page.evaluate(() => document.fonts.ready);
-  const badge = page.locator('#badge');
-  for (let n = 0; n <= 100; n++) {
-    await page.evaluate((n) => {
-      const disc = document.getElementById('disc');
-      disc.className = 'disc';
-      disc.innerHTML = '<b>' + n + '%</b><span>the same<br>vote</span>';
-    }, n);
-    await badge.screenshot({ path: path.join(OUT, n + '.jpg'), type: 'jpeg', quality: 90 });
-  }
-  await page.evaluate(() => {
-    const disc = document.getElementById('disc');
-    disc.className = 'disc vs';
-    disc.innerHTML = '<b>VS</b>';
-  });
-  await badge.screenshot({ path: path.join(OUT, 'vs.jpg'), type: 'jpeg', quality: 90 });
-  await page.locator('#brand').screenshot({ path: path.join(OUT, 'brand.jpg'), type: 'jpeg', quality: 90 });
-  await page.close();
-  rmSync(SCRATCH, { force: true });
 }
