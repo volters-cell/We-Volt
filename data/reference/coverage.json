@@ -6,12 +6,13 @@
   },
   "sittings": 134,
   "rollCallVotes": 7567,
-  "finalVotes": 846,
-  "onFile": 794,
-  "withoutBallotsAtSource": 52,
-  "absencesHeldHere": 47684,
-  "recordsHere": 3939,
+  "finalVotes": 968,
+  "onFile": 915,
+  "withoutBallotsAtSource": 53,
+  "absencesHeldHere": 53228,
+  "recordsHere": 4070,
   "missing": [],
+  "textsWithoutCard": [],
   "unpublished": [
     {
       "date": "2025-06-18",
@@ -155,6 +156,12 @@
       "date": "2026-03-26",
       "votingId": "189244",
       "title": null,
+      "ballots": 0
+    },
+    {
+      "date": "2026-04-28",
+      "votingId": "190058",
+      "title": "Provisional agreement",
       "ballots": 0
     },
     {
@@ -558,8 +565,8 @@
     {
       "date": "2025-03-11",
       "rollCalls": 9,
-      "finalVotes": 3,
-      "onFile": 3
+      "finalVotes": 4,
+      "onFile": 4
     },
     {
       "date": "2025-03-12",
@@ -582,8 +589,8 @@
     {
       "date": "2025-04-01",
       "rollCalls": 35,
-      "finalVotes": 6,
-      "onFile": 6
+      "finalVotes": 7,
+      "onFile": 7
     },
     {
       "date": "2025-04-02",
@@ -648,8 +655,8 @@
     {
       "date": "2025-06-18",
       "rollCalls": 94,
-      "finalVotes": 7,
-      "onFile": 6
+      "finalVotes": 8,
+      "onFile": 7
     },
     {
       "date": "2025-06-19",
@@ -666,14 +673,14 @@
     {
       "date": "2025-07-08",
       "rollCalls": 66,
-      "finalVotes": 10,
-      "onFile": 9
+      "finalVotes": 12,
+      "onFile": 11
     },
     {
       "date": "2025-07-09",
       "rollCalls": 134,
-      "finalVotes": 16,
-      "onFile": 16
+      "finalVotes": 17,
+      "onFile": 17
     },
     {
       "date": "2025-07-10",
@@ -696,8 +703,8 @@
     {
       "date": "2025-09-10",
       "rollCalls": 46,
-      "finalVotes": 15,
-      "onFile": 12
+      "finalVotes": 19,
+      "onFile": 16
     },
     {
       "date": "2025-09-11",
@@ -714,8 +721,8 @@
     {
       "date": "2025-10-07",
       "rollCalls": 5,
-      "finalVotes": 2,
-      "onFile": 2
+      "finalVotes": 5,
+      "onFile": 5
     },
     {
       "date": "2025-10-08",
@@ -726,8 +733,8 @@
     {
       "date": "2025-10-09",
       "rollCalls": 68,
-      "finalVotes": 10,
-      "onFile": 9
+      "finalVotes": 12,
+      "onFile": 11
     },
     {
       "date": "2025-10-20",
@@ -738,8 +745,8 @@
     {
       "date": "2025-10-21",
       "rollCalls": 24,
-      "finalVotes": 7,
-      "onFile": 5
+      "finalVotes": 12,
+      "onFile": 10
     },
     {
       "date": "2025-10-22",
@@ -750,8 +757,8 @@
     {
       "date": "2025-10-23",
       "rollCalls": 70,
-      "finalVotes": 5,
-      "onFile": 5
+      "finalVotes": 7,
+      "onFile": 7
     },
     {
       "date": "2025-11-12",
@@ -762,8 +769,8 @@
     {
       "date": "2025-11-13",
       "rollCalls": 299,
-      "finalVotes": 19,
-      "onFile": 19
+      "finalVotes": 21,
+      "onFile": 21
     },
     {
       "date": "2025-11-24",
@@ -774,14 +781,14 @@
     {
       "date": "2025-11-25",
       "rollCalls": 85,
-      "finalVotes": 14,
-      "onFile": 12
+      "finalVotes": 17,
+      "onFile": 15
     },
     {
       "date": "2025-11-26",
       "rollCalls": 106,
-      "finalVotes": 12,
-      "onFile": 11
+      "finalVotes": 14,
+      "onFile": 13
     },
     {
       "date": "2025-11-27",
@@ -798,14 +805,14 @@
     {
       "date": "2025-12-16",
       "rollCalls": 85,
-      "finalVotes": 10,
-      "onFile": 8
+      "finalVotes": 14,
+      "onFile": 12
     },
     {
       "date": "2025-12-17",
       "rollCalls": 54,
-      "finalVotes": 14,
-      "onFile": 10
+      "finalVotes": 18,
+      "onFile": 14
     },
     {
       "date": "2025-12-18",
@@ -822,8 +829,8 @@
     {
       "date": "2026-01-20",
       "rollCalls": 67,
-      "finalVotes": 6,
-      "onFile": 6
+      "finalVotes": 7,
+      "onFile": 7
     },
     {
       "date": "2026-01-21",
@@ -852,8 +859,8 @@
     {
       "date": "2026-02-10",
       "rollCalls": 62,
-      "finalVotes": 5,
-      "onFile": 3
+      "finalVotes": 13,
+      "onFile": 11
     },
     {
       "date": "2026-02-11",
@@ -864,8 +871,8 @@
     {
       "date": "2026-02-12",
       "rollCalls": 142,
-      "finalVotes": 7,
-      "onFile": 7
+      "finalVotes": 8,
+      "onFile": 8
     },
     {
       "date": "2026-02-24",
@@ -882,8 +889,8 @@
     {
       "date": "2026-03-10",
       "rollCalls": 207,
-      "finalVotes": 11,
-      "onFile": 8
+      "finalVotes": 15,
+      "onFile": 12
     },
     {
       "date": "2026-03-11",
@@ -894,8 +901,8 @@
     {
       "date": "2026-03-12",
       "rollCalls": 34,
-      "finalVotes": 5,
-      "onFile": 5
+      "finalVotes": 7,
+      "onFile": 7
     },
     {
       "date": "2026-03-25",
@@ -906,8 +913,8 @@
     {
       "date": "2026-03-26",
       "rollCalls": 83,
-      "finalVotes": 16,
-      "onFile": 15
+      "finalVotes": 19,
+      "onFile": 18
     },
     {
       "date": "2026-04-27",
@@ -918,14 +925,14 @@
     {
       "date": "2026-04-28",
       "rollCalls": 240,
-      "finalVotes": 13,
-      "onFile": 13
+      "finalVotes": 17,
+      "onFile": 16
     },
     {
       "date": "2026-04-29",
       "rollCalls": 298,
-      "finalVotes": 27,
-      "onFile": 27
+      "finalVotes": 28,
+      "onFile": 28
     },
     {
       "date": "2026-04-30",
@@ -942,8 +949,8 @@
     {
       "date": "2026-05-19",
       "rollCalls": 3,
-      "finalVotes": 1,
-      "onFile": 1
+      "finalVotes": 3,
+      "onFile": 3
     },
     {
       "date": "2026-05-20",
@@ -954,8 +961,8 @@
     {
       "date": "2026-05-21",
       "rollCalls": 99,
-      "finalVotes": 9,
-      "onFile": 9
+      "finalVotes": 10,
+      "onFile": 10
     },
     {
       "date": "2026-06-15",
@@ -966,20 +973,20 @@
     {
       "date": "2026-06-16",
       "rollCalls": 44,
-      "finalVotes": 10,
-      "onFile": 8
+      "finalVotes": 14,
+      "onFile": 12
     },
     {
       "date": "2026-06-17",
       "rollCalls": 129,
-      "finalVotes": 16,
-      "onFile": 16
+      "finalVotes": 19,
+      "onFile": 19
     },
     {
       "date": "2026-06-18",
       "rollCalls": 90,
-      "finalVotes": 12,
-      "onFile": 6
+      "finalVotes": 14,
+      "onFile": 8
     },
     {
       "date": "2026-07-06",
@@ -990,8 +997,8 @@
     {
       "date": "2026-07-07",
       "rollCalls": 72,
-      "finalVotes": 14,
-      "onFile": 14
+      "finalVotes": 15,
+      "onFile": 15
     },
     {
       "date": "2026-07-08",
@@ -1002,8 +1009,8 @@
     {
       "date": "2026-07-09",
       "rollCalls": 67,
-      "finalVotes": 5,
-      "onFile": 5
+      "finalVotes": 6,
+      "onFile": 6
     },
     {
       "date": "2026-09-14",
@@ -1014,14 +1021,14 @@
     {
       "date": "2026-09-15",
       "rollCalls": 175,
-      "finalVotes": 10,
-      "onFile": 9
+      "finalVotes": 13,
+      "onFile": 12
     },
     {
       "date": "2026-09-16",
       "rollCalls": 83,
-      "finalVotes": 14,
-      "onFile": 13
+      "finalVotes": 19,
+      "onFile": 18
     },
     {
       "date": "2026-09-17",
@@ -1038,14 +1045,14 @@
     {
       "date": "2026-10-06",
       "rollCalls": 36,
-      "finalVotes": 5,
-      "onFile": 4
+      "finalVotes": 10,
+      "onFile": 9
     },
     {
       "date": "2026-10-07",
       "rollCalls": 55,
-      "finalVotes": 6,
-      "onFile": 5
+      "finalVotes": 8,
+      "onFile": 7
     },
     {
       "date": "2026-10-08",
@@ -1062,8 +1069,8 @@
     {
       "date": "2026-10-20",
       "rollCalls": 28,
-      "finalVotes": 9,
-      "onFile": 7
+      "finalVotes": 12,
+      "onFile": 10
     },
     {
       "date": "2026-10-21",
@@ -1074,8 +1081,8 @@
     {
       "date": "2026-10-22",
       "rollCalls": 94,
-      "finalVotes": 6,
-      "onFile": 5
+      "finalVotes": 10,
+      "onFile": 9
     },
     {
       "date": "2026-11-11",
@@ -1086,8 +1093,8 @@
     {
       "date": "2026-11-12",
       "rollCalls": 95,
-      "finalVotes": 9,
-      "onFile": 8
+      "finalVotes": 14,
+      "onFile": 13
     },
     {
       "date": "2026-11-23",
@@ -1098,20 +1105,20 @@
     {
       "date": "2026-11-24",
       "rollCalls": 36,
-      "finalVotes": 4,
-      "onFile": 3
+      "finalVotes": 10,
+      "onFile": 9
     },
     {
       "date": "2026-11-25",
       "rollCalls": 131,
-      "finalVotes": 22,
-      "onFile": 22
+      "finalVotes": 26,
+      "onFile": 26
     },
     {
       "date": "2026-11-26",
       "rollCalls": 40,
-      "finalVotes": 5,
-      "onFile": 4
+      "finalVotes": 7,
+      "onFile": 6
     },
     {
       "date": "2026-12-14",
@@ -1122,8 +1129,8 @@
     {
       "date": "2026-12-15",
       "rollCalls": 298,
-      "finalVotes": 14,
-      "onFile": 9
+      "finalVotes": 22,
+      "onFile": 17
     },
     {
       "date": "2026-12-16",
