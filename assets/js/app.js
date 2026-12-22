@@ -4357,9 +4357,10 @@
     const fromHistory = Boolean(options && options.fromHistory);
     const step = !fromHistory && (!state.decision || state.decision.id !== id)
       ? wayBack('[data-id="' + id + '"]') : null;
-    const find = function () {
+    const find = function (other) {
+      const asked = String(other || id);
       return index.decisions.find(function (item) {
-        return item.id === id || String(item.sourceId) === String(id);
+        return item.id === asked || String(item.sourceId) === asked;
       });
     };
     let entry = find();
@@ -4379,6 +4380,13 @@
         entry = find();
         if (!entry && files.some(function (row) { return !loadedTerms.has(Number(row.term)); })) {
           throw new Error('The earlier votes could not be loaded');
+        }
+        // A card shared once and since replaced by another vote on the same
+        // text (scripts/fold-pieces.mjs) leads to the one that stands now.
+        if (!entry) {
+          const moved = await Data.getJSON('data/reference/moved.json').catch(function () { return {}; });
+          const now = moved[String(id).split('-').pop()];
+          if (now) entry = find(now);
         }
       }
       if (!entry) return 'nothing';

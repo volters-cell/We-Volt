@@ -74,7 +74,7 @@
       "label": "Previous Parliament",
       "span": "2019–2024",
       "start": "2019-07-02",
-      "votes": 3116,
+      "votes": 3114,
       "from": "2019-07-15",
       "until": "2024-04-25",
       "file": "data/decisions/term-9.json"
@@ -9093,7 +9093,7 @@
     {
       "id": "ep-2026-04-29-2025-0380-191549",
       "sourceId": 191549,
-      "title": "Market stability reserve for the buildings, road transport and additional sector",
+      "title": "Market stability reserve for the buildings, road transport and additional sectors",
       "subtitle": "A10-0098/2026 – Danuše Nerudová – request for referral back to committee — vote in plenary",
       "date": "2026-04-29",
       "body": "parliament",
@@ -9124,7 +9124,7 @@
     {
       "id": "ep-2026-04-29-2025-0380-cod-190938",
       "sourceId": 190938,
-      "title": "Market stability reserve for the buildings, road transport and additional sector",
+      "title": "Market stability reserve for the buildings, road transport and additional sectors",
       "subtitle": "A10-0098/2026 – Danuše Nerudová – Commission proposal — vote in plenary",
       "date": "2026-04-29",
       "body": "parliament",
@@ -19243,7 +19243,7 @@
     {
       "id": "ep-2025-06-17-2024-0035-cod-177025",
       "sourceId": 177025,
-      "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material and replacing Council Framework Decision 2004/68/JHA",
+      "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material",
       "subtitle": "A10-0097/2025 – Jeroen Lenaers – Commission proposal — vote in plenary",
       "date": "2025-06-17",
       "body": "parliament",
@@ -19261,7 +19261,7 @@
         62
       ],
       "mepCount": 719,
-      "keywords": "2024/0035(cod)"
+      "keywords": "2024/0035(cod) replacing framework decision 2004/68/jha"
     },
     {
       "id": "ep-2025-06-17-2024-0245-nle-177333",

@@ -90,14 +90,22 @@ function headOf(label) {
   return split.label && !CODE_FIRST.test(split.title) ? split.title : '';
 }
 
+/* What was put to the vote, which is no name for what it was about: "Proposal
+   for rejection – Am 1" is all one label of October 2025 says. */
+const PUT = /^(?:(?:joint\s+)?(?:proposal|motion)\s+(?:for\s+(?:a\s+)?(?:rejection|resolution|decision)|to\s+reject)|rejection|(?:commission|council)\s+proposal|provisional\s+agreement|resolution|decision)$/i;
+
 /* The short name the Parliament gives a vote, in English: the vote item's, the
    one at the head of the roll-call's label, or the one kept from an earlier
    pass. */
 export function shortName(record, given) {
-  const plain = function (text) { return plainTitle(plainCharacters(text)); };
+  // "Fisheries control - Commission proposal - A9-0016/2021 - …" says what was
+  // put to the vote before the number; the text is called fisheries control.
+  const plain = function (text) {
+    return plainTitle(plainCharacters(text)).replace(/\s+[-–]\s+(?:Commission|Council)\s+proposal(?=$|\s+[-–]\s+(?:RC-)?[A-C]\d{1,2}-)/i, '');
+  };
   const named = function (text) {
     const name = looksEnglish(plain(text)) ? plain(text) : englishPart(plain(text));
-    return looksVerbStripped(name) || isAgendaRequest(name) ? '' : name;
+    return looksVerbStripped(name) || isAgendaRequest(name) || PUT.test(name) ? '' : name;
   };
   const published = [given && splitLabel(plain(given.name)).title, headOf(plain(given && given.label)),
     record.shortTitle].map(named).find(Boolean);

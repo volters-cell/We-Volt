@@ -64,6 +64,10 @@ export function documentReference(uri) {
    15 June 2023, the recommendation on Pegasus: P9_TA(2023)0244 says it is
    B9-0260/2023, and there is no B9-0664/2022. */
 const MISLABELLED = new Map([
+  // Two amendments labelled without a number: results of votes of 19 June
+  // 2020, item 44, with the same figures.
+  ['114906', ['Resolutions: Schengen', 'B9-0165/2020']],
+  ['114907', ['Resolutions: Schengen', 'B9-0165/2020']],
   // The right number and the wrong year: results of votes of 10 March 2021,
   // items 15 and 16, and of 7 April 2022, items 3 and 4.
   ['128850', ['C9-0430/2021', 'C9-0430/2020']],

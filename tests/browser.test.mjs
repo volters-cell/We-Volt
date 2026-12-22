@@ -16,6 +16,7 @@
  *
  */
 import { createServer } from 'node:http';
+import { readFileSync, readdirSync } from 'node:fs';
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 
@@ -324,6 +325,18 @@ check('a link to a vote', async function () {
   await page.locator('#back-to-votes').click().catch(() => {});
   await page.waitForTimeout(1000);
   if (await page.locator('#decision-section').isVisible()) problems.push('Back from a linked vote reopened it');
+  // A card that has made way for another vote on the same text.
+  const [old, now] = Object.entries(JSON.parse(readFileSync(path.join(ROOT, 'data/reference/moved.json'), 'utf8')))[0];
+  await page.goto('about:blank');
+  await page.goto(base + '/index.html#/' + old, { waitUntil: 'networkidle' });
+  await page.waitForTimeout(1500);
+  if (!(await page.locator('#decision-section').isVisible())) problems.push(`the old link ${old} did not lead to ${now}`);
+  else {
+    const name = readdirSync(path.join(ROOT, 'data/decisions')).find((file) => file.endsWith(`-${now}.json`));
+    const meant = JSON.parse(readFileSync(path.join(ROOT, 'data/decisions', name), 'utf8')).title;
+    const said = await page.locator('#decision-title').textContent();
+    if (said.trim() !== meant) problems.push(`the old link ${old} led to "${said}" and not to "${meant}"`);
+  }
   await page.close();
 });
 

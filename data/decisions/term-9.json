@@ -6075,7 +6075,6 @@
       ],
       "voteType": "Agenda request",
       "aside": true,
-      "text": "A9-0138/2024",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -6640,7 +6639,6 @@
       ],
       "voteType": "Agenda request",
       "aside": true,
-      "text": "A9-0329/2023",
       "committee": {
         "code": "ENVI",
         "label": "Environment, Public Health and Food Safety",
@@ -16853,7 +16851,7 @@
     {
       "id": "ep-2023-10-17-2018-0193-159232",
       "sourceId": 159232,
-      "title": "Fisheries control - Commission proposal",
+      "title": "Fisheries control",
       "subtitle": "A9-0016/2021 – Clara Aguilera – Provisional agreement – Am 345 — vote in plenary",
       "date": "2023-10-17",
       "body": "parliament",
@@ -16873,7 +16871,8 @@
         40
       ],
       "mepCount": 624,
-      "keywords": "2018/0193"
+      "keywords": "2018/0193",
+      "twin": true
     },
     {
       "id": "ep-2023-10-17-2022-0192-159006",
@@ -59240,7 +59239,7 @@
     {
       "id": "ep-2021-03-10-a9-0016-2021-128848",
       "sourceId": 128848,
-      "title": "Fisheries control - Commission proposal",
+      "title": "Fisheries control",
       "subtitle": "Fisheries control - Commission proposal - A9-0016/2021 - Clara Aguilera - Commission proposal — vote in plenary",
       "date": "2021-03-10",
       "body": "parliament",
@@ -59260,12 +59259,13 @@
         47
       ],
       "mepCount": 695,
-      "keywords": "a9-0016/2021"
+      "keywords": "a9-0016/2021",
+      "twin": true
     },
     {
       "id": "ep-2021-03-10-a9-0016-2021-128849",
       "sourceId": 128849,
-      "title": "Amending Council Regulation (EC) No 1224/2009, and amending Council Regulations (EC) No 768/2005, (EC) No 1967/2006, (EC) No 1005/2008, and Regulation (EU) No 2016/1139 as regards fisheries control",
+      "title": "Fisheries control",
       "subtitle": "A9-0016/2021 - Clara Aguilera - Refer back to committee (Rule 59(4)) — vote in plenary",
       "date": "2021-03-10",
       "body": "parliament",
@@ -59286,7 +59286,8 @@
         66
       ],
       "mepCount": 695,
-      "keywords": "a9-0016/2021 report proposal"
+      "keywords": "a9-0016/2021 report proposal regulation amending 1224/2009 regulations 768/2005 1967/2006 1005/2008 2016/1139",
+      "twin": true
     },
     {
       "id": "ep-2021-03-10-a9-0018-2021-128844",
@@ -67199,7 +67200,7 @@
     {
       "id": "ep-2020-10-23-2018-0216-124015",
       "sourceId": 124015,
-      "title": "Establishing rules on support for strategic plans to be drawn up by Member States under the Common agricultural policy (CAP Strategic Plans) and financed by the European Agricultural Guarantee Fund (EAGF) and by the European Agricultural Fund for Rural Development (EAFRD)",
+      "title": "Common agricultural policy – support for strategic plans to be drawn up by Member States and financed by the EAGF and by the EAFRD",
       "subtitle": "A8-0200/2019 - Peter Jahr - Commission proposal — vote in plenary",
       "date": "2020-10-23",
       "body": "parliament",
@@ -67223,13 +67224,13 @@
         51
       ],
       "mepCount": 688,
-      "keywords": "2018/0216 report regulation repealing 1305/2013 1307/2013",
+      "keywords": "2018/0216 report regulation establishing rules cap guarantee fund rural development repealing 1305/2013 1307/2013",
       "twin": true
     },
     {
       "id": "ep-2020-10-23-2018-0216-124016",
       "sourceId": 124016,
-      "title": "Establishing rules on support for strategic plans to be drawn up by Member States under the Common agricultural policy (CAP Strategic Plans) and financed by the European Agricultural Guarantee Fund (EAGF) and by the European Agricultural Fund for Rural Development (EAFRD)",
+      "title": "Common agricultural policy – support for strategic plans to be drawn up by Member States and financed by the EAGF and by the EAFRD",
       "subtitle": "A8-0200/2019 - Peter Jahr - Referral (Rule 59(4)) — vote in plenary",
       "date": "2020-10-23",
       "body": "parliament",
@@ -67250,13 +67251,13 @@
         24
       ],
       "mepCount": 687,
-      "keywords": "2018/0216 instructs its presidents to forward its position to the council, the commission and the national parliaments report proposal regulation repealing 1305/2013 1307/2013",
+      "keywords": "2018/0216 instructs its presidents to forward its position to the council, the commission and the national parliaments report proposal regulation establishing rules cap guarantee fund rural development repealing 1305/2013 1307/2013",
       "twin": true
     },
     {
       "id": "ep-2020-10-23-2018-0217-124017",
       "sourceId": 124017,
-      "title": "Financing, management and monitoring of the common agricultural policy",
+      "title": "Common agricultural policy: financing, management and monitoring",
       "subtitle": "A8-0199/2019 - Ulrike Müller - Commission proposal — vote in plenary",
       "date": "2020-10-23",
       "body": "parliament",
@@ -67286,7 +67287,7 @@
     {
       "id": "ep-2020-10-23-2018-0217-124018",
       "sourceId": 124018,
-      "title": "Financing, management and monitoring of the common agricultural policy",
+      "title": "Common agricultural policy: financing, management and monitoring",
       "subtitle": "A8-0199/2019 - Ulrike Müller - Referral (Rule 59(4)) — vote in plenary",
       "date": "2020-10-23",
       "body": "parliament",
@@ -67313,7 +67314,7 @@
     {
       "id": "ep-2020-10-23-2018-0218-124019",
       "sourceId": 124019,
-      "title": "Amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products, (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union and (EU) No 229/2013 laying down specific measures for agriculture in favour of the smaller Aegean islands",
+      "title": "Common agricultural policy – amendment of the CMO and other Regulations",
       "subtitle": "A8-0198/2019 - Eric Andrieu - Commission proposal — vote in plenary",
       "date": "2020-10-23",
       "body": "parliament",
@@ -67337,13 +67338,13 @@
         92
       ],
       "mepCount": 688,
-      "keywords": "2018/0218 report regulation",
+      "keywords": "2018/0218 report regulation amending 1308/2013 establishing organisation markets products 1151/2012 quality schemes foodstuffs 251/2014 definition description presentation labelling protection geographical indications aromatised wine 228/2013 laying down specific measures agriculture outermost regions 229/2013 favour smaller aegean islands",
       "twin": true
     },
     {
       "id": "ep-2020-10-23-2018-0218-124020",
       "sourceId": 124020,
-      "title": "Amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products, (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union and (EU) No 229/2013 laying down specific measures for agriculture in favour of the smaller Aegean islands",
+      "title": "Common agricultural policy – amendment of the CMO and other Regulations",
       "subtitle": "A8-0198/2019 - Eric Andrieu - Referral (Rule 59(4)) — vote in plenary",
       "date": "2020-10-23",
       "body": "parliament",
@@ -67368,13 +67369,13 @@
         24
       ],
       "mepCount": 687,
-      "keywords": "2018/0218 report proposal regulation",
+      "keywords": "2018/0218 report proposal regulation amending 1308/2013 establishing organisation markets products 1151/2012 quality schemes foodstuffs 251/2014 definition description presentation labelling protection geographical indications aromatised wine 228/2013 laying down specific measures agriculture outermost regions 229/2013 favour smaller aegean islands",
       "twin": true
     },
     {
       "id": "ep-2020-10-23-2018-0218-124031",
       "sourceId": 124031,
-      "title": "Amending Regulations (EU) No 1308/2013 establishing a common organisation of the markets in agricultural products, (EU) No 1151/2012 on quality schemes for agricultural products and foodstuffs, (EU) No 251/2014 on the definition, description, presentation, labelling and the protection of geographical indications of aromatised wine products, (EU) No 228/2013 laying down specific measures for agriculture in the outermost regions of the Union and (EU) No 229/2013 laying down specific measures for agriculture in favour of the smaller Aegean islands",
+      "title": "Common agricultural policy – amendment of the CMO and other Regulations",
       "subtitle": "A8-0198/2019 - Eric Andrieu - 235/rev — vote in plenary",
       "date": "2020-10-23",
       "body": "parliament",
@@ -67393,7 +67394,7 @@
         7
       ],
       "mepCount": 666,
-      "keywords": "2018/0218 report proposal regulation",
+      "keywords": "2018/0218 report proposal regulation amending 1308/2013 establishing organisation markets products 1151/2012 quality schemes foodstuffs 251/2014 definition description presentation labelling protection geographical indications aromatised wine 228/2013 laying down specific measures agriculture outermost regions 229/2013 favour smaller aegean islands",
       "twin": true
     },
     {
@@ -71636,7 +71637,7 @@
       ],
       "voteType": "Motion for a resolution",
       "committee": null,
-      "rollCalls": 15,
+      "rollCalls": 17,
       "result": "adopted",
       "status": "verified",
       "tally": [
@@ -71889,56 +71890,6 @@
       ],
       "mepCount": 661,
       "keywords": "rc-b9-0169/2020 calls for the immediate and unconditional release of swedish bookseller gui minhai imprisoned in the prc calls on the eu member states to carefully consider how to avoid economic and in particular technological dependency on the prc, including in eu member state decisions on developing their 5g networks calls on the council and the commission to consider the creation of a ‘life boat’ scheme for the citizens of hong kong in the case of any further deterioration of human rights and fundamental freedoms"
-    },
-    {
-      "id": "ep-2020-06-19-resolutions-schengen-after-10-am-8-114906",
-      "sourceId": 114906,
-      "title": "Resolutions: Schengen - After § 10 - am: 8",
-      "subtitle": "Resolutions: Schengen - After § 10 - am: 8 — vote in plenary",
-      "date": "2020-06-19",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Migration"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "committee": null,
-      "rollCalls": 1,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        102,
-        570,
-        1
-      ],
-      "mepCount": 673,
-      "keywords": ""
-    },
-    {
-      "id": "ep-2020-06-19-resolutions-schengen-after-10-am-9-114907",
-      "sourceId": 114907,
-      "title": "Resolutions: Schengen - After § 10 - am: 9",
-      "subtitle": "Resolutions: Schengen - After § 10 - am: 9 — vote in plenary",
-      "date": "2020-06-19",
-      "body": "parliament",
-      "bodyLabel": "European Parliament",
-      "topics": [
-        "Migration"
-      ],
-      "voteType": "Amendment",
-      "aside": true,
-      "committee": null,
-      "rollCalls": 1,
-      "result": "rejected",
-      "status": "verified",
-      "tally": [
-        94,
-        557,
-        22
-      ],
-      "mepCount": 673,
-      "keywords": ""
     },
     {
       "id": "ep-2020-06-18-2019-2131-115404",

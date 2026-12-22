@@ -12,6 +12,7 @@
  * over the votes on file, where the quotes are read, and in the check that
  * keeps it that way.
  */
+import { isAgendaRequest } from './headlines.mjs';
 import { plainCharacters } from './headlines.mjs';
 import { CODES, tidyCode } from './naming.mjs';
 import { opensOnOeil, procedureUrl, sourcesFor, STAMPED } from './ep-sources.mjs';
@@ -48,11 +49,15 @@ export function votedText(label, date) {
 }
 
 /* The same for a vote on file. The label is in its subtitle, or beside it where
-   it was in French, or it is all the vote is called. */
+   it was in French, or it is all the vote is called. "Wednesday’s agenda –
+   Request by the ECR Group (A9-0138/2024)" was on the agenda, and not on the
+   report it names. */
 export function textOf(record) {
-  return [record.subtitle, record.votedOn, record.officialTitle, record.title]
-    .map(function (label) { return votedText(label, record.date); })
-    .find(Boolean) || record.document || null;
+  const on = function (labels) {
+    return labels.map(function (label) { return votedText(label, record.date); }).find(Boolean);
+  };
+  return on([record.subtitle, record.votedOn]) ||
+    (isAgendaRequest(record.title) ? null : on([record.officialTitle, record.title]) || record.document || null);
 }
 
 /* Puts a vote on file under the text it was on, and takes off it whatever was

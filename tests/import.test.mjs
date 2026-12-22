@@ -38,7 +38,7 @@ import { bulletsFrom, quotesFrom, operativeParagraphs, isProcedural } from '../s
 import { votedText, textOf, settleText } from '../scripts/lib/voted-text.mjs';
 import { placeOn, groupOn, linesOf } from '../scripts/lib/group-lines.mjs';
 import { voteType, isPiece, standsFor, NOT_THE_TEXT, MEANING } from '../scripts/lib/vote-types.mjs';
-import { folded } from '../scripts/fold-pieces.mjs';
+import { folded, forwarded } from '../scripts/fold-pieces.mjs';
 import { merged } from '../scripts/merge-records.mjs';
 import { seatsOn, majorityOfAll, ruleOf, carried, settle, shortOf, derived } from '../scripts/lib/majority.mjs';
 import { figures, stamp } from '../scripts/stamp-coverage.mjs';
@@ -838,8 +838,17 @@ assert.deepEqual(bulletsFrom('5. Calls on the Member States to effectively comba
     assert.deepEqual(oneVotePerText(list).map((v) => [v.decision.notation_votingId, v.rollCalls]), [['197902', 3]]);
   }
   const cards = parts.map(([id, label]) => ({ sourceId: Number(id), date: '2026-10-08', subtitle: label + ' — vote in plenary', rollCalls: 14 }));
-  const { away, counted } = folded(cards);
+  const agenda = { sourceId: 168147, date: '2024-04-10', rollCalls: 1, subtitle: 'vote in plenary',
+    title: 'Wednesday’s agenda – Request by the ECR Group (A9-0138/2024)', document: 'A9-0138/2024' };
+  const soil = { sourceId: 167486, date: '2024-04-10', rollCalls: 48, title: 'Soil Monitoring and Resilience',
+    subtitle: 'A9-0138/2024 – Martin Hojsík – Commission proposal — vote in plenary' };
+  assert.deepEqual([textOf(agenda), textOf(soil)], [null, 'A9-0138/2024']);
+  assert.equal(folded([agenda, soil]).counted.size, 0, 'a request about the agenda is no vote on the text it names');
+  const { away, moved, counted } = folded(cards);
   assert.deepEqual([away.map((r) => r.sourceId), counted.size], [[197899, 197893], 0]);
+  assert.deepEqual([...moved], [['197899', '197902'], ['197893', '197902']], 'a shared link leads to the one that stays');
+  assert.deepEqual(forwarded({ 1: '2', 4: '5', 7: '8' }, new Map([['2', '3']]), new Set(['3', '4', '5'])), { 1: '3', 2: '3' },
+    'straight there; not from a vote that is back, nor to one that is not on file');
 }
 
 /* The nightly import reads the members again, and leaves what it does not read. */
@@ -1307,6 +1316,12 @@ assert.equal(voteType({ subtitle: 'B9-0221/2021 - Visa 3 — vote in plenary' })
   // Only a request about the agenda has one English form, whatever it is about.
   const agenda = [vote('Ordre du jour de mardi - demande du groupe ID'),
     vote('Ordre du jour de lundi - Demande du groupe ECR – Émeutes de lycéens en France')];
+  const thrown = [{ sourceId: 180521, date: '2025-10-23', title: 'Dates of application and transitional provisions for chemical products',
+    subtitle: 'Proposal for rejection – Am 1 — vote in plenary' }, { sourceId: 128848, date: '2021-03-10', title: 'Fisheries control - Commission proposal',
+    subtitle: 'Fisheries control - Commission proposal - A9-0016/2021 - Clara Aguilera - Commission proposal — vote in plenary' }];
+  nameVotes(thrown);
+  assert.deepEqual(thrown.map((record) => record.title), ['Dates of application and transitional provisions for chemical products', 'Fisheries control'],
+    'what was put to the vote is no name');
   nameVotes(agenda);
   assert.deepEqual(agenda.map((record) => record.title), ['Tuesday’s agenda – Request by the ID Group',
     'Monday’s agenda – Request by the ECR Group – Émeutes de lycéens en France']);
