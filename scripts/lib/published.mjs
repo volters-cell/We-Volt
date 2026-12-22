@@ -1,5 +1,6 @@
 /* What the Parliament says of each vote of a sitting today: what it is called,
- * in English, and how it ended.
+ * in English, how it ended, who had put it forward, and which members said
+ * afterwards that they had meant to vote otherwise.
  *
  * On the day of a vote the portal publishes both of its names in French, and
  * the English ones follow within the week: every vote since January 2024 has
@@ -21,8 +22,12 @@
  *   outcome  of the roll-call: adopted or rejected, in the Parliament's own
  *            word. It gives one for the votes of recent years and none for the
  *            older ones, where scripts/lib/majority.mjs works it out.
+ *
+ *   authors  of the motion or of the amendment, and the corrections: for the
+ *            same recent years.
  */
-import { getAll, englishOnly, lastSegment, isRollCall, tallyOf } from './portal.mjs';
+import { getAll, english, englishOnly, lastSegment, isRollCall, tallyOf, normaliseGroup } from './portal.mjs';
+import { isCommittee } from './committees.mjs';
 
 /* A link, a list of links or a list of things with an id, as their ids. */
 export function idsOf(value) {
@@ -74,6 +79,63 @@ export function outcomeOf(decision) {
   return ENDINGS[lastSegment(String(word)).toUpperCase()] || null;
 }
 
+/* Who put it forward. An amendment has its authors in a field of its own ("The
+   Left, Verts/ALE"), a motion in brackets behind its number: "Joint motion for
+   a resolution RC-B10-0441/2026 (PPE, S&D, Members)". Here they are the groups
+   under the names this site uses, a committee by its letters, "committee" for
+   the one responsible, "rapporteur" for the member who leads on the text, and
+   "Members" for members in their own name.
+
+   A paragraph of the original text, voted apart, has no author of its own.
+   And a name this does not know leaves the whole list out, and is remembered
+   for the log: a list with somebody missing would be wrong. */
+const GROUPS = new Set(['EPP', 'S&D', 'PfE', 'ECR', 'Renew', 'Greens/EFA', 'The Left', 'ESN', 'NI', 'ID']);
+export const unknownAuthors = new Map();
+
+function author(name) {
+  if (/^(?:(?:more than |at least |plus de )?\d+ )?(?:members?|deputies|députés?)$/i.test(name)) return 'Members';
+  if (/^(?:(?:lead|responsible) )?(?:committee|commission)(?: responsible| compétente)?$/i.test(name)) return 'committee';
+  if (/^rapporteure?s?$/i.test(name)) return 'rapporteur';
+  const letters = name.replace(/\s+committee$/i, '');
+  if (isCommittee(letters)) return letters.toUpperCase();
+  const group = normaliseGroup(name);
+  return GROUPS.has(group) ? group : null;
+}
+
+export function authorsOf(decision) {
+  const own = english(decision && decision.responsible_organization_label);
+  const heading = english(decision && decision.headingLabel).replace(/\s+/g, ' ').trim();
+  const motion = /^(?:(?:joint )?motion for a resolution|proposition de résolution(?: commune)?)\b.*\(([^()]+)\)$/i.exec(heading);
+  const said = own || (motion ? motion[1] : '');
+  if (!said || /^(?:original text|texte original)$/i.test(said.trim())) return null;
+  const names = said.split(/\s*[,;\n]\s*|\s+(?:and|et)\s+/).map(function (name) { return name.replace(/[\s:.]+$/, '').trim(); }).filter(Boolean);
+  const known = names.map(author);
+  if (!known.length || known.includes(null)) {
+    // "eredeti szöveg", where the English is missing, is the original text again.
+    if (englishOnly(decision.responsible_organization_label) || motion) {
+      unknownAuthors.set(said, (unknownAuthors.get(said) || 0) + 1);
+    }
+    return null;
+  }
+  return [...new Set(known)];
+}
+
+/* "Corrections to votes and voting intentions", in the minutes: what a member
+   declared after the vote that they had meant to do. It changes no result. As
+   the ballots are, [member, position], 0 for, 1 against, 2 abstention. */
+export function correctionsOf(decision) {
+  const declared = ['favor', 'against', 'abstention'].flatMap(function (word, position) {
+    return idsOf(decision && decision['had_voter_intended_' + word]).map(function (id) {
+      return [Number(lastSegment(id)), position];
+    });
+  });
+  // Declared twice, two ways: nobody can tell which holds.
+  const times = new Map();
+  declared.forEach(function (one) { times.set(one[0], (times.get(one[0]) || 0) + 1); });
+  const clear = declared.filter(function (one) { return one[0] && times.get(one[0]) === 1; });
+  return clear.length ? clear.sort(function (a, b) { return a[0] - b[0]; }) : null;
+}
+
 export function namesOf(decision, item) {
   return {
     name: englishOnly(item && item.activity_label),
@@ -107,7 +169,9 @@ export async function publishedNames(date, records, codesOf) {
     const given = namesOf(decision, itemOf(decision, codesOf(record)));
     given.outcome = outcomeOf(decision);
     if (given.outcome) given.counted = tallyOf(decision);
-    if (given.name || given.label || given.outcome) names.set(id, given);
+    given.authors = authorsOf(decision);
+    given.corrections = correctionsOf(decision);
+    if (Object.values(given).some(Boolean)) names.set(id, given);
   });
   return names;
 }

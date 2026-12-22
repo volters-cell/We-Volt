@@ -931,6 +931,15 @@
     return words ? '<span class="voted-on">' + esc(words) + '</span> · ' : '';
   }
 
+  /* What a member told the Parliament afterwards they had meant. It publishes
+     that beside the vote and leaves the result as it was, and so does this. */
+  const MEANT = { for: 'in favour', against: 'against', abstain: 'abstention' };
+  function meantOn(position, meant, whose) {
+    if (!MEANT[meant]) return '';
+    const said = (position === 'absent' ? 'declared afterwards: ' : 'corrected afterwards: ') + MEANT[meant];
+    return '<span class="meant">' + esc(whose ? whose + ' ' + said : said.charAt(0).toUpperCase() + said.slice(1)) + '</span>';
+  }
+
   /* A member's votes come a page at a time, like a comparison's: the most
      recent first, then "Show 300 more" for as long as there are more. */
   const MEMBER_PAGE = 300;
@@ -943,7 +952,7 @@
     const test = Finder.finder(filter, { strict: true });
 
     const rows = member.votes.map(function (entry) {
-      return { record: bySourceId[entry[0]], position: entry[1] };
+      return { record: bySourceId[entry[0]], position: entry[1], meant: entry[2] };
     }).filter(function (row) {
       return row.record && (!filter || test(searchText(row.record)));
     });
@@ -953,11 +962,12 @@
 
     const LIMIT = memberLimit;
     dom['member-votes'].innerHTML = rows.slice(0, LIMIT).map(function (row) {
-      const key = ['for', 'against', 'abstain', 'absent'][row.position];
+      const key = POSITIONS[row.position];
       return '<li><button type="button" class="member-vote" data-id="' + esc(row.record.id) + '">' +
         '<span class="mv-title">' + esc(row.record.title) + '</span>' +
         '<span class="vote-pill vote-' + key + '">' + esc(Panel.VOTE_LABEL[key]) + '</span>' +
-        '<span class="mv-date">' + votedOn(row.record) + esc(Data.formatDate(row.record.date)) + '</span>' +
+        '<span class="mv-date">' + votedOn(row.record) + esc(Data.formatDate(row.record.date)) +
+          meantOn(key, POSITIONS[row.meant]) + '</span>' +
         '<span class="result result-' + esc(row.record.result) + '">' +
         esc(RESULT_LABEL[row.record.result] || row.record.result) + '</span>' +
         '</button></li>';
@@ -1348,7 +1358,9 @@
         '<span class="cv-title">' + esc(record.title) + '</span>' +
         '<span class="cv-meta">' + votedOn(record) + esc(Data.formatDate(record.date)) + ' · ' +
           '<span class="result result-' + esc(record.result) + '">' +
-          esc(RESULT_LABEL[record.result] || record.result) + '</span></span>' +
+          esc(RESULT_LABEL[record.result] || record.result) + '</span>' +
+          meantOn(POSITIONS[row.a], POSITIONS[row.meantA], surnameOf(a.name)) +
+          meantOn(POSITIONS[row.b], POSITIONS[row.meantB], surnameOf(b.name)) + '</span>' +
         pill(row.a, a) + pill(row.b, b) +
         '</button></li>';
     }).join('') + (rows.length > LIMIT
@@ -2180,7 +2192,10 @@
         const committee = item.committee;
         if (!committee || !committee.code) return;
         counts.set(committee.code, (counts.get(committee.code) || 0) + 1);
-        labels.set(committee.code, (committee.label || committee.code) + ' (' + committee.code + ')');
+        // Newest first, so a committee that changed its name goes by the new one.
+        if (!labels.has(committee.code)) {
+          labels.set(committee.code, (committee.label || committee.code) + ' (' + committee.code + ')');
+        }
         return;
       }
       (item.topics || []).forEach(function (topic) {
@@ -2650,6 +2665,7 @@
           party: mep.party || null,
           photo: mep.photo || null,
           position: mep.vote,
+          meant: mep.meant || null,
           haystack: Finder.fold(mep.name + ' ' + (mep.party || ''))
         });
       });
@@ -2731,7 +2747,7 @@
 
   /* The bar: the whole chamber in one line, each part clickable, because the
      first thing a reader wants after seeing "32% against" is the 32%. */
-  function renderBar(totals) {
+  function renderBar(totals, corrected) {
     const cast = totals.for + totals.against + totals.abstain;
     const segments = ['for', 'against', 'abstain'].filter(function (key) { return totals[key]; });
 
@@ -2764,7 +2780,9 @@
       (seats === null
         ? cast + ' members voted.'
         : cast + ' of ' + seats + ' members voted; ' +
-          '<span class="n-absent">' + silent + '</span> did not.');
+          '<span class="n-absent">' + silent + '</span> did not.') +
+      (corrected ? ' ' + plural(corrected, 'member') + ' corrected their vote afterwards, which ' +
+        'does not change the result.' : '');
   }
 
   function renderMembersTab(list) {
@@ -2775,7 +2793,7 @@
           (window.Faces ? Faces.avatar(item) : '') +
           '<span class="rm-name">' + esc(item.name) + '</span>' +
           '<span class="rm-meta">' + esc(item.countryName) + ' · ' + esc(item.group) +
-            (item.party ? ' · ' + esc(item.party) : '') + '</span>' +
+            (item.party ? ' · ' + esc(item.party) : '') + meantOn(item.position, item.meant) + '</span>' +
           '<span class="vote-pill vote-' + item.position + '">' +
             esc(Panel.VOTE_LABEL[item.position]) + '</span>' +
         '</button></li>';
@@ -2868,7 +2886,7 @@
     }
     dom.roll.hidden = false;
 
-    renderBar(tally(all));
+    renderBar(tally(all), all.filter(function (item) { return item.meant && item.position !== 'absent'; }).length);
 
     // The dropdowns list what this vote actually contains, not a fixed menu.
     const groups = [...new Set(all.map(function (item) { return item.group; }))].sort();
@@ -2966,6 +2984,9 @@
     (decision.ballots || []).forEach(function (ballot) {
       positions.set(String(ballot[0]), POSITIONS[ballot[1]]);
     });
+    const meant = new Map((decision.corrections || []).map(function (one) {
+      return [String(one[0]), POSITIONS[one[1]]];
+    }));
 
     /* Only the people who were in the House when this vote was taken.
 
@@ -2998,7 +3019,8 @@
         group: (known && known.group) || delegation.group,
         party: (known && known.party) || delegation.name,
         photo: known ? known.photo : null,
-        position: positions.get(String(member.id)) || 'absent'
+        position: positions.get(String(member.id)) || 'absent',
+        meant: meant.get(String(member.id)) || null
       };
     });
 
@@ -3026,7 +3048,7 @@
       const names = result.members.map(function (member) {
         return '<li><button type="button" class="dg-member" data-member="' + esc(member.id) + '">' +
           (window.Faces ? Faces.avatar(member) : '') +
-          '<span class="dg-name">' + esc(member.name) + '</span>' +
+          '<span class="dg-name">' + esc(member.name) + meantOn(member.position, member.meant) + '</span>' +
           '<span class="vote-pill vote-' + member.position + '">' +
           esc(Panel.VOTE_LABEL[member.position]) + '</span></button></li>';
       }).join('');
@@ -3140,10 +3162,11 @@
         }).join(', '));
     }
     if (found.rest) facts.push(esc(found.rest));
-    if (found.code || found.tabled) {
-      const paper = [found.code && 'Document ' + found.code, found.tabled].filter(Boolean).join(', ');
-      facts.push(esc(paper.charAt(0).toUpperCase() + paper.slice(1)));
-    }
+    // "tabled as amendment 84" belongs to whoever tabled it, where that is known.
+    const by = Voted.tabler(decision);
+    if (by) facts.push(esc('Tabled by ' + by + found.tabled.replace(/^tabled/, '')));
+    const paper = [found.code && 'Document ' + found.code, !by && found.tabled].filter(Boolean).join(', ');
+    if (paper) facts.push(esc(paper.charAt(0).toUpperCase() + paper.slice(1)));
     const formal = decision.officialTitle;
     return (found.place ? '<p class="voted-place">' + esc(found.place) + '</p>' : '') +
       (facts.length ? '<p class="facts"><span>' + facts.join('</span><span>') + '</span></p>' : '') +

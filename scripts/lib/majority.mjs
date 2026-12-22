@@ -18,6 +18,7 @@
 import { readFileSync } from 'node:fs';
 import { termOf } from './terms.mjs';
 import { voteType, voteLabel } from './vote-types.mjs';
+import { setAfter } from './record.mjs';
 
 /* How many members there are, from which day. 751 until the United Kingdom
    left, 705 after that, 720 since the last election. The House of a later
@@ -149,18 +150,6 @@ export function totalsOf(record) {
     if (key) totals[key] += 1;
   });
   return totals;
-}
-
-/* A field set where a reader of the file would look for it. */
-function setAfter(record, name, value, before) {
-  if (value === null) { delete record[name]; return; }
-  if (name in record) { record[name] = value; return; }
-  const entries = Object.entries(record);
-  entries.forEach(function (entry) { delete record[entry[0]]; });
-  entries.forEach(function (entry) {
-    record[entry[0]] = entry[1];
-    if (entry[0] === before) record[name] = value;
-  });
 }
 
 /* The majority, the number it came to and the result, put right on a record.

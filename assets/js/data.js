@@ -21,6 +21,7 @@
    * map, the panel, the roll-call, search — sees the same shape either way. */
   function expandBallots(decision, members) {
     if (!decision || !Array.isArray(decision.ballots) || !members) return decision;
+    const day = decision.date;
 
     decision.countries = decision.countries || {};
     Object.keys(decision.countries).forEach(function (code) {
@@ -28,6 +29,8 @@
       decision.countries[code].mepGroups = [];
     });
 
+    // The few who said afterwards they had meant to vote otherwise.
+    const meant = new Map(decision.corrections || []);
     let unknown = 0;
     decision.ballots.forEach(function (ballot) {
       const member = members[ballot[0]];
@@ -42,16 +45,17 @@
       country.meps = country.meps || [];
       country.mepGroups = country.mepGroups || [];
 
+      const group = placeOn(member.groups, day) || member.group || 'NI';
       country.meps.push({
         name: member.name,
-        party: member.party || null,
+        party: placeOn(member.parties, day) || member.party || null,
         photo: member.photo || null,
-        group: member.group || 'NI',
+        group: group,
         vote: vote,
+        meant: VOTE_KEYS[meant.get(ballot[0])] || null,
         id: ballot[0]
       });
 
-      const group = member.group || 'NI';
       let row = country.mepGroups.find(function (item) { return item.group === group; });
       if (!row) {
         row = { group: group, seats: 0, for: 0, against: 0, abstain: 0, absent: 0 };
@@ -69,6 +73,16 @@
 
     decision.expanded = { unknown: unknown };
     return decision;
+  }
+
+  /* Where a member sat on a given day, from a history such as
+     [["2019-07-02", "ID"], ["2024-07-16", "PfE"]]. Only the members who have
+     changed have one; for the others there is nothing to look up. */
+  function placeOn(places, day) {
+    if (!Array.isArray(places) || !places.length || !day) return null;
+    let found = places[0];
+    places.forEach(function (place) { if (place[0] <= day) found = place; });
+    return found[1];
   }
 
   async function getJSON(path) {

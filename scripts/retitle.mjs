@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /*
- * Put a readable English title on every vote on file, and the result the
- * Parliament states for it.
+ * Put a readable English title on every vote on file, and with it what else the
+ * Parliament says of the vote today: the result, who had put the text forward,
+ * and which members corrected their vote.
  *
  *   node scripts/retitle.mjs --offline --dry-run
  *   node scripts/retitle.mjs --from 2020-01-01 --until 2024-07-15
@@ -22,7 +23,8 @@
  * that part alone, in a minute, for both Parliaments.
  *
  * The same answer says how each vote ended, and that word goes in the place of
- * a result worked out from the totals (scripts/lib/majority.mjs).
+ * a result worked out from the totals (scripts/lib/majority.mjs). Where it says
+ * nothing, which is the rule before 2024, what is on file stays.
  *
  * Nothing is translated and nothing is invented: a vote whose document has no
  * English title either keeps what the Parliament published, because a French
@@ -33,7 +35,9 @@ import path from 'node:path';
 import { documentTitle, documentPath } from './lib/portal.mjs';
 import { looksEnglish, looksVerbStripped } from './lib/titles.mjs';
 import { nameVotes, subjectsByCode, codesOf, englishName, shortName } from './lib/naming.mjs';
-import { publishedNames } from './lib/published.mjs';
+import { publishedNames, unknownAuthors } from './lib/published.mjs';
+import { setAfter } from './lib/record.mjs';
+import { committeeOn, isCommittee } from './lib/committees.mjs';
 import { splitLabel } from './lib/headlines.mjs';
 import { settle, derived } from './lib/majority.mjs';
 
@@ -134,6 +138,8 @@ let looked = 0;
 let rewritten = 0;
 let stated = 0;
 let turned = 0;
+let authored = 0;
+let corrected = 0;
 let stillOther = 0;
 let linked = 0;
 let leftForNextTime = 0;
@@ -195,6 +201,11 @@ for (const date of newestFirst.filter(function (day) { return days.has(day); }))
   // not, a name in English can say which majority the vote needed.
   records.forEach(function (record) {
     const given = called.get(String(record.sourceId)) || {};
+    if (given.authors && setAfter(record, 'tabledBy', given.authors, 'document')) { renamed.add(record); authored += 1; }
+    if (given.corrections && setAfter(record, 'corrections', given.corrections, 'ballots')) { renamed.add(record); corrected += 1; }
+    // A committee that has changed its name is called what it was that day.
+    const wrote = record.committee && isCommittee(record.committee.code) ? record.committee.code : null;
+    if (wrote && setAfter(record, 'committee', committeeOn(wrote, record.date))) renamed.add(record);
     const before = { result: record.outcome && record.outcome.result, derived: derived(record) };
     if (!settle(record, given.outcome || undefined, given.counted)) return;
     renamed.add(record);
@@ -214,7 +225,9 @@ console.log(`${files.size} records: ${looked} documents asked for an English tit
   `${rewritten} votes renamed, ${stillOther} the Parliament publishes in no English at all. ` +
   `${linked} gained a link to the document they are named after.`);
 console.log(`${stated} results worked out from the totals replaced by the Parliament's own, ` +
-  `${turned} votes with another result than before.`);
+  `${turned} votes with another result than before. ${authored} say who had put the text forward, ` +
+  `${corrected} which members corrected their vote.`);
+unknownAuthors.forEach(function (times, name) { console.log(`  not known as an author: ${JSON.stringify(name)}, ${times} times`); });
 if (OFFLINE && leftForNextTime) {
   console.log(`${leftForNextTime} have no English title on file; run without --offline to ask the portal.`);
 }

@@ -13,7 +13,8 @@
  *
  * Each entry is [vote id, position] against the member directory, which keeps a
  * member's whole term at a few kilobytes and the whole Parliament at a few
- * megabytes of static files.
+ * megabytes of static files. A third number is the position the member said
+ * afterwards they had meant, in the few votes they corrected.
  
 
 */
@@ -43,10 +44,13 @@ for (const name of files) {
   const decision = await read(`data/decisions/${name}`);
   if (!Array.isArray(decision.ballots)) continue;
   const voteId = decision.sourceId || decision.id;
+  const meant = new Map(decision.corrections || []);
 
   for (const [memberId, position] of decision.ballots) {
     if (!byMember.has(memberId)) byMember.set(memberId, []);
-    byMember.get(memberId).push([voteId, position]);
+    const entry = [voteId, position];
+    if (meant.has(memberId)) entry.push(meant.get(memberId));
+    byMember.get(memberId).push(entry);
     counted += 1;
   }
 }

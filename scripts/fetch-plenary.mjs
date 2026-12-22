@@ -37,13 +37,14 @@ import {
   documentTitle, documentCommittee, englishOnly, isRollCall, ballotsOf, tallyOf
 } from './lib/portal.mjs';
 import { sourcesFor, procedureUrl, isPartOfAText } from './lib/ep-sources.mjs';
-import { committeeName, committeeShort } from './lib/committees.mjs';
+import { committeeOn } from './lib/committees.mjs';
 import { looksEnglish, shorten, englishPart, officialFor } from './lib/titles.mjs';
 import { splitLabel, budgetLabel, plainCharacters, plainTitle } from './lib/headlines.mjs';
 import { nameVotes, subjectsByCode, setAfterTitle } from './lib/naming.mjs';
-import { idsOf, documentReference, votingIdOf, itemFinder, namesOf, outcomeOf } from './lib/published.mjs';
+import { idsOf, documentReference, votingIdOf, itemFinder, namesOf, outcomeOf, authorsOf, correctionsOf } from './lib/published.mjs';
 import { currentTerm } from './lib/terms.mjs';
 import { voteRuleOf, settle } from './lib/majority.mjs';
+import { setAfter } from './lib/record.mjs';
 
 export { plainTitle, documentReference, votingIdOf, voteRuleOf, outcomeOf };
 
@@ -198,7 +199,9 @@ async function loadMembers(args) {
     note: 'Every member who has held a seat in this Parliament: name, country and ' +
       'political group, stored once. Vote records reference members by id rather ' +
       'than repeating this, which keeps a whole term of votes at tens of megabytes. ' +
-      'Members marked former have left the House; the portal no longer states their group.',
+      'Members marked former have left the House; the portal no longer states their group. ' +
+      'Where someone has sat with more than one group or party since July 2019, "groups" and ' +
+      '"parties" say which from which day.',
     members: merged
   }, null, 2) + '\n', 'utf8');
   console.log(`${MEP_CACHE}: ${sitting} sitting, ${Object.keys(merged).length} known across terms ` +
@@ -302,9 +305,7 @@ export function buildRecord(decision, item, members, date, subject, code, rollCa
     // committee is the Parliament's own record; the readable name is a caption,
     // because the portal's label for ENVI is "ENVI" and it publishes no
     // vocabulary that would name the subject instead.
-    committee: committee
-      ? { code: committee, label: committeeName(committee), short: committeeShort(committee) }
-      : null,
+    committee: committee ? committeeOn(committee, date) : null,
     // How many times the Parliament went to a roll-call on this text that day.
     // One record stands for all of them, and a text voted on fourteen times is
     // a different thing from one voted on once.
@@ -321,6 +322,9 @@ export function buildRecord(decision, item, members, date, subject, code, rollCa
   };
   // The majority it needed, the result and where that comes from.
   settle(record, outcomeOf(decision), tallyOf(decision));
+  // Who had put it forward, and who said afterwards they had meant otherwise.
+  setAfter(record, 'tabledBy', authorsOf(decision), 'document');
+  setAfter(record, 'corrections', correctionsOf(decision), 'ballots');
   return record;
 }
 

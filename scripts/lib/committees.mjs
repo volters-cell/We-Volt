@@ -29,7 +29,7 @@ const COMMITTEES = {
   ECON: ['Economic and Monetary Affairs', 'Economy'],
   FISC: ['Tax Matters', 'Tax'],
   EMPL: ['Employment and Social Affairs', 'Employment'],
-  ENVI: ['Environment, Public Health and Food Safety', 'Environment'],
+  ENVI: ['Environment, Climate and Food Safety', 'Environment'],
   SANT: ['Public Health', 'Public Health'],
   ITRE: ['Industry, Research and Energy', 'Industry and Energy'],
   IMCO: ['Internal Market and Consumer Protection', 'Single Market'],
@@ -45,6 +45,7 @@ const COMMITTEES = {
   PETI: ['Petitions', 'Petitions'],
   EMIS: ['Emission Measurements in the Automotive Sector', 'Car Emissions'],
   INGE: ['Foreign Interference in Democratic Processes', 'Foreign Interference'],
+  ING2: ['Foreign Interference and Disinformation, and Strengthening Integrity in the Parliament', 'Foreign Interference'],
   ANIT: ['Protection of Animals during Transport', 'Animal Transport'],
   BECA: ['Beating Cancer', 'Cancer'],
   AIDA: ['Artificial Intelligence in a Digital Age', 'Artificial Intelligence'],
@@ -55,6 +56,12 @@ const COMMITTEES = {
   CODE: ['Conciliation', 'Conciliation']
 };
 
+/* The same letters under an earlier name: on 20 January 2025 public health went
+   to a committee of its own, and ENVI has been called after the climate since. */
+const BEFORE = {
+  ENVI: { until: '2025-01-20', name: 'Environment, Public Health and Food Safety' }
+};
+
 /* A political group is also a creator of texts, and is not a committee. The
    codes collide in shape — three to five capitals — so the guard is the list
    above, not the pattern. A first version of this took PPE for a committee. */
@@ -62,15 +69,22 @@ function entry(code) {
   return COMMITTEES[String(code || '').trim().toUpperCase().replace(/^EP_/, '')] || null;
 }
 
-export function committeeName(code) {
+/* Its name today, or on the day given. */
+export function committeeName(code, date) {
   const found = entry(code);
-  return found ? found[0] : null;
+  const before = found && date ? BEFORE[String(code).trim().toUpperCase().replace(/^EP_/, '')] : null;
+  return before && date < before.until ? before.name : found ? found[0] : null;
 }
 
 /* The chip's words. Falls back to the full name, never to a guess. */
 export function committeeShort(code) {
   const found = entry(code);
   return found ? (found[1] || found[0]) : null;
+}
+
+/* As a record carries it: the committee on the day of the vote. */
+export function committeeOn(code, date) {
+  return { code: code, label: committeeName(code, date), short: committeeShort(code) };
 }
 
 export function isCommittee(code) {

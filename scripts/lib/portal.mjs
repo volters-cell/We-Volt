@@ -38,6 +38,8 @@ const GROUPS = {
   pfe: 'PfE', ecr: 'ECR', renew: 'Renew', re: 'Renew',
   'verts/ale': 'Greens/EFA', verts: 'Greens/EFA', 'greens/efa': 'Greens/EFA',
   'the left': 'The Left', 'gue/ngl': 'The Left',
+  // Identity and Democracy sat from July 2019 to July 2024.
+  id: 'ID',
   esn: 'ESN', ni: 'NI'
 };
 
@@ -263,6 +265,71 @@ export async function groupName(organization) {
   return name;
 }
 
+/* Where a member has sat since July 2019, in order:
+
+     [["2019-07-02", "ID"], ["2024-07-16", "PfE"]]
+
+   A member's group and party change, and a vote belongs to the day it was
+   taken: filed under today's groups, a vote of 2020 showed 32 members of a
+   group founded in 2024. The person's own record has every membership with its
+   dates, one per office held, so a chair who steps down is two rows of the
+   same group and one entry here.
+
+   Null when a name cannot be read, or when there is no record: a history with
+   a hole in it would put somebody in the wrong group, and what was known
+   before is better than that. */
+export const RECORDS_BEGIN = '2019-07-02';
+
+async function placesOf(person, kind, nameOf) {
+  if (!person) return null;
+  const rows = [].concat(person.hasMembership || [])
+    .filter(function (membership) {
+      const during = membership.memberDuring || {};
+      return lastSegment(membership.membershipClassification) === kind && membership.organization &&
+        during.startDate && (!during.endDate || during.endDate >= RECORDS_BEGIN);
+    })
+    .sort(function (a, b) {
+      return a.memberDuring.startDate < b.memberDuring.startDate ? -1
+        : a.memberDuring.startDate > b.memberDuring.startDate ? 1 : 0;
+    });
+
+  const places = [];
+  for (const row of rows) {
+    const name = await nameOf(row.organization);
+    if (!name) return null;
+    const from = row.memberDuring.startDate < RECORDS_BEGIN ? RECORDS_BEGIN : row.memberDuring.startDate;
+    const last = places[places.length - 1];
+    if (last && last[1] === name) continue;
+    // Two on one day: the later row is the one that lasted.
+    if (last && last[0] === from) places.pop();
+    places.push([from, name]);
+  }
+  return places;
+}
+
+export function groupsOf(person, nameOf) {
+  return placesOf(person, 'EU_POLITICAL_GROUP', nameOf || groupName);
+}
+
+export function partiesOf(person, nameOf) {
+  return placesOf(person, 'NATIONAL_POLITICAL_GROUP', nameOf);
+}
+
+/* Kept only for the members who have more than one place to tell apart: for
+   everyone else the group and the party they have now say it all. */
+export function setPast(member, field, places) {
+  if (!places) return;
+  if (places.length > 1) member[field] = places;
+  else delete member[field];
+}
+
+function pasts(member) {
+  const kept = {};
+  if (member.groups) kept.groups = member.groups;
+  if (member.parties) kept.parties = member.parties;
+  return kept;
+}
+
 /* A9-0203/2020 -> the title of the report it names.
 
    The ninth term's decisions are labelled "A9-0018/2021 - Lara Wolters -
@@ -341,17 +408,35 @@ export async function documentCommittee(reference) {
 export async function fetchMembers(term, options) {
   const known = (options && options.known) || {};
   const members = {};
+  const moved = [];
 
   const current = await getAll('/meps/show-current', {}, 1000);
   current.forEach(function (row) {
     const id = String(row.identifier || lastSegment(row.id));
+    const previous = known[id] || {};
     members[id] = {
       name: row.label || `${row.givenName || ''} ${row.familyName || ''}`.trim(),
       country: countryCode(row['api:country-of-representation']),
       group: normaliseGroup(row['api:political-group']),
-      party: (known[id] && known[id].party) || null
+      party: previous.party || null,
+      ...pasts(previous)
     };
+    // In another group than the last time this was read, or back in the House
+    // after a time away: their own record says since when.
+    if (previous.group && (previous.group !== members[id].group || previous.former)) moved.push(id);
   });
+
+  for (const id of moved) {
+    try {
+      const detail = await get(`/meps/${id}`, {});
+      const past = await groupsOf((detail && detail.data && detail.data[0]) || null);
+      setPast(members[id], 'groups', past);
+      console.log(`  ${members[id].name}: ${known[id].group} -> ${members[id].group}` +
+        (past && past.length ? ` (${past.map((row) => row.join(' ')).join(', ')})` : ''));
+    } catch (error) {
+      console.warn(`  ${id}: ${error.message}`);
+    }
+  }
 
   const term_ = await getAll('/meps', { 'parliamentary-term': term }, 1000);
   const missing = term_.filter(function (row) {
@@ -363,6 +448,7 @@ export async function fetchMembers(term, options) {
     const previous = known[id] || {};
     let country = previous.country || null;
     let group = previous.group || null;
+    const kept = pasts(previous);
     try {
       const detail = await get(`/meps/${id}`, {});
       const person = (detail && detail.data && detail.data[0]) || null;
@@ -413,6 +499,7 @@ export async function fetchMembers(term, options) {
         });
       const seat = seats[seats.length - 1];
       if (seat) group = (await groupName(seat.organization)) || group;
+      setPast(kept, 'groups', await groupsOf(person));
     } catch (error) {
       // keep whatever was already known about them
     }
@@ -421,7 +508,8 @@ export async function fetchMembers(term, options) {
       country: country,
       group: group,
       party: previous.party || null,
-      former: true
+      former: true,
+      ...kept
     };
   }
 

@@ -1,14 +1,15 @@
-# Give every member a face and a party.
+# Give every member a face, a party, and the groups and parties they had before.
 #
 # The vote records name a member by id. The Parliament's own record of that
-# person carries two more things a reader expects — the address of the official
-# portrait, and the national party they were elected for — and this job reads
-# them and commits the result.
+# person carries more that a reader expects — the address of the official
+# portrait, the national party, and since when they have sat with that party
+# and with their political group — and this job reads it and commits the
+# result. A vote is shown with what its members were on that day.
 #
-# It runs on the first of the month, because parties rename themselves and
-# members change them, and on demand from the Actions tab. A run asks only
-# about members still missing one of the two, so the monthly run is a handful
-# of requests; "everyone" re-reads the whole House.
+# It runs at the start of the month, because members change group and party,
+# and on demand from the Actions tab. A run asks about every sitting member,
+# and about those who have left only while something about them is missing;
+# "everyone" re-reads the whole directory, back to July 2019 (25 minutes).
 
 name: Faces and parties
 
@@ -20,7 +21,7 @@ on:
   workflow_dispatch:
     inputs:
       everyone:
-        description: "Re-read every member, not only those missing something"
+        description: "Re-read every member since July 2019, not only the sitting ones"
         type: boolean
         required: false
         default: false

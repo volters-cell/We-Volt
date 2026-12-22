@@ -85,6 +85,25 @@
 
   function capital(text) { return text.charAt(0).toUpperCase() + text.slice(1); }
 
+  /* Who had put it forward, in words: the political groups by their names, a
+     committee by its subject where the record has it. Empty where the
+     Parliament's data does not say, which is the rule before 2024. */
+  const OTHERS = {
+    Members: 'individual members', NI: 'non-attached members',
+    committee: 'the committee responsible', rapporteur: 'the rapporteur'
+  };
+
+  function tabler(decision) {
+    const committee = decision.committee || {};
+    const names = (decision.tabledBy || []).map(function (name) {
+      if (OTHERS[name]) return OTHERS[name];
+      if (!/^[A-Z]{4}$/.test(name)) return name;
+      return 'the ' + (committee.code === name && committee.short || name) + ' committee';
+    });
+    return names.length > 1
+      ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : names.join('');
+  }
+
   // "Željana Zovko", "Kim Van Sparrentak", "CARVALHAIS".
   const NAME = /^\p{Lu}[\p{L}'’.-]*(?:\s+(?:\p{Lu}[\p{L}'’.-]*|(?:in )?['’]t|and|d[aeiou]|dos|das|del|della|der|den|e|i|in|la|le|ter|ten|und|van|von|y|zu)){0,6}$/u;
 
@@ -169,15 +188,18 @@
     const type = item.voteType || '';
     if (!type || !(item.aside || item.twin)) return '';
     const found = read(item);
+    const by = item.by ? ' by ' + item.by : '';
     if (/^(?:Amendments?|Part of the text)$/.test(type) && found.place) {
-      return /amendment/i.test(found.place) ? found.place
-        : type + ': ' + found.place.charAt(0).toLowerCase() + found.place.slice(1);
+      return (/amendment/i.test(found.place) ? found.place
+        : type + ': ' + found.place.charAt(0).toLowerCase() + found.place.slice(1)) + by;
     }
-    if (item.twin !== 'document') return type;
-    // Several motions on one subject, voted one after the other: whatever
-    // tells this one from the next, the number of the paper if nothing else.
+    // Several motions on one subject, voted one after the other: whose it was,
+    // and where that does not tell this one from the next, the number of the
+    // paper if nothing else does.
+    const whose = type + by;
+    if (item.twin !== 'document') return whose;
     const own = found.tabled || (found.rest.length <= 20 && found.rest) || found.code;
-    return own ? type + ', ' + own : type;
+    return own ? whose + ', ' + own : whose;
   }
 
   /* A member by the name a label gives. Mostly it is the directory's but for
@@ -202,5 +224,5 @@
     };
   }
 
-  root.Voted = { read: read, words: words, finder: finder, labelOf: labelOf };
+  root.Voted = { read: read, words: words, tabler: tabler, finder: finder, labelOf: labelOf };
 }(typeof self !== 'undefined' ? self : this));

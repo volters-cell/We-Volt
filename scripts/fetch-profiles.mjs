@@ -1,14 +1,14 @@
 #!/usr/bin/env node
 /*
- * Give every member a face and a party.
+ * Give every member a face, a party, and the groups and parties they had before.
  *
- *   node scripts/fetch-profiles.mjs            # everyone missing either
+ *   node scripts/fetch-profiles.mjs            # the sitting members, and anyone missing something
  *   node scripts/fetch-profiles.mjs --all      # re-read everyone
  *   node scripts/fetch-profiles.mjs --limit 50 # a slice, for a first run
  *
  * The directory this project builds from the vote records carries a name, a
- * country and a political group. Two things a reader expects are missing from
- * it, and both are in the Parliament's own record of a person:
+ * country and a political group. Three things a reader expects are missing
+ * from it, and all are in the Parliament's own record of a person:
  *
  *   the portrait   person.img — the address of the official photograph, which
  *                  the Parliament publishes for every member
@@ -16,6 +16,11 @@
  *                  period has not ended. Its organisation resolves to the
  *                  party's own name (prefLabel) and the abbreviation it is
  *                  known by at home (label): "Centerpartiet", "C".
+ *
+ *   the past       every group and every party they sat with since July 2019,
+ *                  each with the day it began (placesOf in lib/portal.mjs), for
+ *                  the members who had more than one. A vote is shown with what
+ *                  its members were on that day, not with what they are now.
  *
  * A member's political group is the European one — Renew, EPP, The Left. The
  * party is the national one they were elected for, and the two are not the
@@ -30,7 +35,7 @@
 
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { get, lastSegment, countryCode } from './lib/portal.mjs';
+import { get, lastSegment, countryCode, groupsOf, partiesOf, setPast } from './lib/portal.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const FILE = 'data/reference/meps.json';
@@ -53,14 +58,14 @@ if (!ids.length) {
   process.exit(1);
 }
 
-/* Who still needs asking. A member already carrying both is left alone, so a
-   re-run after a new sitting costs a handful of requests rather than a
-   thousand. --all asks again for everyone, which is what to do when a party
-   has renamed itself or a member has changed one. */
+/* Who needs asking. A sitting member, every time: they can change party, or
+   group, and only their own record says since when. One who has left cannot,
+   so they are read once, and again only while something is missing. --all asks
+   for everyone, as does the first run after the histories were added. */
+const everyone = has('--all') || !ids.some((id) => members[id].groups);
 const wanted = ids.filter((id) => {
-  if (has('--all')) return true;
   const member = members[id];
-  return !member.photo || member.party === null || member.party === undefined;
+  return everyone || !member.former || !member.photo || member.party === null || member.party === undefined;
 });
 
 const limit = Number(value('--limit') || 0);
@@ -172,12 +177,21 @@ for (const id of queue) {
   }
 
   if (person.homepage) member.homepage = person.homepage;
+
+  // Left as they were where a name in them could not be read.
+  setPast(member, 'groups', await groupsOf(person));
+  setPast(member, 'parties', await partiesOf(person, async (organisation) => {
+    const found = await party(organisation);
+    return found && found.name;
+  }));
 }
 
 directory.fetched = new Date().toISOString().slice(0, 10);
 directory.note = 'Every member who has held a seat in this Parliament: name, ' +
   'country, political group, the national party they were elected for, and the ' +
-  'address of the portrait the Parliament publishes. Vote records reference ' +
+  'address of the portrait the Parliament publishes. Where someone has sat ' +
+  'with more than one group or party since July 2019, "groups" and "parties" ' +
+  'say which from which day. Vote records reference ' +
   'members by id rather than repeating this, which keeps a whole term of votes ' +
   'at tens of megabytes. Members marked former have left the House; the portal ' +
   'no longer states their group.';
@@ -191,3 +205,16 @@ console.log(`${FILE}: ${photos} portraits and ${named} parties read this run ` +
   `(${blank} with no national party in the record).`);
 console.log(`  ${withPhoto} of ${ids.length} members now have a portrait, ` +
   `${withParty} a party, from ${parties.size} organisations.`);
+console.log(`  ${ids.filter((id) => members[id].groups).length} have sat with more than one group since ` +
+  `July 2019, ${ids.filter((id) => members[id].parties).length} with more than one party.`);
+
+/* The last group of a history is the one the list of sitting members gives.
+   Where the two disagree the list is right about today, and the difference is
+   worth a look. */
+for (const id of ids) {
+  const past = members[id].groups;
+  const last = past && past[past.length - 1][1];
+  if (last && last !== members[id].group) {
+    console.log(`  ${id} ${members[id].name}: ${last} by their own record, ${members[id].group} in the list`);
+  }
+}

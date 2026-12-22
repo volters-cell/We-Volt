@@ -54,9 +54,16 @@ function formalWords(decision, rest) {
     .filter((word) => word.length > 2 && !SMALL_WORDS.has(word) && !have.has(word)).join(' ');
 }
 
+// What was voted, in the page's own words (assets/js/voted.js).
+const page = { self: {} };
+vm.runInNewContext(await readFile(path.join(ROOT, 'assets/js/voted.js'), 'utf8'), page);
+const { words: wordsFor, tabler } = page.self.Voted;
+
 const decisions = [];
+const tablers = new Map();
 for (const name of files) {
   const decision = JSON.parse(await readFile(path.join(ROOT, DIR, name), 'utf8'));
+  if (decision.tabledBy) tablers.set(decision.id, tabler(decision));
   // Everything search should match on, flattened once here so the page does
   // not have to load every record to find one.
   // The institution is deliberately not in here: it is identical on every
@@ -115,20 +122,21 @@ decisions.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.id.loca
 
 /* Two cards on one day under one title — the resolution and a vote on one of
    its recitals, a discharge decision and the resolution beside it — are told
-   apart only by what was voted. The card names it for those, in the page's own
-   words (assets/js/voted.js). Where the words are the same too — four motions
-   on one subject, one after the other — the document's number is all that is
-   left to tell them by, and `twin` says so. */
-const page = { self: {} };
-vm.runInNewContext(await readFile(path.join(ROOT, 'assets/js/voted.js'), 'utf8'), page);
+   apart only by what was voted. The card names it for those, and whose it was
+   where the Parliament says: two objections on one subject, one tabled by the
+   ECR and one by the PfE. Where the words are the same too, the document's
+   number is all that is left to tell them by, and `twin` says so. */
 const shared = (keyOf) => {
   const seen = new Map();
   decisions.forEach((decision) => seen.set(keyOf(decision), (seen.get(keyOf(decision)) || 0) + 1));
   return (decision) => seen.get(keyOf(decision)) > 1;
 };
 const sameDay = shared((decision) => decision.date + '\n' + decision.title);
-decisions.forEach((decision) => { if (sameDay(decision)) decision.twin = true; });
-const sameWords = shared((decision) => decision.date + '\n' + decision.title + '\n' + page.self.Voted.words(decision));
+decisions.forEach((decision) => {
+  if (sameDay(decision)) decision.twin = true;
+  if ((decision.twin || decision.aside) && tablers.has(decision.id)) decision.by = tablers.get(decision.id);
+});
+const sameWords = shared((decision) => decision.date + '\n' + decision.title + '\n' + wordsFor(decision));
 decisions.forEach((decision) => { if (decision.twin && sameWords(decision)) decision.twin = 'document'; });
 
 /* One index per Parliament, not one for all of them.

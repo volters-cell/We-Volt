@@ -1756,6 +1756,8 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
 .member-vote .mv-date { font-size: .76rem; color: var(--ink-faint); font-variant-numeric: tabular-nums; }
 /* What they voted on, where it was not the text the row names. */
 .voted-on { font-weight: 600; color: var(--ink-soft); }
+/* What they said afterwards they had meant: a line of its own, under how they voted. */
+.meant { display: block; font-size: .76rem; font-weight: 600; line-height: 1.35; color: var(--ink-soft); }
 .member-hit .mep-meta { flex: none; }
 
 /* ---------------------------------------------------------------- roll-call */

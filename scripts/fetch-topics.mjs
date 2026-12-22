@@ -30,7 +30,7 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { get, getAll, english, lastSegment, isRollCall } from './lib/portal.mjs';
 import { documentPath } from './lib/portal.mjs';
-import { committeeOf, committeeName, committeeShort } from './lib/committees.mjs';
+import { committeeOf, committeeName, committeeOn } from './lib/committees.mjs';
 import { documentCode, documentReference } from './fetch-plenary.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -173,7 +173,7 @@ for (const name of files) {
   const code = await within(committeeFor(reference));
   if (!code) { noCommittee += 1; continue; }
 
-  record.committee = { code: code, label: committeeName(code), short: committeeShort(code) };
+  record.committee = committeeOn(code, record.date);
   // Something to read while it runs. A pass that prints only when it finishes
   // is a pass nobody can tell from a hung one, which is exactly how an hour
   // went by with nothing to say about it.

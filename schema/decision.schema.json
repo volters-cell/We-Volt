@@ -75,6 +75,29 @@
       "type": "integer",
       "description": "How many votes in favour it took, where more in favour than against is not enough: more than half of all members on that day. Absent for every other vote."
     },
+    "tabledBy": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      },
+      "description": "Who put the text or the amendment forward: political groups, a committee by its letters, \"committee\" for the one responsible, \"rapporteur\", \"Members\" for members in their own name. Absent where the Parliament does not say."
+    },
+    "ballots": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ballot"
+      },
+      "description": "How each member voted, as [member id, position]: 0 for, 1 against, 2 abstain, 3 absent. The members are in data/reference/meps.json."
+    },
+    "corrections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/ballot"
+      },
+      "description": "What a member told the Parliament afterwards they had meant to vote, as [member id, position]. It changes no result, and the ballots stay as they were cast."
+    },
     "procedure": {
       "type": "object",
       "properties": {
@@ -203,6 +226,24 @@
     }
   ],
   "$defs": {
+    "ballot": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "integer"
+        },
+        {
+          "enum": [
+            0,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
     "vote": {
       "enum": [
         "for",

@@ -629,6 +629,56 @@ check('what a vote was on and what it took', async function () {
   await page.close();
 });
 
+/* What the Parliament says around a vote, and what its members were that day.
+   The record is changed on its way to the page, so this reads the same
+   whatever the data on file says: who tabled the text, a member who said
+   afterwards they had meant to vote the other way, and one who sat with a
+   group and a party that are not theirs any more. */
+check('who tabled it, a corrected vote, and the group of the day', async function () {
+  const page = await open(390, false);
+  const say = (what, got) => problems.push(`the facts around a vote: ${what} — ${JSON.stringify(got).slice(0, 200)}`);
+  const read = async (file) => JSON.parse(await readFile(path.join(ROOT, file), 'utf8'));
+  const entry = (await read('data/decisions/index.json')).decisions.find((row) => String(row.sourceId) === '198176');
+  const file = 'data/decisions/' + entry.id + '.json';
+  const record = await read(file);
+  const directory = await read('data/reference/meps.json');
+  const known = record.ballots.filter((ballot) => ballot[1] === 1 && directory.members[ballot[0]]);
+  const [one, two] = [known[0][0], known[1][0]];
+  record.tabledBy = ['ECR', 'PfE'];
+  record.corrections = [[one, 0]];
+  Object.assign(directory.members[two], {
+    groups: [['2019-07-02', 'ID'], ['2100-01-01', directory.members[two].group]],
+    parties: [['2019-07-02', 'A Party of Then'], ['2100-01-01', directory.members[two].party || 'None']]
+  });
+  const own = await read('data/meps/' + one + '.json');
+  own.votes = own.votes.map((row) => (String(row[0]) === '198176' ? [row[0], row[1], 0] : row));
+  await page.route('**/' + file + '*', (route) => route.fulfill({ json: record }));
+  await page.route('**/data/reference/meps.json*', (route) => route.fulfill({ json: directory }));
+  await page.route('**/data/meps/' + one + '.json*', (route) => route.fulfill({ json: own }));
+
+  await page.goto(base + '/#/198176', { waitUntil: 'load' });
+  await page.locator('.roll-member').first().waitFor();
+  const about = await page.locator('#decision-section').innerText();
+  if (!/Tabled by ECR and PfE/.test(about)) say('nothing says who tabled it', about.slice(0, 400));
+  if (!/1 member corrected their vote afterwards, which does not change the result/.test(about)) {
+    say('the count does not say that a vote was corrected', about.slice(0, 900));
+  }
+  const row = await page.locator(`.roll-member[data-member="${one}"]`).innerText();
+  if (!/Corrected afterwards: in favour/.test(row) || !/Against/i.test(row)) say('the row does not say both', row);
+  const other = await page.locator(`.roll-member[data-member="${two}"]`).innerText();
+  if (!/ · ID · A Party of Then/.test(other)) say('a member stands under a group of another day', other);
+  const groups = await page.locator('#roll-group option').allTextContents();
+  if (!groups.includes('ID')) say('the group of that day cannot be picked', groups);
+
+  await page.locator(`.roll-member[data-member="${one}"]`).click();
+  await page.locator('#member-votes .vote-pill').first().waitFor();
+  await page.fill('#member-filter', entry.title.split(' ').slice(0, 4).join(' '));
+  await page.waitForTimeout(300);
+  const list = await page.locator('#member-votes').innerText();
+  if (!/Corrected afterwards: in favour/.test(list)) say('the member’s own list does not say it', list.slice(0, 300));
+  await page.close();
+});
+
 const only = (process.env.ONLY || '').split(',').filter(Boolean);
 const queue = checks.filter((entry) => !only.length || only.some((word) => entry.name.includes(word)));
 await Promise.all([0, 1, 2].map(async function () {

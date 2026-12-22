@@ -64,6 +64,22 @@ had 291 in favour and 276 against, and failed, because it took 361.
 refuses a record that does not follow them, and `node scripts/settle-results.mjs` puts
 every record on file right when they change.
 
+### Who tabled it, and who corrected their vote
+
+For the votes of recent years the Parliament says two things more, and each is on the
+record only where it does:
+
+- `tabledBy` — who put the text or the amendment forward: `["ECR"]`, `["S&D",
+  "Greens/EFA"]`, `["ENVI"]` for a committee, `"committee"` for the one responsible,
+  `"rapporteur"`, `"Members"` for members in their own name. A name
+  `scripts/lib/published.mjs` does not know leaves the list out and is printed in the
+  log, because a list with somebody missing would be wrong.
+- `corrections` — `[[72779, 2]]`: a member who told the Parliament afterwards that they
+  had meant to abstain. Members can do so until noon on the Friday of the second week
+  after the part-session. The Parliament publishes it "for information only", with "no
+  effect on the result of the vote", so `ballots` stay as they were cast and the site
+  shows both.
+
 `status` is the honesty switch. `sample` puts a banner across the page and a chip on
 every figure; `verified` removes them. There is no third state: a record is either
 sourced or it is labelled.
@@ -131,11 +147,32 @@ member for search; `<member-id>.json` holds one member's whole record:
 }
 ```
 
+An entry with a third number, `[198194, 1, 2]`, is a vote the member corrected: cast
+against, meant as an abstention.
+
 Built by `node scripts/build-members.mjs` after any import, never by hand. A reader
 following one MEP would otherwise have to download every vote file to answer a question
 about one person; this way it is a few kilobytes.
 
 ## Reference data
+
+`data/reference/meps.json` is the directory every ballot points into: one entry per
+member who has sat since July 2019, by the Parliament's number for them. It gives the
+group and the party they have now, or had last. The members who changed carry where
+they were before, each place with the day it began:
+
+```jsonc
+"28266": {
+  "name": "Sophia IN 'T VELD", "country": "NL", "group": "Renew", "party": "Volt", "former": true,
+  "parties": [["2019-07-02", "Democraten 66"], ["2023-06-16", "Independent"], ["2024-05-15", "Volt"]]
+}
+```
+
+`groups` has the same shape. A vote is shown with the group and the party each member
+had on its day (`placeOn` in `assets/js/data.js`), so a vote of 2020 lists the Identity
+and Democracy group, which ended in July 2024, and nobody in the groups founded that
+month. `scripts/fetch-profiles.mjs` reads both from each member's own record at the
+Parliament.
 
 `data/reference/member-states.json` holds the seat counts (720 across 27 states, from
 the European Council decision on the Parliament's composition), populations used for

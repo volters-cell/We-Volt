@@ -21,6 +21,8 @@
     'Greens/EFA': 'Greens / European Free Alliance',
     'The Left': 'The Left in the European Parliament',
     'ESN': 'Europe of Sovereign Nations',
+    // Sat from July 2019 to July 2024, so it is on every vote of that Parliament.
+    'ID': 'Identity and Democracy',
     'NI': 'Non-attached members'
   };
 
@@ -33,6 +35,7 @@
     'Greens/EFA': 'Group of the Greens/European Free Alliance',
     'The Left': 'The Left group in the European Parliament — GUE/NGL',
     'ESN': 'Europe of Sovereign Nations Group',
+    'ID': 'Identity and Democracy Group',
     'NI': 'Non-attached Members'
   };
 
@@ -56,6 +59,7 @@
     'Greens/EFA': { fill: '#4aa64a', ink: '#14181f' },
     'The Left': { fill: '#8b1a1a', ink: '#ffffff' },
     'ESN': { fill: '#4b5b6b', ink: '#ffffff' },
+    'ID': { fill: '#2b3856', ink: '#ffffff' },
     'NI': { fill: '#9aa2b1', ink: '#14181f' }
   };
 

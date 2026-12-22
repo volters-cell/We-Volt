@@ -3,7 +3,9 @@
    Each member's file lists every roll-call they were on the roll for, newest
    first, as [vote id, position], position being 0 in favour, 1 against,
    2 abstained, 3 did not vote. A vote that is missing from a file is one
-   taken while that person was not a member.
+   taken while that person was not a member. A third number, where there is
+   one, is what they said afterwards they had meant. The counts are of the
+   votes as they were cast; the list says who corrected theirs.
 
    Agreement is counted only where both of them cast a vote. A vote one of
    them missed says nothing about whether they agree, and a vote taken before
@@ -31,18 +33,19 @@
      first), and the counts the comparison is drawn from. */
   function stats(aVotes, bVotes) {
     const theirs = new Map();
-    (bVotes || []).forEach(function (entry) { theirs.set(String(entry[0]), entry[1]); });
+    (bVotes || []).forEach(function (entry) { theirs.set(String(entry[0]), entry); });
 
     const rows = [];
     const counts = { same: 0, partly: 0, opposite: 0, absent: 0 };
     let onlyOne = 0;
     (aVotes || []).forEach(function (entry) {
-      const b = theirs.get(String(entry[0]));
-      if (b === undefined) return;
+      const other = theirs.get(String(entry[0]));
+      if (other === undefined) return;
+      const b = other[1];
       const kind = kindOf(entry[1], b);
       counts[kind] += 1;
       if (kind === 'absent' && !(entry[1] === ABSENT && b === ABSENT)) onlyOne += 1;
-      rows.push({ id: entry[0], a: entry[1], b: b, kind: kind });
+      rows.push({ id: entry[0], a: entry[1], b: b, kind: kind, meantA: entry[2], meantB: other[2] });
     });
 
     const both = counts.same + counts.partly + counts.opposite;

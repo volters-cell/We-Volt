@@ -90,6 +90,26 @@ function checkBallots(file, decision, directory) {
   }
 }
 
+/* Who put the text forward, and what members said afterwards they had meant:
+   both as scripts/lib/published.mjs reads them off the Parliament's data. */
+function checkSaid(file, decision) {
+  if ('tabledBy' in decision && !(Array.isArray(decision.tabledBy) && decision.tabledBy.length &&
+      decision.tabledBy.every((name) => typeof name === 'string' && name))) {
+    fail(file, 'tabledBy must be a list of names, or be left out');
+  }
+  if (!('corrections' in decision)) return;
+  const corrections = decision.corrections;
+  if (!Array.isArray(corrections) || !corrections.length ||
+      !corrections.every((one) => Array.isArray(one) && one.length === 2 && typeof one[0] === 'number' &&
+        [0, 1, 2].includes(one[1]))) {
+    fail(file, 'corrections must be [member id, position] pairs, 0 for, 1 against, 2 abstain, or be left out');
+    return;
+  }
+  if (new Set(corrections.map((one) => one[0])).size !== corrections.length) {
+    fail(file, 'a member corrects their vote twice');
+  }
+}
+
 function checkDecision(file, decision, states) {
   const seats = Object.fromEntries(states.map((s) => [s.code, s.seats]));
   const codes = Object.keys(seats);
@@ -110,6 +130,8 @@ function checkDecision(file, decision, states) {
   if (!Array.isArray(decision.sources) || !decision.sources.length) {
     fail(file, 'every decision needs at least one source');
   }
+  checkSaid(file, decision);
+
   // "Adopted" stood on votes that had more in favour than against and had
   // failed, because they took more than half of all members. Tried on a copy.
   if (settle(Object.assign({}, decision))) {
@@ -220,6 +242,29 @@ if (directory) {
   if (partyless.length) {
     note('meps.json', `${partyless.length} of ${ids.length} members have no national party — ` +
       'run npm run profiles');
+  }
+}
+
+/* Where somebody sat before: two places or more, each with the day it began,
+   in order. An error here would put a member in the wrong group on every vote
+   of theirs, so it stops the publish. */
+for (const [id, member] of Object.entries(directory || {})) {
+  for (const field of ['groups', 'parties']) {
+    const places = member[field];
+    if (places === undefined) continue;
+    if (!Array.isArray(places) || places.length < 2) {
+      fail('meps.json', `${id}: ${field} is a history, so it has two entries or more`);
+      continue;
+    }
+    places.forEach((place, at) => {
+      if (!Array.isArray(place) || !/^\d{4}-\d{2}-\d{2}$/.test(place[0]) || !place[1] || typeof place[1] !== 'string') {
+        fail('meps.json', `${id}: ${field} has an entry that is not a day and a name`);
+      } else if (at && !(places[at - 1][0] < place[0])) {
+        fail('meps.json', `${id}: ${field} is not in the order of its days`);
+      } else if (at && places[at - 1][1] === place[1]) {
+        fail('meps.json', `${id}: ${field} names ${place[1]} twice running`);
+      }
+    });
   }
 }
 

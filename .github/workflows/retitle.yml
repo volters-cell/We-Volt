@@ -60,13 +60,14 @@ jobs:
 
           node scripts/tag-topics.mjs
           node scripts/build-index.mjs
+          node scripts/build-members.mjs
           node tests/import.test.mjs
           node scripts/validate-data.mjs
 
       - name: Commit the titles
         id: label
         env:
-          REBUILD: node scripts/tag-topics.mjs && node scripts/build-index.mjs && node scripts/validate-data.mjs
+          REBUILD: node scripts/tag-topics.mjs && node scripts/build-index.mjs && node scripts/build-members.mjs && node scripts/validate-data.mjs
         run: |
           scripts/push-changes.sh "Put the Parliament's English names on the votes
 

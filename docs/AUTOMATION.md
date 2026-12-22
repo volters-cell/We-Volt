@@ -75,10 +75,10 @@ start a scheduled run some minutes late.
 | `plenary-sync.yml` | Every two hours, 08:05–20:05, on a sitting day and the day after | Imports the sitting's votes as they are published |
 | `plenary-sync.yml` | Every night, 21:30 | Re-imports the past fortnight: the Parliament's own result replaces the one derived from the totals, and anything published late is picked up |
 | `plenary-sync.yml` | Mondays, 04:00 | Refreshes the plenary calendar and the member directory, and adds a new Parliament after an election (see below) |
-| `profiles-sync.yml` | The 2nd of each month, 04:20 | Reads members' portraits and national parties |
+| `profiles-sync.yml` | The 2nd of each month, 04:20 | Reads members' portraits and national parties, and since when each has sat with their group and party |
 | `faces-mirror.yml` | The 3rd, 04:40 | Mirrors the portraits onto the site |
 | `audit-sources.yml` | The 5th, 05:00 | Compares every sitting with what is on file, imports any vote found missing, audits again, and takes over any result the Parliament states that is not the one here |
-| `retitle.yml` | Saturdays, 03:47 | Asks the Parliament again what each vote of the last four months is called and how it ended, and gives it that name in English and that result |
+| `retitle.yml` | Saturdays, 03:47 | Asks the Parliament again about each vote of the last four months: its name in English, how it ended, who tabled the text and which members corrected their vote |
 | `summaries.yml` | Sundays, 03:17 | Quotes what each vote of the last four months asks for, once its text is published |
 | `keep-schedules-alive.yml` | The 15th, 06:11 | Switches every schedule above back on, in case GitHub turned it off (see below) |
 
