@@ -48,6 +48,16 @@
 
      data.js picks the answers up. A copy opened from a folder has no server
      to ask. */
+  /* The address at the top follows what is open (app.js), into v/195719/ and
+     the like. Everything on this page is written relative to where it starts,
+     so that is said once, here. */
+  (function () {
+    if (location.protocol === 'file:') return;
+    var base = document.createElement('base');
+    base.href = location.href.replace(/[?#].*$/, '').replace(/[^\/]*$/, '');
+    document.currentScript.parentNode.insertBefore(base, document.currentScript);
+  }());
+
   (function () {
     var at = location.hash.replace(/^#\/?/, '').split('/');
     var pair = at[0] === 'compare' && /^\d{1,9}$/.test(at[1]) && /^\d{1,9}$/.test(at[2]);

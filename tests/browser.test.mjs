@@ -399,6 +399,114 @@ for (const width of [390, 1280]) check('loading without a jump at ' + width, asy
   }
 });
 
+/* The address at the top is the one of what is open, the same as "Copy link"
+   gives: it can be copied from there, reloaded, and gone back and forward to. */
+check('the address follows the reader', async function () {
+  const page = await open(1280, false);
+  const say = (what, more) => problems.push('address: ' + what + (more === undefined ? '' : ' ' + JSON.stringify(more)));
+  const where = async (meant, what) => {
+    await page.waitForFunction((url) => location.href === url, base + meant, { timeout: 6000 }).catch(() => {});
+    if (page.url() !== base + meant) say(what + ' is at', page.url());
+    const canonical = await page.locator('link[rel="canonical"]').getAttribute('href');
+    if (canonical !== 'https://we-volt.eu' + meant) say(what + ' would be shared by a phone as', canonical);
+  };
+  const shows = async (id, what) => {
+    await page.locator(id).waitFor({ timeout: 6000 }).catch(() => say(what + ' was not on screen'));
+  };
+  const lost = [];
+  page.on('response', (r) => { if (r.status() >= 400) lost.push(r.url()); });
+
+  await page.goto(base + '/index.html?fbclid=abc', { waitUntil: 'networkidle' });
+  await page.waitForTimeout(1200);
+  await where('/', 'the start page');
+  const plain = await page.title();
+
+  const card = page.locator('.decision-card').first();
+  const vote = '/v/' + (await card.getAttribute('data-id')).split('-').pop() + '/';
+  await card.click();
+  await where(vote, 'a vote');
+  if ((await page.title()) === plain) say('a vote left the name of the tab as it was');
+  await pickCountry(page, 'DE');
+  await where(vote + '#DE', 'a country on a vote');
+  const link = await page.locator('#panel-body .permalink').getAttribute('data-copy');
+  if (link !== base + vote + '#DE') say('Copy link gives another address', link);
+  await pickCountry(page, 'FR');
+  await where(vote + '#FR', 'the next country');
+  await page.locator('#roll-body [data-member]').first().click();
+  await shows('#member-section', 'a member');
+  const member = page.url().slice(base.length);
+  if (!/^\/m\/\d+\/$/.test(member)) say('a member is at', member);
+  await page.locator('#compare-results [data-compare]').first().click();
+  await shows('#compare-section', 'a comparison');
+  const pair = page.url().slice(base.length);
+  if (!new RegExp('^/c/' + member.split('/')[2] + '/\\?with=\\d+$').test(pair)) say('a comparison is at', pair);
+  await where(pair, 'a comparison');
+
+  // Back, one at a time, and forward again.
+  await page.goBack(); await shows('#member-section', 'Back to the member'); await where(member, 'Back from a comparison');
+  await page.goBack(); await shows('#decision-section', 'Back to the vote'); await where(vote + '#FR', 'Back from a member');
+  await page.goForward(); await shows('#member-section', 'Forward to the member'); await where(member, 'Forward');
+  await page.goBack(); await shows('#decision-section', 'Back again'); await where(vote + '#FR', 'Back again');
+
+  // Pictures and records asked for from inside an address still arrive.
+  await page.fill('#search-input', 'strolenberg');
+  await page.locator('.member-hit').first().click();
+  await where('/m/256990/', 'a member found from inside a vote');
+  await page.waitForTimeout(500);
+  if (lost.length) say('not found from inside an address:', lost.slice(0, 3));
+
+  // A reload shows the same again, and puts nothing extra behind it.
+  for (let i = 0; i < 2; i += 1) {
+    await page.reload({ waitUntil: 'load' });
+    await shows('#member-section', 'a reload');
+    await where('/m/256990/', 'a reload');
+  }
+  const length = await page.evaluate(() => history.length);
+  await page.reload({ waitUntil: 'load' });
+  await shows('#member-section', 'a third reload');
+  if ((await page.evaluate(() => history.length)) !== length) say('a reload adds to the history');
+  await page.goBack(); await shows('#decision-section', 'Back after a reload'); await where(vote + '#FR', 'Back after a reload');
+
+  // Within the page, and home.
+  await page.locator('.skip-link').focus();
+  await page.keyboard.press('Enter');
+  await page.waitForTimeout(300);
+  await where(vote + '#FR', 'after "Skip to the votes"');
+  await page.locator('#brand-home').click();
+  await page.waitForTimeout(700);
+  await where('/', 'home');
+  if ((await page.title()) !== plain) say('home kept the name of a vote', await page.title());
+
+  // A country alone, one of the neighbours, and the same from a link.
+  await pickCountry(page, 'NL');
+  await where('/#/NL', 'a country');
+  await pickCountry(page, 'NL');
+  await where('/', 'a country closed');
+  await pickCountry(page, 'GB');
+  await where('/#/GB', 'a neighbour');
+  await page.goto('about:blank');
+  await page.goto(base + '/#/GB', { waitUntil: 'load' });
+  await shows('#panel-body .panel-close', 'a link to a neighbour');
+  await where('/#/GB', 'a link to a neighbour');
+  await page.goto('about:blank');
+  await page.goto(base + vote + '#GB', { waitUntil: 'load' });
+  await shows('#panel-body .panel-close', 'a link to a neighbour on a vote');
+  await where(vote + '#GB', 'a link to a neighbour on a vote');
+  await page.close();
+
+  // A link opened for the first time: Back leads to the start page.
+  const fresh = await open(390, false);
+  await fresh.goto(base + vote + '#DE', { waitUntil: 'load' });
+  await fresh.locator('#decision-section').waitFor({ timeout: 6000 }).catch(() => say('a link opened nothing'));
+  await fresh.waitForTimeout(900);
+  if (fresh.url() !== base + vote + '#DE') say('a link to a vote is at', fresh.url());
+  await fresh.locator('#back-to-votes').click();
+  await fresh.waitForTimeout(900);
+  if (fresh.url() !== base + '/') say('"All votes" from a link is at', fresh.url());
+  if (await fresh.locator('#decision-section').isVisible()) say('"All votes" left a linked vote open');
+  await fresh.close();
+});
+
 /* A shared link opens even where its page was not built. */
 check('an address that was not built', async function () {
   const page = await browser.newPage();

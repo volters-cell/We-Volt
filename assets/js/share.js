@@ -17,7 +17,8 @@
 
   function url() {
     // The site, not the vote you happen to have open.
-    return location.origin + location.pathname.replace(/index\.html$/, '');
+    const base = document.querySelector('base');
+    return base ? base.href : location.origin + location.pathname.replace(/index\.html$/, '');
   }
 
   function icon(path) {

@@ -61,16 +61,17 @@
 
   /* Going back.
 
-     The address bar is deliberately not a running record of what you clicked —
-     a tab reopened days later should come back on the search page, not on
-     somebody's old vote. But a reader who has just opened a vote, or a country,
-     expects the browser's Back button and a phone's back gesture to close it
-     again rather than leave the site.
+     A reader who has just opened a vote, or a country, expects the browser's
+     Back button and a phone's back gesture to close it again rather than leave
+     the site. So each thing you open pushes a history entry, which gets the
+     address of what was opened once it is there (syncAddress). Popping it
+     undoes exactly one step, innermost first. The close buttons go through the
+     same door, so the two can never drift apart.
 
-     So each thing you open pushes a history entry at the address you are
-     already on: the address bar does not change, and Back has something to pop.
-     Popping it undoes exactly one step, innermost first. The close buttons go
-     through the same door, so the two can never drift apart.
+     Every entry has a key, and a step knows the key of the entry it was taken
+     from (`under`). Coming back to that entry undoes the step. An entry no step
+     here leads to — on the way forward, or from before a reload — is opened
+     from its address instead.
 
      A step also knows what lies behind it (`label`, for the button that goes
      there) and what it opened: a vote, a member or a comparison fills the
@@ -78,19 +79,26 @@
      opened on top of a vote is a step of its own, and "All votes" has to pass
      both. */
   const backStack = [];
+  const newKey = function () { return Date.now().toString(36) + Math.random().toString(36).slice(2, 8); };
+  let here = newKey();   // the key of the history entry the reader is on
 
   function openStep(undo, step) {
-    const entry = Object.assign({ undo: undo, label: '', screen: false, country: false, waiting: false }, step);
+    const entry = Object.assign({ undo: undo, label: '', screen: false, country: false, waiting: false, under: here }, step);
     const top = backStack[backStack.length - 1];
     if (top && top.waiting) {
       // Something else was pressed before the last thing had arrived. It takes
       // its place: one thing opens, and one Back closes it.
       asked += 1;
+      entry.under = top.under;
       backStack[backStack.length - 1] = entry;
     } else {
+      // What is being left keeps its own address.
+      syncAddress();
       backStack.push(entry);
+      const key = newKey();
       try {
-        history.pushState({ euTracker: backStack.length }, '', location.href);
+        history.pushState({ euTracker: key }, '', location.href);
+        here = key;
       } catch (error) {
         backStack.pop(); // a browser that will not take the entry keeps the button
       }
@@ -183,10 +191,9 @@
     else history.go(at - backStack.length);
   }
 
-  /* Undo steps until as many are left as the entry the reader has come back to
-     remembers. One, usually. More when a button passes several, or a reader
-     holds the Back button down and picks from the list; none on the way
-     forward, where there is nothing to undo. */
+  /* Undo steps until this many are left. One, usually; more when a button
+     passes several, or a reader holds the Back button down and picks from the
+     list. */
   function popSteps(left) {
     while (backStack.length > left) backStack.pop().undo();
     labelBack();
@@ -826,8 +833,7 @@
   /* A real page, m/<id>/, so a preview of the link shows who it is about
      (scripts/lib/member-pages.mjs). "#/mep/<id>" opens too. */
   function memberUrl(id) {
-    const path = location.pathname.replace(/index\.html$/, '');
-    return location.origin + path + 'm/' + id + '/';
+    return SITE + 'm/' + id + '/';
   }
 
   // "July 2024", out of a day.
@@ -895,6 +901,7 @@
     // One subject at a time: the country panel belongs to a vote, not a person.
     document.getElementById('country-panel').hidden = true;
     state.country = null;
+    syncAddress();
 
     const country = statesByCode[member.country] || { name: member.country };
     dom['member-name'].textContent = member.name;
@@ -1246,8 +1253,7 @@
      (scripts/lib/compare-pages.mjs), and the second member after "?with=",
      which that page passes on. "#/compare/a/b" still opens too. */
   function compareUrl(a, b) {
-    const path = location.pathname.replace(/index\.html$/, '');
-    return location.origin + path + 'c/' + a + '/?with=' + b;
+    return SITE + 'c/' + a + '/?with=' + b;
   }
 
   async function showCompare(idA, idB, options) {
@@ -1268,6 +1274,7 @@
     state.member = null;
     state.decision = null;
     state.country = null;
+    syncAddress();
 
     dom['decision-section'].hidden = true;
     dom['member-section'].hidden = true;
@@ -3470,12 +3477,9 @@
      Old "#/195719" links still open: the app has always read them and still
      does. */
   function shareUrl(code) {
-    // "index.html" is how a folder is served, not part of the address anyone
-    // would write down; the site's own share menu drops it too.
-    const path = location.pathname.replace(/index\.html$/, '');
     const id = shortId(state.decision);
-    if (!id) return location.origin + path + location.search + (code ? '#/' + code : '');
-    return location.origin + path + location.search + 'v/' + id + '/' + (code ? '#' + code : '');
+    if (!id) return SITE + (code ? '#/' + code : '');
+    return SITE + 'v/' + id + '/' + (code ? '#' + code : '');
   }
 
   /* Sharing a vote. The address carries the vote, so anyone opening it lands
@@ -4017,9 +4021,10 @@
     if (parts[0] === 'mep' && /^\d{1,9}$/.test(parts[1] || '')) {
       return { member: parts[1], decisionId: null, code: null };
     }
-    // "#/DE": a country, with no vote open.
-    if (/^[a-z]{2}$/i.test(parts[0] || '') && statesByCode[parts[0].toUpperCase()]) {
-      return { decisionId: null, code: parts[0].toUpperCase() };
+    // "#/DE": a country, with no vote open. "#/GB": one of the neighbours.
+    const code = (parts[0] || '').toUpperCase();
+    if (/^[A-Z]{2}$/.test(code) && (statesByCode[code] || (outside && outside[code]))) {
+      return { decisionId: null, code: code };
     }
     return {
       decisionId: resolveId(parts[0]),
@@ -4027,13 +4032,121 @@
     };
   }
 
-  /* The address bar is deliberately NOT a running record of what you clicked.
-     Writing every selection into it meant a tab reopened days later came back
-     on somebody's old vote instead of the search page. Links are made on
-     demand instead — the "Link to this vote" control and the one in the
-     country panel — and those links still open exactly what they name. */
-  function writeHash() {
-    return;
+  /* What an address names: the real ones, "v/195719/#DE", "m/256990/" and
+     "c/256990/?with=197439", and the ones after a hash, which readHash knows. */
+  function readAddress() {
+    const at = location.href.indexOf(SITE) === 0 && !/^#\//.test(location.hash)
+      && location.pathname.slice(new URL(SITE).pathname.length).match(/^([vmc])\/(\d{1,9})\/?$/);
+    if (!at) return readHash();
+    const other = (location.search.match(/[?&]with=(\d{1,9})(?:&|$)/) || [])[1];
+    if (at[1] === 'c' && other) return { compare: [at[2], other], decisionId: null, code: null };
+    if (at[1] !== 'v') return { member: at[2], decisionId: null, code: null };
+    return { decisionId: resolveId(at[2]), code: location.hash.slice(1).toUpperCase() || null };
+  }
+
+  /* Open what an address names. In its place: no step is taken, because the
+     entry the reader is on is already that address's own. */
+  async function follow(route, inPlace) {
+    const options = { fromHistory: Boolean(inPlace) };
+    if (route.compare) {
+      await needMembers();
+      await showCompare(route.compare[0], route.compare[1], options);
+    } else if (route.member) {
+      await showMember(route.member, options);
+    } else {
+      // A neighbour first: the United Kingdom is one, and among the states its
+      // former members sat for as well, which have no record to open.
+      const near = Boolean(route.code && outside && outside[route.code]);
+      await loadDecision(route.decisionId, near ? null : route.code, options);
+      // Unless the reader has moved on meanwhile.
+      const still = !state.member && !state.compare && Boolean(state.decision) === Boolean(route.decisionId);
+      if (near && still) selectOutside(route.code, options);
+    }
+  }
+
+  /* The address says what is open, so it can be copied from the top of the
+     browser at any moment, and a reload or a bookmark comes back to it. It is
+     the address "Copy link" gives: a real page with its own preview picture.
+
+     The rest of the site is written with relative addresses, and the <base>
+     the page starts with keeps those pointing where they did. A copy without
+     one (a single file) has no such pages, and names things after the hash. */
+  const BASE = document.querySelector('base');
+  const SITE = BASE ? BASE.href : location.origin + location.pathname.replace(/index\.html$/, '');
+  const START_TITLE = document.title;
+  const CANONICAL = document.querySelector('link[rel="canonical"]');
+  const OG_URL = document.querySelector('meta[property="og:url"]');
+  const PUBLISHED = CANONICAL ? CANONICAL.href : SITE;
+
+  function addressNow() {
+    const code = state.country || state.outside || '';
+    if (state.compare) {
+      const pair = [state.compare.a.id, state.compare.b.id];
+      return BASE ? 'c/' + pair[0] + '/?with=' + pair[1] : '#/compare/' + pair.join('/');
+    }
+    if (state.member) return BASE ? 'm/' + state.member.id + '/' : '#/mep/' + state.member.id;
+    if (state.decision) {
+      const id = shortId(state.decision);
+      return BASE && /^\d+$/.test(id) ? 'v/' + id + '/' + (code ? '#' + code : '')
+        : '#/' + id + (code ? '/' + code : '');
+    }
+    return code ? '#/' + code : '';
+  }
+
+  function titleNow() {
+    const code = state.country || state.outside;
+    const country = code && (statesByCode[code] || (outside && outside[code]) || {}).name;
+    const what = state.compare ? state.compare.a.name + ' and ' + state.compare.b.name
+      : state.member ? state.member.name
+        : state.decision ? state.decision.title : country;
+    return what ? what + ' — EU Tracker' : START_TITLE;
+  }
+
+  function syncAddress() {
+    if (goingHome) return;
+    const address = addressNow();
+    const full = BASE ? SITE + address : location.href.replace(/#.*$/, '') + address;
+    if (location.href !== full || !history.state || history.state.euTracker !== here) {
+      try {
+        history.replaceState({ euTracker: here }, '', full);
+      } catch (error) {
+        // a sandbox that refuses history writes: nothing else to do
+      }
+    }
+    document.title = titleNow();
+    // A phone's own Share button sends the canonical address, not the one shown.
+    if (CANONICAL) CANONICAL.href = PUBLISHED + address;
+    if (OG_URL) OG_URL.content = PUBLISHED + address;
+    if (address) rememberBeen(address);
+  }
+
+  /* Where this tab has been. A link opened for the first time has the start
+     page put behind it, for Back. A reload, or coming back from another site,
+     opens the same address again, and must not add one more each time. */
+  function been() {
+    try {
+      return JSON.parse(sessionStorage.getItem('eu-tracker-been')) || [];
+    } catch (error) {
+      return [];
+    }
+  }
+
+  function rememberBeen(address) {
+    const list = been();
+    if (list.indexOf(address) !== -1) return;
+    try {
+      sessionStorage.setItem('eu-tracker-been', JSON.stringify(list.concat(address).slice(-60)));
+    } catch (error) { /* refused: a reload adds a start page behind it */ }
+  }
+
+  // The address of what a link names, in the same words as addressNow.
+  function addressOf(route) {
+    if (route.compare) return 'c/' + route.compare[0] + '/?with=' + route.compare[1];
+    if (route.member) return 'm/' + route.member + '/';
+    if (route.decisionId) {
+      return 'v/' + String(route.decisionId).split('-').pop() + '/' + (route.code ? '#' + route.code : '');
+    }
+    return route.code ? '#/' + route.code : '';
   }
 
   /* ---------------------------------------------------------------- render */
@@ -4055,6 +4168,7 @@
     document.getElementById('country-panel').hidden = false;
     document.getElementById('country-panel').classList.remove('is-invite');
     Panel.renderOutside(dom['panel-body'], code, country);
+    syncAddress();
     bringPanelIntoView();
   }
 
@@ -4110,11 +4224,12 @@
 
   function selectCountry(code, options) {
     const opening = Boolean(code && statesByCode[code]) && code !== state.country;
-    state.country = code && statesByCode[code] ? code : null;
-    if (state.country || !code) state.outside = null;
+    // Before anything changes: the step is taken from what is open now.
     if (opening && !(options && options.replaceStep)) {
       openStep(function () { selectCountry(null); }, { country: true });
     }
+    state.country = code && statesByCode[code] ? code : null;
+    if (state.country || !code) state.outside = null;
     if (map) map.setSelected(state.country);
 
     // Picking a country narrows the roll-call to its members: the question
@@ -4160,7 +4275,7 @@
       row.classList.toggle('is-selected', row.getAttribute('data-code') === state.country);
     });
 
-    writeHash();
+    syncAddress();
   }
 
   function renderDecision() {
@@ -4253,19 +4368,9 @@
     if (map && atStart()) map.unite();
   }
 
-  /* True while the way home is unwinding the history, so that the handlers
-     watching the address do not read the entries going past as a reader asking
-     for them. */
+  /* True while the way home is unwinding the history, so that the entry it
+     lands on is not read as a reader asking for what that entry names. */
   let goingHome = false;
-
-  function stripHash() {
-    if (!location.hash) return;
-    try {
-      history.replaceState(null, '', location.pathname + location.search);
-    } catch (error) {
-      // a sandbox that refuses history writes: nothing else to do
-    }
-  }
 
   /* The way home, from anywhere: a vote, a member, a country, a search. It
      undoes every step at once rather than one at a time, and lets the history
@@ -4274,24 +4379,19 @@
      reader just came out of. */
   function goHome() {
     const steps = backStack.length;
-    backStack.length = 0;
-    // Going back through those entries can land on one whose address still
-    // names a vote, and the handler that watches the address would then open it
-    // again — which is the opposite of going home. So the way home says so
-    // while it is happening, and the two handlers stand aside.
-    goingHome = true;
-    stripHash();
     if (steps) {
+      const start = backStack[0].under;
+      goingHome = true;
       try {
         history.go(-steps);
+        here = start;
+        // Over when the history has moved; and in case it never does.
+        window.setTimeout(homeAgain, 1000);
       } catch (error) {
-        // a browser that will not move: the page is still put back below
+        goingHome = false;   // a browser that will not move: the page is still put back below
       }
     }
-    window.setTimeout(function () {
-      goingHome = false;
-      stripHash();   // whatever the history left in the address, home has none
-    }, 450);
+    backStack.length = 0;
 
     dom['search-input'].value = '';
     state.query = '';
@@ -4305,6 +4405,12 @@
     // frontiers go and the Union is one country, outlined in its own gold.
     // After clearDecision, which stops whatever the map was doing.
     greetHome();
+  }
+
+  function homeAgain() {
+    if (!goingHome) return;
+    goingHome = false;
+    syncAddress();   // whatever that entry named, home has no address of its own
   }
 
   /* What a link opens has a place kept for it until it is there (the head of
@@ -4347,7 +4453,7 @@
 
   async function loadDecision(id, code, options) {
     if (!id) {
-      clearDecision({ country: code });
+      clearDecision({ country: code, fromHistory: Boolean(options && options.fromHistory) });
       return false;
     }
     // Back has to undo the step the reader actually took. Opening a vote from
@@ -4404,7 +4510,7 @@
       // A link to a vote that is not on file: the start page, with no step to
       // undo that would lead to the same page.
       if (step) history.back();
-      else clearDecision({ country: code });
+      else clearDecision({ country: code, fromHistory: fromHistory });
       return false;
     }
     const changed = !state.decision || state.decision.id !== entry.id;
@@ -4598,23 +4704,12 @@
         }
       });
 
-      // A shared link opens what it names. Then the hash is cleared, so
-      // reopening or reloading that tab lands on the search page rather than on
-      // whatever was last looked at.
-      const route = readHash();
-      // Cleared before anything opens, not after: a step opened while the
-      // address still named the link left that address in the history, and
-      // Back, landing on it, had the address watcher open the same vote (or
-      // comparison) straight back up.
-      stripHash();
-      if (route.compare) {
-        await needMembers();
-        await showCompare(route.compare[0], route.compare[1]);
-      } else if (route.member) {
-        await showMember(route.member);
-      } else {
-        await loadDecision(route.decisionId, route.code);
-      }
+      // A shared link opens what it names, with the start page behind it; an
+      // address this tab has been to before opens where it is.
+      const route = readAddress();
+      const again = been().indexOf(addressOf(route)) !== -1;
+      if (!again) syncAddress();   // the start page's, until the link's step is taken
+      await follow(route, again);
       // Opening the site on nothing in particular: the Union, once, before the
       // reader starts. A shared link naming a vote has that to show instead.
       greetHome();
@@ -4622,14 +4717,6 @@
       // search or a vote opened a moment later rarely waits for them.
       (window.requestIdleCallback || function (fn) { return setTimeout(fn, 1500); })(
         function () { needMembers(); }, { timeout: 4000 });
-      if (location.hash) {
-        try {
-          history.replaceState(null, '', location.pathname + location.search);
-        } catch (error) {
-          // a sandbox that refuses history writes: nothing else to do
-        }
-      }
-
       dom['session-list'].addEventListener('click', function (event) {
         const card = event.target.closest('.decision-card');
         if (card) {
@@ -4976,36 +5063,52 @@
 
       dom['back-to-votes'].addEventListener('click', closeScreen);
 
-      window.addEventListener('popstate', function (event) {
-        if (goingHome) return;
-        popSteps((event.state && event.state.euTracker) || 0);
+      window.addEventListener('popstate', async function (event) {
+        const key = event.state && event.state.euTracker;
+        if (goingHome) {
+          here = key || here;
+          homeAgain();
+          return;
+        }
+        // A link typed over this one: the hashchange that follows opens it.
+        if ((!key && location.hash) || key === here) return;
+        const at = backStack.findIndex(function (step) { return step.under === key; });
+        if (at !== -1) {
+          here = key;
+          popSteps(at);
+        } else {
+          await arriveAt(key);
+        }
         // Back can close a country and leave the vote up, which has its own
         // thing to show. Only a Back that lands on the start page is home.
         greetHome();
       });
 
-      window.addEventListener('hashchange', async function () {
-        if (goingHome) return;
-        const next = readHash();
-        const current = state.decision ? state.decision.id : null;
-        // Cleared first, for the reason given where the page opens a link.
-        stripHash();
-        if (next.compare) {
-          await needMembers();
-          await showCompare(next.compare[0], next.compare[1]);
-        } else if (next.member) {
-          await showMember(next.member);
-        } else if (next.decisionId !== current) {
-          await loadDecision(next.decisionId, next.code);
-        } else if (next.code !== state.country) {
-          selectCountry(next.code, { scroll: false });
-        }
-        // A shared link is cleared out of the address once it has been opened,
-        // the same as one opened in a fresh tab. Otherwise the second link a
-        // reader follows in the same tab leaves its vote behind in the address,
-        // and a reload weeks later reopens it — which is the thing the clearing
-        // on load exists to prevent.
-        stripHash();
+      // Another link followed in the same tab: an entry of its own already.
+      window.addEventListener('hashchange', function () {
+        if (goingHome || (history.state && history.state.euTracker)) return;
+        arriveAt(null);
+      });
+
+      // An entry no step here leads to: its address says what to open.
+      async function arriveAt(key) {
+        here = key || newKey();
+        backStack.length = 0;
+        labelBack();
+        await follow(readAddress(), true);
+      }
+
+      // "Skip to the votes" moves within the page. Followed as a link it would
+      // leave the address of what is open.
+      document.addEventListener('click', function (event) {
+        const link = event.target.closest && event.target.closest('a[href^="#"]');
+        const target = link && document.getElementById(link.getAttribute('href').slice(1));
+        if (!target) return;
+        event.preventDefault();
+        if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+        target.style.outline = 'none';
+        target.focus({ preventScroll: true });
+        target.scrollIntoView({ block: 'start' });
       });
     } catch (error) {
       arrived();
