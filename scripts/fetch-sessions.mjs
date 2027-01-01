@@ -6,6 +6,7 @@
  *   node scripts/fetch-sessions.mjs                 # this term so far
  *   node scripts/fetch-sessions.mjs --term 10
  *   node scripts/fetch-sessions.mjs --until 2027-12-31
+ *   node scripts/fetch-sessions.mjs --adopted       # without asking the portal
  *
  * One source, the Parliament's open data portal:
  *
@@ -15,6 +16,13 @@
  * A locality ending FRA_SXB is Strasbourg, BEL_BRU is Brussels. Consecutive
  * sitting days are folded into one session, which is how the Parliament itself
  * speaks of them — "the July session" — and how the site groups its votes.
+ *
+ * The portal lists a year's sittings late: on 1 January 2027 it had none of that
+ * year's, and the site had no next session to name. The Parliament adopts its
+ * calendar more than a year ahead and publishes it as a press release, kept in
+ * data/reference/adopted-calendar.json. Sessions in it that begin after the last
+ * one the portal lists are added; once the portal lists them, it is the portal's
+ * that count.
  *
  * Writes data/reference/plenary-calendar.json, which the site reads to say when
  * the last session was and when the next one starts.
@@ -29,6 +37,7 @@ import { allTerms, currentTerm, newTerms, TERMS_FILE } from './lib/terms.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const OUT = 'data/reference/plenary-calendar.json';
+const ADOPTED = 'data/reference/adopted-calendar.json';
 
 function parseArgs(argv) {
   const args = {};
@@ -78,6 +87,23 @@ export function foldSessions(days) {
   return sessions;
 }
 
+/* The portal's sessions, and after the last of them the ones the Parliament has
+   adopted. */
+export function withAdopted(sessions, adopted) {
+  const last = sessions.reduce((end, session) => (session.end > end ? session.end : end), '');
+  return sessions.concat((adopted || []).filter((session) => session.start > last)
+    .map((session) => ({ ...session, adopted: true })));
+}
+
+async function adoptedSessions() {
+  try {
+    return JSON.parse(await readFile(path.join(ROOT, ADOPTED), 'utf8')).sessions;
+  } catch (error) {
+    console.log(`${ADOPTED} could not be read (${error.message}); the portal's sessions only.`);
+    return [];
+  }
+}
+
 /* Every plenary sitting day between two dates, whatever term it belongs to,
    each with the term the portal files it under. Across an election the
    calendar holds the last sessions of one Parliament and the first of the
@@ -103,6 +129,13 @@ export async function fetchSittings(from, until) {
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
+  if (args.adopted) {
+    const held = JSON.parse(await readFile(path.join(ROOT, OUT), 'utf8'));
+    held.sessions = withAdopted(held.sessions.filter((session) => !session.adopted), await adoptedSessions());
+    await writeFile(path.join(ROOT, OUT), JSON.stringify(held, null, 2) + '\n', 'utf8');
+    console.log(`${OUT} — ${held.sessions.length} sessions, ${held.sessions.filter((s) => s.adopted).length} from the adopted calendar`);
+    return;
+  }
   const sitting = currentTerm();
   const from = typeof args.from === 'string' ? args.from : sitting.start;
   const until = typeof args.until === 'string'
@@ -127,7 +160,7 @@ async function main() {
   const now = new Date().toISOString().slice(0, 10);
   const term = Math.max(sitting.term, ...days.filter((day) => day.term && day.date <= now).map((day) => day.term));
 
-  const sessions = foldSessions(days);
+  const sessions = withAdopted(foldSessions(days), await adoptedSessions());
   const today = new Date().toISOString().slice(0, 10);
   const past = sessions.filter((session) => session.end < today);
   const upcoming = sessions.filter((session) => session.end >= today);
@@ -138,7 +171,8 @@ async function main() {
       fetched: today,
       source: `${PORTAL}/meetings?year={year}`,
       note: 'One entry per plenary session, folded from the sitting days the Parliament ' +
-        'records. A null location means the meeting record did not name one.'
+        'records. A null location means the meeting record did not name one. "adopted" marks ' +
+        'one from the calendar the Parliament adopted, which its data does not list yet.'
     },
     sessions: sessions
   }, null, 2) + '\n', 'utf8');

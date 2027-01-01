@@ -477,6 +477,30 @@ check('the address follows the reader', async function () {
   await where('/', 'home');
   if ((await page.title()) !== plain) say('home kept the name of a vote', await page.title());
 
+  // A search has an address too, with its filters: reloaded, sent on, left
+  // for a vote and come back to.
+  await page.fill('#search-input', 'nature restoration');
+  await where('/#/search?q=nature+restoration', 'a search');
+  await page.reload({ waitUntil: 'load' });
+  await page.locator('#session-list .decision-card').first().waitFor({ timeout: 9000 }).catch(() => say('a reloaded search found nothing'));
+  if ((await page.locator('#search-input').inputValue()) !== 'nature restoration') say('a reload emptied the search box');
+  await page.locator('#session-list .decision-card').first().click();
+  await shows('#decision-section', 'a vote that was found');
+  await page.waitForTimeout(600);
+  if (!/\/v\/\d+\/$/.test(page.url())) say('a vote that was found is at', page.url());
+  await page.goBack();
+  await where('/#/search?q=nature+restoration', 'Back to the search');
+  await page.fill('#search-input', '');
+  await where('/', 'a search emptied');
+  await page.goto('about:blank');
+  await page.goto(base + '/#/search?committee=AFET&from=2026-12-01&until=2026-12-31', { waitUntil: 'load' });
+  await page.locator('#session-list .decision-card').first().waitFor({ timeout: 9000 }).catch(() => say('filters from a link found nothing'));
+  if ((await page.locator('#filter-count').textContent()) !== '2') say('the filters of a link are counted as', await page.locator('#filter-count').textContent());
+  await where('/#/search?committee=AFET&from=2026-12-01&until=2026-12-31', 'filters from a link');
+  await page.locator('#brand-home').click();
+  await page.waitForTimeout(700);
+  await where('/', 'home from a search');
+
   // A country alone, one of the neighbours, and the same from a link.
   await pickCountry(page, 'NL');
   await where('/#/NL', 'a country');
@@ -507,6 +531,23 @@ check('the address follows the reader', async function () {
   await fresh.close();
 });
 
+/* Nothing is wider than the phone: a page that is can be pushed sideways, and
+   the phone shrinks it to fit. Measured as a phone does it, and against the
+   width of the phone, because there the window grows with the page. */
+for (const width of [320, 360, 390]) check('no wider than a phone of ' + width, async function () {
+  const context = await browser.newContext({ viewport: { width: width, height: 740 }, isMobile: true, hasTouch: true });
+  await Promise.all(['/index.html', '/index.html#/' + newestKey, '/index.html#/mep/256990',
+    '/index.html#/compare/256990/197439', '/index.html#/FR', '/index.html#/search?q=nature', '/about.html'].map(async function (address) {
+    const page = await context.newPage();
+    await page.goto(base + address, { waitUntil: 'networkidle' });
+    await page.waitForTimeout(600);
+    const wide = await page.evaluate(() => document.documentElement.scrollWidth);
+    if (wide > width) problems.push(`${width}: ${address} is ${wide} wide`);
+    await page.close();
+  }));
+  await context.close();
+});
+
 /* A shared link opens even where its page was not built. */
 check('an address that was not built', async function () {
   const page = await browser.newPage();
@@ -517,6 +558,11 @@ check('an address that was not built', async function () {
     await page.waitForTimeout(150);
     if (page.url() !== base + '/nowhere/' + meant) problems.push(`404: ${asked} led to ${page.url()}`);
   }
+  // However deep the address, the page has its style and its way home.
+  await page.goto(base + '/v/abc/def/', { waitUntil: 'load' });
+  const family = await page.evaluate(() => getComputedStyle(document.querySelector('.brand-name')).fontWeight);
+  if (Number(family) < 600) problems.push('404: no style under a deep address');
+  if ((await page.evaluate(() => document.querySelector('.button-link').href)) !== base + '/') problems.push('404: no way home from a deep address');
   await page.close();
 });
 

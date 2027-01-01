@@ -1628,7 +1628,7 @@ thead th { font-size: .72rem; text-transform: uppercase; letter-spacing: .05em; 
 /* ---------------------------------------------------------------- tracker */
 
 /* Votes are grouped by the session they were taken in, folded until asked for. */
-.session-list { display: grid; gap: .5rem; }
+.session-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: .5rem; }
 .session-tools { margin: 0 0 .1rem; }
 .session-tools button {
   font: inherit;
@@ -2696,14 +2696,14 @@ button.permalink {
   color: var(--ink-faint);
 }
 .card-meta .chip {
+  /* "Provisional agreement by the committee responsible" is wider than a
+     narrow phone's card, and made the whole page wider than the phone. */
   max-width: 100%;
+  white-space: normal;
   padding: .12rem .5rem;
   font-size: .72rem;
   font-weight: 500;
   letter-spacing: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
 }
 /* The subject a reader is scanning for — Ukraine, Migration, Lithuania — so it
    is the one label with colour behind it. Blue rather than grey: at .72rem a
@@ -4221,6 +4221,7 @@ button,
 @media (max-width: 30rem) {
   .compare-columns,
   .compare-vote { grid-template-columns: minmax(0, 1fr) 4.9rem 4.9rem; column-gap: .3rem; }
+  .compare-columns { font-size: .62rem; letter-spacing: 0; }
   .cv-pill .vote-pill { font-size: .66rem; padding: .12rem .35rem; }
   .compare-subject { grid-template-columns: minmax(0, 1fr) 3.5rem 2.6rem; }
   .cs-count { display: none; }

@@ -1605,6 +1605,7 @@
     if (state.query) loadEveryTerm();
     renderFeed();
     renderMepResults();
+    syncSoon();
     if (state.query && !membersKnown) {
       needMembers().then(function () {
         if (!state.query) return;
@@ -1672,7 +1673,7 @@
     if (now) {
       setHeaderPlenary(
         'Plenary sitting now · ' + sessionLabel(now),
-        'Sitting now · ' + sessionLabel(now, true)
+        'Sitting now · ' + sessionRange(now, true)
       );
       return;
     }
@@ -1681,8 +1682,9 @@
       const last = past[past.length - 1];
       setHeaderPlenary(
         'Last plenary ' + sessionLabel(last) + (next ? ' · next ' + sessionLabel(next) : ''),
-        // On a phone the same line has to fit the width, so the cities go.
-        'Plenary ' + sessionLabel(last, true) + (next ? ' · next ' + sessionLabel(next, true) : '')
+        // On a phone it shares one line with two links. The last plenary heads
+        // the list of votes anyway, so what is said here is the next one.
+        next ? 'Next plenary ' + sessionRange(next, true) : 'Plenary ' + sessionRange(last)
       );
       return;
     }
@@ -1722,9 +1724,8 @@
     narrowHeader.addListener(applyHeaderPlenary);   // Safari before 14
   }
 
-  function sessionLabel(session, terse) {
-    return sessionRange(session) +
-      (session.location && !terse ? ', ' + session.location : '');
+  function sessionLabel(session) {
+    return sessionRange(session) + (session.location ? ', ' + session.location : '');
   }
 
   /* ------------------------------------------------------------ the feed */
@@ -1785,11 +1786,14 @@
     day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'
   });
 
-  function sessionRange(session) {
+  function sessionRange(session, yearless) {
     const start = new Date(session.start + 'T00:00:00Z');
     const end = new Date(session.end + 'T00:00:00Z');
     const sameMonth = session.start.slice(0, 7) === session.end.slice(0, 7);
-    return (sameMonth ? DAY : DAY_MONTH).format(start) + '–' + DAY_MONTH_YEAR.format(end);
+    const last = (yearless ? DAY_MONTH : DAY_MONTH_YEAR).format(end);
+    // A session of one day is that day, not "27–27 Jan".
+    return session.start === session.end ? last
+      : (sameMonth ? DAY : DAY_MONTH).format(start) + '–' + last;
   }
 
   function renderFeed() {
@@ -2435,6 +2439,7 @@
     if (filtering()) loadEveryTerm();
     renderFeed();
     renderMepResults();
+    syncSoon();
   }
 
   function clearFilters() {
@@ -2446,6 +2451,7 @@
     showFilterCount();
     renderFeed();
     renderMepResults();
+    syncSoon();
   }
 
   function showFilterCount() {
@@ -4011,7 +4017,38 @@
     window.setTimeout(function () { label.textContent = original; }, copied ? 1600 : 6000);
   }
 
+  /* A search and its filters: "#/search?q=ukraine&topic=Energy&from=2026-01-01".
+     Only where nothing is open: what is open has an address of its own. */
+  const ASKED = { topic: 'topics', country: 'countries', committee: 'committees' };
+
+  function searchAddress() {
+    const said = new URLSearchParams();
+    if (state.query) said.set('q', state.query);
+    Object.keys(ASKED).forEach(function (name) {
+      state[ASKED[name]].forEach(function (value) { said.append(name, value); });
+    });
+    if (state.from) said.set('from', state.from);
+    if (state.until) said.set('until', state.until);
+    return '#/search?' + said.toString();
+  }
+
+  function openSearch(text) {
+    const said = new URLSearchParams(text || '');
+    const day = function (name) {
+      const value = said.get(name) || '';
+      return /^\d{4}-\d{2}-\d{2}$/.test(value) ? value : '';
+    };
+    state.from = day('from');
+    state.until = day('until');
+    Object.keys(ASKED).forEach(function (name) { state[ASKED[name]] = said.getAll(name).slice(0, 40); });
+    showFilterCount();
+    ask((said.get('q') || '').slice(0, 200));
+    if (filtering()) loadEveryTerm();
+  }
+
   function readHash() {
+    const search = (location.hash || '').match(/^#\/search\?(.*)$/);
+    if (search) return { search: search[1], decisionId: null, code: null };
     const parts = (location.hash || '').replace(/^#\/?/, '').split('/').filter(Boolean);
     // "#/compare/256990/197400": two members side by side.
     if (parts[0] === 'compare' && /^\d{1,9}$/.test(parts[1] || '') && /^\d{1,9}$/.test(parts[2] || '')) {
@@ -4053,6 +4090,10 @@
       await showCompare(route.compare[0], route.compare[1], options);
     } else if (route.member) {
       await showMember(route.member, options);
+    } else if (route.search !== undefined || (inPlace && !route.decisionId && !route.code)) {
+      // A search, or the start page with none.
+      clearDecision(options);
+      openSearch(route.search);
     } else {
       // A neighbour first: the United Kingdom is one, and among the states its
       // former members sat for as well, which have no record to open.
@@ -4090,7 +4131,7 @@
       return BASE && /^\d+$/.test(id) ? 'v/' + id + '/' + (code ? '#' + code : '')
         : '#/' + id + (code ? '/' + code : '');
     }
-    return code ? '#/' + code : '';
+    return code ? '#/' + code : filtering() ? searchAddress() : '';
   }
 
   function titleNow() {
@@ -4098,7 +4139,8 @@
     const country = code && (statesByCode[code] || (outside && outside[code]) || {}).name;
     const what = state.compare ? state.compare.a.name + ' and ' + state.compare.b.name
       : state.member ? state.member.name
-        : state.decision ? state.decision.title : country;
+        : state.decision ? state.decision.title
+          : country || (state.query ? '“' + state.query + '”' : '');
     return what ? what + ' — EU Tracker' : START_TITLE;
   }
 
@@ -4117,7 +4159,15 @@
     // A phone's own Share button sends the canonical address, not the one shown.
     if (CANONICAL) CANONICAL.href = PUBLISHED + address;
     if (OG_URL) OG_URL.content = PUBLISHED + address;
-    if (address) rememberBeen(address);
+    if (address && address.indexOf('#/search') !== 0) rememberBeen(address);
+  }
+
+  // After a letter typed, once the typing rests: browsers refuse an address
+  // that changes too often.
+  let syncTimer = 0;
+  function syncSoon() {
+    window.clearTimeout(syncTimer);
+    syncTimer = window.setTimeout(syncAddress, 350);
   }
 
   /* Where this tab has been. A link opened for the first time has the start

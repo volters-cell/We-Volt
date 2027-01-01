@@ -34,6 +34,16 @@
     }
     if (theme !== 'system') document.documentElement.setAttribute('data-theme', theme);
   }());
+
+  /* This page stands in for any address, however deep: under v/something/ its
+     stylesheet and its links would be looked for there. So it says where the
+     site starts: at the top, or on GitHub's address in the project's folder. */
+  (function () {
+    if (location.protocol === 'file:') return;
+    var base = document.createElement('base');
+    base.href = /\.github\.io$/.test(location.hostname) ? location.pathname.replace(/^(\/[^\/]*\/?).*$/, '$1').replace(/\/?$/, '/') : '/';
+    document.currentScript.parentNode.insertBefore(base, document.currentScript);
+  }());
 </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Not here — EU Tracker</title>

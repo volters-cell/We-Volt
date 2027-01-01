@@ -1,0 +1,100 @@
+{
+  "metadata": {
+    "note": "The calendars the Parliament adopts a year ahead, for the sessions its open data portal does not list yet. What the portal lists replaces them (scripts/fetch-sessions.mjs).",
+    "source": {
+      "2027": "https://www.europarl.europa.eu/news/en/press-room/20251016IPR30948"
+    }
+  },
+  "sessions": [
+    {
+      "start": "2027-01-18",
+      "end": "2027-01-21",
+      "location": "Strasbourg",
+      "days": 4
+    },
+    {
+      "start": "2027-01-27",
+      "end": "2027-01-27",
+      "location": "Brussels",
+      "days": 1
+    },
+    {
+      "start": "2027-02-15",
+      "end": "2027-02-18",
+      "location": "Strasbourg",
+      "days": 4
+    },
+    {
+      "start": "2027-03-08",
+      "end": "2027-03-11",
+      "location": "Strasbourg",
+      "days": 4
+    },
+    {
+      "start": "2027-04-12",
+      "end": "2027-04-15",
+      "location": "Strasbourg",
+      "days": 4
+    },
+    {
+      "start": "2027-04-28",
+      "end": "2027-04-29",
+      "location": "Brussels",
+      "days": 2
+    },
+    {
+      "start": "2027-05-24",
+      "end": "2027-05-27",
+      "location": "Strasbourg",
+      "days": 4
+    },
+    {
+      "start": "2027-06-14",
+      "end": "2027-06-17",
+      "location": "Strasbourg",
+      "days": 4
+    },
+    {
+      "start": "2027-07-05",
+      "end": "2027-07-08",
+      "location": "Strasbourg",
+      "days": 4
+    },
+    {
+      "start": "2027-09-13",
+      "end": "2027-09-16",
+      "location": "Strasbourg",
+      "days": 4
+    },
+    {
+      "start": "2027-10-04",
+      "end": "2027-10-07",
+      "location": "Strasbourg",
+      "days": 4
+    },
+    {
+      "start": "2027-10-18",
+      "end": "2027-10-21",
+      "location": "Strasbourg",
+      "days": 4
+    },
+    {
+      "start": "2027-11-10",
+      "end": "2027-11-11",
+      "location": "Brussels",
+      "days": 2
+    },
+    {
+      "start": "2027-11-22",
+      "end": "2027-11-25",
+      "location": "Strasbourg",
+      "days": 4
+    },
+    {
+      "start": "2027-12-13",
+      "end": "2027-12-16",
+      "location": "Strasbourg",
+      "days": 4
+    }
+  ]
+}

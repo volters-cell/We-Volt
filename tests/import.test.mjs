@@ -22,7 +22,7 @@ import { authorsOf, correctionsOf, unknownAuthors, rightText, saidOf } from '../
 import { oddOnTheDay, twoRapporteurs, rapporteurIn, sameName, rapporteursOn, anothersReport } from '../scripts/lib/odd-labels.mjs';
 import { setAfter } from '../scripts/lib/record.mjs';
 import { committeeOn } from '../scripts/lib/committees.mjs';
-import { foldSessions, locationOf, termNumber } from '../scripts/fetch-sessions.mjs';
+import { foldSessions, withAdopted, locationOf, termNumber } from '../scripts/fetch-sessions.mjs';
 import { sittingOn, dayAfter } from '../scripts/sitting-day.mjs';
 import { shorten, looksEnglish, looksVerbStripped, englishPart } from '../scripts/lib/titles.mjs';
 import { splitLabel } from '../scripts/lib/headlines.mjs';
@@ -252,6 +252,11 @@ assert.equal(sessions.length, 2, 'consecutive sitting days are one session');
 assert.deepEqual(sessions[0], { start: '2026-07-06', end: '2026-07-08', location: 'Strasbourg', days: 3 });
 assert.deepEqual(sessions[1], { start: '2026-07-22', end: '2026-07-22', location: 'Brussels', days: 1 });
 assert.ok(sessions[0].start < sessions[1].start, 'sessions come back in order');
+// The adopted calendar says what comes after the last session the portal lists,
+// and nothing about the time it does list: a session may have been moved.
+const planned = [{ start: '2026-07-20', end: '2026-07-21' }, { start: '2027-01-18', end: '2027-01-21' }];
+assert.deepEqual(withAdopted(sessions, planned).slice(2), [{ start: '2027-01-18', end: '2027-01-21', adopted: true }]);
+assert.equal(withAdopted([], planned).length, 2);
 
 /* ------------------------------------------------- expanding the short form */
 

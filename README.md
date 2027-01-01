@@ -146,7 +146,7 @@ The QR code is generated in the page (`assets/js/qr.js`), not fetched from an im
 service, and the map is drawn from the same outline file and projection as the site.
 The address bar follows what is open — `v/195719/#DE` for a vote with a country beside it,
 `m/256990/` for a member, `c/256990/?with=197439` for two compared, `#/DE` for a country
-alone — so it can be copied from there at any moment, reloaded, bookmarked, and gone back
+alone, `#/search?q=ukraine` for a search with its filters — so it can be copied from there at any moment, reloaded, bookmarked, and gone back
 and forward through. It is the address "Copy link" gives, with the same preview picture.
 
 **A shared vote looks like that vote.** Bluesky, X, LinkedIn, WhatsApp, Telegram, Slack
@@ -255,6 +255,7 @@ data/
     meps.json                    every MEP: name, country, group, national party
                                  and the address of their portrait — stored once
     plenary-calendar.json        when each session sits, and where
+    adopted-calendar.json        the sessions adopted for next year, until the portal lists them
   decisions/
     index.json                   built from the folder — never edited by hand
     <vote-id>.json               one vote: metadata and [member id, position] pairs
